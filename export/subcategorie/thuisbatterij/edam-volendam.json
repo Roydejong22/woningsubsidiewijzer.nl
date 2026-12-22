@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "edam-volendam",
+  "url": "/thuisbatterij/edam-volendam/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Edam-Volendam (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Edam-Volendam: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Edam-Volendam",
+      "url": "/thuisbatterij/edam-volendam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Edam-Volendam",
+      "url": "/gemeente/edam-volendam/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/edam-volendam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/edam-volendam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/edam-volendam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/edam-volendam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/edam-volendam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Purmerend",
+        "url": "/thuisbatterij/purmerend/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      },
+      {
+        "naam": "Waterland",
+        "url": "/thuisbatterij/waterland/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/thuisbatterij/wormerland/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/thuisbatterij/landsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Edam-Volendam",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Edam-Volendam nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 16.1
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 32.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 35.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 47.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 52.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

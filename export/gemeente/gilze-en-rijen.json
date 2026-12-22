@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "gilze-en-rijen",
+  "url": "/gemeente/gilze-en-rijen/",
+  "meta_title": "Subsidie verduurzaming gemeente Gilze en Rijen (2026)",
+  "meta_description": "Subsidie van de gemeente Gilze en Rijen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Gilze en Rijen",
+      "url": "/gemeente/gilze-en-rijen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gilze-en-rijen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gilze-en-rijen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gilze-en-rijen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gilze-en-rijen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gilze-en-rijen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/gemeente/alphen-chaam/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/gemeente/tilburg/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/gemeente/breda/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/gemeente/dongen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Gilze en Rijen",
+    "cbs_code": "GM0784",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/gilze-en-rijen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gilze-en-rijen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gilze-en-rijen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gilze-en-rijen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gilze-en-rijen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/gilze-en-rijen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

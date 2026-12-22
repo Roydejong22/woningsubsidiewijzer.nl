@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "geldrop-mierlo",
+  "url": "/kozijnen-glas/geldrop-mierlo/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Geldrop-Mierlo (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Geldrop-Mierlo. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Geldrop-Mierlo",
+      "url": "/kozijnen-glas/geldrop-mierlo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Geldrop-Mierlo",
+      "url": "/gemeente/geldrop-mierlo/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geldrop-mierlo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geldrop-mierlo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geldrop-mierlo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/kozijnen-glas/heeze-leende/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/kozijnen-glas/helmond/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/kozijnen-glas/someren/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Geldrop-Mierlo",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Geldrop-Mierlo heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 960,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756800",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Geldrop-Mierlo 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Geldrop-Mierlo (of gaat dat direct na de renovatie doen).",
+          "De woning is gebouwd vóór 1992 en is slecht geïsoleerd (energielabel D t/m G of minstens twee slecht geïsoleerde onderdelen).",
+          "De WOZ-waarde in 2024 is lager dan € 477.000 (was die hoger, dan mag een later jaar met een lagere waarde gelden).",
+          "U vraagt aan na afronding van het werk, uitgevoerd na 31 december 2022, door een bouwbedrijf of als doe-het-zelver.",
+          "Het maximum van € 1.500 geldt per woning voor alle maatregelen samen en is nooit hoger dan uw kosten."
+        ],
+        "startdatum": null,
+        "deadline": "2028-10-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756800/4",
+        "geldig_vanaf": "2026-12-10",
+        "geldig_tot": "2028-10-31",
+        "citaten": {
+          "maximum": "De hoogte van de subsidie bedraagt maximaal € 1.500,- per woning",
+          "deadline": "De subsidieaanvraag kan worden ingediend in de periode vanaf de dag van inwerkingtreding van deze Subsidieregeling tot en met 31 oktober 2028.",
+          "stapelen": "De subsidie op grond van deze regeling mag worden gecombineerd met andere subsidies voor het uitvoeren van dezelfde activiteiten."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 963,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR643648",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Geldrop-Mierlo",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Geldrop-Mierlo en staat op dat adres ingeschreven.",
+          "U heeft een vouchercode van de gemeente nodig en kunt maar één aanvraag per woning doen.",
+          "U koopt voor minimaal € 35 aan maatregelen van de gemeentelijke lijst, na 1 september 2020; de subsidie is nooit hoger dan uw aankoopbedrag.",
+          "De maatregelen moeten voldoen aan de eisen op de lijst, zoals minimale isolatiewaarden.",
+          "De maatregelen moeten binnen 6 maanden zijn aangebracht, door uzelf of een bedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 278465.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR643648/2",
+        "geldig_vanaf": "2020-09-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt minimaal € 35 en maximaal € 70 inclusief BTW per bestaande woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "geldt een Subsidieplafond van € 278.465"
+        },
+        "bedrag_tekst": "maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Geldrop-Mierlo 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756800/4"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Geldrop-Mierlo",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR643648/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

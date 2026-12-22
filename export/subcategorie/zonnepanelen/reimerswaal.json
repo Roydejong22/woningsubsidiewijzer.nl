@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "reimerswaal",
+  "url": "/zonnepanelen/reimerswaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Reimerswaal (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Reimerswaal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Reimerswaal",
+      "url": "/zonnepanelen/reimerswaal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Reimerswaal",
+      "url": "/gemeente/reimerswaal/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/reimerswaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/reimerswaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/reimerswaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/reimerswaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/reimerswaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kapelle",
+        "url": "/zonnepanelen/kapelle/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/zonnepanelen/woensdrecht/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/zonnepanelen/bergen-op-zoom/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/zonnepanelen/tholen/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Reimerswaal",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Reimerswaal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 13.7
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 22.6
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/zonnepanelen/terneuzen/",
+        "afstand_km": 26.2
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 32.3
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/",
+        "afstand_km": 34.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

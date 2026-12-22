@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schiermonnikoog",
+  "url": "/thuisbatterij/schiermonnikoog/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Schiermonnikoog (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Schiermonnikoog. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Schiermonnikoog",
+      "url": "/thuisbatterij/schiermonnikoog/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schiermonnikoog",
+      "url": "/gemeente/schiermonnikoog/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schiermonnikoog/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schiermonnikoog/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schiermonnikoog/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schiermonnikoog/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schiermonnikoog/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/thuisbatterij/noardeast-fryslan/"
+      },
+      {
+        "naam": "Het Hogeland",
+        "url": "/thuisbatterij/het-hogeland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/thuisbatterij/dantumadiel/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/thuisbatterij/achtkarspelen/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/thuisbatterij/westerkwartier/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Schiermonnikoog",
+    "provincie": "Fryslân",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Schiermonnikoog.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 36.9
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 56.7
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 126.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 137.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 139.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

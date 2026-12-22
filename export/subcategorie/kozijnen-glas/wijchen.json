@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wijchen",
+  "url": "/kozijnen-glas/wijchen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Wijchen (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor kozijnen en glas via de gemeente Wijchen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Wijchen",
+      "url": "/kozijnen-glas/wijchen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wijchen",
+      "url": "/gemeente/wijchen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wijchen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wijchen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wijchen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wijchen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wijchen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oss",
+        "url": "/kozijnen-glas/oss/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/kozijnen-glas/beuningen/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/kozijnen-glas/druten/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/kozijnen-glas/heumen/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/kozijnen-glas/nijmegen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Wijchen",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wijchen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 292,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755333",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Wijchen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1600.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Wijchen; die is van vóór 1992 en slecht geïsoleerd (bijvoorbeeld energielabel D t/m G).",
+          "De WOZ-waarde was op 1 januari 2024 maximaal € 477.000 (geldt niet voor monumenten; bij VvE's is een beperkte uitzondering mogelijk).",
+          "Isolatie moet voldoen aan de minimale eisen van ISDE (VvE: SVVE); ventilatie telt alleen samen met isolatie.",
+          "U kunt vóór of binnen 12 maanden na uitvoering aanvragen; bij monumenten alleen vooraf. Zelf klussen mag, maar uw eigen uren tellen niet mee.",
+          "Het maximum van € 1.600 geldt per woning voor alle maatregelen samen; andere subsidies voor dezelfde maatregelen worden van de kosten afgetrokken."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755333/1",
+        "geldig_vanaf": "2026-01-15",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag is maximaal € 1.600,- per bestaande woning.",
+          "deadline": "Een aanvraag kan schriftelijk worden ingediend vanaf de dag van inwerkingtreding van deze subsidieregeling tot en met 31 december 2028.",
+          "stapelen": "De subsidie kan gecombineerd worden met andere subsidies of leningen."
+        },
+        "bedrag_tekst": "maximaal € 1.600",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 294,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746494",
+        "titel": "Subsidieregeling isolatiemaatregelen voor een smalle beurs",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden woning in Wijchen, gebouwd voor 2005, geen monument en niet in een VvE (behalve bij een gebouw met twee woningen).",
+          "Uw verzamelinkomen is maximaal € 34.000 per jaar en de WOZ-waarde (kalenderjaar 2025) maximaal € 425.000.",
+          "U vraagt aan vóór de werkzaamheden; de door de gemeente gekozen partij voert ze uit, vóór 1 januari 2028.",
+          "De € 4.000 is het maximum voor alle maatregelen samen; de verwachte ISDE-subsidie gaat eerst van de kosten af.",
+          "Alleen vloer-, bodem-, dak- of spouwisolatie en HR++ glas of beter tellen, met eisen aan oppervlakte en isolatiewaarde."
+        ],
+        "startdatum": "2025-12-04",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746494/1",
+        "geldig_vanaf": "2025-12-04",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "Het maximale subsidiebedrag per bestaande woning bedraagt 100% van de kostprijs van de maatregel(en)",
+          "maximum": "met een maximum van € 4.000 inclusief BTW",
+          "startdatum": "Deze regeling treedt in werking op 4 december 2025.",
+          "stapelen": "De subsidie kan gecombineerd worden met andere subsidies en leningen voor zover het in lid 5 genoemde bedrag in combinatie met de te verwachten ISDE subsidie niet kostendekkend is."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1314,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR747021",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Wijchen 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "U bent eigenaar-bewoner of kleine verhuurder (maximaal drie woningen) van een woning in Wijchen.",
+          "Minstens één aanvrager is jonger dan 76 jaar. Voor de Verzilverlening geldt een minimumleeftijd van tien jaar voor de AOW-leeftijd.",
+          "Het gaat om een grondgebonden woning, bij voorkeur met energielabel C of lager.",
+          "U financiert minstens één energetische maatregel. De kosten zijn minimaal € 2.500 en de lening is maximaal € 35.000.",
+          "U vraagt de lening aan voordat de werkzaamheden beginnen. De lening heeft 2,6% rente (Verzilverlening 1,7%)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR747021/1",
+        "geldig_vanaf": "2025-12-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Bedraagt minimaal € 2.500, - en maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Wijchen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755333/1"
+      },
+      {
+        "titel": "Subsidieregeling isolatiemaatregelen voor een smalle beurs",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746494/1"
+      },
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Wijchen 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR747021/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

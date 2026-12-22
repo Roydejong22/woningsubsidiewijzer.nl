@@ -1,0 +1,152 @@
+{
+  "paginatype": "gemeente",
+  "slug": "rozendaal",
+  "url": "/gemeente/rozendaal/",
+  "meta_title": "Subsidie verduurzaming gemeente Rozendaal (2026)",
+  "meta_description": "Subsidie van de gemeente Rozendaal voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Rozendaal",
+      "url": "/gemeente/rozendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rozendaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rozendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rozendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rozendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rozendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rozendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rheden",
+        "url": "/gemeente/rheden/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/gemeente/arnhem/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/gemeente/apeldoorn/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/gemeente/brummen/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/gemeente/westervoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Rozendaal",
+    "cbs_code": "GM0277",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/rozendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250",
+          "33% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rozendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "33% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rozendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250",
+          "33% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rozendaal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rozendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "33% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/rozendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

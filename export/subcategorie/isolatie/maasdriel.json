@@ -1,0 +1,257 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maasdriel",
+  "url": "/isolatie/maasdriel/",
+  "meta_title": "Isolatiesubsidie gemeente Maasdriel (2026)",
+  "meta_description": "Subsidie voor isolatie in Maasdriel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Maasdriel",
+      "url": "/isolatie/maasdriel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maasdriel",
+      "url": "/gemeente/maasdriel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maasdriel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maasdriel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maasdriel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasdriel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maasdriel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/isolatie/zaltbommel/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/isolatie/s-hertogenbosch/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/isolatie/west-betuwe/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/isolatie/oss/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/isolatie/west-maas-en-waal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Maasdriel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor isolatie in Maasdriel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 240,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR727545",
+        "titel": "Subsidieregeling lokale aanpak isolatie Maasdriel 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1555.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een slecht geïsoleerde woning in Maasdriel: label D t/m G, of label C of geen label met minstens twee slecht geïsoleerde bouwdelen.",
+          "Het maximum van € 1.555 geldt per woning voor alle maatregelen samen, nooit meer dan uw kosten. Bij energietoeslag of schuldhulp is er tot € 4.000 aan hulp in natura, inclusief begeleiding.",
+          "Vul eerst het Woningdossier in en vraag daarna telefonisch aan. Werk van op of na 1 januari 2023 kan meetellen, met bewijs en foto's van voor, tijdens en na het werk.",
+          "Arbeidskosten tellen alleen bij uitvoering door een bouwbedrijf; anders alleen materiaal en bezorging. De maatregelen moeten aan de ISDE-eisen voldoen.",
+          "Maximaal 20% van de gesubsidieerde woningen mag een hogere WOZ-waarde dan € 429.300 hebben; dan is een wachtlijst of weigering mogelijk."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 710499.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR727545/1",
+        "geldig_vanaf": "2024-11-28",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "tot maximaal € 1.555, - subsidie per woning",
+          "deadline": "Aanvragen voor subsidie die na 30 juni 2026 worden ingediend worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond tot en met december 2026 bedraagt €710.499,-"
+        },
+        "bedrag_tekst": "maximaal € 1.555",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/isolatie/zaltbommel/",
+        "afstand_km": 9.7
+      },
+      {
+        "naam": "Heusden",
+        "url": "/isolatie/heusden/",
+        "afstand_km": 12.9
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/isolatie/sint-michielsgestel/",
+        "afstand_km": 14.4
+      },
+      {
+        "naam": "Vught",
+        "url": "/isolatie/vught/",
+        "afstand_km": 14.5
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/isolatie/bernheze/",
+        "afstand_km": 18.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Maasdriel 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR727545/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

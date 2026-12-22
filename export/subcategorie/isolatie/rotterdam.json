@@ -1,0 +1,329 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rotterdam",
+  "url": "/isolatie/rotterdam/",
+  "meta_title": "Isolatiesubsidie gemeente Rotterdam (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor isolatie via de gemeente Rotterdam. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Rotterdam",
+      "url": "/isolatie/rotterdam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rotterdam",
+      "url": "/gemeente/rotterdam/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rotterdam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rotterdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rotterdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/isolatie/voorne-aan-zee/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/isolatie/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/isolatie/schiedam/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/isolatie/lansingerland/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/isolatie/zuidplas/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Rotterdam",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rotterdam heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 588,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742147",
+        "titel": "Subsidieregeling collectieve aanpak isolatie voor eigenaar-bewoners",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in een Rotterdams gebied waar een door de gemeente ingehuurde organisatie (intermediair) de isolatieaanpak uitvoert; geen monument.",
+          "Uw woning is van vóór 1993, de WOZ-waarde is maximaal €477.000 (peildatum 1 januari 2024) en minstens twee van dak, gevel, vloer en glas zijn slecht geïsoleerd.",
+          "Vraag aan vóór de start van het werk, via de intermediair; het werk moet binnen 8 maanden na toekenning klaar zijn. Eerdere gemeentesubsidie kan u uitsluiten.",
+          "Per m²: gevel €50, dak €35, vloer en spouw €25, zolder €15, bodem €10, HR++ €100, triple €200, panelen/deuren €100 of €200. Bij twee maatregelen tegelijk: €200 bonus.",
+          "Het maximum van €2.000 geldt voor alle maatregelen samen. Bij een appartement alleen glas en kozijnen, als die volgens de splitsingsakte voor uw rekening zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 3500000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742147/2",
+        "geldig_vanaf": "2026-09-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Per grondgebonden woning dan wel appartement geldt een maximum van € 2.000 voor het totaal aan energiebesparende isolatiemaatregelen.",
+          "deadline": "Aanvragen kunnen worden ingediend tot en met 31 december 2027.",
+          "subsidieplafond": "geldt een subsidieplafond van € 3.500.000, voor de periode tot en met 31 december 2027."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 590,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768043",
+        "titel": "Subsidieregeling doe-het-zelf isolatiemaatregelen Rotterdam",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont (of gaat direct na renovatie wonen) in een grondgebonden woning in Rotterdam die niet bij een VvE hoort en geen monument is.",
+          "Uw woning is van vóór 1993, de WOZ-waarde (peildatum 1 januari 2024) is hoogstens € 477.000 en minstens twee van dak, gevel, vloer en glas zijn slecht geïsoleerd.",
+          "U isoleert zelf (dak, binnengevel, vloer of zoldervloer) met materialen van de RVO-meldcodelijst uit een bouwmarkt; PUR en tweedehands materiaal tellen niet mee.",
+          "U krijgt een digitale waardebon voor isolatiemateriaal van hoogstens € 750, of hoogstens € 1.000 bij bio-based materiaal.",
+          "U krijgt niets als u al subsidie kreeg via de Rotterdamse collectieve isolatieaanpak of de isolatieregeling voor grondgebonden woningen tot en met € 429.300."
+        ],
+        "startdatum": "2026-10-07",
+        "deadline": "2028-08-01",
+        "subsidieplafond": 900000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768043/1",
+        "geldig_vanaf": "2026-10-22",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "een digitale waardebon van ten hoogste € 750 inclusief btw per grondgebonden woning",
+          "startdatum": "Subsidie kan worden aangevraagd van 7 oktober 2026 tot en met 1 augustus 2028.",
+          "deadline": "Subsidie kan worden aangevraagd van 7 oktober 2026 tot en met 1 augustus 2028.",
+          "subsidieplafond": "een subsidieplafond van €900.000",
+          "stapelen": "Subsidieverlening wordt geweigerd, indien subsidie is verleend op grond van:\nde Subsidieregeling collectieve aanpak isolatie voor eigenaar-bewoners; of\nde Subsidieregeling isolatie voor eigenaar-bewoners van grondgebonden woningen tot en met 429.300 euro."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1475,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737599",
+        "titel": "Subsidieregeling financieringsarrangement Rotterdams Restauratiefonds",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "monumenteigenaar",
+          "VvE"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar (of erfpachter/opstaller, of VvE) van een gemeentelijk monument in Rotterdam.",
+          "Het is een laagrentende hypothecaire lening bij het Nationaal Restauratiefonds, na een positieve krediettoets.",
+          "Maximum per monument hangt af van de grootte: € 100.000 (tot 100 m²), € 200.000 (tot 250 m²), € 300.000 (tot 500 m²), € 400.000 (meer dan 500 m²).",
+          "De subsidiabele kosten zijn minimaal € 10.000; u kunt tot 100% van de kosten lenen na aftrek van bijdragen van derden.",
+          "Isolatie kan alleen tijdens een restauratie en is maximaal 25% van de totale lening; begin niet met de werkzaamheden voordat de lening is verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2600000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737599/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": null,
+        "citaten": {
+          "subsidieplafond": "€ 2.600.000"
+        },
+        "bedrag_tekst": "lening",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling isolatie voor eigenaar-bewoners van grondgebonden woningen tot en met 429.300 euro",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716641/3"
+      },
+      {
+        "titel": "Subsidieregeling basiskwaliteit particuliere woningvoorraad Rotterdam 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741742/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling collectieve aanpak isolatie voor eigenaar-bewoners",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742147/2"
+      },
+      {
+        "titel": "Subsidieregeling doe-het-zelf isolatiemaatregelen Rotterdam",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768043/1"
+      },
+      {
+        "titel": "Subsidieregeling financieringsarrangement Rotterdams Restauratiefonds",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737599/1"
+      },
+      {
+        "titel": "Subsidieregeling isolatie voor eigenaar-bewoners van grondgebonden woningen tot en met 429.300 euro",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716641/3"
+      },
+      {
+        "titel": "Subsidieregeling basiskwaliteit particuliere woningvoorraad Rotterdam 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741742/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

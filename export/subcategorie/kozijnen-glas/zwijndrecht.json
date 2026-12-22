@@ -1,0 +1,217 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zwijndrecht",
+  "url": "/kozijnen-glas/zwijndrecht/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Zwijndrecht (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas in Zwijndrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Zwijndrecht",
+      "url": "/kozijnen-glas/zwijndrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zwijndrecht",
+      "url": "/gemeente/zwijndrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwijndrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwijndrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zwijndrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwijndrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zwijndrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/kozijnen-glas/hoeksche-waard/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/kozijnen-glas/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/kozijnen-glas/dordrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/kozijnen-glas/barendrecht/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/kozijnen-glas/ridderkerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Zwijndrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor kozijnen en glas in Zwijndrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 622,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR759345",
+        "titel": "Subsidieregeling isolatie koopwoningen in de gemeente Zwijndrecht",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Zwijndrecht (geen monument, VvE, recreatie- of bedrijfswoning). De WOZ-waarde op 1 januari 2022 is maximaal € 477.000.",
+          "U heeft energielabel D t/m G, of label C (bouwjaar uiterlijk 1995) of een onbekend label met nog twee niet of slecht geïsoleerde bouwdelen.",
+          "Kreeg u in 2022 en/of 2023 energietoeslag en heeft u label C t/m G of onbekend? Dan is het maximum € 3.500 in plaats van € 1.000.",
+          "Het maximum geldt voor alle maatregelen samen, één keer per woning. De subsidie is niet hoger dan de kosten min de mogelijke ISDE-subsidie.",
+          "Een isolatiebedrijf met certificaat voert het werk uit; alleen dakisolatie aan de binnenzijde mag u zelf doen. Kiest u zelf een bedrijf, dan wordt de subsidie pas na uitvoering toegekend."
+        ],
+        "startdatum": null,
+        "deadline": "2026-10-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR759345/1",
+        "geldig_vanaf": "2026-03-25",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "Een subsidie voor doelgroep 2 heeft per aanvraag een maximale waarde van € 1.000,- inclusief BTW.",
+          "deadline": "Een subsidieaanvraag kan tot en met 31 oktober 2026 worden ingediend.",
+          "stapelen": "De hoogte van de gemeentelijke subsidie is niet hoger dan de kosten van de aangeschafte maatregel(-en) per woning minus de ISDE subsidie die verkregen kan worden vanuit de rijksoverheid."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Barendrecht",
+        "url": "/kozijnen-glas/barendrecht/",
+        "afstand_km": 6.4
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/kozijnen-glas/papendrecht/",
+        "afstand_km": 6.8
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/kozijnen-glas/dordrecht/",
+        "afstand_km": 8.4
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/kozijnen-glas/krimpen-aan-den-ijssel/",
+        "afstand_km": 10.3
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/kozijnen-glas/sliedrecht/",
+        "afstand_km": 11.6
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie koopwoningen in de gemeente Zwijndrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR759345/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

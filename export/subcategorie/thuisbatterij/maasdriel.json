@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maasdriel",
+  "url": "/thuisbatterij/maasdriel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Maasdriel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Maasdriel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Maasdriel",
+      "url": "/thuisbatterij/maasdriel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maasdriel",
+      "url": "/gemeente/maasdriel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maasdriel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maasdriel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maasdriel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasdriel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maasdriel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/thuisbatterij/zaltbommel/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/thuisbatterij/oss/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/thuisbatterij/west-maas-en-waal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Maasdriel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Maasdriel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 52.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 62.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 64.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 75.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 78.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

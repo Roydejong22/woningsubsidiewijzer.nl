@@ -1,0 +1,234 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "helmond",
+  "url": "/kozijnen-glas/helmond/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Helmond (2026)",
+  "meta_description": "Subsidie tot € 10.000 voor kozijnen en glas via de gemeente Helmond. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Helmond",
+      "url": "/kozijnen-glas/helmond/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Helmond",
+      "url": "/gemeente/helmond/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/helmond/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/helmond/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/helmond/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/helmond/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/helmond/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Laarbeek",
+        "url": "/kozijnen-glas/laarbeek/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/kozijnen-glas/deurne/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/kozijnen-glas/geldrop-mierlo/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/kozijnen-glas/gemert-bakel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Helmond",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Helmond heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 716,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766186",
+        "titel": "Nadere regels isolatiesubsidie koopwoningen 2026 - 2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U woont zelf in uw slecht geïsoleerde, grondgebonden koopwoning in Helmond (WOZ-waarde maximaal € 477.000 op 1 januari 2024).",
+          "Vraag aan vóór u begint; alleen wie begin 2026 hierover een brief kreeg, kan tot en met 31 december 2026 nog voor eerder uitgevoerd werk aanvragen (maximaal € 1.200).",
+          "Een gecertificeerd bedrijf (natuurvriendelijk isoleren) voert het werk uit; zelf doen mag alleen bij dak (binnenzijde), zolder-, vloer- en bodemisolatie, niet bij glas.",
+          "Het maximum van € 1.800 geldt per woning voor alle maatregelen samen; voor biobased isolatiemateriaal kan maximaal € 500 extra worden toegekend.",
+          "Nieuwe kozijnen worden niet vergoed; isolerende deuren en panelen alleen samen met HR++, triple- of vacuümglas."
+        ],
+        "startdatum": null,
+        "deadline": "2028-06-30",
+        "subsidieplafond": 1100000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766186/1",
+        "geldig_vanaf": "2026-09-05",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 100% van de kosten die voor subsidie in aanmerking komen",
+          "maximum": "met een maximumbedrag per woning van maximaal €1.800,- (inclusief BTW)",
+          "deadline": "Aanvragen tot subsidieverlening kunnen uiterlijk tot en met 30 juni 2028 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor tranche 3 bedraagt € 1.100.000",
+          "stapelen": "De subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies en leningen voor dezelfde subsidiabele activiteiten, zoals de ISDE-subsidie;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 718,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766165",
+        "titel": "Nadere regels isolatiesubsidie koopwoningen voor lage inkomens 2026-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 10000.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen huis in Helmond (geen appartement), met een WOZ-waarde van maximaal € 477.000 op 1 januari 2024.",
+          "Uw inkomen is maximaal 150% van de bijstandsnorm en uw vermogen maximaal € 25.000.",
+          "Uw woning is slecht geïsoleerd: van vóór 1993 met energielabel D t/m G, of met minstens twee slecht geïsoleerde bouwdelen.",
+          "U vraagt de subsidie aan vóórdat de isolatie wordt uitgevoerd; het maximum van € 10.000 geldt per woning voor alle maatregelen samen.",
+          "Een aannemer met NEN-EN-ISO 9001:2015-certificaat voert het werk uit; zelf materiaal kopen of klussen mag niet."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 1930000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766165/1",
+        "geldig_vanaf": "2026-09-05",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van €10.000,- per koopwoning",
+          "deadline": "Aanvragen voor subsidieverlening kunnen tot uiterlijk 31 december 2027 worden ingediend.",
+          "subsidieplafond": "De hoogte van het subsidieplafond bedraagt voor de looptijd van deze regeling: € 1.930.000.",
+          "stapelen": "Ten aanzien van dezelfde isolatiemaatregelen al (eerder) een subsidie of lening is verstrekt;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 10.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels isolatiesubsidie koopwoningen 2026 - 2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766186/1"
+      },
+      {
+        "titel": "Nadere regels isolatiesubsidie koopwoningen voor lage inkomens 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766165/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

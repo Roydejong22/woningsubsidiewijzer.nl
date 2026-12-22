@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "renkum",
+  "url": "/gemeente/renkum/",
+  "meta_title": "Subsidie verduurzaming gemeente Renkum (2026)",
+  "meta_description": "Subsidie van de gemeente Renkum voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Renkum",
+      "url": "/gemeente/renkum/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/renkum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/renkum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/renkum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/renkum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/renkum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/renkum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Arnhem",
+        "url": "/gemeente/arnhem/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/gemeente/overbetuwe/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/gemeente/ede/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/gemeente/wageningen/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/gemeente/westervoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Renkum",
+    "cbs_code": "GM0274",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/renkum/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/renkum/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/renkum/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/renkum/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/renkum/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/renkum/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

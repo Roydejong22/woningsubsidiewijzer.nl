@@ -1,0 +1,236 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "haarlem",
+  "url": "/kozijnen-glas/haarlem/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Haarlem (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor kozijnen en glas via de gemeente Haarlem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Haarlem",
+      "url": "/kozijnen-glas/haarlem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Haarlem",
+      "url": "/gemeente/haarlem/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/haarlem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/haarlem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/haarlem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/haarlem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/haarlem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/kozijnen-glas/haarlemmermeer/"
+      },
+      {
+        "naam": "Bloemendaal",
+        "url": "/kozijnen-glas/bloemendaal/"
+      },
+      {
+        "naam": "Velsen",
+        "url": "/kozijnen-glas/velsen/"
+      },
+      {
+        "naam": "Heemstede",
+        "url": "/kozijnen-glas/heemstede/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/kozijnen-glas/zandvoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Haarlem",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Haarlem heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 428,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736507",
+        "titel": "Subsidieregeling lokale aanpak isolatie Haarlem",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Haarlem (of gaat er direct na de renovatie wonen).",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen die niet of slecht geïsoleerd zijn.",
+          "U hebt een Haarlempas (maximaal €7.000), of uw WOZ-waarde is lager dan €596.000 op peildatum 1 januari 2023 (maximaal €4.000). Dit maximum geldt voor alle maatregelen samen.",
+          "U vraagt aan via 'Winst uit je woning': met de offerte uit hun huisadvies, of met een offerte van een erkend isolatiebedrijf dat u zelf kiest (u betaalt dan eerst zelf).",
+          "De maatregelen voldoen aan de landelijke isolatie-eisen en de ecologische regels (vergunningscheck); het werk is uiterlijk 31 december 2028 klaar."
+        ],
+        "startdatum": "2026-06-10",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 8219413.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736507/2",
+        "geldig_vanaf": "2026-06-19",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 100% van de werkelijke kosten",
+          "maximum": "voor doelgroep 2: maximaal €4.000,- inclusief BTW.",
+          "startdatum": "De aanvraagperiode vangt aan op 10 juni 2026.",
+          "deadline": "Aanvragen kunnen ingediend worden tot en met 31 december 2027 of zolang het subsidieplafond niet is bereikt.",
+          "subsidieplafond": "Het subsidieplafond bedraagt €8.219.413,- gedurende de looptijd van de regeling.",
+          "stapelen": "De subsidie kan worden gecombineerd met subsidies van rijkswege en van de provincie die gericht zijn op energiebesparing en woningverbetering. Hierbij geldt dat de totale subsidie voor de betreffende maatregel niet meer dan 100% van de kosten mag bedragen"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 430,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR720867",
+        "titel": "Subsidieregeling Energiebesparende Maatregelen Haarlemse VvE’s",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "VvE",
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont of verhuurt in een Haarlemse VvE, gebouwd vóór 1995, met een WOZ-waarde onder € 596.000 (peildatum 1 januari 2023).",
+          "Uw woning is slecht geïsoleerd (label D t/m G of twee slechte bouwdelen) en voldoet aan de SpUk LAI-voorwaarden.",
+          "Vraag aan vóór de start; een bouw- of installatiebedrijf voert het werk uit. Bij VvE's vanaf 8 woningen zijn ALV-besluit en onderhoudsplan nodig.",
+          "Per m²: spouw €6, gevel €40/€60, dak €30, zoldervloer €8, vloer €16, bodem €12; glas/kozijn/deur €20–€200; extra voor biobased.",
+          "Maximaal €4.000 per woning voor alle maatregelen samen; dit wordt €2.000 zodra de reserve voor hogere bedragen op is."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 1660000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720867/3",
+        "geldig_vanaf": "2026-12-15",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De hoogte van de subsidie bedraagt maximaal € 4.000,00 per woning",
+          "deadline": "Aanvragen voor subsidie kunnen gedurende de looptijd van deze subsidieregeling worden ingediend (vanaf inwerkingtreding van deze subsidieregeling tot en met 31 december 2028).",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.660.000,-.",
+          "stapelen": "Een subsidie vanuit de Rijksoverheid (RVO) die te combineren is met deze subsidieregeling"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Haarlem",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736507/2"
+      },
+      {
+        "titel": "Subsidieregeling Energiebesparende Maatregelen Haarlemse VvE’s",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720867/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

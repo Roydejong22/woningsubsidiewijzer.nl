@@ -1,0 +1,231 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heiloo",
+  "url": "/kozijnen-glas/heiloo/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Heiloo (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Heiloo. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Heiloo",
+      "url": "/kozijnen-glas/heiloo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heiloo",
+      "url": "/gemeente/heiloo/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heiloo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heiloo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heiloo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heiloo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heiloo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Castricum",
+        "url": "/kozijnen-glas/castricum/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/kozijnen-glas/bergen-nh/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/kozijnen-glas/uitgeest/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/kozijnen-glas/heemskerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Heiloo",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Heiloo heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 443,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749223",
+        "titel": "Subsidieregeling woningisolatie bestaande woningen Heiloo 2025-2030",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een grondgebonden woning in Heiloo en woont er zelf (geen appartement of recreatiewoning).",
+          "Uw WOZ-waarde (2022, 2023 of 2024) is maximaal € 586.000 (beperkt aantal plekken tot € 636.000); bij label A, B, C of geen label isoleert u minstens twee bouwdelen.",
+          "Met een laag inkomen (maximaal 150% van het sociaal minimum) is er tot € 5.000 via een aparte pot, te combineren tot € 7.000.",
+          "Het maximum geldt voor alle maatregelen samen en is nooit hoger dan uw kosten; voor biobased materiaal is er extra subsidie, voor bodemisolatie niets.",
+          "Vraag aan vóór uitvoering (dan binnen 6 maanden uitvoeren) of uiterlijk 6 maanden na plaatsing; zelf doen mag, bewaar factuur, betaalbewijs en foto's van vóór en tijdens het werk."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2030-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749223/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal € 2.000,- van de daadwerkelijk gemaakte kosten (inclusief btw)",
+          "startdatum": "Deze regeling treedt in werking met ingang van 1 januari 2026.",
+          "deadline": "Deze regeling vervalt op 31 december 2030.\n5.\nAanvragen ingediend voor 1 januari 2031 worden nog op grond van deze regeling afgehandeld."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 440,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR645896",
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Heiloo 2020-2022",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U krijgt 20% bij één maatregel (maximaal € 850) of 25% bij twee of meer (maximaal € 2.000), voor alle maatregelen samen.",
+          "U krijgt 50% (maximaal € 2.500) bij twee of meer maatregelen, als ook voor afsluiting van de gasaansluiting subsidie is aangevraagd. De subsidie moet in alle gevallen minstens € 150 zijn.",
+          "U bent eigenaar en bewoner van een woning in Heiloo (geen recreatiewoning).",
+          "Een bedrijf voert het werk uit; doe-het-zelf telt niet (artikel 2 noemt een uitzondering voor maatregel 7, groen dak).",
+          "U vraagt aan na uitvoering, met facturen en betaalbewijzen. Het werk is uitgevoerd van 10-11-2020 t/m 31-12-2023."
+        ],
+        "startdatum": null,
+        "deadline": "2023-12-31",
+        "subsidieplafond": 495000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR645896/4",
+        "geldig_vanaf": "2022-12-31",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum van € 2.500,-",
+          "deadline": "Aanvragen die ná 31-12-2023 worden ingediend, worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond is voor de looptijd van de regeling vastgesteld op € 495.000,-."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling woningisolatie bestaande woningen Heiloo 2025-2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749223/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Heiloo 2020-2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR645896/4"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

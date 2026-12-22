@@ -1,0 +1,149 @@
+{
+  "paginatype": "gemeente",
+  "slug": "leidschendam-voorburg",
+  "url": "/gemeente/leidschendam-voorburg/",
+  "meta_title": "Subsidie verduurzaming gemeente Leidschendam-Voorburg (2026)",
+  "meta_description": "Subsidie van de gemeente Leidschendam-Voorburg voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Leidschendam-Voorburg",
+      "url": "/gemeente/leidschendam-voorburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leidschendam-voorburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/gemeente/den-haag/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/gemeente/zoetermeer/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/gemeente/voorschoten/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/gemeente/zoeterwoude/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/gemeente/wassenaar/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Leidschendam-Voorburg",
+    "cbs_code": "GM1916",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/leidschendam-voorburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leidschendam-voorburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leidschendam-voorburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 47 per m2, maximaal € 2.000",
+          "€ 46 per m2, maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leidschendam-voorburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leidschendam-voorburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/leidschendam-voorburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 137 per m2, maximaal € 5.000",
+          "maximaal € 7.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

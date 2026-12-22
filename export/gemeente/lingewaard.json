@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "lingewaard",
+  "url": "/gemeente/lingewaard/",
+  "meta_title": "Subsidie verduurzaming gemeente Lingewaard (2026)",
+  "meta_description": "Subsidie van de gemeente Lingewaard voor: monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Lingewaard",
+      "url": "/gemeente/lingewaard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lingewaard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lingewaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lingewaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lingewaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lingewaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lingewaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/gemeente/berg-en-dal/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/gemeente/overbetuwe/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/gemeente/arnhem/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/gemeente/zevenaar/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/gemeente/nijmegen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Lingewaard",
+    "cbs_code": "GM1705",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/lingewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lingewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lingewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lingewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lingewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/lingewaard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

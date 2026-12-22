@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leiden",
+  "url": "/zonnepanelen/leiden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Leiden (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Leiden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Leiden",
+      "url": "/zonnepanelen/leiden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leiden",
+      "url": "/gemeente/leiden/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leiden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leiden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oegstgeest",
+        "url": "/zonnepanelen/oegstgeest/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/zonnepanelen/voorschoten/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/zonnepanelen/leiderdorp/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Leiden",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Leiden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 4.9
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 28.2
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 39.5
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 41.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 41.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

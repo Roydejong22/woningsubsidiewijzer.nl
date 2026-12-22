@@ -1,0 +1,179 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordwijk",
+  "url": "/thuisbatterij/noordwijk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Noordwijk (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor thuisbatterij via de gemeente Noordwijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Noordwijk",
+      "url": "/thuisbatterij/noordwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordwijk",
+      "url": "/gemeente/noordwijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Teylingen",
+        "url": "/thuisbatterij/teylingen/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/thuisbatterij/katwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/thuisbatterij/lisse/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/thuisbatterij/zandvoort/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/thuisbatterij/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Noordwijk",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Noordwijk heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 578,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743255",
+        "titel": "Nadere regels thuisbatterij duurzaamheidssubsidie Noordwijk",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een bestaande woning in Noordwijk en staat daar ingeschreven.",
+          "U vraagt de subsidie aan vóórdat u de batterij aanschaft, met een offerte van een erkend bedrijf.",
+          "De batterij slaat stroom van uw eigen zonnepanelen op; een erkend bedrijf levert of plaatst hem.",
+          "De batterij (elektrisch of warmte) is maximaal 11 kWh; een elektrische batterij laadt en ontlaadt met maximaal 5 kW.",
+          "U koopt en plaatst de batterij binnen 12 maanden na toekenning."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743255/1",
+        "geldig_vanaf": "2025-08-07",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag is:\n€ 1000 voor natuurlijke personen en rechtspersonen"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1466,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758671",
+        "titel": "Verordening Duurzaamheidssubsidie Noordwijk 2026",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Noordwijk.",
+          "Isolatie en glas: 25% van de kosten, maar nooit meer dan een norm per m2 (bodem/vloer/spouw €10, dak €20, gevel €30, HR++ €35, HR+++ €45, buitendeur €65, kozijnpaneel €45) en maximaal €1.000 per maatregel; vraag aan vóór de start en de woning moet minstens 2 jaar oud zijn.",
+          "Thuisbatterij: 25% met maximum €500 voor een plug-in batterij, €1.000 voor een vast opgestelde batterij en €500 voor een warmtebatterij; u vraagt aan na plaatsing en moet eigen zonnepanelen hebben.",
+          "Een vast opgestelde batterij, warmtebatterij of zonnestroomboiler moet door een erkend installateur worden geplaatst.",
+          "Per woning is maximaal €2.500 subsidie mogelijk; eerder verleende subsidie onder eerdere verordeningen wordt hiervan afgetrokken."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 150000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758671/1",
+        "geldig_vanaf": "2026-03-14",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "bedrag": "25 %",
+          "maximum": "€1.000,-",
+          "subsidieplafond": "een budgetplafond van €150.000,-"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels thuisbatterij duurzaamheidssubsidie Noordwijk",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743255/1"
+      },
+      {
+        "titel": "Verordening Duurzaamheidssubsidie Noordwijk 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758671/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

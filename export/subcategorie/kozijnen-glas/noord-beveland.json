@@ -1,0 +1,250 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noord-beveland",
+  "url": "/kozijnen-glas/noord-beveland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Noord-Beveland (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Noord-Beveland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Noord-Beveland",
+      "url": "/kozijnen-glas/noord-beveland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noord-Beveland",
+      "url": "/gemeente/noord-beveland/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noord-beveland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noord-beveland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noord-beveland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noord-beveland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noord-beveland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goes",
+        "url": "/kozijnen-glas/goes/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/kozijnen-glas/veere/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/kozijnen-glas/middelburg/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/kozijnen-glas/borsele/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/kozijnen-glas/schouwen-duiveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Noord-Beveland",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Noord-Beveland heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 915,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768211",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Noord-Beveland 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2050.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Noord-Beveland. De WOZ-waarde (peildatum 1 januari 2022) is maximaal € 500.000.",
+          "Uw woning heeft energielabel D t/m G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "U krijgt eenmalig maximaal € 2.050 per woning en nooit meer dan het factuurbedrag. Bodemisolatie: max. € 26,34 per m². Spouwmuur: max. € 18,28 per m² plus € 300 voor onderzoek of natuurvrij maken, met € 1.100 als minimumbedrag. Biobased materiaal geeft een toeslag per m².",
+          "Doe het zelf (alleen materiaalkosten, max. 2 maatregelen) of laat een bouwbedrijf 1 maatregel uitvoeren. Arbeidskosten tellen niet mee.",
+          "Vraag aan binnen 12 maanden na de factuurdatum en isoleer natuurvriendelijk. Bij ingeblazen of gespoten isolatie met factuur vanaf 1 november 2026 is een toegelaten bedrijf verplicht."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 1662350.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768211/1",
+        "geldig_vanaf": "2026-10-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend is € 2.050",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van € 1.662.350."
+        },
+        "bedrag_tekst": "maximaal € 2.050",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1674,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR683096",
+        "titel": "Verordening subsidie Dorpsvernieuwing Noord-Beveland 2022",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "Uw woning staat in de bebouwde kom van Colijnsplaat, Geersdijk, Kamperland, Kats, Kortgene of Wissenkerke en is gebouwd voor 1953.",
+          "De woning is uw hoofdverblijf en u staat er ingeschreven.",
+          "Alleen onderdelen aan de buitenzijde die direct grenzen aan de openbare ruimte komen in aanmerking.",
+          "Kozijnen: € 25 bij houten voor houten kozijnen, € 20 bij houten voor kunststof kozijnen (renovatieprofiel). Daarnaast geeft de regeling geld voor o.a. dakgoten, schilderwerk, gevel en dak, tot maximaal € 5000 per woning per 5 jaar.",
+          "U vraagt de subsidie aan voordat de werkzaamheden beginnen en wacht op het besluit."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 100000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR683096/1",
+        "geldig_vanaf": "2022-11-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal subsidiebedrag van € 5000,00 per 5 jaar",
+          "subsidieplafond": "€ 100.000,00 (het subsidieplafond)",
+          "stapelen": "Gebruikmaking van andere subsidiebronnen is mogelijk en beïnvloedt niet de hoogte van de gemeentelijke subsidie."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening Duurzaam Bouwen Noord-Beveland 2026",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752682/1"
+      },
+      {
+        "titel": "Verordening subsidie renovatie schuren in beschermd dorpsgezicht Noord-Beveland 2022",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717038/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Noord-Beveland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768211/1"
+      },
+      {
+        "titel": "Verordening subsidie Dorpsvernieuwing Noord-Beveland 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR683096/1"
+      },
+      {
+        "titel": "Subsidieverordening Duurzaam Bouwen Noord-Beveland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752682/1"
+      },
+      {
+        "titel": "Verordening subsidie renovatie schuren in beschermd dorpsgezicht Noord-Beveland 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717038/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

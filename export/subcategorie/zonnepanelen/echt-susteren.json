@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "echt-susteren",
+  "url": "/zonnepanelen/echt-susteren/",
+  "meta_title": "Zonnepanelensubsidie gemeente Echt-Susteren (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Echt-Susteren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Echt-Susteren",
+      "url": "/zonnepanelen/echt-susteren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Echt-Susteren",
+      "url": "/gemeente/echt-susteren/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/echt-susteren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/echt-susteren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/echt-susteren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/echt-susteren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/echt-susteren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roerdalen",
+        "url": "/zonnepanelen/roerdalen/"
+      },
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/zonnepanelen/sittard-geleen/"
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/zonnepanelen/maasgouw/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/zonnepanelen/roermond/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/zonnepanelen/stein/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Echt-Susteren",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Echt-Susteren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 18.5
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 29.0
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 47.0
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 56.6
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 82.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

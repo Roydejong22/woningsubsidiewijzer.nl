@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "deventer",
+  "url": "/zonnepanelen/deventer/",
+  "meta_title": "Zonnepanelensubsidie gemeente Deventer (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor zonnepanelen via de gemeente Deventer. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Deventer",
+      "url": "/zonnepanelen/deventer/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Deventer",
+      "url": "/gemeente/deventer/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/deventer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deventer/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/deventer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deventer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/deventer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lochem",
+        "url": "/zonnepanelen/lochem/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/zonnepanelen/voorst/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/zonnepanelen/olst-wijhe/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/zonnepanelen/raalte/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Deventer",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Deventer heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1185,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762542",
+        "titel": "Beleidsregels Deventer Helpt Isoleren 2026/2027",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar; u staat op dat adres ingeschreven.",
+          "Uw huishoudinkomen is niet hoger dan 150% van de bijstandsnorm.",
+          "Uw woning heeft energielabel D of slechter en is gebouwd in 1993 of eerder.",
+          "Isolatie gaat voor: HR++ glas alleen in primaire leefruimten, zonnepanelen alleen als isolatie niet mogelijk is.",
+          "De maatregelen mogen samen maximaal € 4.500 waard zijn, waarvan maximaal € 2.500 voor zonnepanelen."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-01",
+        "subsidieplafond": 779000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762542/1",
+        "geldig_vanaf": "2026-06-10",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "ten hoogste €2.500",
+          "deadline": "kan worden ingediend tot 1 december 2027",
+          "subsidieplafond": "maximaal €779.000 beschikbaar"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Beleidsregels Deventer Helpt Isoleren 2026/2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762542/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

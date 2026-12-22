@@ -1,0 +1,236 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "breda",
+  "url": "/monument/breda/",
+  "meta_title": "Monumentensubsidie gemeente Breda (2026)",
+  "meta_description": "Subsidie voor monument in Breda: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Breda",
+      "url": "/monument/breda/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Breda",
+      "url": "/gemeente/breda/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/breda/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/breda/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/breda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/breda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/monument/alphen-chaam/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/monument/etten-leur/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/monument/oosterhout/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/monument/zundert/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/monument/drimmelen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Breda",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor monument in Breda nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2026",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741810/11"
+      },
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2027",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764784/4"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/monument/etten-leur/",
+        "afstand_km": 8.1
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/monument/drimmelen/",
+        "afstand_km": 12.8
+      },
+      {
+        "naam": "Zundert",
+        "url": "/monument/zundert/",
+        "afstand_km": 14.3
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/monument/geertruidenberg/",
+        "afstand_km": 15.0
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/monument/baarle-nassau/",
+        "afstand_km": 18.6
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741810/11"
+      },
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764784/4"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

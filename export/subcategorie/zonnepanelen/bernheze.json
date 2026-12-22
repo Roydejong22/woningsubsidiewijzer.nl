@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bernheze",
+  "url": "/zonnepanelen/bernheze/",
+  "meta_title": "Zonnepanelensubsidie gemeente Bernheze (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Bernheze. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Bernheze",
+      "url": "/zonnepanelen/bernheze/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bernheze",
+      "url": "/gemeente/bernheze/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bernheze/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bernheze/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bernheze/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bernheze/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bernheze/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/zonnepanelen/meierijstad/"
+      },
+      {
+        "naam": "Maashorst",
+        "url": "/zonnepanelen/maashorst/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/zonnepanelen/oss/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/zonnepanelen/sint-michielsgestel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Bernheze",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Bernheze.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 19.3
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 22.1
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 26.1
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 27.7
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 39.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

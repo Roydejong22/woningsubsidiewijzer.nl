@@ -1,0 +1,145 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hilvarenbeek",
+  "url": "/gemeente/hilvarenbeek/",
+  "meta_title": "Subsidie verduurzaming gemeente Hilvarenbeek (2026)",
+  "meta_description": "Subsidie van de gemeente Hilvarenbeek voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Hilvarenbeek",
+      "url": "/gemeente/hilvarenbeek/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hilvarenbeek/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hilvarenbeek/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hilvarenbeek/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hilvarenbeek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hilvarenbeek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hilvarenbeek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oirschot",
+        "url": "/gemeente/oirschot/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/gemeente/goirle/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/gemeente/oisterwijk/"
+      },
+      {
+        "naam": "Reusel-De Mierden",
+        "url": "/gemeente/reusel-de-mierden/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/gemeente/tilburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hilvarenbeek",
+    "cbs_code": "GM0798",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hilvarenbeek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.650",
+          "100% van de kosten, maximaal € 750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hilvarenbeek/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hilvarenbeek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.650"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hilvarenbeek/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hilvarenbeek/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hilvarenbeek/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

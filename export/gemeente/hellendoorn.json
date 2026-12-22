@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hellendoorn",
+  "url": "/gemeente/hellendoorn/",
+  "meta_title": "Subsidie verduurzaming gemeente Hellendoorn (2026)",
+  "meta_description": "Subsidie van de gemeente Hellendoorn voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Hellendoorn",
+      "url": "/gemeente/hellendoorn/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hellendoorn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hellendoorn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hellendoorn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hellendoorn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hellendoorn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hellendoorn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Twenterand",
+        "url": "/gemeente/twenterand/"
+      },
+      {
+        "naam": "Wierden",
+        "url": "/gemeente/wierden/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/gemeente/raalte/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/gemeente/rijssen-holten/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/gemeente/ommen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hellendoorn",
+    "cbs_code": "GM0163",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hellendoorn/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hellendoorn/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hellendoorn/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hellendoorn/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hellendoorn/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hellendoorn/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "woerden",
+  "url": "/thuisbatterij/woerden/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Woerden (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Woerden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Woerden",
+      "url": "/thuisbatterij/woerden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Woerden",
+      "url": "/gemeente/woerden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/woerden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/woerden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/woerden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/woerden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/woerden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nieuwkoop",
+        "url": "/thuisbatterij/nieuwkoop/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/thuisbatterij/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Montfoort",
+        "url": "/thuisbatterij/montfoort/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/thuisbatterij/utrecht/"
+      },
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/thuisbatterij/stichtse-vecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Woerden",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Woerden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 18.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 33.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 55.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 56.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 76.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

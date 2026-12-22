@@ -1,0 +1,181 @@
+{
+  "paginatype": "maatregel",
+  "slug": "thuisbatterij",
+  "url": "/thuisbatterij/",
+  "meta_title": "Thuisbatterijsubsidie per gemeente (2026)",
+  "meta_description": "Subsidie voor thuisbatterij: wij vonden 12 gemeenten met een eigen regeling. Zoek uw gemeente en bekijk de voorwaarden.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": "/gemeente/",
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "per_provincie": [
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/thuisbatterij/ooststellingwerf/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Tytsjerksteradiel",
+            "url": "/thuisbatterij/tytsjerksteradiel/",
+            "bedragen": [
+              "60% van de kosten"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Doesburg",
+            "url": "/thuisbatterij/doesburg/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/thuisbatterij/ermelo/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/thuisbatterij/zutphen/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Beek",
+            "url": "/thuisbatterij/beek/",
+            "bedragen": [
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Simpelveld",
+            "url": "/thuisbatterij/simpelveld/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Alkmaar",
+            "url": "/thuisbatterij/alkmaar/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.350"
+            ]
+          },
+          {
+            "naam": "Schagen",
+            "url": "/thuisbatterij/schagen/",
+            "bedragen": [
+              "lening tot € 25.000"
+            ]
+          },
+          {
+            "naam": "Wijdemeren",
+            "url": "/thuisbatterij/wijdemeren/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Schouwen-Duiveland",
+            "url": "/thuisbatterij/schouwen-duiveland/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 1.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Noordwijk",
+            "url": "/thuisbatterij/noordwijk/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "25% van de kosten, maximaal € 1.000"
+            ]
+          }
+        ]
+      }
+    ],
+    "aantal_gemeenten": 12,
+    "gemeenten_nagelopen": 193,
+    "gemeenten_totaal": 342,
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren."
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

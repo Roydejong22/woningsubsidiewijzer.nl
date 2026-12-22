@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zoeterwoude",
+  "url": "/thuisbatterij/zoeterwoude/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zoeterwoude (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zoeterwoude: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zoeterwoude",
+      "url": "/thuisbatterij/zoeterwoude/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zoeterwoude",
+      "url": "/gemeente/zoeterwoude/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zoeterwoude/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zoeterwoude/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zoeterwoude/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zoeterwoude/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/thuisbatterij/leiden/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/thuisbatterij/zoetermeer/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/thuisbatterij/leiderdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zoeterwoude",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zoeterwoude nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 17.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 41.0
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 57.7
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 63.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 76.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

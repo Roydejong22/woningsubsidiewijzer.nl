@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rijssen-holten",
+  "url": "/thuisbatterij/rijssen-holten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Rijssen-Holten (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Rijssen-Holten. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Rijssen-Holten",
+      "url": "/thuisbatterij/rijssen-holten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rijssen-Holten",
+      "url": "/gemeente/rijssen-holten/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rijssen-holten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rijssen-holten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rijssen-holten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rijssen-holten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rijssen-holten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hof van Twente",
+        "url": "/thuisbatterij/hof-van-twente/"
+      },
+      {
+        "naam": "Wierden",
+        "url": "/thuisbatterij/wierden/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/thuisbatterij/deventer/"
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/thuisbatterij/hellendoorn/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/thuisbatterij/raalte/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Rijssen-Holten",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Rijssen-Holten.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 22.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 36.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 52.2
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 77.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 92.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

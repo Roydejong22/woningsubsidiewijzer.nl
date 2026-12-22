@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "kaag-en-braassem",
+  "url": "/kozijnen-glas/kaag-en-braassem/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Kaag en Braassem (2026)",
+  "meta_description": "Subsidie tot € 1.115 voor kozijnen en glas via de gemeente Kaag en Braassem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Kaag en Braassem",
+      "url": "/kozijnen-glas/kaag-en-braassem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Kaag en Braassem",
+      "url": "/gemeente/kaag-en-braassem/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kaag-en-braassem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kaag-en-braassem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kaag-en-braassem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kaag-en-braassem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kaag-en-braassem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/kozijnen-glas/haarlemmermeer/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/kozijnen-glas/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/kozijnen-glas/nieuwkoop/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/kozijnen-glas/teylingen/"
+      },
+      {
+        "naam": "Aalsmeer",
+        "url": "/kozijnen-glas/aalsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Kaag en Braassem",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Kaag en Braassem heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 997,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762080",
+        "titel": "Subsidieregeling Isolatieprogramma Kaag en Braassem",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1115.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning (of u vraagt aan als VvE-bestuur). De woning heeft energielabel D t/m G of is gebouwd in 1992 of eerder.",
+          "De WOZ-waarde in WOZ-waardejaar 2022 (peildatum 1 januari 2021) is maximaal € 530.000; bij een VvE geldt het gemiddelde van de appartementen.",
+          "Het maximum geldt per adres voor alle maatregelen samen: € 1.115, of € 3.000 voor eigenaar-bewoners met energietoeslag (2022/2023) of goedgekeurde aanvraag bij het Tijdelijk Noodfonds Energie (2025 of later).",
+          "Laat een bouwbedrijf het werk doen of doe het zelf. Vraag vooraf een voorschot aan of declareer na afloop, binnen een jaar na uitvoering (werk vanaf 2024).",
+          "Er gelden minimale oppervlaktes en isolatiewaarden. Voor spouwisolatie is eerst ecologisch onderzoek nodig; isolatie van dak of gevel aan de buitenkant telt niet."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762080/1",
+        "geldig_vanaf": "2026-06-01",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "met een plafond van maximaal € 1115,- voor het nemen van isolatie en/of ventilatiemaatregelen aan de Woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2028 of tot het moment dat het beschikbare Subsidieplafond is bereikt",
+          "stapelen": "De subsidies kunnen gecombineerd worden met de landelijke en provinciale subsidies, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE);"
+        },
+        "bedrag_tekst": "maximaal € 1.115",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Isolatieprogramma Kaag en Braassem",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762080/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

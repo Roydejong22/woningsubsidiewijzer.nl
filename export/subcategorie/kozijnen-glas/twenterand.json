@@ -1,0 +1,231 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "twenterand",
+  "url": "/kozijnen-glas/twenterand/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Twenterand (2026)",
+  "meta_description": "Subsidie tot € 7.500 voor kozijnen en glas via de gemeente Twenterand. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Twenterand",
+      "url": "/kozijnen-glas/twenterand/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Twenterand",
+      "url": "/gemeente/twenterand/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/twenterand/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/twenterand/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/twenterand/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/twenterand/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hellendoorn",
+        "url": "/kozijnen-glas/hellendoorn/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/kozijnen-glas/ommen/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/kozijnen-glas/tubbergen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/kozijnen-glas/hardenberg/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/kozijnen-glas/almelo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Twenterand",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Twenterand heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1686,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756859",
+        "titel": "Verordening maatwerksubsidie energiearmoede Twenterand 2026 - 2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 7500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (hoofdverblijf) en bent eigenaar; huur- en nieuwbouwwoningen vallen erbuiten.",
+          "Het inkomen van uw huishouden is maximaal 150% van de bijstandsnorm en uw spaargeld is niet genoeg om zelf te investeren.",
+          "U vraagt vooraf aan met akkoord van het Meldpunt geldzorgen en een offerte; de subsidie gaat rechtstreeks naar de aannemer.",
+          "Het minimale subsidiebedrag is €250; het maximum van €7.500 geldt in totaal per woning en u krijgt maar één keer subsidie.",
+          "Bij dak- of spouwmuurisolatie moet u natuurvriendelijk isoleren; de werkzaamheden moeten uiterlijk 31 december 2027 klaar zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-11-30",
+        "subsidieplafond": 200000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756859/1",
+        "geldig_vanaf": "2026-02-13",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "100%",
+          "maximum": "maximaal €7.500,-",
+          "deadline": "uiterlijk 30 november 2027 subsidie aan",
+          "subsidieplafond": "2026: € 200.000;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1690,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746987",
+        "titel": "Verordening duurzaamheidssubsidie Twenterand 2025-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een bestaande woning in Twenterand die uw hoofdverblijf is; een VvE kan ook aanvragen.",
+          "Isolatie: 35% van materiaal en directe arbeid, bij biobased isolatiemateriaal 40%. UF-schuim is uitgesloten.",
+          "Glas (HR++ of triple): 35%, maar 40% voor triple glas als de offerte niet is opgesplitst in glas en kozijnen. Kozijnen en schilderwerk worden niet gesubsidieerd.",
+          "Het minimale subsidiebedrag is € 250. Het maximum is € 3.000, en € 5.000 bij een woning gebouwd voor 1983 of met een WOZ-waarde van maximaal € 392.000 (peildatum 1 januari 2024).",
+          "U dient de aanvraag in na uitvoering, binnen zes maanden. Bij dak- of spouwmuurisolatie moet u natuurvriendelijk isoleren."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 6053485.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746987/2",
+        "geldig_vanaf": "2026-09-17",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het subsidiebedrag per aanvraag bedraagt maximaal €3.000,-.",
+          "subsidieplafond": "2025: € 6.053.485;"
+        },
+        "bedrag_tekst": "maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening maatwerksubsidie energiearmoede Twenterand 2026 - 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756859/1"
+      },
+      {
+        "titel": "Verordening duurzaamheidssubsidie Twenterand 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746987/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

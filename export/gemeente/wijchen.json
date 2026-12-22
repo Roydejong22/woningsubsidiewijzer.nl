@@ -1,0 +1,154 @@
+{
+  "paginatype": "gemeente",
+  "slug": "wijchen",
+  "url": "/gemeente/wijchen/",
+  "meta_title": "Subsidie verduurzaming gemeente Wijchen (2026)",
+  "meta_description": "Subsidie van de gemeente Wijchen voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Wijchen",
+      "url": "/gemeente/wijchen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wijchen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wijchen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wijchen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wijchen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wijchen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wijchen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/gemeente/beuningen/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/gemeente/druten/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/gemeente/heumen/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/gemeente/nijmegen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Wijchen",
+    "cbs_code": "GM0296",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/wijchen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.600",
+          "100% van de kosten, maximaal € 4.000",
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wijchen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wijchen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.600",
+          "100% van de kosten, maximaal € 4.000",
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wijchen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wijchen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/wijchen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 25.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

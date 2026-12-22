@@ -1,0 +1,273 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "enschede",
+  "url": "/kozijnen-glas/enschede/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Enschede (2026)",
+  "meta_description": "Subsidie tot € 45.000 voor kozijnen en glas via de gemeente Enschede. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Enschede",
+      "url": "/kozijnen-glas/enschede/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Enschede",
+      "url": "/gemeente/enschede/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/enschede/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/enschede/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/enschede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/enschede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/enschede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hengelo",
+        "url": "/kozijnen-glas/hengelo/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/kozijnen-glas/haaksbergen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/kozijnen-glas/losser/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/kozijnen-glas/dinkelland/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/kozijnen-glas/oldenzaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Enschede",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Enschede heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 113,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749500",
+        "titel": "Subsidieverordening lokale aanpak isolatie gemeente Enschede",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1750.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van, in een slecht geïsoleerde woning (energielabel D of slechter) in Enschede.",
+          "De WOZ-waarde van uw woning is lager dan 477.000 euro (peildatum 01-01-2024).",
+          "Het maximum van 1.750 euro geldt per woning voor alle maatregelen samen; met biobased materiaal uit de RVO-meldcodelijst komt er 250 euro bij, en voor enkele adressen in Renovatiedeal Twente (Heutinkstraat, Batjanstraat, Ceramstraat, Boeroestraat) is het maximum 4.000 euro.",
+          "Het werk moet zijn uitgevoerd door een bij de KvK ingeschreven bedrijf (of via een aangesloten partij van het Regionaal Energieloket); er is ook een doe-het-zelf voucher voor materialen.",
+          "Maatregelen die vóór 9 juli 2024 zijn gefactureerd, komen niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 3181684.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749500/1",
+        "geldig_vanaf": "2025-12-12",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "voor 100% gesubsidieerd",
+          "maximum": "maximumbedrag van 1.750 euro inclusief btw",
+          "deadline": "tot uiterlijk 31 december 2028",
+          "subsidieplafond": "€ 3.181.684"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1190,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763379",
+        "titel": "Subsidieverordening Volkshuisvestingsfonds Twekkelerveld fase I",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 90.0,
+        "maximum": 36000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, en de woning ligt in het focusgebied van Twekkelerveld.",
+          "De woning heeft een WOZ-waarde lager dan €477.000 (peildatum 1 januari 2024) en energielabel D, E, F of G volgens het woonplan.",
+          "U laat eerst een woonplan door de gemeentelijke energieadviseur opmaken en accepteert de offerte van de door de gemeente gekozen uitvoerder (Hegeman Bouwgroep).",
+          "U betaalt minimaal 10% van de overeengekomen prijs als eigen bijdrage; het maximum van €36.000 geldt voor alle maatregelen samen per woning.",
+          "De woning moet na de werkzaamheden minimaal energielabel C en maximaal label B hebben."
+        ],
+        "startdatum": null,
+        "deadline": "2028-01-01",
+        "subsidieplafond": 6678506.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763379/1",
+        "geldig_vanaf": "2026-07-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "90% van de subsidiabele kosten",
+          "maximum": "€36.000 euro inclusief btw per woning",
+          "deadline": "01-01-2028",
+          "subsidieplafond": "€6.678.506 euro",
+          "stapelen": "resterende ISDE-middelen, voor zover deze niet benodigd zijn voor de eigen bijdrage, worden aangewend ter vermindering van de gemeentelijke subsidie"
+        },
+        "bedrag_tekst": "90% van de kosten, maximaal € 36.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1192,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758712",
+        "titel": "Subsidieverordening Volkshuisvestingsfonds Hanenberglanden gemeente Enschede",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 90.0,
+        "maximum": 45000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning, bent eigenaar en de woning staat in de straat Hanenberglanden in Enschede.",
+          "De WOZ-waarde van uw woning is lager dan €477.000 (peildatum 1 januari 2024).",
+          "U betaalt minimaal 10% eigen bijdrage aan de aangesloten uitvoerder voordat de werkzaamheden starten.",
+          "De werkzaamheden worden uitgevoerd door de aangesloten partij; u moet de offerte schriftelijk hebben getekend.",
+          "Vraag minimaal zestien weken voor de beoogde startdatum aan; het bedrag van maximaal 45.000 euro is het totaal voor alle maatregelen samen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 7880893.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758712/1",
+        "geldig_vanaf": "2026-07-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidiabele activiteiten kunnen voor 90% van de totale kosten worden gesubsidieerd.",
+          "maximum": "Per bestaande woning kan maximaal 45.000 euro inclusief btw worden toegekend aan subsidie.",
+          "subsidieplafond": "Het subsidieplafond bedraagt €7.880.893 euro."
+        },
+        "bedrag_tekst": "90% van de kosten, maximaal € 45.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening lokale aanpak isolatie gemeente Enschede",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749500/1"
+      },
+      {
+        "titel": "Subsidieverordening Volkshuisvestingsfonds Twekkelerveld fase I",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763379/1"
+      },
+      {
+        "titel": "Subsidieverordening Volkshuisvestingsfonds Hanenberglanden gemeente Enschede",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758712/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

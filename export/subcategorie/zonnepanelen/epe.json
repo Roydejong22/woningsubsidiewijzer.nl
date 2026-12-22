@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "epe",
+  "url": "/zonnepanelen/epe/",
+  "meta_title": "Zonnepanelensubsidie gemeente Epe (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Epe: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Epe",
+      "url": "/zonnepanelen/epe/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Epe",
+      "url": "/gemeente/epe/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/epe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/epe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/epe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/epe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/epe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Apeldoorn",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/zonnepanelen/nunspeet/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/zonnepanelen/heerde/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/zonnepanelen/voorst/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/zonnepanelen/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Epe",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Epe nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 20.0
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 20.2
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 24.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 28.4
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 31.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,152 @@
+{
+  "paginatype": "gemeente",
+  "slug": "wierden",
+  "url": "/gemeente/wierden/",
+  "meta_title": "Subsidie verduurzaming gemeente Wierden (2026)",
+  "meta_description": "Subsidie van de gemeente Wierden voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Wierden",
+      "url": "/gemeente/wierden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wierden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wierden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wierden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wierden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wierden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wierden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hellendoorn",
+        "url": "/gemeente/hellendoorn/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/gemeente/almelo/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/gemeente/rijssen-holten/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/gemeente/twenterand/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Wierden",
+    "cbs_code": "GM0189",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/wierden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.160",
+          "maximaal € 15.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wierden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 15.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wierden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.160",
+          "maximaal € 15.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wierden/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wierden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 15.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/wierden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 2.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

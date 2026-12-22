@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westland",
+  "url": "/isolatie/westland/",
+  "meta_title": "Isolatiesubsidie gemeente Westland (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Westland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Westland",
+      "url": "/isolatie/westland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westland",
+      "url": "/gemeente/westland/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Delfland",
+        "url": "/isolatie/midden-delfland/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/isolatie/den-haag/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/isolatie/rotterdam/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/isolatie/maassluis/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/isolatie/rijswijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Westland",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Westland heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 974,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735086",
+        "titel": "Subsidieregeling aanpak isolatie Westland",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "Uw woning in Westland had op 1-1-2022 een WOZ-waarde onder € 750.000. U bent eigenaar-bewoner of particuliere verhuurder (met schriftelijke toestemming van de bewoner).",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G (of vergelijkbaar) en minstens twee bouwdelen niet of slecht geïsoleerd.",
+          "Vakman of inkoopactie: € 750 voor één maatregel, € 1.500 voor twee. Zelf doen: € 750. Deze bedragen zijn inclusief btw.",
+          "Bij risico op energiearmoede (bijv. recht op kwijtschelding of schuldhulp) is het hoger: € 2.250, met maximaal € 4.500 per woning.",
+          "Bij de declaratieroute vakman vraagt u aan na uitvoering. Spouwmuurisolatie moet natuurvriendelijk door een gecertificeerd bedrijf gebeuren; nieuwe kozijnen worden niet vergoed."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 800000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735086/3",
+        "geldig_vanaf": "2026-05-19",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "Per woning kan subsidie worden aangevraagd tot het maximale bedrag van € 1.500 per woning is bereikt.",
+          "subsidieplafond": "€ 800.000 in 2028",
+          "stapelen": "De subsidies mogen worden gestapeld op de bedragen die de aanvrager kan ontvangen op grond van de landelijke ISDE"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling aanpak isolatie Westland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735086/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

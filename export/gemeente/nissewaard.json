@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "nissewaard",
+  "url": "/gemeente/nissewaard/",
+  "meta_title": "Subsidie verduurzaming gemeente Nissewaard (2026)",
+  "meta_description": "Subsidie van de gemeente Nissewaard voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Nissewaard",
+      "url": "/gemeente/nissewaard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nissewaard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nissewaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nissewaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nissewaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nissewaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nissewaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/gemeente/hoeksche-waard/"
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/gemeente/voorne-aan-zee/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/gemeente/albrandswaard/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Nissewaard",
+    "cbs_code": "GM1930",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/nissewaard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nissewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nissewaard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nissewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nissewaard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/nissewaard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.757,60"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

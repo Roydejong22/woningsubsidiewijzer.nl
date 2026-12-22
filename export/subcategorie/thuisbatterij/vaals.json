@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vaals",
+  "url": "/thuisbatterij/vaals/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Vaals (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Vaals: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Vaals",
+      "url": "/thuisbatterij/vaals/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vaals",
+      "url": "/gemeente/vaals/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vaals/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vaals/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vaals/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vaals/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vaals/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/thuisbatterij/gulpen-wittem/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/thuisbatterij/kerkrade/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/thuisbatterij/heerlen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Vaals",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Vaals nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 6.1
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 21.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 139.0
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 152.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 169.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

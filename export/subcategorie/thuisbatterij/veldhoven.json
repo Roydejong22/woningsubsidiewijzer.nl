@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veldhoven",
+  "url": "/thuisbatterij/veldhoven/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Veldhoven (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Veldhoven. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Veldhoven",
+      "url": "/thuisbatterij/veldhoven/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veldhoven",
+      "url": "/gemeente/veldhoven/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veldhoven/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veldhoven/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veldhoven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veldhoven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veldhoven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eersel",
+        "url": "/thuisbatterij/eersel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/thuisbatterij/bergeijk/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/thuisbatterij/waalre/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/thuisbatterij/valkenswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Veldhoven",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Veldhoven.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 61.2
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 77.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 85.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 92.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 99.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

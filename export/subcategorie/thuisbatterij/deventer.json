@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "deventer",
+  "url": "/thuisbatterij/deventer/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Deventer (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Deventer: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Deventer",
+      "url": "/thuisbatterij/deventer/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Deventer",
+      "url": "/gemeente/deventer/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/deventer/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deventer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deventer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/deventer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lochem",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/thuisbatterij/voorst/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/thuisbatterij/olst-wijhe/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/thuisbatterij/rijssen-holten/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/thuisbatterij/raalte/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Deventer",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Deventer nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 14.7
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 28.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 38.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 78.7
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 79.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

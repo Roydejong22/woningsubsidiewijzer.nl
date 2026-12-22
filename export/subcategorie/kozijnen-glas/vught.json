@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vught",
+  "url": "/kozijnen-glas/vught/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Vught (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Vught. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Vught",
+      "url": "/kozijnen-glas/vught/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vught",
+      "url": "/gemeente/vught/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vught/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vught/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/vught/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vught/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vught/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heusden",
+        "url": "/kozijnen-glas/heusden/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/kozijnen-glas/oisterwijk/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/kozijnen-glas/tilburg/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/kozijnen-glas/boxtel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Vught",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Vught heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 775,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758144",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Vught 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Vught, met een WOZ-waarde van maximaal € 636.000 op 1 januari 2022.",
+          "Uw woning is slecht geïsoleerd: energielabel D, E, F of G, of minstens twee bouwdelen die niet of slecht geïsoleerd zijn.",
+          "Het maximum van € 1.500 geldt per woning voor alle maatregelen samen. Doet u het zelf, dan is het € 1.250, zonder vergoeding van arbeidsuren en niet voor glas.",
+          "Aanvragen kan vooraf. Bij zelf doen of zelf een bedrijf regelen kan het ook achteraf, binnen 24 maanden na uitvoering (niet vóór 2025).",
+          "De isolatie moet voldoen aan de ISDE-eisen voor isolatiewaarde en aantal m2."
+        ],
+        "startdatum": null,
+        "deadline": "2029-12-31",
+        "subsidieplafond": 1040791.78,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758144/2",
+        "geldig_vanaf": "2026-04-15",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de subsidiabele kosten",
+          "maximum": "tot maximaal € 1.500,- inclusief btw per woning",
+          "deadline": "in de periode 1 januari 2025 tot en met 31 december 2029",
+          "subsidieplafond": "Het subsidieplafond voor de uitvoering van deze regeling bedraagt €1.040.791,78 tot 1 januari 2030.",
+          "stapelen": "De subsidie is te stapelen/combineren met andere subsidieregelingen zoals de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE). Het te verstrekken subsidiebedrag tezamen met die van andere subsidieregelingen bedraagt nooit meer dan 100% van de totaal gemaakte kosten."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Vught 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758144/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

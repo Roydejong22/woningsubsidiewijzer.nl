@@ -1,0 +1,389 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "almere",
+  "url": "/isolatie/almere/",
+  "meta_title": "Isolatiesubsidie gemeente Almere (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor isolatie via de gemeente Almere. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Almere",
+      "url": "/isolatie/almere/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Almere",
+      "url": "/gemeente/almere/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/almere/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/almere/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/almere/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/almere/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/almere/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zeewolde",
+        "url": "/isolatie/zeewolde/"
+      },
+      {
+        "naam": "Lelystad",
+        "url": "/isolatie/lelystad/"
+      },
+      {
+        "naam": "Huizen",
+        "url": "/isolatie/huizen/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/isolatie/blaricum/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/isolatie/gooise-meren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Almere",
+    "provincie": "Flevoland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Almere heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 19,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768124",
+        "titel": "Subsidieregeling Wijksubsidie isolatie Molenbuurt-Oost, Almere 2026 - 2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U woont zelf in een grondgebonden woning in Molenbuurt-Oost (Almere) met energielabel D of slechter, of met minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde is maximaal € 477.000 (peildatum 1 januari 2024).",
+          "U vraagt aan vóór de werkzaamheden starten, met een Energieplan van de door de gemeente aangewezen partij; alleen maatregelen uit de top 3 van het plan tellen.",
+          "Bij een inkomen boven 150% van de bijstandsnorm: € 1.750 voor de eerste maatregel, max. € 1.250 voor de tweede, plus € 250 per biobased maatregel. Bij een inkomen tot 150% van de bijstandsnorm is het maximum € 10.000.",
+          "Een gemeentelijk gecontracteerde aannemer of een erkend isolatiebedrijf (KvK) voert het werk uit; wie Almere Isoleren 2025-2027 gebruikte, komt niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": "2027-07-31",
+        "subsidieplafond": 1500000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768124/1",
+        "geldig_vanaf": "2026-10-21",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag bedraagt daarmee € 3.000 voor maximaal twee maatregelen.",
+          "deadline": "tot en met 31 juli 2027",
+          "subsidieplafond": "€1.500.000",
+          "stapelen": "als binnen één jaar na vaststelling blijk dat voor dezelfde activiteiten subsidie is ontvangen uit andere overheidsregelingen, kan het college overgaan tot gedeeltelijke of volledige terugvordering."
+        },
+        "bedrag_tekst": "maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 21,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743771",
+        "titel": "Subsidieregeling Almere Isoleren 2025-2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Almere (geen VvE).",
+          "Uw woning heeft energielabel D, E, F of G, of een beter label met minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2024) is niet hoger dan € 477.000.",
+          "Het maximum hangt af van uw verzamelinkomen: € 1.500 vanaf € 60.001, € 3.000 tot € 60.000, € 7.500 tot € 35.000 en € 12.000 tot en met € 25.000. Het maximum is inclusief btw.",
+          "U vraagt aan voordat u opdracht geeft, met een offerte van een bij de KvK ingeschreven isolatiebedrijf. Eén keer per huishouden."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 2650000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743771/1",
+        "geldig_vanaf": "2025-09-06",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "€ 1.500",
+          "deadline": "tot en met 31 december 2027",
+          "subsidieplafond": "€ 2.650.000",
+          "stapelen": "indien binnen één jaar na de subsidievaststelling blijkt dat de eigenaar-bewoner voor dezelfde activiteiten subsidie heeft ontvangen via een andere overheidsregeling, kan de gemeente besluiten de toegekende subsidie geheel of gedeeltelijk terug te vorderen."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1130,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758022",
+        "titel": "Subsidieregeling Volkshuisvestingsfonds Havenhart (De Wierden, De Hoven en Centrum Haven) 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 80.0,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "Uw grondgebonden woning (rijtjeshuis, hoekwoning of tussenhuis) staat in De Wierden, De Hoven of Haven Centrum, is gebouwd voor 1990 en heeft een WOZ-waarde onder €477.000.",
+          "Uw woning heeft energielabel C, D, E, F of G (of een modelberekend label uit het energieplan).",
+          "U laat minimaal twee isolatiemaatregelen uit het energieplan uitvoeren, waarvan één met maximale energiebesparing.",
+          "U vraagt de subsidie aan voordat u werk laat uitvoeren of verplichtingen aangaat.",
+          "Het maximum van € 20.000 is per eigenaar voor alle maatregelen samen; achterstallig onderhoud max. € 5.000 en advieskosten max. € 500 gaan daarvan af. U betaalt zelf minimaal 20%."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758022/1",
+        "geldig_vanaf": "2026-04-01",
+        "geldig_tot": "2032-12-31",
+        "citaten": {
+          "bedrag": "80% van de subsidiabele kosten",
+          "maximum": "maximaal € 20.000"
+        },
+        "bedrag_tekst": "80% van de kosten, maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1132,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR715592",
+        "titel": "Subsidieregeling asbestvrije woningdaken in Almere",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "U bent particulier eigenaar van een woning in Almere met een asbestdak.",
+          "Het asbestdak wordt volledig vervangen, samen met dakisolatie (minimaal Rd 3,5 of Rc 8) en het bijbehorende asbestschuurdak.",
+          "Zonnepanelen en versteviging van de dakconstructie vallen alleen onder de subsidie in combinatie met het vervangen van het dak en de dakisolatie.",
+          "U vraagt aan voordat u verplichtingen aangaat; alleen voorbereidingskosten mogen eerder gemaakt zijn.",
+          "Bij een laag inkomen (maximaal 125% van de bijstandsnorm) is de subsidie 80% van de kosten, met een maximum van € 24.000."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR715592/1",
+        "geldig_vanaf": "2024-03-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "50% van de subsidiabele kosten",
+          "maximum": "bedraagt maximaal € 15.000"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1113,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Wijksubsidie isolatie Molenbuurt-Oost, Almere 2026 - 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768124/1"
+      },
+      {
+        "titel": "Subsidieregeling Almere Isoleren 2025-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743771/1"
+      },
+      {
+        "titel": "Subsidieregeling Volkshuisvestingsfonds Havenhart (De Wierden, De Hoven en Centrum Haven) 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758022/1"
+      },
+      {
+        "titel": "Subsidieregeling asbestvrije woningdaken in Almere",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR715592/1"
+      },
+      {
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

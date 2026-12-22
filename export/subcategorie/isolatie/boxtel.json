@@ -1,0 +1,272 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "boxtel",
+  "url": "/isolatie/boxtel/",
+  "meta_title": "Isolatiesubsidie gemeente Boxtel (2026)",
+  "meta_description": "Subsidie tot € 6.000 voor isolatie via de gemeente Boxtel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Boxtel",
+      "url": "/isolatie/boxtel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Boxtel",
+      "url": "/gemeente/boxtel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/boxtel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/boxtel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/boxtel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/boxtel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/boxtel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/isolatie/meierijstad/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/isolatie/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/isolatie/oisterwijk/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/isolatie/oirschot/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/isolatie/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Boxtel",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Boxtel heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 681,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742416",
+        "titel": "Subsidieregeling Lokale Aanpak Spouwmuurisolatie Boxtel 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 6000.0,
+        "voorwaarden": [
+          "U woont zelf in uw slecht geïsoleerde grondgebonden koopwoning in Boxtel; appartementen en VvE-leden vallen erbuiten.",
+          "U heeft de energietoeslag van de gemeente Boxtel (2022 en/of 2023) ontvangen.",
+          "Een aanbesteed isolatiebedrijf voert het werk uit en moet vooraf verklaren dat uw woning technisch geschikt is.",
+          "U vraagt aan vóór de uitvoering, met een ondertekende overeenkomst met de gemeente; de gemeente betaalt het bedrijf rechtstreeks.",
+          "De ISDE-subsidie wordt van het subsidiebedrag afgetrokken."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 95348.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742416/1",
+        "geldig_vanaf": "2025-07-17",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "bedrag": "maximaal 100% van de kosten",
+          "maximum": "met een maximum van €6000,- (inclusief BTW)",
+          "deadline": "Aanvragen kunnen ingediend worden tot en met 31 december 2026.",
+          "subsidieplafond": "De hoogte van het door het College vastgestelde subsidieplafond is € 95.348,00 in 2026.",
+          "stapelen": "De ISDE-subsidie wordt op dit bedrag in mindering gebracht"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 6.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 682,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762057",
+        "titel": "Subsidieregeling Samen Isoleren Boxtel",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in Boxtel, woont er zelf en de woning valt niet onder een VvE.",
+          "U vraagt samen aan in een groep van 3 tot 10 huishoudens met één gezamenlijk isolatiebedrijf, dat natuurvriendelijk isoleert.",
+          "U krijgt 15% van de factuur (incl. btw) bij 3 tot 5 deelnemers en 20% bij 6 tot 10 deelnemers.",
+          "De maatregelen moeten in aanmerking komen voor de landelijke ISDE-subsidie.",
+          "Vraag eerst aan met offertes; na de beschikking wordt het werk binnen 20 weken gedaan en meldt u dit binnen 2 weken na uitvoering."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 50000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762057/1",
+        "geldig_vanaf": "2026-05-29",
+        "geldig_tot": "2027-09-30",
+        "citaten": {
+          "maximum": "per adres maximaal € 4.000,– (incl. btw) aan subsidie wordt verstrekt",
+          "deadline": "Aanvragen kunnen worden ingediend tot en met 30 september 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt €50.000,-"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Spouwmuurisolatie Boxtel 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742416/1"
+      },
+      {
+        "titel": "Subsidieregeling Samen Isoleren Boxtel",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762057/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "berg-en-dal",
+  "url": "/gemeente/berg-en-dal/",
+  "meta_title": "Subsidie verduurzaming gemeente Berg en Dal (2026)",
+  "meta_description": "Subsidie van de gemeente Berg en Dal voor: isolatie. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Berg en Dal",
+      "url": "/gemeente/berg-en-dal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/berg-en-dal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/berg-en-dal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/berg-en-dal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berg-en-dal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/berg-en-dal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lingewaard",
+        "url": "/gemeente/lingewaard/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/gemeente/nijmegen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/gemeente/mook-en-middelaar/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/gemeente/heumen/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/gemeente/gennep/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Berg en Dal",
+    "cbs_code": "GM1945",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/berg-en-dal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten, maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/berg-en-dal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/berg-en-dal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/berg-en-dal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berg-en-dal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/berg-en-dal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

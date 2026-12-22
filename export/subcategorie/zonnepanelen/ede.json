@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ede",
+  "url": "/zonnepanelen/ede/",
+  "meta_title": "Zonnepanelensubsidie gemeente Ede (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Ede: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Ede",
+      "url": "/zonnepanelen/ede/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ede",
+      "url": "/gemeente/ede/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ede/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ede/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Barneveld",
+        "url": "/zonnepanelen/barneveld/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/zonnepanelen/wageningen/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/zonnepanelen/renkum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Ede",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Ede nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 14.1
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 16.9
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 20.3
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 20.7
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 23.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

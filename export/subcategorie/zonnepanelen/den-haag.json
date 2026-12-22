@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "den-haag",
+  "url": "/zonnepanelen/den-haag/",
+  "meta_title": "Zonnepanelensubsidie gemeente Den Haag (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Den Haag: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Den Haag",
+      "url": "/zonnepanelen/den-haag/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Den Haag",
+      "url": "/gemeente/den-haag/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/den-haag/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-haag/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/den-haag/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-haag/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/den-haag/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/zonnepanelen/westland/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/zonnepanelen/rijswijk/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/zonnepanelen/wassenaar/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/zonnepanelen/pijnacker-nootdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Den Haag",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Den Haag nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 15.5
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 41.9
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 50.6
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 54.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tholen",
+  "url": "/kozijnen-glas/tholen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Tholen (2026)",
+  "meta_description": "Subsidie tot € 1.850 voor kozijnen en glas via de gemeente Tholen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Tholen",
+      "url": "/kozijnen-glas/tholen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tholen",
+      "url": "/gemeente/tholen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tholen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tholen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tholen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tholen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tholen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Steenbergen",
+        "url": "/kozijnen-glas/steenbergen/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/kozijnen-glas/bergen-op-zoom/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/kozijnen-glas/reimerswaal/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/kozijnen-glas/kapelle/"
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/kozijnen-glas/goeree-overflakkee/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Tholen",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tholen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 651,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766811",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Tholen oktober 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1850.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Tholen, met een WOZ-waarde van maximaal €500.000 (peildatum 1 januari 2022).",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "U vraagt aan binnen 12 maanden na de factuurdatum; per adres wordt maar één keer subsidie gegeven.",
+          "Inkomen tot en met 150% van het sociaal minimum: maximaal €4.000. Daarboven: maximaal €1.850, met voor bodemisolatie €26,34 per m² en voor spouwmuur €18,28 per m² plus €300 (minimaal €1.100). Biobased materiaal geeft extra per m², nooit boven het factuurbedrag.",
+          "Ingeblazen of ingespoten isolatie met factuurdatum vanaf 1 november 2026 moet door een toegelaten bedrijf gebeuren; boven 150% van het sociaal minimum geldt een maximum aantal maatregelen (2 zelf of 1 door een bouwbedrijf)."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 3517350.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766811/1",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat aan een aanvrager met een totaal gezinsinkomen meer dan 150% van het sociaal minimum eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend, bedraagt €1.850.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van € 3.517.350."
+        },
+        "bedrag_tekst": "maximaal € 1.850",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Tholen oktober 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766811/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

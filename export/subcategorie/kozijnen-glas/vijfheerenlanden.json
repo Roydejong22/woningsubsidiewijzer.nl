@@ -1,0 +1,229 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vijfheerenlanden",
+  "url": "/kozijnen-glas/vijfheerenlanden/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Vijfheerenlanden (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Vijfheerenlanden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Vijfheerenlanden",
+      "url": "/kozijnen-glas/vijfheerenlanden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vijfheerenlanden",
+      "url": "/gemeente/vijfheerenlanden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vijfheerenlanden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vijfheerenlanden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vijfheerenlanden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/kozijnen-glas/molenlanden/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/kozijnen-glas/west-betuwe/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/kozijnen-glas/lopik/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/kozijnen-glas/houten/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/kozijnen-glas/culemborg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Vijfheerenlanden",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Vijfheerenlanden heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1074,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743687",
+        "titel": "Subsidieregeling isolatie koopwoningen in de gemeente Vijfheerenlanden",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden woning in Vijfheerenlanden; monumenten en woningen in een VvE doen niet mee.",
+          "Uw woning is van vóór 1995, heeft minstens twee slecht geïsoleerde bouwdelen en een WOZ-waarde van maximaal €458.000 (peildatum 1 januari 2022).",
+          "Ontving u energietoeslag in 2022/2023 of is uw inkomen maximaal 130% van de bijstandsnorm, dan is het maximum €4.500 in plaats van €1.500.",
+          "U krijgt één waardebon per huishouden en adres, voor alle maatregelen samen; ISDE en andere subsidies worden eerst verrekend.",
+          "Een gecertificeerd isolatiebedrijf voert het werk uit; sommige isolatie, zoals dak van binnenuit en vloer, mag u zelf doen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743687/1",
+        "geldig_vanaf": "2025-09-02",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "Een waardebon voor doelgroep 2 heeft een maximale waarde van €1.500,- inclusief BTW.",
+          "stapelen": "Indien er andere (subsidie)regelingen mogelijk zijn voor energiebesparende maatregelen, dan kan er alleen subsidie worden verkregen voor het deel van de kosten dat niet vergoed wordt door andere (subsidie)regelingen."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1076,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766756",
+        "titel": "Subsidieregeling isolatie koopwoningen gemeente Vijfheerenlanden",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf (of direct na de renovatie) in uw grondgebonden koopwoning, die niet onder een VvE valt, geen monument is en niet in een beschermd stads- of dorpsgezicht ligt.",
+          "Uw woning is van vóór 1995 en slecht geïsoleerd: energielabel D t/m G, of minimaal twee niet of slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde is maximaal €458.000 (peildatum 2022; is de waarde later aantoonbaar onder die grens gedaald, dan kunt u ook in aanmerking komen).",
+          "Is uw inkomen maximaal 150% van het sociaal minimum, dan is het maximum €4.500 in plaats van €1.500. Het maximum geldt voor alle isolatiemaatregelen samen.",
+          "Alleen kosten die andere subsidies (zoals ISDE) niet vergoeden komen in aanmerking. U gebruikt een uitvoerder; sommige isolatie van dak, vloer of voorzetwand mag u zelf aanbrengen."
+        ],
+        "startdatum": null,
+        "deadline": "2028-06-30",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766756/1",
+        "geldig_vanaf": "2026-09-22",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Een aanvraag voor doelgroep 2 heeft een maximale waarde van €1.500 inclusief btw.",
+          "deadline": "Een subsidieaanvraag kan uiterlijk tot en met 30 juni 2028 worden ingediend",
+          "stapelen": "Indien er andere (subsidie)regelingen mogelijk zijn voor energiebesparende maatregelen, dan kan er alleen subsidie worden verkregen voor het deel van de kosten dat niet vergoed wordt door andere (subsidie)regelingen."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie koopwoningen in de gemeente Vijfheerenlanden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743687/1"
+      },
+      {
+        "titel": "Subsidieregeling isolatie koopwoningen gemeente Vijfheerenlanden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766756/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

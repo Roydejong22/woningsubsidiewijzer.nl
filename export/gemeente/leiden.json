@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "leiden",
+  "url": "/gemeente/leiden/",
+  "meta_title": "Subsidie verduurzaming gemeente Leiden (2026)",
+  "meta_description": "Subsidie van de gemeente Leiden voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Leiden",
+      "url": "/gemeente/leiden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leiden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leiden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oegstgeest",
+        "url": "/gemeente/oegstgeest/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/gemeente/voorschoten/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/gemeente/zoeterwoude/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/gemeente/leiderdorp/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/gemeente/leidschendam-voorburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Leiden",
+    "cbs_code": "GM0546",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/leiden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/leiden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

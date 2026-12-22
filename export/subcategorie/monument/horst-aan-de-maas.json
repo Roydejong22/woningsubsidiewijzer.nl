@@ -1,0 +1,310 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "horst-aan-de-maas",
+  "url": "/monument/horst-aan-de-maas/",
+  "meta_title": "Monumentensubsidie gemeente Horst aan de Maas (2026)",
+  "meta_description": "Subsidie voor monument via de gemeente Horst aan de Maas. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Horst aan de Maas",
+      "url": "/monument/horst-aan-de-maas/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Horst aan de Maas",
+      "url": "/gemeente/horst-aan-de-maas/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/horst-aan-de-maas/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Venray",
+        "url": "/monument/venray/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/monument/venlo/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/monument/peel-en-maas/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/monument/deurne/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/monument/bergen-li/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Horst aan de Maas",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Horst aan de Maas heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1636,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR769578",
+        "titel": "Subsidieregeling erfgoed Horst aan de Maas",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar van een gemeentelijk monument (bouwhistorisch onderzoek ook voor een karakteristiek pand).",
+          "Onderhoud: 50% van de kosten van inhuur van derden, maximaal € 5.000, of 50% van materiaalkosten bij zelfwerkzaamheid, maximaal € 1.500.",
+          "Restauratie: 50% van de kosten van inhuur van derden, maximaal € 15.000, of 50% van materiaalkosten bij zelfwerkzaamheid, maximaal € 4.500.",
+          "Bouwhistorisch onderzoek: 50% van de kosten, maximaal € 2.500, alleen als het nodig is voor een omgevingsvergunning.",
+          "U vraagt aan voordat u begint met de werkzaamheden, tenzij het college vooraf toestemming geeft."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR769578/1",
+        "geldig_vanaf": "2026-11-19",
+        "geldig_tot": null,
+        "citaten": {},
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1118,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR735428",
+        "titel": "Nadere subsidieregels Monulisa 2025-2028",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 60000.0,
+        "voorwaarden": [
+          "Alleen voor rijksmonumenten in Limburg die een molen, een groen monument (zoals een park of tuin) of een gebouw voor de eredienst zijn; een gewone monumentale woning valt hier niet onder.",
+          "U heeft voor het normale onderhoud van dit monument al rijkssubsidie (SIM) ontvangen van de Rijksdienst voor het Cultureel Erfgoed (RCE).",
+          "U krijgt maximaal 10% van de vastgestelde onderhoudskosten bij een RCE-beschikking uit 2024 of eerder, en maximaal 15% bij een beschikking uit 2025 of later.",
+          "Alle overheidssubsidies samen zijn hoogstens 90% van de vastgestelde onderhoudskosten.",
+          "U krijgt niets als de Provincie Limburg dezelfde werkzaamheden al op een andere manier subsidieert of financiert."
+        ],
+        "startdatum": "2025-02-25",
+        "deadline": "2028-12-15",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735428/1",
+        "geldig_vanaf": "2025-02-25",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het te verstrekken subsidiebedrag bedraagt maximaal € 60.000,00.",
+          "startdatum": "Deze Nadere subsidieregels treden in werking met ingang met ingang van 25 februari 2025.",
+          "deadline": "dient uiterlijk 15 december 2028 te zijn ontvangen door Gedeputeerde Staten.",
+          "stapelen": "De doelstelling van de regeling is om een financiële aanvulling te geven op de rijkssubsidie in het kader van de SIM-regeling"
+        },
+        "bedrag_tekst": "maximaal € 60.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [
+      {
+        "id": 1119,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR720531",
+        "titel": "Nadere subsidieregels Monulisa 2024",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 10.0,
+        "maximum": 60000.0,
+        "voorwaarden": [
+          "Alleen voor rijksmonumenten in Limburg die een kerk of ander gebedshuis, molen of groen monument (zoals park of tuin) zijn; andere monumentale woningen vallen er niet onder.",
+          "U hebt als eigenaar of via een ander zakelijk recht het genot van het monument.",
+          "U hebt voor het normale onderhoud al rijkssubsidie (SIM) van de Rijksdienst voor het Cultureel Erfgoed ontvangen.",
+          "De subsidie is maximaal 10% van de vastgestelde onderhoudskosten; alle overheidssubsidies samen zijn maximaal 90%.",
+          "Na afronding van het meerjarige onderhoudsplan houdt u het monument in goede staat."
+        ],
+        "startdatum": "2024-06-18",
+        "deadline": "2024-12-13",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720531/2",
+        "geldig_vanaf": "2024-10-24",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Het te verstrekken subsidiebedrag bedraagt maximaal 10% van de door de Rijksdienst voor het Cultureel Erfgoed vastgestelde subsidiabele onderhoudskosten.",
+          "maximum": "Het te verstrekken subsidiebedrag bedraagt maximaal € 60.000,00.",
+          "startdatum": "Deze Nadere subsidieregels treden in werking met ingang van 18 juni 2024.",
+          "deadline": "dient uiterlijk 13 december 2024 te zijn ontvangen door Gedeputeerde Staten",
+          "stapelen": "De door de overheid, zijnde Rijk, provincie dan wel gemeente, gezamenlijk verstrekte subsidie mag niet meer bedragen dan 90% van de door de Rijksdienst voor het Cultureel Erfgoed vastgestelde subsidiabele onderhoudskosten."
+        },
+        "bedrag_tekst": "10% van de kosten, maximaal € 60.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling erfgoed Horst aan de Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR769578/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Monulisa 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735428/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Monulisa 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720531/2"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

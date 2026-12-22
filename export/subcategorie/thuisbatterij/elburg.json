@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "elburg",
+  "url": "/thuisbatterij/elburg/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Elburg (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Elburg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Elburg",
+      "url": "/thuisbatterij/elburg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Elburg",
+      "url": "/gemeente/elburg/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/elburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/elburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/elburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/elburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/elburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oldebroek",
+        "url": "/thuisbatterij/oldebroek/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/thuisbatterij/nunspeet/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/thuisbatterij/epe/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/thuisbatterij/heerde/"
+      },
+      {
+        "naam": "Dronten",
+        "url": "/thuisbatterij/dronten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Elburg",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Elburg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 18.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 40.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 48.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 56.1
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 69.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

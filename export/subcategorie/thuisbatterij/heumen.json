@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heumen",
+  "url": "/thuisbatterij/heumen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heumen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Heumen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heumen",
+      "url": "/thuisbatterij/heumen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heumen",
+      "url": "/gemeente/heumen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heumen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heumen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heumen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heumen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heumen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/thuisbatterij/land-van-cuijk/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/thuisbatterij/nijmegen/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/thuisbatterij/wijchen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/thuisbatterij/mook-en-middelaar/"
+      },
+      {
+        "naam": "Berg en Dal",
+        "url": "/thuisbatterij/berg-en-dal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heumen",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Heumen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 35.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 49.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 57.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 70.9
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 94.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

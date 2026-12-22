@@ -1,0 +1,151 @@
+{
+  "paginatype": "gemeente",
+  "slug": "arnhem",
+  "url": "/gemeente/arnhem/",
+  "meta_title": "Subsidie verduurzaming gemeente Arnhem (2026)",
+  "meta_description": "Subsidie van de gemeente Arnhem voor: isolatie, zonnepanelen, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Arnhem",
+      "url": "/gemeente/arnhem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/arnhem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/arnhem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/arnhem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/arnhem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/arnhem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ede",
+        "url": "/gemeente/ede/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/gemeente/renkum/"
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/gemeente/rozendaal/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/gemeente/overbetuwe/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/gemeente/lingewaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Arnhem",
+    "cbs_code": "GM0202",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/arnhem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 10.000",
+          "€ 1.700",
+          "100% van de kosten, maximaal € 2.300",
+          "lening tot € 25.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/arnhem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 150",
+          "lening tot € 25.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/arnhem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 10.000",
+          "lening tot € 25.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/arnhem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/arnhem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/arnhem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

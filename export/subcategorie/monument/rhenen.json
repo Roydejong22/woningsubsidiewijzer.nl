@@ -1,0 +1,320 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rhenen",
+  "url": "/monument/rhenen/",
+  "meta_title": "Monumentensubsidie gemeente Rhenen (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor monument via de gemeente Rhenen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Rhenen",
+      "url": "/monument/rhenen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rhenen",
+      "url": "/gemeente/rhenen/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rhenen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rhenen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rhenen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rhenen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rhenen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/monument/buren/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/monument/wageningen/"
+      },
+      {
+        "naam": "Veenendaal",
+        "url": "/monument/veenendaal/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/monument/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/monument/ede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Rhenen",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rhenen heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1341,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR717767",
+        "titel": "Gemeente Rhenen - Subsidieregelingen gemeente Rhenen 2025",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "Uw woning of pand staat op de gemeentelijke monumentenlijst van Rhenen.",
+          "U bent eigenaar, erfpachter of opstalhouder van het object.",
+          "U vraagt de subsidie schriftelijk aan vóór 31 oktober van het jaar voorafgaand aan het jaar van de werkzaamheden.",
+          "U begint pas met de werkzaamheden nadat de gemeente heeft beslist op uw aanvraag.",
+          "De werkzaamheden moeten gaan boven het normale onderhoud en uiterlijk 52 weken na de beschikking gereed gemeld zijn."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 10000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717767/1",
+        "geldig_vanaf": "2024-02-29",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Het gemeentelijke subsidie bedraagt maximaal 25%",
+          "maximum": "tot een maximumbedrag van € 2.500,- per object per jaar",
+          "subsidieplafond": "11.1 Subsidieplafond: € 10.000,-",
+          "stapelen": "ingeval het gemeentebestuur op voet van een andere regeling subsidie heeft verleend, dan wel door het rijk en/of provincie subsidie wordt verleend ten behoeve van het betreffende object;"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1342,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737499",
+        "titel": "Gemeente Rhenen - Subsidieregelingen gemeente Rhenen 2026",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "Het pand staat op de gemeentelijke monumentenlijst van Rhenen.",
+          "U bent eigenaar (of erfpachter/opstalhouder) van het object.",
+          "Vraag de subsidie schriftelijk aan vóór 31 oktober van het jaar voorafgaand aan het jaar van de werkzaamheden.",
+          "Begin pas met de werkzaamheden nadat de gemeente over uw aanvraag heeft beslist.",
+          "Er is geen andere subsidie van gemeente, rijk of provincie voor dit object en het jaarbudget is nog niet op."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737499/2",
+        "geldig_vanaf": "2025-11-12",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 25% van de werkelijk gemaakte",
+          "maximum": "tot een maximumbedrag van € 2.500,- per object per jaar",
+          "stapelen": "ingeval het gemeentebestuur op voet van een andere regeling subsidie heeft verleend, dan wel door het rijk en/of provincie subsidie wordt verleend ten behoeve van het betreffende object"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1343,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758879",
+        "titel": "Gemeente Rhenen - Subsidieregelingen gemeente Rhenen 2027",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "Uw woning of object staat op de gemeentelijke monumentenlijst van Rhenen.",
+          "U bent eigenaar, erfpachter of opstalhouder van het object.",
+          "U vraagt de subsidie schriftelijk aan vóór 31 oktober van het jaar vóór de werkzaamheden.",
+          "U begint pas met de werkzaamheden nadat de gemeente heeft beslist op uw aanvraag.",
+          "Er is geen subsidie als het jaarbudget op is of als u voor hetzelfde object al andere subsidie van gemeente, rijk of provincie krijgt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758879/2",
+        "geldig_vanaf": "2026-09-11",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 25% van de werkelijk gemaakte",
+          "maximum": "€ 2.500,- per object per jaar",
+          "stapelen": "ingeval het gemeentebestuur op voet van een andere regeling subsidie heeft verleend, dan wel door het rijk en/of provincie subsidie wordt verleend ten behoeve van het betreffende object"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Onderhoud/restauratie gemeentelijke monumenten",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR72962/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Gemeente Rhenen - Subsidieregelingen gemeente Rhenen 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717767/1"
+      },
+      {
+        "titel": "Gemeente Rhenen - Subsidieregelingen gemeente Rhenen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737499/2"
+      },
+      {
+        "titel": "Gemeente Rhenen - Subsidieregelingen gemeente Rhenen 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758879/2"
+      },
+      {
+        "titel": "Subsidieregeling Onderhoud/restauratie gemeentelijke monumenten",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR72962/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

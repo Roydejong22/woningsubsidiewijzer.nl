@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alphen-chaam",
+  "url": "/thuisbatterij/alphen-chaam/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Alphen-Chaam (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Alphen-Chaam. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Alphen-Chaam",
+      "url": "/thuisbatterij/alphen-chaam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alphen-Chaam",
+      "url": "/gemeente/alphen-chaam/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-chaam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alphen-chaam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-chaam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-chaam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alphen-chaam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/thuisbatterij/baarle-nassau/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/thuisbatterij/breda/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/thuisbatterij/goirle/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/thuisbatterij/oosterhout/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Alphen-Chaam",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Alphen-Chaam.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 71.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 81.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 89.9
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 90.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 102.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hilversum",
+  "url": "/kozijnen-glas/hilversum/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Hilversum (2026)",
+  "meta_description": "Subsidie tot € 7.000 voor kozijnen en glas via de gemeente Hilversum. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Hilversum",
+      "url": "/kozijnen-glas/hilversum/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hilversum",
+      "url": "/gemeente/hilversum/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hilversum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hilversum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hilversum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hilversum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hilversum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/kozijnen-glas/wijdemeren/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/kozijnen-glas/gooise-meren/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/kozijnen-glas/de-bilt/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/kozijnen-glas/laren/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/kozijnen-glas/baarn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Hilversum",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hilversum heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 448,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR761919",
+        "titel": "Subsidieregeling Hilversums Isolatie Programma – vierde wijziging",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Hilversum, opgeleverd vóór 2018, met energielabel D t/m G of matige tot slechte isolatie op minstens twee bouwdelen.",
+          "Alleen aanvragen kan bij een WOZ-waarde (2024) tot € 597.000; daarboven alleen samen met minstens 2 andere woningen of via uw VvE.",
+          "Het maximum van € 1.000 geldt voor alle maatregelen samen; samen met buren is dit tot € 2.000 en bij VvE's tot € 4.000 per woning (bij lagere WOZ-waarde).",
+          "U vraagt meestal na de werkzaamheden aan, binnen een jaar; VvE's moeten vooraf aanvragen (bij sommige wijkacties mag dat ook).",
+          "Niet te combineren met Aanpak Energiearmoede; zelf isoleren mag voor dak, gevel, zolder, vloer en bodem, glas moet door een bedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR761919/1",
+        "geldig_vanaf": "2026-05-22",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Een Enkelvoudige isolatiesubsidie van maximaal € 1.000 voor het nemen van isolatie en/of ventilatiemaatregelen aan de Woning door;",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2028",
+          "stapelen": "De subsidies kunnen wel gecombineerd worden met de landelijke en provinciale subsidies, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE);"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1389,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763773",
+        "titel": "Subsidieregeling Aanpak Energiearmoede Woningeigenaren Hilversum – Derde wijziging",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 7000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van; de woning is gebouwd vóór 2010 en heeft energielabel C t/m G of mist isolatie aan een bouwdeel.",
+          "Uw huishoudinkomen is maximaal 130% van de bijstandsnorm, of u ontvangt bijstand of gebruikt een gemeentelijke minimaregeling.",
+          "Uw direct beschikbare vermogen blijft onder de vermogensgrens (€15.000 alleenstaand, €23.000 alleenstaande ouder of gezin).",
+          "Vraag uiterlijk acht weken vóór de uitvoering aan; het totaal is maximaal €7.000 per woning.",
+          "Zelf isoleren kan voor gevel, dak, zolder/vliering, vloer en bodem, met vaste bedragen per m2 (eigen uren tellen niet mee); overige maatregelen door een bouwbedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763773/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de kosten van de Verduurzamingsmaatregelen",
+          "maximum": "met een maximum van €7.000,- inclusief BTW per Woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2027 of tot het moment dat het beschikbare Subsidieplafond is bereikt.",
+          "stapelen": "Deze subsidie mag wel gestapeld worden met andere beschikbare subsidies en leningen, zoals de subsidieregeling behorend bij het Project Proeftuin Aardgasvrije Wijken, de duurzaam wonen Lening of de Subsidie restauratie gemeentelijke monumenten."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 7.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Hilversums Isolatie Programma – vierde wijziging",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR761919/1"
+      },
+      {
+        "titel": "Subsidieregeling Aanpak Energiearmoede Woningeigenaren Hilversum – Derde wijziging",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763773/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

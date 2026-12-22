@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rucphen",
+  "url": "/thuisbatterij/rucphen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Rucphen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Rucphen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Rucphen",
+      "url": "/thuisbatterij/rucphen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rucphen",
+      "url": "/gemeente/rucphen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rucphen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rucphen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rucphen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rucphen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rucphen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roosendaal",
+        "url": "/thuisbatterij/roosendaal/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/thuisbatterij/zundert/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/thuisbatterij/halderberge/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/thuisbatterij/etten-leur/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/thuisbatterij/moerdijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Rucphen",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Rucphen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 49.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 83.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 86.2
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 109.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 114.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

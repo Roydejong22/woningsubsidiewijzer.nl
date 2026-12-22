@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zevenaar",
+  "url": "/thuisbatterij/zevenaar/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zevenaar (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zevenaar: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zevenaar",
+      "url": "/thuisbatterij/zevenaar/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zevenaar",
+      "url": "/gemeente/zevenaar/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zevenaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zevenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zevenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Duiven",
+        "url": "/thuisbatterij/duiven/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/thuisbatterij/montferland/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/thuisbatterij/rheden/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/thuisbatterij/lingewaard/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zevenaar",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zevenaar nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 11.3
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 25.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 49.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 76.4
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 112.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

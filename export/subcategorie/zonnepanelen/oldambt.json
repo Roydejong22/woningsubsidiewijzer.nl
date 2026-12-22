@@ -1,0 +1,183 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oldambt",
+  "url": "/zonnepanelen/oldambt/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oldambt (2026)",
+  "meta_description": "Subsidie tot € 17.000 voor zonnepanelen via de gemeente Oldambt. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oldambt",
+      "url": "/zonnepanelen/oldambt/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oldambt",
+      "url": "/gemeente/oldambt/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oldambt/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oldambt/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oldambt/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oldambt/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oldambt/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/zonnepanelen/midden-groningen/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/zonnepanelen/eemsdelta/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/zonnepanelen/westerwolde/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/zonnepanelen/pekela/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oldambt",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Oldambt heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1751,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760910",
+        "titel": "Nadere regels subsidie gebouweigenaren aardbevingsgebied als tegemoetkoming voor niet-uitlegbare verschillen met betrekking tot versterkingsmaatregelen",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 17000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gebouw in Nieuwolda, Nieuw Scheemda of 't Waar (clustering), of in het versterkingsprogramma opgenomen op of voor 6 november 2020.",
+          "Het gebouw valt niet onder de Rijksregeling en u kreeg geen keuze voor aanvullende maatregelen aangeboden.",
+          "Het maximum van € 17.000 geldt per adres, in hooguit twee aanvragen; het adres moet op 6 november 2020 bestaan hebben.",
+          "Isolatie en glas moeten aan minimale Rd-/U-waarden voldoen en worden door een onderneming aangebracht.",
+          "Kosten gemaakt na 6 november 2020 komen ook in aanmerking; u dient aan via het formulier van SNN. Daarnaast is een vrij besteedbare tegemoetkoming van € 13.000 mogelijk."
+        ],
+        "startdatum": "2021-11-15",
+        "deadline": "2031-05-31",
+        "subsidieplafond": 7500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760910/1",
+        "geldig_vanaf": "2026-04-23",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten",
+          "maximum": "ten hoogste € 17.000,–",
+          "startdatum": "vanaf 15 november 2021 tot en met 31 mei 2031",
+          "deadline": "vanaf 15 november 2021 tot en met 31 mei 2031",
+          "subsidieplafond": "€ 7.500.000,-",
+          "stapelen": "Op grond van deze regeling kan ook subsidie worden verstrekt voor activiteiten als bedoeld in het tweede lid die ook uit anderen hoofde zijn of worden gesubsidieerd of gefinancierd."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 17.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1755,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR700877",
+        "titel": "Subsidieregeling Kans voor Schans",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Bad Nieuweschans.",
+          "U vraagt aan op basis van een bespaarplan van een bespaarcoach.",
+          "U vraagt de subsidie aan voordat de maatregelen worden uitgevoerd.",
+          "In het aandachtsgebied Bad Nieuweschans Noord is het maximum € 8.000 per adres, elders in het plangebied € 4.000.",
+          "Aanvragen op of na 1 januari 2025 worden niet in behandeling genomen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 327500.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR700877/1",
+        "geldig_vanaf": "2023-09-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 40% van de daadwerkelijk gemaakte kosten inclusief BTW",
+          "maximum": "tot een maximum van € 4.000",
+          "subsidieplafond": "€ 327.500"
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie gebouweigenaren aardbevingsgebied als tegemoetkoming voor niet-uitlegbare verschillen met betrekking tot versterkingsmaatregelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760910/1"
+      },
+      {
+        "titel": "Subsidieregeling Kans voor Schans",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR700877/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

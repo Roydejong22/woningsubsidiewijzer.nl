@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vlissingen",
+  "url": "/thuisbatterij/vlissingen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Vlissingen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Vlissingen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Vlissingen",
+      "url": "/thuisbatterij/vlissingen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vlissingen",
+      "url": "/gemeente/vlissingen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vlissingen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vlissingen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vlissingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vlissingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vlissingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Middelburg",
+        "url": "/thuisbatterij/middelburg/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/thuisbatterij/borsele/"
+      },
+      {
+        "naam": "Sluis",
+        "url": "/thuisbatterij/sluis/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/thuisbatterij/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Vlissingen",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Vlissingen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 31.9
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 108.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 132.2
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 150.8
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 164.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

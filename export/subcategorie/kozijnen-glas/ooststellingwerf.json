@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ooststellingwerf",
+  "url": "/kozijnen-glas/ooststellingwerf/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Ooststellingwerf (2026)",
+  "meta_description": "Subsidie tot € 2.177 voor kozijnen en glas via de gemeente Ooststellingwerf. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Ooststellingwerf",
+      "url": "/kozijnen-glas/ooststellingwerf/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ooststellingwerf",
+      "url": "/gemeente/ooststellingwerf/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ooststellingwerf/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ooststellingwerf/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ooststellingwerf/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ooststellingwerf/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ooststellingwerf/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerenveen",
+        "url": "/kozijnen-glas/heerenveen/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/kozijnen-glas/weststellingwerf/"
+      },
+      {
+        "naam": "Noordenveld",
+        "url": "/kozijnen-glas/noordenveld/"
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/kozijnen-glas/opsterland/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/kozijnen-glas/westerveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Ooststellingwerf",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ooststellingwerf heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 62,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737256",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Ooststellingwerf 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2177.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning (ingeschreven in de gemeente Ooststellingwerf).",
+          "De WOZ-waarde van de woning is niet hoger dan € 429.300 (peildatum 1 januari 2022).",
+          "De woning heeft energielabel D, E, F of G, of minimaal twee slecht geïsoleerde bouwdelen.",
+          "De maatregelen moeten voldoen aan de ISDE-isolatiecriteria; bij doe-het-zelf gelden geen minimale oppervlakte- en isolatiewaarde-eisen.",
+          "De subsidie wordt eenmalig per woning verleend en de werkzaamheden mogen niet voor 1 juni 2024 zijn uitgevoerd; uiterlijk 31 december 2027 klaar."
+        ],
+        "startdatum": "2024-06-01",
+        "deadline": "2027-08-31",
+        "subsidieplafond": 3652961.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737256/1",
+        "geldig_vanaf": "2025-03-28",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "€2.177,-",
+          "startdatum": "van 1 juni 2024 tot en met 31 augustus 2027",
+          "deadline": "van 1 juni 2024 tot en met 31 augustus 2027",
+          "subsidieplafond": "€3.652.961",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.177",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1148,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735063",
+        "titel": "Stimuleringsregeling duurzaam en leefbaar Ooststellingwerf 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 40000.0,
+        "voorwaarden": [
+          "Dit is een lening via SVn, geen gift. U betaalt het geleende bedrag terug.",
+          "U bent eigenaar en woont zelf in een bestaande woning in Ooststellingwerf.",
+          "Een persoonlijke lening is € 2.500 tot € 20.000 (10–15 jaar). Een hypothecaire lening is € 20.001 tot € 40.000 (maximaal 30 jaar).",
+          "U vraagt de lening aan vóórdat u met de maatregelen begint. Voeg offertes en een EPA-maatwerkadvies of energielabel toe.",
+          "Aanvragen worden behandeld op volgorde van binnenkomst, totdat het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3000000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735063/1",
+        "geldig_vanaf": "2025-02-07",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 20.001 tot € 40.000",
+          "subsidieplafond": "tot een bedrag van € 3.000.000",
+          "stapelen": "verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten"
+        },
+        "bedrag_tekst": "lening tot € 40.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Ooststellingwerf 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737256/1"
+      },
+      {
+        "titel": "Stimuleringsregeling duurzaam en leefbaar Ooststellingwerf 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735063/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

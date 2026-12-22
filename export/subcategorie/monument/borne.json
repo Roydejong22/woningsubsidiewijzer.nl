@@ -1,0 +1,229 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "borne",
+  "url": "/monument/borne/",
+  "meta_title": "Monumentensubsidie gemeente Borne (2026)",
+  "meta_description": "Subsidie voor monument via de gemeente Borne. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Borne",
+      "url": "/monument/borne/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Borne",
+      "url": "/gemeente/borne/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/borne/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/borne/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/borne/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/borne/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/borne/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hengelo",
+        "url": "/monument/hengelo/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/monument/almelo/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/monument/hof-van-twente/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/monument/dinkelland/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/monument/tubbergen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Borne",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Borne heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 108,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR18027",
+        "titel": "Subsidieverordening Gemeentelijke Monumenten Borne",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "Het moet een gemeentelijk monument in Borne zijn. Onderhoud: 30% van de kosten, maximaal € 2.250, eenmaal per 4 jaar. Restauratie: 20% van de kosten, maximaal € 11.500, eenmaal per 10 jaar.",
+          "Ook 100% van de kosten van een Monumentenwacht-abonnement en de eerste inspectie wordt vergoed.",
+          "U vraagt de subsidie aan vóór u met de werkzaamheden begint en wacht op de beschikking.",
+          "De subsidiabele kosten zijn samen minimaal € 225 en de aanvraag bevat een recent inspectierapport.",
+          "Subsidie wordt alleen gegeven zolang het budget toereikend is, op volgorde van binnenkomst."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR18027/1",
+        "geldig_vanaf": "2002-04-12",
+        "geldig_tot": null,
+        "citaten": {
+          "stapelen": "op grond van enige andere regeling worden gedekt door een bijdrage van overheidswege."
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Gemeentelijke Monumenten Borne",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR18027/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

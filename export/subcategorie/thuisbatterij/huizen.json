@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "huizen",
+  "url": "/thuisbatterij/huizen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Huizen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Huizen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Huizen",
+      "url": "/thuisbatterij/huizen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Huizen",
+      "url": "/gemeente/huizen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/huizen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/huizen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/huizen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/huizen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/huizen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gooise Meren",
+        "url": "/thuisbatterij/gooise-meren/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/thuisbatterij/blaricum/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/thuisbatterij/hilversum/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/thuisbatterij/laren/"
+      },
+      {
+        "naam": "Eemnes",
+        "url": "/thuisbatterij/eemnes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Huizen",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Huizen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 12.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 29.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 45.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 51.0
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 63.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

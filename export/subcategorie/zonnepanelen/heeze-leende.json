@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heeze-leende",
+  "url": "/zonnepanelen/heeze-leende/",
+  "meta_title": "Zonnepanelensubsidie gemeente Heeze-Leende (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Heeze-Leende. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Heeze-Leende",
+      "url": "/zonnepanelen/heeze-leende/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heeze-Leende",
+      "url": "/gemeente/heeze-leende/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heeze-leende/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heeze-leende/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heeze-leende/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heeze-leende/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heeze-leende/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Cranendonck",
+        "url": "/zonnepanelen/cranendonck/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/zonnepanelen/valkenswaard/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/zonnepanelen/someren/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/zonnepanelen/waalre/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Heeze-Leende",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Heeze-Leende.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 16.8
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 22.9
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 50.7
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 51.6
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 56.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

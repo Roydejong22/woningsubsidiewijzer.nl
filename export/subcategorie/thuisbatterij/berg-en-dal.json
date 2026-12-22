@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "berg-en-dal",
+  "url": "/thuisbatterij/berg-en-dal/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Berg en Dal (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Berg en Dal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Berg en Dal",
+      "url": "/thuisbatterij/berg-en-dal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Berg en Dal",
+      "url": "/gemeente/berg-en-dal/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/berg-en-dal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/berg-en-dal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/berg-en-dal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berg-en-dal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/berg-en-dal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lingewaard",
+        "url": "/thuisbatterij/lingewaard/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/thuisbatterij/nijmegen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/thuisbatterij/mook-en-middelaar/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/thuisbatterij/heumen/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/thuisbatterij/gennep/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Berg en Dal",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Berg en Dal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 25.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 40.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 55.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 74.6
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 99.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

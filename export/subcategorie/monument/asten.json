@@ -1,0 +1,230 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "asten",
+  "url": "/monument/asten/",
+  "meta_title": "Monumentensubsidie gemeente Asten (2026)",
+  "meta_description": "Subsidie tot € 3.587,50 voor monument via de gemeente Asten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Asten",
+      "url": "/monument/asten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Asten",
+      "url": "/gemeente/asten/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/asten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/asten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/asten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/asten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/asten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/monument/deurne/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/monument/someren/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/monument/nederweert/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/monument/peel-en-maas/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/monument/helmond/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Asten",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Asten heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 671,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR335813",
+        "titel": "Gewijzigde subsidieregeling voor onderhoud-instandhouding van beschermde gemeentelijke Monumenten Asten 2009",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3587.5,
+        "voorwaarden": [
+          "U bent eigenaar of zakelijk gerechtigde van een beschermd gemeentelijk monument in Asten; het geld is voor onderhoud en instandhouding van de buitenkant.",
+          "Vraag uiterlijk drie maanden vóór de start van het werk aan en begin niet voordat de subsidie voorlopig is toegekend.",
+          "Een vooraf bij de gemeente gemeld bedrijf voert het werk uit, binnen een jaar na de voorlopige toekenning.",
+          "Lever binnen 3 maanden na het werk de afrekening met betalingsbewijzen in.",
+          "Per monument wordt jaarlijks € 247,50 gereserveerd; u krijgt nooit meer dan het gereserveerde bedrag, en niet opgevraagd geld vervalt na 10 jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR335813/1",
+        "geldig_vanaf": "2014-06-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum derhalve van\n€ 3.587,50."
+        },
+        "bedrag_tekst": "maximaal € 3.587,50",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Gewijzigde subsidieregeling voor onderhoud-instandhouding van beschermde gemeentelijke Monumenten Asten 2009",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR335813/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

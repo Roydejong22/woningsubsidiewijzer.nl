@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "horst-aan-de-maas",
+  "url": "/thuisbatterij/horst-aan-de-maas/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Horst aan de Maas (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Horst aan de Maas: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Horst aan de Maas",
+      "url": "/thuisbatterij/horst-aan-de-maas/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Horst aan de Maas",
+      "url": "/gemeente/horst-aan-de-maas/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/horst-aan-de-maas/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Venray",
+        "url": "/thuisbatterij/venray/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/thuisbatterij/venlo/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/thuisbatterij/peel-en-maas/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/thuisbatterij/deurne/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/thuisbatterij/bergen-li/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Horst aan de Maas",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Horst aan de Maas nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 59.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 64.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 68.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 78.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 97.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

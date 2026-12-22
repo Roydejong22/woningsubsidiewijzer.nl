@@ -1,0 +1,204 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "molenlanden",
+  "url": "/warmtepomp/molenlanden/",
+  "meta_title": "Warmtepompsubsidie gemeente Molenlanden (2026)",
+  "meta_description": "Subsidie tot € 750 voor warmtepomp via de gemeente Molenlanden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Molenlanden",
+      "url": "/warmtepomp/molenlanden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Molenlanden",
+      "url": "/gemeente/molenlanden/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/molenlanden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/molenlanden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/molenlanden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/molenlanden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/warmtepomp/krimpenerwaard/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/warmtepomp/vijfheerenlanden/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/warmtepomp/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/warmtepomp/alblasserdam/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/warmtepomp/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Molenlanden",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Molenlanden heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1091,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755253",
+        "titel": "Subsidieregeling Warmtepomp gemeente Molenlanden 2026-2027",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 20.0,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in een grondgebonden woning in Molenlanden.",
+          "U heeft voor dezelfde warmtepomp al ISDE-subsidie van RVO gekregen, verleend op of na 1 januari 2025.",
+          "Stuur bij de aanvraag de ISDE-beschikking en de offerte van de warmtepomp mee.",
+          "Per woning krijgt u subsidie voor maximaal één warmtepomp.",
+          "Is het subsidieplafond bereikt, dan worden aanvragen aangehouden of afgewezen."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 750000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755253/1",
+        "geldig_vanaf": "2026-01-13",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "20% van de beschikte ISDE-subsidie voor de betreffende warmtepomp",
+          "maximum": "met een maximum van €750,- per woning",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 januari 2026.",
+          "deadline": "Aanvragen kunnen worden ingediend vanaf inwerkingtreding van deze regeling en tot en met 31 december 2027.",
+          "subsidieplafond": "Het subsidieplafond voor de looptijd bedraagt € 750.000,-.",
+          "stapelen": "Voor deze regeling geldt dat de aanvrager voor de geïnstalleerde warmtepomp ook de ISDE-subsidie van de Rijksdienst voor Ondernemend Nederland, RVO, heeft ontvangen"
+        },
+        "bedrag_tekst": "20% van de kosten, maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Warmtepomp gemeente Molenlanden 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755253/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

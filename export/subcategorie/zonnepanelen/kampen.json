@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "kampen",
+  "url": "/zonnepanelen/kampen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Kampen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Kampen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Kampen",
+      "url": "/zonnepanelen/kampen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Kampen",
+      "url": "/gemeente/kampen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kampen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kampen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kampen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kampen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kampen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oldebroek",
+        "url": "/zonnepanelen/oldebroek/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/zonnepanelen/zwartewaterland/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/"
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/zonnepanelen/noordoostpolder/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/zonnepanelen/hattem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Kampen",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Kampen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 13.4
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 34.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 34.8
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 38.1
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 43.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

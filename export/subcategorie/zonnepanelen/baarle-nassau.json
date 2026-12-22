@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "baarle-nassau",
+  "url": "/zonnepanelen/baarle-nassau/",
+  "meta_title": "Zonnepanelensubsidie gemeente Baarle-Nassau (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Baarle-Nassau. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Baarle-Nassau",
+      "url": "/zonnepanelen/baarle-nassau/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Baarle-Nassau",
+      "url": "/gemeente/baarle-nassau/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/baarle-nassau/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/baarle-nassau/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/baarle-nassau/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/baarle-nassau/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/baarle-nassau/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/zonnepanelen/alphen-chaam/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/zonnepanelen/goirle/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/zonnepanelen/gilze-en-rijen/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/zonnepanelen/zundert/"
+      },
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/zonnepanelen/hilvarenbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Baarle-Nassau",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Baarle-Nassau.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 25.2
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 34.3
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 44.4
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 58.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

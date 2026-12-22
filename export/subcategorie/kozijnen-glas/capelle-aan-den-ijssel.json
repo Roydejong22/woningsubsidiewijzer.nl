@@ -1,0 +1,195 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "capelle-aan-den-ijssel",
+  "url": "/kozijnen-glas/capelle-aan-den-ijssel/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Capelle aan den IJssel (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor kozijnen en glas via de gemeente Capelle aan den IJssel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Capelle aan den IJssel",
+      "url": "/kozijnen-glas/capelle-aan-den-ijssel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Capelle aan den IJssel",
+      "url": "/gemeente/capelle-aan-den-ijssel/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/capelle-aan-den-ijssel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/kozijnen-glas/rotterdam/"
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/kozijnen-glas/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/kozijnen-glas/zuidplas/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/kozijnen-glas/krimpenerwaard/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/kozijnen-glas/ridderkerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Capelle aan den IJssel",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Capelle aan den IJssel heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 523,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764459",
+        "titel": "Subsidieregeling Capels Isolatie Plan 2023 - 2030",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Capelle aan den IJssel. De WOZ-waarde is maximaal €422.000 op 1 januari 2024 (bij een VvE het gemiddelde; daar zijn uitzonderingen).",
+          "Uw woning is slecht geïsoleerd (energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen) en de maatregel voldoet aan de ISDE-eisen (VvE: SVVE).",
+          "U kunt vooraf of achteraf aanvragen, achteraf binnen 24 maanden. De werkzaamheden mogen niet vóór 1 juni 2023 zijn gestart.",
+          "Bij aantoonbare energiearmoede (ontvangen energietoeslag) en een grondgebonden woning is het maximum €4.000 per maatregel. Bij een VvE is het 50%, maximaal €750 per maatregel per appartement, met een energieadvies van maximaal 5 jaar oud.",
+          "Zelf klussen mag (eigen uren tellen niet mee). Voert een bedrijf spouw-, buitengevel- of buitendakisolatie uit, dan is het certificaat Natuurvrij Maken nodig."
+        ],
+        "startdatum": "2023-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 2742480.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764459/1",
+        "geldig_vanaf": "2026-07-17",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 50% van de kosten die voor subsidie in aanmerking komen bij grondgebonden koopwoningen en ten hoogste € 1.000 per maatregel.",
+          "maximum": "ten hoogste € 1.000 per maatregel",
+          "startdatum": "Een aanvraag wordt schriftelijk ingediend vanaf 1 juni 2023 tot en met 31 december 2029.",
+          "deadline": "Een aanvraag wordt schriftelijk ingediend vanaf 1 juni 2023 tot en met 31 december 2029.",
+          "subsidieplafond": "een maximum bedrag van €2.742.480 aan subsidie beschikbaar",
+          "stapelen": "Doordat deze eisen overeenstemmen met de eisen uit titel 4.5 van de Regeling nationale EZK- en LNV-subsidies en de SVVE, kunnen aanvragers ook een beroep doen op deze subsidieregelingen."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Capels Isolatie Plan 2023 - 2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764459/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

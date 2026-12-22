@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oost-gelre",
+  "url": "/zonnepanelen/oost-gelre/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oost Gelre (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Oost Gelre: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oost Gelre",
+      "url": "/zonnepanelen/oost-gelre/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oost Gelre",
+      "url": "/gemeente/oost-gelre/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oost-gelre/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oost-gelre/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oost-gelre/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oost-gelre/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oost-gelre/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berkelland",
+        "url": "/zonnepanelen/berkelland/"
+      },
+      {
+        "naam": "Winterswijk",
+        "url": "/zonnepanelen/winterswijk/"
+      },
+      {
+        "naam": "Aalten",
+        "url": "/zonnepanelen/aalten/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oost Gelre",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Oost Gelre nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/",
+        "afstand_km": 16.1
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 19.1
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 27.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 29.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

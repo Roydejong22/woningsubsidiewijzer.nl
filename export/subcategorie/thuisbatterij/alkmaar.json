@@ -1,0 +1,142 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alkmaar",
+  "url": "/thuisbatterij/alkmaar/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Alkmaar (2026)",
+  "meta_description": "Subsidie tot € 1.350 voor thuisbatterij via de gemeente Alkmaar. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Alkmaar",
+      "url": "/thuisbatterij/alkmaar/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alkmaar",
+      "url": "/gemeente/alkmaar/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alkmaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alkmaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alkmaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alkmaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dijk en Waard",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/thuisbatterij/purmerend/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/thuisbatterij/bergen-nh/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Alkmaar",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Alkmaar heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 388,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758662",
+        "titel": "Nadere regels Subsidie Verduurzamen",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1350.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in de gemeente Alkmaar en het is uw hoofdverblijf.",
+          "U vraagt aan met DigiD nadat het werk is uitgevoerd en betaald; facturen vanaf 1 januari 2025 tellen mee.",
+          "Het maximum geldt eenmalig voor alle maatregelen samen; bij een monument of beeldbepalend pand is er € 650 extra, voor energieadvies of maatregelen.",
+          "Gebruikte u eerder de subsidie lokale aanpak isolatie, dan kunt u niet aanvragen; monumenteigenaren kunnen soms nog de extra € 650 krijgen.",
+          "Er gelden technische eisen, zoals een installatiebedrijf voor warmtepomp of zonneboiler; thuisbatterijen alleen van bepaalde typen en voor maximaal 50 woningen per jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758662/2",
+        "geldig_vanaf": "2026-08-27",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie is 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 1.350,- per woning",
+          "stapelen": "Subsidie op grond van deze regeling wordt alleen verleend voor zover de kosten van de energiebesparende maatregelen niet al volledig door een andere subsidieregeling zijn vergoed."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.350",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels Subsidie Verduurzamen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758662/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

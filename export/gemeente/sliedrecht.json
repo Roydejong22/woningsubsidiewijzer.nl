@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "sliedrecht",
+  "url": "/gemeente/sliedrecht/",
+  "meta_title": "Subsidie verduurzaming gemeente Sliedrecht (2026)",
+  "meta_description": "Subsidie van de gemeente Sliedrecht voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Sliedrecht",
+      "url": "/gemeente/sliedrecht/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sliedrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sliedrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sliedrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sliedrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sliedrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sliedrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/"
+      },
+      {
+        "naam": "Molenlanden",
+        "url": "/gemeente/molenlanden/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/gemeente/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/gemeente/papendrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/gemeente/alblasserdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Sliedrecht",
+    "cbs_code": "GM0610",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/sliedrecht/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 15.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sliedrecht/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 15.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sliedrecht/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 15.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sliedrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sliedrecht/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 15.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/sliedrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

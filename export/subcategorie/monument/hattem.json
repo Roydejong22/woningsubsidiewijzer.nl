@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hattem",
+  "url": "/monument/hattem/",
+  "meta_title": "Monumentensubsidie gemeente Hattem (2026)",
+  "meta_description": "Subsidie tot € 4.537,80 voor monument via de gemeente Hattem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Hattem",
+      "url": "/monument/hattem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hattem",
+      "url": "/gemeente/hattem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hattem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hattem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hattem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hattem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hattem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zwolle",
+        "url": "/monument/zwolle/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/monument/oldebroek/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/monument/heerde/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/monument/kampen/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/monument/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Hattem",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hattem heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 228,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR27210",
+        "titel": "Verordening subsidiëring onderhoud monumenten",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 4537.8,
+        "voorwaarden": [
+          "Uw woning is een gemeentelijk monument of molen in Hattem en u heeft daarvoor een zakelijk recht (bijvoorbeeld eigendom).",
+          "Vraag de subsidie aan vóór 1 november van het subsidiejaar en begin pas met het onderhoud nadat de subsidie is verleend.",
+          "Alleen de onderhoudskosten boven €453,78 komen in aanmerking.",
+          "Per monument kunt u slechts eenmaal per vier jaar subsidie krijgen.",
+          "Kosten die verzekerd zijn of door een andere overheidsregeling worden gedekt, komen niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR27210/1",
+        "geldig_vanaf": "1994-09-15",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximum van 25% van het totaal van de werkelijk door het college subsidiabel geachte kosten",
+          "maximum": "tot een bedrag van maximaal €4.537,80",
+          "stapelen": "op grond van enig andere regeling worden gedekt door een bijdrage van overheidswege."
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 4.537,80",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 229,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR329629",
+        "titel": "Subsidieverordening onderhoud gemeentelijke monumenten Hattem 2014",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "Uw woning of pand is aangewezen als beschermd gemeentelijk monument en u heeft er een zakelijk recht op, zoals eigendom.",
+          "Het gaat om onderhoud; alleen kosten boven €500 komen in aanmerking.",
+          "U vraagt de subsidie aan voordat u met het onderhoud begint, en start binnen 13 weken na de beschikking.",
+          "Bij de aanvraag levert u een begroting van een onafhankelijke deskundige en een recent inspectierapport.",
+          "Voor hetzelfde monument krijgt u maar één keer per vier jaar subsidie."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 23800.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR329629/1",
+        "geldig_vanaf": "2014-05-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "25% van het totaal van de werkelijk door het college subsidiabel geachte kosten",
+          "maximum": "tot een bedrag van maximaal €2.500,-",
+          "subsidieplafond": "€ 23.800,-",
+          "stapelen": "op grond van enig andere regeling worden gedekt door een bijdrage van overheidswege."
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening subsidiëring onderhoud monumenten",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR27210/1"
+      },
+      {
+        "titel": "Subsidieverordening onderhoud gemeentelijke monumenten Hattem 2014",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR329629/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

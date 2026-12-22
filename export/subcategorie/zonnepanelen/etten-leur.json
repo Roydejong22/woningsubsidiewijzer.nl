@@ -1,0 +1,144 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "etten-leur",
+  "url": "/zonnepanelen/etten-leur/",
+  "meta_title": "Zonnepanelensubsidie gemeente Etten-Leur (2026)",
+  "meta_description": "Subsidie tot € 200 voor zonnepanelen via de gemeente Etten-Leur. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Etten-Leur",
+      "url": "/zonnepanelen/etten-leur/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Etten-Leur",
+      "url": "/gemeente/etten-leur/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/etten-leur/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/etten-leur/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/etten-leur/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/etten-leur/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/etten-leur/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Breda",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/zonnepanelen/halderberge/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/zonnepanelen/rucphen/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/zonnepanelen/zundert/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/zonnepanelen/moerdijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Etten-Leur",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Etten-Leur heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 707,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR754207",
+        "titel": "Subsidieregeling verduurzaming Etten-Leur 2026",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 200.0,
+        "maximum": 200.0,
+        "voorwaarden": [
+          "Isolatie en glas: u bent eigenaar en woont zelf in een bestaande eengezinswoning in Etten-Leur. U krijgt 100% van de kosten tot €1.000 (€1.250 met biobased isolatie).",
+          "Hoger bedrag tot €2.000 (€2.500 biobased): WOZ-waarde (2024) maximaal €408.000, label D t/m G of twee slecht geïsoleerde delen, plus energieadvies of warmtescan van na 1 januari 2023.",
+          "Er gelden minimale oppervlaktes en isolatiewaarden. Glas, deuren en spouwmuurisolatie moeten door een erkend bedrijf worden gedaan; sommige andere isolatie mag u zelf doen.",
+          "Zonnepanelen: alleen voor huurders van een woningcorporatie, die de panelen plaatst en onderhoudt, met een aanvullende huurovereenkomst (€200).",
+          "Wijk Banakkers: aparte proef voor eigenaren, maximaal 50% tot €9.000, via de aannemer van de corporatie. Aanvragen kon tot en met 1 december 2026."
+        ],
+        "startdatum": "2026-01-05",
+        "deadline": "2028-11-01",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR754207/3",
+        "geldig_vanaf": "2026-07-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt € 200.",
+          "maximum": "De hoogte van de subsidie bedraagt € 200.",
+          "startdatum": "Subsidieaanvragen worden ingediend van 5 januari 2026 tot en met 1 november 2028.",
+          "deadline": "Subsidieaanvragen worden ingediend van 1 juli 2026 tot en met 1 november 2028.",
+          "stapelen": "voor één van de duurzaamheidsmaatregelen, als bedoeld in artikel 1.4, reeds subsidie is verstrekt op grond van deze paragraaf of een andere gemeentelijke subsidieregeling, uitgezonderd het plaatsen van isolerend glas en kozijnen of isolerende deuren of panelen;"
+        },
+        "bedrag_tekst": "€ 200",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming Etten-Leur 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR754207/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

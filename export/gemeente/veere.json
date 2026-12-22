@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "veere",
+  "url": "/gemeente/veere/",
+  "meta_title": "Subsidie verduurzaming gemeente Veere (2026)",
+  "meta_description": "Subsidie van de gemeente Veere voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Veere",
+      "url": "/gemeente/veere/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veere/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veere/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veere/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veere/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Middelburg",
+        "url": "/gemeente/middelburg/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/gemeente/vlissingen/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/gemeente/noord-beveland/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/gemeente/schouwen-duiveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/gemeente/goes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Veere",
+    "cbs_code": "GM0717",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/veere/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850",
+          "maximaal € 1.850",
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veere/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veere/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850",
+          "maximaal € 1.850",
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veere/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veere/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/veere/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

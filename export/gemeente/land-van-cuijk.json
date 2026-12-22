@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "land-van-cuijk",
+  "url": "/gemeente/land-van-cuijk/",
+  "meta_title": "Subsidie verduurzaming gemeente Land van Cuijk (2026)",
+  "meta_description": "Subsidie van de gemeente Land van Cuijk voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Land van Cuijk",
+      "url": "/gemeente/land-van-cuijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/land-van-cuijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/land-van-cuijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/land-van-cuijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/land-van-cuijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/land-van-cuijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/land-van-cuijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Maashorst",
+        "url": "/gemeente/maashorst/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/gemeente/venray/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/gemeente/bergen-li/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/gemeente/gennep/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/gemeente/heumen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Land van Cuijk",
+    "cbs_code": "GM1982",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/land-van-cuijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 6.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/land-van-cuijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/land-van-cuijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 6.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/land-van-cuijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/land-van-cuijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/land-van-cuijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 2.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

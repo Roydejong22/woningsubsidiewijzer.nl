@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "medemblik",
+  "url": "/thuisbatterij/medemblik/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Medemblik (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Medemblik: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Medemblik",
+      "url": "/thuisbatterij/medemblik/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Medemblik",
+      "url": "/gemeente/medemblik/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/medemblik/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/medemblik/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/medemblik/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/medemblik/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/medemblik/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Drechterland",
+        "url": "/thuisbatterij/drechterland/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/thuisbatterij/hoorn/"
+      },
+      {
+        "naam": "Stede Broec",
+        "url": "/thuisbatterij/stede-broec/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Medemblik",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Medemblik nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 24.0
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 24.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 55.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 61.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 65.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

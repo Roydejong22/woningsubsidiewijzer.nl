@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "overbetuwe",
+  "url": "/zonnepanelen/overbetuwe/",
+  "meta_title": "Zonnepanelensubsidie gemeente Overbetuwe (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Overbetuwe: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Overbetuwe",
+      "url": "/zonnepanelen/overbetuwe/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Overbetuwe",
+      "url": "/gemeente/overbetuwe/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/overbetuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/overbetuwe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/overbetuwe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/overbetuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/overbetuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/zonnepanelen/renkum/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/zonnepanelen/beuningen/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/zonnepanelen/lingewaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Overbetuwe",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Overbetuwe nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 10.4
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 11.6
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 12.7
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 13.1
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 13.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

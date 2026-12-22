@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "kapelle",
+  "url": "/thuisbatterij/kapelle/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Kapelle (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Kapelle: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Kapelle",
+      "url": "/thuisbatterij/kapelle/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Kapelle",
+      "url": "/gemeente/kapelle/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kapelle/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kapelle/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kapelle/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kapelle/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kapelle/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Reimerswaal",
+        "url": "/thuisbatterij/reimerswaal/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/thuisbatterij/goes/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/thuisbatterij/borsele/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/thuisbatterij/tholen/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/thuisbatterij/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Kapelle",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Kapelle nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 23.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 94.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 112.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 136.9
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 142.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

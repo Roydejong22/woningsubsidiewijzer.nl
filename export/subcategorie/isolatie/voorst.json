@@ -1,0 +1,274 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "voorst",
+  "url": "/isolatie/voorst/",
+  "meta_title": "Isolatiesubsidie gemeente Voorst (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor isolatie via de gemeente Voorst. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Voorst",
+      "url": "/isolatie/voorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Voorst",
+      "url": "/gemeente/voorst/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Apeldoorn",
+        "url": "/isolatie/apeldoorn/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/isolatie/deventer/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/isolatie/lochem/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/isolatie/epe/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/isolatie/brummen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Voorst",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Voorst heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1306,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR734491",
+        "titel": "Beleidsregel Lokale Aanpak Isolatie gemeente Voorst",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in een grondgebonden koopwoning in de gemeente Voorst met energielabel D t/m G of twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is niet hoger dan € 460.000.",
+          "Het maximum van € 1.000 geldt voor het algemene huishouden; bij risico op energiearmoede (inkomen lager dan 160% van de bijstandsnorm) en voor monumenten is het maximum € 4.000, en bij energietoeslag of schuldhulpverlening € 8.000 voor twee maatregelen.",
+          "De subsidie kan eenmalig per woning worden aangevraagd; spouwmuurisolatie moet door een bedrijf met keurmerk natuurvriendelijk isoleren worden uitgevoerd.",
+          "Werkzaamheden zijn uitgevoerd op of na 1 januari 2023 (achteraf) of worden nog uitgevoerd; isolerende deuren en panelen alleen in combinatie met HR++, triple- of vacuümglas."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 1700000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR734491/1",
+        "geldig_vanaf": "2025-01-23",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "isolatiesubsidie tot een maximum van € 1.000 (inclusief BTW) per aanvraag",
+          "deadline": "Een aanvraag om subsidie kan uiterlijk 31 december 2027 worden ingediend.",
+          "subsidieplafond": "betreft € 1.700.000",
+          "stapelen": "(Subsidie)regelingen voor energiebesparende maatregelen mogen gecombineerd worden, maar een aanvrager kan nooit meer dan 100 procent van de kosten gesubsidieerd krijgen."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1308,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743132",
+        "titel": "Beleidsregels biobased isolatieactie gemeente Voorst 2025-2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 250.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in een grondgebonden koopwoning in de gemeente Voorst.",
+          "U krijgt € 250 korting per isolatiemaatregel (vloer, voorzetwand, dak of zolder/vliering) met biobased isolatie.",
+          "De isolatie moet een Rd-waarde van minimaal 3,5 hebben en op de ISDE meldcodelijst biobased van RVO staan.",
+          "U vraagt eerst aan en laat het werk uitvoeren door Warmteplan B.V. of Bestisol B.V.; al aangebrachte of zelf aangebrachte isolatie komt niet in aanmerking.",
+          "Combineren met de gemeentelijke Lokale Aanpak Isolatie mag niet."
+        ],
+        "startdatum": "2025-08-01",
+        "deadline": "2026-12-31",
+        "subsidieplafond": 20000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743132/1",
+        "geldig_vanaf": "2025-08-01",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "ontvangt de bewoner € 250",
+          "startdatum": "De subsidie kan in de periode van 1 augustus 2025 tot en met 31 december 2026 aangevraagd worden.",
+          "deadline": "Een aanvraag om subsidie kan uiterlijk 31 december 2026 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond betreft € 20.000.",
+          "stapelen": "(Subsidie)regelingen voor energiebesparende maatregelen zoals de ISDE (m.u.v. de gemeentelijke isolatiesubsidie) mogen gecombineerd worden, maar een aanvrager kan nooit meer dan 100 procent van de totale kosten gesubsidieerd krijgen."
+        },
+        "bedrag_tekst": "€ 250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Beleidsregel Lokale Aanpak Isolatie gemeente Voorst",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR734491/1"
+      },
+      {
+        "titel": "Beleidsregels biobased isolatieactie gemeente Voorst 2025-2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743132/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

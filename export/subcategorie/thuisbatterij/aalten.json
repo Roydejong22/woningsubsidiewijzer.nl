@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "aalten",
+  "url": "/thuisbatterij/aalten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Aalten (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Aalten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Aalten",
+      "url": "/thuisbatterij/aalten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Aalten",
+      "url": "/gemeente/aalten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/aalten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/aalten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aalten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aalten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aalten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Winterswijk",
+        "url": "/thuisbatterij/winterswijk/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/thuisbatterij/oost-gelre/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/thuisbatterij/berkelland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Aalten",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Aalten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 30.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 32.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 73.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 106.7
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 119.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "putten",
+  "url": "/gemeente/putten/",
+  "meta_title": "Subsidie verduurzaming gemeente Putten (2026)",
+  "meta_description": "Subsidie van de gemeente Putten voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Putten",
+      "url": "/gemeente/putten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/putten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/putten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/putten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/putten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/putten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/putten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nijkerk",
+        "url": "/gemeente/nijkerk/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/gemeente/ermelo/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/gemeente/barneveld/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/gemeente/harderwijk/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/gemeente/zeewolde/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Putten",
+    "cbs_code": "GM0273",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/putten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 20.000",
+          "maximaal € 1.600"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/putten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/putten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 20.000",
+          "maximaal € 1.600"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/putten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/putten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/putten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

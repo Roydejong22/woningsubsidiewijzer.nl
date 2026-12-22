@@ -1,0 +1,230 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "teylingen",
+  "url": "/kozijnen-glas/teylingen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Teylingen (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Teylingen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Teylingen",
+      "url": "/kozijnen-glas/teylingen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Teylingen",
+      "url": "/gemeente/teylingen/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/teylingen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/teylingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/teylingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/teylingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/kozijnen-glas/kaag-en-braassem/"
+      },
+      {
+        "naam": "Oegstgeest",
+        "url": "/kozijnen-glas/oegstgeest/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/kozijnen-glas/noordwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/kozijnen-glas/lisse/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/kozijnen-glas/katwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Teylingen",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Teylingen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 850,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR734403",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Teylingen 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Teylingen (of het gaat om een VvE met minstens één koopwoning).",
+          "De WOZ-waarde op 1 januari 2022 is lager dan € 535.000.",
+          "Uw woning is slecht geïsoleerd (bijvoorbeeld energielabel D t/m G, of twee slecht geïsoleerde bouwdelen) en u isoleert een slecht geïsoleerd deel dat aan de minimale eisen voldoet.",
+          "Bij de inkoopactie vraagt u vóór het werk aan; met het declaratieformulier erna, voor werk door een erkend isolatiebedrijf vanaf 1 januari 2023.",
+          "Het maximum van € 1.500 geldt per woning voor alle maatregelen samen, en u kunt één keer aanvragen."
+        ],
+        "startdatum": null,
+        "deadline": "2028-10-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR734403/3",
+        "geldig_vanaf": "2025-06-24",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "maximaal €1.500 inclusief BTW per woning bedraagt, maar nooit meer dan 100% van de factuur",
+          "deadline": "Aanvragen middels de routes zoals bedoeld in artikel 8 lid 1 onder a, b en c kunnen tot 31 oktober 2028 worden ingediend."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1642,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755279",
+        "titel": "Subsidieregeling Energiearmoede Teylingen 2026-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning, bent eigenaar en staat er ingeschreven; de woning ligt in Teylingen en heeft een WOZ-waarde onder € 467.000 (peildatum 1 januari 2022).",
+          "De woning is slecht geïsoleerd (energielabel D, E, F of G, of minimaal twee slecht geïsoleerde bouwdelen) en de maatregel komt op een slecht geïsoleerd bouwdeel.",
+          "Het maximum van € 1.500 geldt per woning voor alle maatregelen samen, en nooit meer dan 100% van de factuur. U kunt maar één keer subsidie aanvragen per woning.",
+          "Bij de collectieve inkoopacties vraagt u vooraf aan; bij de declaratieroute achteraf, voor maatregelen uitgevoerd op of na 1 januari 2023.",
+          "De isolatie of het glas moet voldoen aan minimale isolatiewaarden en oppervlaktes (bijvoorbeeld HR++ glas met U-waarde ≤ 1,2 en minimaal 3 m²)."
+        ],
+        "startdatum": null,
+        "deadline": "2027-10-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755279/1",
+        "geldig_vanaf": "2026-01-15",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "maximaal € 1.500, - inclusief BTW per woning",
+          "deadline": "Aanvragen kunnen tot 31 oktober 2027 worden ingediend.",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Teylingen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR734403/3"
+      },
+      {
+        "titel": "Subsidieregeling Energiearmoede Teylingen 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755279/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

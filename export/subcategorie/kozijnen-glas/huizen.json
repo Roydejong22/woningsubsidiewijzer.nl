@@ -1,0 +1,313 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "huizen",
+  "url": "/kozijnen-glas/huizen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Huizen (2026)",
+  "meta_description": "Subsidie tot € 1.650 voor kozijnen en glas via de gemeente Huizen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Huizen",
+      "url": "/kozijnen-glas/huizen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Huizen",
+      "url": "/gemeente/huizen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/huizen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/huizen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/huizen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/huizen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/huizen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gooise Meren",
+        "url": "/kozijnen-glas/gooise-meren/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/kozijnen-glas/blaricum/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/kozijnen-glas/hilversum/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/kozijnen-glas/laren/"
+      },
+      {
+        "naam": "Eemnes",
+        "url": "/kozijnen-glas/eemnes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Huizen",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Huizen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 452,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742904",
+        "titel": "Subsidieregeling Lokaal Isolatieprogramma Huizen 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1650.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner in Huizen. Zonder energietoeslag: WOZ-waarde onder € 567.000 (2024), label D t/m G (of vergelijkbaar, met minstens 2 slecht geïsoleerde delen), 1 maatregel, maximaal € 1.650.",
+          "Ontving u energietoeslag, dan geldt label C t/m G (of vergelijkbaar, met minstens 1 slecht geïsoleerd deel) en maximaal € 3.500 per woning voor een of meer maatregelen.",
+          "Vraag eerst online subsidie aan bij het Duurzaam Bouwloket en voer de maatregel binnen 6 maanden na toekenning uit.",
+          "Zelf klussen mag niet voor spouwmuur of glas, niet in een niet-grondgebonden woning en niet samen met andere subsidies.",
+          "U kreeg geen subsidie uit het Lokaal Isolatieprogramma Huizen 2024."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1973550.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742904/2",
+        "geldig_vanaf": "2026-02-27",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "tot een maximum van € 1.650 per woning",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.973.550.",
+          "stapelen": "Doe-het-zelf maatregelen mogen niet worden ‘gestapeld’ met andere subsidies."
+        },
+        "bedrag_tekst": "maximaal € 1.650",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 454,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR724033",
+        "titel": "Subsidielijst behorende bij de Subsidieregeling Woningisolatie Huizen 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent eigenaar en hoofdbewoner; uw woning is gebouwd vóór 1 januari 2020.",
+          "Een bedrijf voert het werk uit (niet zelf doen); vraag binnen 3 maanden na aanschaf aan. Voor spouwmuurisolatie gelden extra regels en een maximum per wijk.",
+          "Per m2: gevel €19, spouwmuur €4, dak €15, zolder-/vlieringvloer €4, vloer €5,50, bodem €3, HR++ glas €23, triple glas €65,50.",
+          "Er gelden minimale oppervlaktes en isolatiewaarden. De subsidie is maximaal 40% van uw investering, na aftrek van subsidie uit het Lokaal Isolatieprogramma Huizen 2024.",
+          "Maximaal €1000 per woning voor alle maatregelen samen; bij glas mogelijk daarnaast tot €500 legeskosten voor een vergunning."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724033/1",
+        "geldig_vanaf": "2024-09-03",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De maximale subsidie is €1000,- per woning.",
+          "stapelen": "Als u voor uw woning ook subsidie heeft ontvangen uit de Subsidieregeling Lokaal Isolatieprogramma Huizen 2024, dan geldt in dit geval als investering: de investering minus de ontvangen subsidie uit de Subsidieregeling Lokaal Isolatieprogramma Huizen 2024."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 456,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR752767",
+        "titel": "Subsidieregeling woningisolatie Huizen 2026-2030",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent (mede-)eigenaar en hoofdbewoner van een woning in Huizen, en een ander dan uzelf brengt de isolatie aan (geen doe-het-zelf).",
+          "U vraagt aan na het plaatsen, uiterlijk 12 maanden na de plaatsingsdatum, met onder meer factuur en betaalbewijs.",
+          "U krijgt nooit meer dan 40% van uw investering; het maximum van € 1.000 geldt per woning voor alle maatregelen samen.",
+          "Per m²: gevel € 20,25, spouw € 5,25, dak € 16,25, zoldervloer € 4, vloer € 5,50, bodem € 3, HR++ glas € 25 (monument € 46), triple € 111; er gelden minimale oppervlaktes en isolatiewaarden, en biobased isolatie geeft een bonus.",
+          "Bij glasisolatie waarbij houten kozijnen aan de voorgevel of openbare kant door kunststof worden vervangen, is een vergunning nodig; de leges worden extra vergoed tot € 500."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2030-10-01",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752767/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "Per woning wordt binnen de looptijd van deze regeling maximaal € 1.000,- aan subsidie verstrekt.",
+          "startdatum": "Het aanvragen van subsidie is mogelijk vanaf 1 januari 2026.",
+          "deadline": "De uiterste aanvraagdatum is 1 oktober 2030 of eerder, te weten op de dag dat het subsidieplafond wordt bereikt."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 458,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755634",
+        "titel": "Subsidieregeling VvE’s Lokaal Isolatieprogramma Huizen 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "VvE",
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1650.0,
+        "voorwaarden": [
+          "Alleen uw VvE-bestuur kan aanvragen, vóór de isolatie wordt geplaatst; het maximum geldt per appartement, niet per maatregel.",
+          "Minstens twee derde van de appartementen wordt door de eigenaar zelf bewoond; appartementen van woningcorporaties tellen niet mee (particuliere verhuurders onder voorwaarden wel).",
+          "Uw appartement had op 1 januari 2024 een WOZ-waarde van maximaal € 567.000.",
+          "Uw appartement heeft energielabel D, E, F of G, of minstens twee slecht of niet geïsoleerde bouwdelen.",
+          "Uw appartement grenst aan het te isoleren deel en de maatregel voldoet aan de isolatie-eisen van de landelijke SVVE."
+        ],
+        "startdatum": "2026-02-01",
+        "deadline": "2028-10-01",
+        "subsidieplafond": 200000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755634/1",
+        "geldig_vanaf": "2026-02-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 100% van de subsidiabele kosten per appartement",
+          "maximum": "met een maximum van € 1.650, voor ieder appartement in het complex",
+          "startdatum": "Het aanvragen van subsidie is mogelijk vanaf 1 februari 2026.",
+          "deadline": "De uiterste aanvraagdatum is 1 oktober 2028 of eerder, te weten op de dag dat het subsidieplafond wordt bereikt.",
+          "subsidieplafond": "Het subsidieplafond (het totale subsidiebedrag) bedraagt € 200.000.",
+          "stapelen": "al subsidie op grond van deze subsidieregeling of op grond van de subsidieregeling Lokaal Isolatieprogramma Huizen 2025 is verstrekt;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.650",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokaal Isolatieprogramma Huizen 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742904/2"
+      },
+      {
+        "titel": "Subsidielijst behorende bij de Subsidieregeling Woningisolatie Huizen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724033/1"
+      },
+      {
+        "titel": "Subsidieregeling woningisolatie Huizen 2026-2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752767/1"
+      },
+      {
+        "titel": "Subsidieregeling VvE’s Lokaal Isolatieprogramma Huizen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755634/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

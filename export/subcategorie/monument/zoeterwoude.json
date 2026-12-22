@@ -1,0 +1,240 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zoeterwoude",
+  "url": "/monument/zoeterwoude/",
+  "meta_title": "Monumentensubsidie gemeente Zoeterwoude (2026)",
+  "meta_description": "Subsidie voor monument via de gemeente Zoeterwoude. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Zoeterwoude",
+      "url": "/monument/zoeterwoude/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zoeterwoude",
+      "url": "/gemeente/zoeterwoude/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zoeterwoude/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zoeterwoude/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zoeterwoude/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zoeterwoude/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/monument/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/monument/leiden/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/monument/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/monument/zoetermeer/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/monument/leiderdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Zoeterwoude",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zoeterwoude heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 620,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR37762",
+        "titel": "Subsidieverordening gemeentelijke monumenten Zoeterwoude 2009",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw pand is een beschermd gemeentelijk monument en het werk is nodig voor instandhouding en gaat verder dan normaal onderhoud.",
+          "U krijgt 50% van de goedgekeurde kosten, maar ten hoogste 50% van € 22.690. Doet u het werk zelf, dan worden alleen materiaalkosten vergoed.",
+          "Begin pas nadat u de subsidiebeschikking hebt ontvangen. Is een monumentenvergunning nodig, dan moet die eerst zijn verleend.",
+          "Start binnen 26 weken na de verlening (of na een onherroepelijke vergunning), meld de start 2 weken vooraf en rond het werk binnen 130 weken af.",
+          "Er is alleen subsidie zolang het jaarbudget toereikend is. Voor hetzelfde onderdeel kan dit maar eens per 5 jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR37762/1",
+        "geldig_vanaf": "2009-07-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt 50% van de voorzieningen, doch ten hoogste 50% van € 22.690,--",
+          "stapelen": "De subsidie wordt berekend over de kosten van voorzieningen, met uitzondering van de kosten waarvoor op grond van enige andere, door burgemeester en wethouders aan te wijzen regeling subsidie in de kosten van de voorzieningen kan worden verkregen."
+        },
+        "bedrag_tekst": "50% van de kosten",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening gemeentelijke monumenten Zoeterwoude 2009",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR37762/1"
+      },
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

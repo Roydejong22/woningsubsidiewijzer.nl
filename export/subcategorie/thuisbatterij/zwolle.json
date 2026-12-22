@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zwolle",
+  "url": "/thuisbatterij/zwolle/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zwolle (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zwolle: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zwolle",
+      "url": "/thuisbatterij/zwolle/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zwolle",
+      "url": "/gemeente/zwolle/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwolle/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwolle/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zwolle/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwolle/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zwolle/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dalfsen",
+        "url": "/thuisbatterij/dalfsen/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/thuisbatterij/zwartewaterland/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/thuisbatterij/kampen/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/thuisbatterij/hattem/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/thuisbatterij/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zwolle",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zwolle nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 40.0
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 43.3
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 52.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 55.7
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 76.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

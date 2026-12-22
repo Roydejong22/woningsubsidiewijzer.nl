@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "laren",
+  "url": "/zonnepanelen/laren/",
+  "meta_title": "Zonnepanelensubsidie gemeente Laren (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Laren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Laren",
+      "url": "/zonnepanelen/laren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Laren",
+      "url": "/gemeente/laren/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/laren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/laren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/laren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/laren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/laren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hilversum",
+        "url": "/zonnepanelen/hilversum/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/zonnepanelen/blaricum/"
+      },
+      {
+        "naam": "Eemnes",
+        "url": "/zonnepanelen/eemnes/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/zonnepanelen/baarn/"
+      },
+      {
+        "naam": "Huizen",
+        "url": "/zonnepanelen/huizen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Laren",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Laren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 9.3
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 11.5
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 13.5
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 14.1
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 16.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

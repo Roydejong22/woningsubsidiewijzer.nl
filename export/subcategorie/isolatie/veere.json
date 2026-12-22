@@ -1,0 +1,312 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veere",
+  "url": "/isolatie/veere/",
+  "meta_title": "Isolatiesubsidie gemeente Veere (2026)",
+  "meta_description": "Subsidie tot € 1.850 voor isolatie via de gemeente Veere. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Veere",
+      "url": "/isolatie/veere/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veere",
+      "url": "/gemeente/veere/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veere/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veere/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veere/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Middelburg",
+        "url": "/isolatie/middelburg/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/isolatie/vlissingen/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/isolatie/noord-beveland/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/isolatie/schouwen-duiveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/isolatie/goes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Veere",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Veere heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 653,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736156",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Veere 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1850.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in de gemeente Veere (of gaat dat direct na de renovatie doen); een VvE kan voor appartementseigenaren aanvragen.",
+          "Uw woning is slecht geïsoleerd (energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen) en de WOZ-waarde op 1 januari 2022 is maximaal €500.000.",
+          "U krijgt eenmalig maximaal €1.850 per woning voor alle maatregelen samen; u doet zelf maximaal twee isolatiemaatregelen of laat een bouwbedrijf er maximaal één uitvoeren.",
+          "Bodemisolatie: maximaal €26,34 per m². Spouwmuur: €18,28 per m² plus €300 voor ecologisch onderzoek, minimaal €1.100. Voor biobased materiaal is er een toeslag per m².",
+          "Vraag uiterlijk 12 maanden na de factuurdatum aan, isoleer natuurvriendelijk en houd er rekening mee dat op is op: het budget wordt op volgorde van aanvraag verdeeld."
+        ],
+        "startdatum": "2025-03-01",
+        "deadline": null,
+        "subsidieplafond": 1688310.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736156/2",
+        "geldig_vanaf": "2025-12-13",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend is € 1.850",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 maart 2025.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van € 1.688.310"
+        },
+        "bedrag_tekst": "maximaal € 1.850",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 655,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767047",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Veere 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1850.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Veere; de WOZ-waarde (peildatum 1-1-2022, of een later lager vastgestelde waarde) is maximaal € 500.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D tot en met G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "U vraagt aan binnen 12 maanden na de factuurdatum; u kreeg op dit adres nog geen subsidie uit deze regeling of de eerdere Veerse isolatieregelingen.",
+          "€ 1.850 is eenmalig per woning; bodem max € 26,34/m², spouwmuur max € 18,28/m² plus € 300 (minimaal € 1.100), biobased geeft extra, nooit boven het factuurbedrag.",
+          "Isolatie moet natuurvriendelijk; bij ingeblazen of ingespoten isolatie met factuur vanaf 1 november 2026 is een toegelaten bedrijf verplicht."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 3367000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767047/1",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend, bedraagt € 1.850.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling bedraagt in totaal € 3.367.000."
+        },
+        "bedrag_tekst": "maximaal € 1.850",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 657,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767049",
+        "titel": "Eerste wijziging Subsidieregeling Aanvullende Maatregel Lokale Aanpak Isolatie gemeente Veere",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in de gemeente Veere. De woning is slecht geïsoleerd (zoals energielabel D t/m G) en de WOZ-waarde op 1 januari 2022 is maximaal € 500.000 (een later vastgestelde lagere waarde kan ook tellen).",
+          "U voert minstens twee maatregelen uit: één met een aanvraag bij het Zeeuws Isolatieprogramma of de Lokale Aanpak Isolatie Veere 2026, en één via deze regeling (eenmalig per adres).",
+          "U vraagt aan binnen 12 maanden na de factuurdatum en isoleert natuurvriendelijk. Bij inblazen of inspuiten met factuur vanaf 1 november 2026 moet een toegelaten bedrijf het werk doen.",
+          "Voor alles samen krijgt u maximaal € 1.000, en nooit meer dan uw kosten voor materiaal of uitvoering volgens de regeling. Arbeid bij eigen werk (eigen uren) telt niet mee.",
+          "Spouwmuur: maximaal € 18,28 per m² (plus maximaal € 300 voor eDNA-onderzoek of natuurvrij maken). Bodem: maximaal € 26,34 per m². Biobased materiaal geeft een toeslag per m², binnen de € 1.000."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 660000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767049/1",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal € 1.000 per woning.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling bedraagt € 660.000.",
+          "stapelen": "het wenselijk is om, aanvullend op bestaande regelingen, een gemeentelijke subsidie beschikbaar te stellen voor isolatiemaatregelen"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Veere 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736156/2"
+      },
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Veere 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767047/1"
+      },
+      {
+        "titel": "Eerste wijziging Subsidieregeling Aanvullende Maatregel Lokale Aanpak Isolatie gemeente Veere",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767049/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

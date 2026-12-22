@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ridderkerk",
+  "url": "/zonnepanelen/ridderkerk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Ridderkerk (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Ridderkerk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Ridderkerk",
+      "url": "/zonnepanelen/ridderkerk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ridderkerk",
+      "url": "/gemeente/ridderkerk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ridderkerk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ridderkerk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ridderkerk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ridderkerk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ridderkerk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/zonnepanelen/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/zonnepanelen/barendrecht/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/zonnepanelen/krimpenerwaard/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/zonnepanelen/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Ridderkerk",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Ridderkerk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 12.9
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 21.1
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 27.9
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 32.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 52.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

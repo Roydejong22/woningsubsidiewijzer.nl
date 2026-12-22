@@ -1,0 +1,154 @@
+{
+  "paginatype": "gemeente",
+  "slug": "ermelo",
+  "url": "/gemeente/ermelo/",
+  "meta_title": "Subsidie verduurzaming gemeente Ermelo (2026)",
+  "meta_description": "Subsidie van de gemeente Ermelo voor: isolatie, zonnepanelen, kozijnen en glas, thuisbatterij, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Ermelo",
+      "url": "/gemeente/ermelo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ermelo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ermelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ermelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ermelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ermelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ermelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Harderwijk",
+        "url": "/gemeente/harderwijk/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/gemeente/putten/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/gemeente/nunspeet/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/gemeente/apeldoorn/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/gemeente/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Ermelo",
+    "cbs_code": "GM0233",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/ermelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.800",
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ermelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ermelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.800",
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ermelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ermelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/ermelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

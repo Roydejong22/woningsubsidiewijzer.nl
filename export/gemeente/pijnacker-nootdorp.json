@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "pijnacker-nootdorp",
+  "url": "/gemeente/pijnacker-nootdorp/",
+  "meta_title": "Subsidie verduurzaming gemeente Pijnacker-Nootdorp (2026)",
+  "meta_description": "Subsidie van de gemeente Pijnacker-Nootdorp voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Pijnacker-Nootdorp",
+      "url": "/gemeente/pijnacker-nootdorp/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/pijnacker-nootdorp/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lansingerland",
+        "url": "/gemeente/lansingerland/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/gemeente/den-haag/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/gemeente/delft/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/gemeente/zoetermeer/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Pijnacker-Nootdorp",
+    "cbs_code": "GM1926",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/pijnacker-nootdorp/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/pijnacker-nootdorp/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/pijnacker-nootdorp/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/pijnacker-nootdorp/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/pijnacker-nootdorp/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/pijnacker-nootdorp/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

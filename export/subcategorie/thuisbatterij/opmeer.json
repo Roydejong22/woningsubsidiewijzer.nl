@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "opmeer",
+  "url": "/thuisbatterij/opmeer/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Opmeer (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Opmeer: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Opmeer",
+      "url": "/thuisbatterij/opmeer/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Opmeer",
+      "url": "/gemeente/opmeer/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/opmeer/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/opmeer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/opmeer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/opmeer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/opmeer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Medemblik",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/thuisbatterij/hoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Opmeer",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Opmeer nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 16.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 55.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 58.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 68.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "papendrecht",
+  "url": "/thuisbatterij/papendrecht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Papendrecht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Papendrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Papendrecht",
+      "url": "/thuisbatterij/papendrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Papendrecht",
+      "url": "/gemeente/papendrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/papendrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/papendrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/papendrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/papendrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/papendrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/thuisbatterij/molenlanden/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/thuisbatterij/dordrecht/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/thuisbatterij/sliedrecht/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/thuisbatterij/alblasserdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Papendrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Papendrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 50.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 51.0
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 57.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 83.3
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 85.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bergen-nh",
+  "url": "/thuisbatterij/bergen-nh/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bergen (NH) (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Bergen (NH): bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bergen (NH)",
+      "url": "/thuisbatterij/bergen-nh/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bergen (NH)",
+      "url": "/gemeente/bergen-nh/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-nh/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergen-nh/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergen-nh/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-nh/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergen-nh/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Heiloo",
+        "url": "/thuisbatterij/heiloo/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bergen (NH)",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Bergen (NH) nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 11.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 14.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 45.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 56.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 79.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,140 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schouwen-duiveland",
+  "url": "/zonnepanelen/schouwen-duiveland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Schouwen-Duiveland (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor zonnepanelen via de gemeente Schouwen-Duiveland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Schouwen-Duiveland",
+      "url": "/zonnepanelen/schouwen-duiveland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schouwen-Duiveland",
+      "url": "/gemeente/schouwen-duiveland/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schouwen-duiveland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schouwen-duiveland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schouwen-duiveland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schouwen-duiveland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schouwen-duiveland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/zonnepanelen/goeree-overflakkee/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/zonnepanelen/noord-beveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/zonnepanelen/goes/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/zonnepanelen/tholen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Schouwen-Duiveland",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schouwen-Duiveland heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 895,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757518",
+        "titel": "Nadere regels subsidie zonnepanelen en (hybride) warmtepompen particulieren gemeente Schouwen-Duiveland 2026",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning en staat er zelf ingeschreven (BRP).",
+          "De WOZ-waarde van uw woning is maximaal € 350.000.",
+          "Een erkend installatiebedrijf plaatst de installatie; de kosten zijn minimaal € 3.000.",
+          "U kunt vooraf aanvragen (dan binnen 12 maanden plaatsen) of achteraf, tot 24 maanden na plaatsing en factuur.",
+          "Zonneboilers, zonnecollectoren en PVT-panelen tellen als zonnepanelen; een warmtepomp moet de woning hoofdzakelijk verwarmen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757518/1",
+        "geldig_vanaf": "2026-02-23",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 2.000 voor zonnepanelen",
+          "stapelen": "De subsidie zonnepanelen en (hybride) warmtepompen kan gestapeld worden met andere subsidies zoals de rijkssubsidieregeling Investeringssubsidie duurzame energie en energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie zonnepanelen en (hybride) warmtepompen particulieren gemeente Schouwen-Duiveland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757518/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,235 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tytsjerksteradiel",
+  "url": "/kozijnen-glas/tytsjerksteradiel/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Tytsjerksteradiel (2026)",
+  "meta_description": "Subsidie tot € 2.110 voor kozijnen en glas via de gemeente Tytsjerksteradiel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Tytsjerksteradiel",
+      "url": "/kozijnen-glas/tytsjerksteradiel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tytsjerksteradiel",
+      "url": "/gemeente/tytsjerksteradiel/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tytsjerksteradiel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/kozijnen-glas/leeuwarden/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/kozijnen-glas/achtkarspelen/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/kozijnen-glas/smallingerland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/kozijnen-glas/dantumadiel/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/kozijnen-glas/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Tytsjerksteradiel",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tytsjerksteradiel heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 666,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756362",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Tytsjerksteradiel 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2110.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning, woont er zelf en staat daar ingeschreven; de WOZ-waarde was op 1 januari 2022 niet hoger dan € 477.000.",
+          "Uw woning heeft energielabel D, E, F of G (of is vergelijkbaar), of minstens twee slecht geïsoleerde bouwdelen.",
+          "U kunt één keer per woning subsidie krijgen; het maximum geldt voor alle maatregelen samen. Zelf doen mag, en ventilatie telt alleen samen met isolatie.",
+          "Werk dat vóór 1 juni 2024 is uitgevoerd telt niet. Is het werk al gedaan, dan stuurt u de facturen mee (bij zelf doen: aankoopbewijzen en gedateerde foto's).",
+          "Vraagt u vooraf aan, dan voert u het werk binnen 12 maanden na verlening uit (eenmaal te verlengen), uiterlijk 31 december 2028."
+        ],
+        "startdatum": "2024-06-01",
+        "deadline": "2028-08-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756362/1",
+        "geldig_vanaf": "2026-02-05",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 2.110 per aanvraag",
+          "startdatum": "in de periode van 1 juni 2024 tot en met 31 augustus 2028",
+          "deadline": "in de periode van 1 juni 2024 tot en met 31 augustus 2028",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.110",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 668,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR714669",
+        "titel": "Subsidieregeling energiebesparende producten gemeente Tytsjerksteradiel",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 125.0,
+        "voorwaarden": [
+          "Uw huishouden komt in aanmerking voor de energietoeslag (regeling voor lage inkomens).",
+          "U woont in de gemeente Tytsjerksteradiel en gebruikt het product in uw eigen woning.",
+          "Het maximum van € 125 geldt per huishouden voor alle producten samen, en u krijgt de subsidie maar één keer.",
+          "U krijgt een voucher, of geld terug als u het product na de start van de regeling en vóór uw aanvraag hebt gekocht.",
+          "Alleen producten uit de lijst bij de regeling tellen mee, zoals isolatiemateriaal, tochtstrips en isolerende buitendeuren."
+        ],
+        "startdatum": "2024-02-15",
+        "deadline": "2024-06-15",
+        "subsidieplafond": 175000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR714669/1",
+        "geldig_vanaf": "2024-02-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal € 125,- per huishouden.",
+          "startdatum": "Een subsidieaanvraag kan worden ingediend van 15 februari 2024 tot en met 15 juni 2024.",
+          "deadline": "Een subsidieaanvraag kan worden ingediend van 15 februari 2024 tot en met 15 juni 2024.",
+          "subsidieplafond": "Het subsidieplafond voor de in het eerste lid bedoelde aanvraagperiode bedraagt € 175.000,-."
+        },
+        "bedrag_tekst": "maximaal € 125",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Tytsjerksteradiel 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756362/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende producten gemeente Tytsjerksteradiel",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR714669/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

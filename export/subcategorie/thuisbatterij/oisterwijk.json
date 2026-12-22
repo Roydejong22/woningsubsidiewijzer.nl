@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oisterwijk",
+  "url": "/thuisbatterij/oisterwijk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Oisterwijk (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Oisterwijk. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Oisterwijk",
+      "url": "/thuisbatterij/oisterwijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oisterwijk",
+      "url": "/gemeente/oisterwijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oisterwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oisterwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oisterwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oisterwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oisterwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tilburg",
+        "url": "/thuisbatterij/tilburg/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/thuisbatterij/boxtel/"
+      },
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/thuisbatterij/hilvarenbeek/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/thuisbatterij/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Oisterwijk",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Oisterwijk.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 74.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 82.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 82.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 86.8
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 91.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

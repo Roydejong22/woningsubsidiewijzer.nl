@@ -1,0 +1,2168 @@
+{
+  "paginatype": "maatregel",
+  "slug": "kozijnen-glas",
+  "url": "/kozijnen-glas/",
+  "meta_title": "Kozijnen- en glassubsidie per gemeente (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas: wij vonden 270 gemeenten met een eigen regeling. Zoek uw gemeente en bekijk de voorwaarden.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": "/gemeente/",
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "per_provincie": [
+      {
+        "provincie": "Drenthe",
+        "url": "/provincie/drenthe/",
+        "gemeenten": [
+          {
+            "naam": "Aa en Hunze",
+            "url": "/kozijnen-glas/aa-en-hunze/",
+            "bedragen": [
+              "maximaal € 4.000",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "Assen",
+            "url": "/kozijnen-glas/assen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.981",
+              "100% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Borger-Odoorn",
+            "url": "/kozijnen-glas/borger-odoorn/",
+            "bedragen": [
+              "maximaal € 2.500",
+              "maximaal € 4.000",
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "Coevorden",
+            "url": "/kozijnen-glas/coevorden/",
+            "bedragen": [
+              "maximaal € 4.000",
+              "100% van de kosten, maximaal € 2.500",
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "De Wolden",
+            "url": "/kozijnen-glas/de-wolden/",
+            "bedragen": [
+              "maximaal € 2.160",
+              "100% van de kosten, maximaal € 2.500",
+              "€ 1.790",
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Emmen",
+            "url": "/kozijnen-glas/emmen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "Hoogeveen",
+            "url": "/kozijnen-glas/hoogeveen/",
+            "bedragen": [
+              "maximaal € 2.160",
+              "€ 2.160"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Flevoland",
+        "url": "/provincie/flevoland/",
+        "gemeenten": [
+          {
+            "naam": "Almere",
+            "url": "/kozijnen-glas/almere/",
+            "bedragen": [
+              "maximaal € 3.000",
+              "maximaal € 1.500",
+              "80% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Lelystad",
+            "url": "/kozijnen-glas/lelystad/",
+            "bedragen": [
+              "80% van de kosten, maximaal € 2.000",
+              "maximaal € 36.000"
+            ]
+          },
+          {
+            "naam": "Noordoostpolder",
+            "url": "/kozijnen-glas/noordoostpolder/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Urk",
+            "url": "/kozijnen-glas/urk/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Zeewolde",
+            "url": "/kozijnen-glas/zeewolde/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.925",
+              "100% van de kosten, maximaal € 1.925"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Achtkarspelen",
+            "url": "/kozijnen-glas/achtkarspelen/",
+            "bedragen": [
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Dantumadiel",
+            "url": "/kozijnen-glas/dantumadiel/",
+            "bedragen": [
+              "80% van de kosten, maximaal € 25.000"
+            ]
+          },
+          {
+            "naam": "De Fryske Marren",
+            "url": "/kozijnen-glas/de-fryske-marren/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.160"
+            ]
+          },
+          {
+            "naam": "Leeuwarden",
+            "url": "/kozijnen-glas/leeuwarden/",
+            "bedragen": [
+              "maximaal € 2.150",
+              "maximaal € 2.500",
+              "lening tot € 7.500"
+            ]
+          },
+          {
+            "naam": "Noardeast-Fryslân",
+            "url": "/kozijnen-glas/noardeast-fryslan/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.800",
+              "maximaal € 50.000"
+            ]
+          },
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/kozijnen-glas/ooststellingwerf/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.177",
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Schiermonnikoog",
+            "url": "/kozijnen-glas/schiermonnikoog/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Súdwest-Fryslân",
+            "url": "/kozijnen-glas/sudwest-fryslan/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Terschelling",
+            "url": "/kozijnen-glas/terschelling/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.100",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Tytsjerksteradiel",
+            "url": "/kozijnen-glas/tytsjerksteradiel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.110"
+            ]
+          },
+          {
+            "naam": "Waadhoeke",
+            "url": "/kozijnen-glas/waadhoeke/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 3.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Aalten",
+            "url": "/kozijnen-glas/aalten/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Arnhem",
+            "url": "/kozijnen-glas/arnhem/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 10.000",
+              "lening tot € 25.000"
+            ]
+          },
+          {
+            "naam": "Barneveld",
+            "url": "/kozijnen-glas/barneveld/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Berkelland",
+            "url": "/kozijnen-glas/berkelland/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Beuningen",
+            "url": "/kozijnen-glas/beuningen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bronckhorst",
+            "url": "/kozijnen-glas/bronckhorst/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "40% van de kosten, maximaal € 11.212"
+            ]
+          },
+          {
+            "naam": "Buren",
+            "url": "/kozijnen-glas/buren/",
+            "bedragen": [
+              "maximaal € 1.330"
+            ]
+          },
+          {
+            "naam": "Culemborg",
+            "url": "/kozijnen-glas/culemborg/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Doesburg",
+            "url": "/kozijnen-glas/doesburg/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "lening tot € 35.000",
+              "30% van de kosten, maximaal € 4.500",
+              "30% van de kosten, maximaal € 4.500"
+            ]
+          },
+          {
+            "naam": "Doetinchem",
+            "url": "/kozijnen-glas/doetinchem/",
+            "bedragen": [
+              "77% van de kosten",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Druten",
+            "url": "/kozijnen-glas/druten/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Duiven",
+            "url": "/kozijnen-glas/duiven/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Ede",
+            "url": "/kozijnen-glas/ede/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Epe",
+            "url": "/kozijnen-glas/epe/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/kozijnen-glas/ermelo/",
+            "bedragen": [
+              "maximaal € 1.800",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Harderwijk",
+            "url": "/kozijnen-glas/harderwijk/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Hattem",
+            "url": "/kozijnen-glas/hattem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.150"
+            ]
+          },
+          {
+            "naam": "Heerde",
+            "url": "/kozijnen-glas/heerde/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Heumen",
+            "url": "/kozijnen-glas/heumen/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Lochem",
+            "url": "/kozijnen-glas/lochem/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 1.000",
+              "20% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Montferland",
+            "url": "/kozijnen-glas/montferland/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Nijkerk",
+            "url": "/kozijnen-glas/nijkerk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800",
+              "20% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Nijmegen",
+            "url": "/kozijnen-glas/nijmegen/",
+            "bedragen": [
+              "45% van de kosten, maximaal € 24.000",
+              "maximaal € 1.000",
+              "maximaal € 3.000",
+              "lening",
+              "maximaal € 500",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Nunspeet",
+            "url": "/kozijnen-glas/nunspeet/",
+            "bedragen": [
+              "maximaal € 1.790"
+            ]
+          },
+          {
+            "naam": "Oldebroek",
+            "url": "/kozijnen-glas/oldebroek/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Oost Gelre",
+            "url": "/kozijnen-glas/oost-gelre/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Oude IJsselstreek",
+            "url": "/kozijnen-glas/oude-ijsselstreek/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000",
+              "30% van de kosten, maximaal € 600",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Overbetuwe",
+            "url": "/kozijnen-glas/overbetuwe/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Putten",
+            "url": "/kozijnen-glas/putten/",
+            "bedragen": [
+              "maximaal € 20.000",
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Renkum",
+            "url": "/kozijnen-glas/renkum/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Rheden",
+            "url": "/kozijnen-glas/rheden/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Rozendaal",
+            "url": "/kozijnen-glas/rozendaal/",
+            "bedragen": [
+              "maximaal € 1.250",
+              "33% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Scherpenzeel",
+            "url": "/kozijnen-glas/scherpenzeel/",
+            "bedragen": [
+              "maximaal € 1.950"
+            ]
+          },
+          {
+            "naam": "Voorst",
+            "url": "/kozijnen-glas/voorst/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Wageningen",
+            "url": "/kozijnen-glas/wageningen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 750",
+              "maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Westervoort",
+            "url": "/kozijnen-glas/westervoort/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Wijchen",
+            "url": "/kozijnen-glas/wijchen/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "100% van de kosten, maximaal € 4.000",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Winterswijk",
+            "url": "/kozijnen-glas/winterswijk/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Zaltbommel",
+            "url": "/kozijnen-glas/zaltbommel/",
+            "bedragen": [
+              "maximaal € 1.330",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Zevenaar",
+            "url": "/kozijnen-glas/zevenaar/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/kozijnen-glas/zutphen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500",
+              "lening tot € 35.000",
+              "maximaal € 5.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Groningen",
+        "url": "/provincie/groningen/",
+        "gemeenten": [
+          {
+            "naam": "Eemsdelta",
+            "url": "/kozijnen-glas/eemsdelta/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 14.500"
+            ]
+          },
+          {
+            "naam": "Groningen",
+            "url": "/kozijnen-glas/groningen/",
+            "bedragen": [
+              "lening tot € 50.000",
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Het Hogeland",
+            "url": "/kozijnen-glas/het-hogeland/",
+            "bedragen": [
+              "maximaal € 2.700"
+            ]
+          },
+          {
+            "naam": "Midden-Groningen",
+            "url": "/kozijnen-glas/midden-groningen/",
+            "bedragen": [
+              "maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Oldambt",
+            "url": "/kozijnen-glas/oldambt/",
+            "bedragen": [
+              "maximaal € 5.000",
+              "100% van de kosten, maximaal € 17.000",
+              "40% van de kosten, maximaal € 4.000",
+              "100% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Stadskanaal",
+            "url": "/kozijnen-glas/stadskanaal/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 3.500",
+              "40% van de kosten, maximaal € 8.000"
+            ]
+          },
+          {
+            "naam": "Veendam",
+            "url": "/kozijnen-glas/veendam/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 8.000",
+              "maximaal € 2.225"
+            ]
+          },
+          {
+            "naam": "Westerwolde",
+            "url": "/kozijnen-glas/westerwolde/",
+            "bedragen": [
+              "maximaal € 5.000",
+              "maximaal € 3.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Beek",
+            "url": "/kozijnen-glas/beek/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Beekdaelen",
+            "url": "/kozijnen-glas/beekdaelen/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300"
+            ]
+          },
+          {
+            "naam": "Beesel",
+            "url": "/kozijnen-glas/beesel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750",
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Bergen (LI)",
+            "url": "/kozijnen-glas/bergen-li/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Brunssum",
+            "url": "/kozijnen-glas/brunssum/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300"
+            ]
+          },
+          {
+            "naam": "Echt-Susteren",
+            "url": "/kozijnen-glas/echt-susteren/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Gennep",
+            "url": "/kozijnen-glas/gennep/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Gulpen-Wittem",
+            "url": "/kozijnen-glas/gulpen-wittem/",
+            "bedragen": [
+              "maximaal € 2.240"
+            ]
+          },
+          {
+            "naam": "Heerlen",
+            "url": "/kozijnen-glas/heerlen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "lening tot € 50.000",
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Horst aan de Maas",
+            "url": "/kozijnen-glas/horst-aan-de-maas/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Kerkrade",
+            "url": "/kozijnen-glas/kerkrade/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300"
+            ]
+          },
+          {
+            "naam": "Leudal",
+            "url": "/kozijnen-glas/leudal/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000",
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Maasgouw",
+            "url": "/kozijnen-glas/maasgouw/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Maastricht",
+            "url": "/kozijnen-glas/maastricht/",
+            "bedragen": [
+              "90% van de kosten, maximaal € 1.500",
+              "maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Peel en Maas",
+            "url": "/kozijnen-glas/peel-en-maas/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "100% van de kosten, maximaal € 4.200"
+            ]
+          },
+          {
+            "naam": "Roerdalen",
+            "url": "/kozijnen-glas/roerdalen/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Roermond",
+            "url": "/kozijnen-glas/roermond/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Simpelveld",
+            "url": "/kozijnen-glas/simpelveld/",
+            "bedragen": [
+              "maximaal € 1.300",
+              "70% van de kosten, maximaal € 2.300",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Sittard-Geleen",
+            "url": "/kozijnen-glas/sittard-geleen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Stein",
+            "url": "/kozijnen-glas/stein/",
+            "bedragen": [
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Valkenburg aan de Geul",
+            "url": "/kozijnen-glas/valkenburg-aan-de-geul/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Venlo",
+            "url": "/kozijnen-glas/venlo/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Venray",
+            "url": "/kozijnen-glas/venray/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Voerendaal",
+            "url": "/kozijnen-glas/voerendaal/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300"
+            ]
+          },
+          {
+            "naam": "Weert",
+            "url": "/kozijnen-glas/weert/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Brabant",
+        "url": "/provincie/noord-brabant/",
+        "gemeenten": [
+          {
+            "naam": "Alphen-Chaam",
+            "url": "/kozijnen-glas/alphen-chaam/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Altena",
+            "url": "/kozijnen-glas/altena/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Asten",
+            "url": "/kozijnen-glas/asten/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Baarle-Nassau",
+            "url": "/kozijnen-glas/baarle-nassau/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bergeijk",
+            "url": "/kozijnen-glas/bergeijk/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Bergen op Zoom",
+            "url": "/kozijnen-glas/bergen-op-zoom/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Bernheze",
+            "url": "/kozijnen-glas/bernheze/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Bladel",
+            "url": "/kozijnen-glas/bladel/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Boekel",
+            "url": "/kozijnen-glas/boekel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Breda",
+            "url": "/kozijnen-glas/breda/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 8.500"
+            ]
+          },
+          {
+            "naam": "Cranendonck",
+            "url": "/kozijnen-glas/cranendonck/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Dongen",
+            "url": "/kozijnen-glas/dongen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Drimmelen",
+            "url": "/kozijnen-glas/drimmelen/",
+            "bedragen": [
+              "maximaal € 1.150"
+            ]
+          },
+          {
+            "naam": "Eersel",
+            "url": "/kozijnen-glas/eersel/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Eindhoven",
+            "url": "/kozijnen-glas/eindhoven/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Etten-Leur",
+            "url": "/kozijnen-glas/etten-leur/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Geertruidenberg",
+            "url": "/kozijnen-glas/geertruidenberg/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Geldrop-Mierlo",
+            "url": "/kozijnen-glas/geldrop-mierlo/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Gilze en Rijen",
+            "url": "/kozijnen-glas/gilze-en-rijen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Goirle",
+            "url": "/kozijnen-glas/goirle/",
+            "bedragen": [
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Heeze-Leende",
+            "url": "/kozijnen-glas/heeze-leende/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Helmond",
+            "url": "/kozijnen-glas/helmond/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800",
+              "100% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Heusden",
+            "url": "/kozijnen-glas/heusden/",
+            "bedragen": [
+              "€ 1.400",
+              "maximaal € 2.000",
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Hilvarenbeek",
+            "url": "/kozijnen-glas/hilvarenbeek/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Laarbeek",
+            "url": "/kozijnen-glas/laarbeek/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Land van Cuijk",
+            "url": "/kozijnen-glas/land-van-cuijk/",
+            "bedragen": [
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Loon op Zand",
+            "url": "/kozijnen-glas/loon-op-zand/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Maashorst",
+            "url": "/kozijnen-glas/maashorst/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Moerdijk",
+            "url": "/kozijnen-glas/moerdijk/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Nuenen, Gerwen en Nederwetten",
+            "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Oisterwijk",
+            "url": "/kozijnen-glas/oisterwijk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.200"
+            ]
+          },
+          {
+            "naam": "Oosterhout",
+            "url": "/kozijnen-glas/oosterhout/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Reusel-De Mierden",
+            "url": "/kozijnen-glas/reusel-de-mierden/",
+            "bedragen": [
+              "maximaal € 1.460",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Roosendaal",
+            "url": "/kozijnen-glas/roosendaal/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Someren",
+            "url": "/kozijnen-glas/someren/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Son en Breugel",
+            "url": "/kozijnen-glas/son-en-breugel/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Tilburg",
+            "url": "/kozijnen-glas/tilburg/",
+            "bedragen": [
+              "maximaal € 2.250",
+              "100% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Valkenswaard",
+            "url": "/kozijnen-glas/valkenswaard/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Veldhoven",
+            "url": "/kozijnen-glas/veldhoven/",
+            "bedragen": [
+              "maximaal € 2.150",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Vught",
+            "url": "/kozijnen-glas/vught/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Waalre",
+            "url": "/kozijnen-glas/waalre/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Waalwijk",
+            "url": "/kozijnen-glas/waalwijk/",
+            "bedragen": [
+              "maximaal € 1.200"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Aalsmeer",
+            "url": "/kozijnen-glas/aalsmeer/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Alkmaar",
+            "url": "/kozijnen-glas/alkmaar/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.350",
+              "100% van de kosten, maximaal € 1.350",
+              "100% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Amstelveen",
+            "url": "/kozijnen-glas/amstelveen/",
+            "bedragen": [
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Bergen (NH)",
+            "url": "/kozijnen-glas/bergen-nh/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Beverwijk",
+            "url": "/kozijnen-glas/beverwijk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Blaricum",
+            "url": "/kozijnen-glas/blaricum/",
+            "bedragen": [
+              "€ 1.000, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Bloemendaal",
+            "url": "/kozijnen-glas/bloemendaal/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Castricum",
+            "url": "/kozijnen-glas/castricum/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Den Helder",
+            "url": "/kozijnen-glas/den-helder/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.250"
+            ]
+          },
+          {
+            "naam": "Diemen",
+            "url": "/kozijnen-glas/diemen/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Dijk en Waard",
+            "url": "/kozijnen-glas/dijk-en-waard/",
+            "bedragen": [
+              "maximaal € 1.400",
+              "maximaal € 3.500"
+            ]
+          },
+          {
+            "naam": "Edam-Volendam",
+            "url": "/kozijnen-glas/edam-volendam/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "100% van de kosten, maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Gooise Meren",
+            "url": "/kozijnen-glas/gooise-meren/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Haarlem",
+            "url": "/kozijnen-glas/haarlem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Haarlemmermeer",
+            "url": "/kozijnen-glas/haarlemmermeer/",
+            "bedragen": [
+              "75% van de kosten, maximaal € 1.325"
+            ]
+          },
+          {
+            "naam": "Heemskerk",
+            "url": "/kozijnen-glas/heemskerk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Heemstede",
+            "url": "/kozijnen-glas/heemstede/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Heiloo",
+            "url": "/kozijnen-glas/heiloo/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Hilversum",
+            "url": "/kozijnen-glas/hilversum/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "100% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Hollands Kroon",
+            "url": "/kozijnen-glas/hollands-kroon/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Huizen",
+            "url": "/kozijnen-glas/huizen/",
+            "bedragen": [
+              "maximaal € 1.650",
+              "maximaal € 1.000",
+              "maximaal € 1.000",
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Landsmeer",
+            "url": "/kozijnen-glas/landsmeer/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Medemblik",
+            "url": "/kozijnen-glas/medemblik/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Oostzaan",
+            "url": "/kozijnen-glas/oostzaan/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Ouder-Amstel",
+            "url": "/kozijnen-glas/ouder-amstel/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Purmerend",
+            "url": "/kozijnen-glas/purmerend/",
+            "bedragen": [
+              "maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Schagen",
+            "url": "/kozijnen-glas/schagen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "maximaal € 500",
+              "lening tot € 25.000",
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Texel",
+            "url": "/kozijnen-glas/texel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.700"
+            ]
+          },
+          {
+            "naam": "Uitgeest",
+            "url": "/kozijnen-glas/uitgeest/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Uithoorn",
+            "url": "/kozijnen-glas/uithoorn/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Velsen",
+            "url": "/kozijnen-glas/velsen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.110"
+            ]
+          },
+          {
+            "naam": "Waterland",
+            "url": "/kozijnen-glas/waterland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Wijdemeren",
+            "url": "/kozijnen-glas/wijdemeren/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Wormerland",
+            "url": "/kozijnen-glas/wormerland/",
+            "bedragen": [
+              "maximaal € 1.800",
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Zaanstad",
+            "url": "/kozijnen-glas/zaanstad/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 7.500",
+              "50% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Zandvoort",
+            "url": "/kozijnen-glas/zandvoort/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Overijssel",
+        "url": "/provincie/overijssel/",
+        "gemeenten": [
+          {
+            "naam": "Almelo",
+            "url": "/kozijnen-glas/almelo/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Borne",
+            "url": "/kozijnen-glas/borne/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Deventer",
+            "url": "/kozijnen-glas/deventer/",
+            "bedragen": [
+              "maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Dinkelland",
+            "url": "/kozijnen-glas/dinkelland/",
+            "bedragen": [
+              "maximaal € 750",
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Enschede",
+            "url": "/kozijnen-glas/enschede/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750",
+              "90% van de kosten, maximaal € 36.000",
+              "90% van de kosten, maximaal € 45.000"
+            ]
+          },
+          {
+            "naam": "Haaksbergen",
+            "url": "/kozijnen-glas/haaksbergen/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Hardenberg",
+            "url": "/kozijnen-glas/hardenberg/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800",
+              "100% van de kosten, maximaal € 1.800",
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Hellendoorn",
+            "url": "/kozijnen-glas/hellendoorn/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Hengelo",
+            "url": "/kozijnen-glas/hengelo/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Hof van Twente",
+            "url": "/kozijnen-glas/hof-van-twente/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Kampen",
+            "url": "/kozijnen-glas/kampen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.200"
+            ]
+          },
+          {
+            "naam": "Oldenzaal",
+            "url": "/kozijnen-glas/oldenzaal/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.100"
+            ]
+          },
+          {
+            "naam": "Olst-Wijhe",
+            "url": "/kozijnen-glas/olst-wijhe/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Raalte",
+            "url": "/kozijnen-glas/raalte/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Rijssen-Holten",
+            "url": "/kozijnen-glas/rijssen-holten/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Staphorst",
+            "url": "/kozijnen-glas/staphorst/",
+            "bedragen": [
+              "€ 1.812",
+              "maximaal € 4.000",
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Steenwijkerland",
+            "url": "/kozijnen-glas/steenwijkerland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Tubbergen",
+            "url": "/kozijnen-glas/tubbergen/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Twenterand",
+            "url": "/kozijnen-glas/twenterand/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 7.500",
+              "maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Wierden",
+            "url": "/kozijnen-glas/wierden/",
+            "bedragen": [
+              "maximaal € 2.160",
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Zwartewaterland",
+            "url": "/kozijnen-glas/zwartewaterland/",
+            "bedragen": [
+              "€ 1.250",
+              "100% van de kosten, maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Zwolle",
+            "url": "/kozijnen-glas/zwolle/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000",
+              "€ 750"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Utrecht",
+        "url": "/provincie/utrecht/",
+        "gemeenten": [
+          {
+            "naam": "Amersfoort",
+            "url": "/kozijnen-glas/amersfoort/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Baarn",
+            "url": "/kozijnen-glas/baarn/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bunnik",
+            "url": "/kozijnen-glas/bunnik/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bunschoten",
+            "url": "/kozijnen-glas/bunschoten/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "De Bilt",
+            "url": "/kozijnen-glas/de-bilt/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "De Ronde Venen",
+            "url": "/kozijnen-glas/de-ronde-venen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Houten",
+            "url": "/kozijnen-glas/houten/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "IJsselstein",
+            "url": "/kozijnen-glas/ijsselstein/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Leusden",
+            "url": "/kozijnen-glas/leusden/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Lopik",
+            "url": "/kozijnen-glas/lopik/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Montfoort",
+            "url": "/kozijnen-glas/montfoort/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Renswoude",
+            "url": "/kozijnen-glas/renswoude/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Rhenen",
+            "url": "/kozijnen-glas/rhenen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Soest",
+            "url": "/kozijnen-glas/soest/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Stichtse Vecht",
+            "url": "/kozijnen-glas/stichtse-vecht/",
+            "bedragen": [
+              "38% van de kosten, maximaal € 2.500",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Utrecht",
+            "url": "/kozijnen-glas/utrecht/",
+            "bedragen": [
+              "maximaal € 750",
+              "maximaal € 750",
+              "maximaal € 750",
+              "50% van de kosten, maximaal € 14.500",
+              "maximaal € 8.000",
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Utrechtse Heuvelrug",
+            "url": "/kozijnen-glas/utrechtse-heuvelrug/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Veenendaal",
+            "url": "/kozijnen-glas/veenendaal/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.185"
+            ]
+          },
+          {
+            "naam": "Vijfheerenlanden",
+            "url": "/kozijnen-glas/vijfheerenlanden/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Wijk bij Duurstede",
+            "url": "/kozijnen-glas/wijk-bij-duurstede/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Woudenberg",
+            "url": "/kozijnen-glas/woudenberg/",
+            "bedragen": [
+              "maximaal € 1.250",
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Zeist",
+            "url": "/kozijnen-glas/zeist/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "100% van de kosten, maximaal € 1.460",
+              "50% van de kosten, maximaal € 2.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Borsele",
+            "url": "/kozijnen-glas/borsele/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Goes",
+            "url": "/kozijnen-glas/goes/",
+            "bedragen": [
+              "maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Hulst",
+            "url": "/kozijnen-glas/hulst/",
+            "bedragen": [
+              "maximaal € 3.700",
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Kapelle",
+            "url": "/kozijnen-glas/kapelle/",
+            "bedragen": [
+              "€ 1.850"
+            ]
+          },
+          {
+            "naam": "Middelburg",
+            "url": "/kozijnen-glas/middelburg/",
+            "bedragen": [
+              "maximaal € 2.050"
+            ]
+          },
+          {
+            "naam": "Noord-Beveland",
+            "url": "/kozijnen-glas/noord-beveland/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Reimerswaal",
+            "url": "/kozijnen-glas/reimerswaal/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "maximaal € 2.050"
+            ]
+          },
+          {
+            "naam": "Schouwen-Duiveland",
+            "url": "/kozijnen-glas/schouwen-duiveland/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 3.000",
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Terneuzen",
+            "url": "/kozijnen-glas/terneuzen/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 26.000"
+            ]
+          },
+          {
+            "naam": "Tholen",
+            "url": "/kozijnen-glas/tholen/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Veere",
+            "url": "/kozijnen-glas/veere/",
+            "bedragen": [
+              "maximaal € 1.850",
+              "maximaal € 1.850",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Vlissingen",
+            "url": "/kozijnen-glas/vlissingen/",
+            "bedragen": [
+              "maximaal € 2.050"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Albrandswaard",
+            "url": "/kozijnen-glas/albrandswaard/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Alphen aan den Rijn",
+            "url": "/kozijnen-glas/alphen-aan-den-rijn/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Barendrecht",
+            "url": "/kozijnen-glas/barendrecht/",
+            "bedragen": [
+              "maximaal € 1.350",
+              "maximaal € 1.350"
+            ]
+          },
+          {
+            "naam": "Bodegraven-Reeuwijk",
+            "url": "/kozijnen-glas/bodegraven-reeuwijk/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Capelle aan den IJssel",
+            "url": "/kozijnen-glas/capelle-aan-den-ijssel/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Den Haag",
+            "url": "/kozijnen-glas/den-haag/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300",
+              "50% van de kosten, maximaal € 500",
+              "maximaal € 20.000",
+              "90% van de kosten, maximaal € 2.300",
+              "90% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Dordrecht",
+            "url": "/kozijnen-glas/dordrecht/",
+            "bedragen": [
+              "maximaal € 15.000",
+              "maximaal € 9.000",
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Goeree-Overflakkee",
+            "url": "/kozijnen-glas/goeree-overflakkee/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Gorinchem",
+            "url": "/kozijnen-glas/gorinchem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Gouda",
+            "url": "/kozijnen-glas/gouda/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Hillegom",
+            "url": "/kozijnen-glas/hillegom/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Hoeksche Waard",
+            "url": "/kozijnen-glas/hoeksche-waard/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Kaag en Braassem",
+            "url": "/kozijnen-glas/kaag-en-braassem/",
+            "bedragen": [
+              "maximaal € 1.115"
+            ]
+          },
+          {
+            "naam": "Katwijk",
+            "url": "/kozijnen-glas/katwijk/",
+            "bedragen": [
+              "maximaal € 1.440",
+              "40% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Krimpen aan den IJssel",
+            "url": "/kozijnen-glas/krimpen-aan-den-ijssel/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Leiden",
+            "url": "/kozijnen-glas/leiden/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Leiderdorp",
+            "url": "/kozijnen-glas/leiderdorp/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Leidschendam-Voorburg",
+            "url": "/kozijnen-glas/leidschendam-voorburg/",
+            "bedragen": [
+              "€ 47 per m2, maximaal € 2.000",
+              "€ 46 per m2, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Lisse",
+            "url": "/kozijnen-glas/lisse/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Maassluis",
+            "url": "/kozijnen-glas/maassluis/",
+            "bedragen": [
+              "maximaal € 2.800"
+            ]
+          },
+          {
+            "naam": "Midden-Delfland",
+            "url": "/kozijnen-glas/midden-delfland/",
+            "bedragen": [
+              "€ 1.000, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Molenlanden",
+            "url": "/kozijnen-glas/molenlanden/",
+            "bedragen": [
+              "maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Nieuwkoop",
+            "url": "/kozijnen-glas/nieuwkoop/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Nissewaard",
+            "url": "/kozijnen-glas/nissewaard/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Noordwijk",
+            "url": "/kozijnen-glas/noordwijk/",
+            "bedragen": [
+              "maximaal € 1.857,90",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Oegstgeest",
+            "url": "/kozijnen-glas/oegstgeest/",
+            "bedragen": [
+              "maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Papendrecht",
+            "url": "/kozijnen-glas/papendrecht/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Pijnacker-Nootdorp",
+            "url": "/kozijnen-glas/pijnacker-nootdorp/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Rijswijk",
+            "url": "/kozijnen-glas/rijswijk/",
+            "bedragen": [
+              "60% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Rotterdam",
+            "url": "/kozijnen-glas/rotterdam/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Sliedrecht",
+            "url": "/kozijnen-glas/sliedrecht/",
+            "bedragen": [
+              "lening tot € 15.000"
+            ]
+          },
+          {
+            "naam": "Teylingen",
+            "url": "/kozijnen-glas/teylingen/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Vlaardingen",
+            "url": "/kozijnen-glas/vlaardingen/",
+            "bedragen": [
+              "100% van de kosten"
+            ]
+          },
+          {
+            "naam": "Waddinxveen",
+            "url": "/kozijnen-glas/waddinxveen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Wassenaar",
+            "url": "/kozijnen-glas/wassenaar/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Westland",
+            "url": "/kozijnen-glas/westland/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Zoetermeer",
+            "url": "/kozijnen-glas/zoetermeer/",
+            "bedragen": [
+              "maximaal € 1.460",
+              "maximaal € 3.000",
+              "75% van de kosten, maximaal € 11.159"
+            ]
+          },
+          {
+            "naam": "Zoeterwoude",
+            "url": "/kozijnen-glas/zoeterwoude/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Zuidplas",
+            "url": "/kozijnen-glas/zuidplas/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          }
+        ]
+      }
+    ],
+    "aantal_gemeenten": 270,
+    "gemeenten_nagelopen": 169,
+    "gemeenten_totaal": 342,
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+    },
+    "geen_landelijke_regeling": null
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

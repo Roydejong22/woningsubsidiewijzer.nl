@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waadhoeke",
+  "url": "/zonnepanelen/waadhoeke/",
+  "meta_title": "Zonnepanelensubsidie gemeente Waadhoeke (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Waadhoeke: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Waadhoeke",
+      "url": "/zonnepanelen/waadhoeke/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waadhoeke",
+      "url": "/gemeente/waadhoeke/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waadhoeke/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waadhoeke/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waadhoeke/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waadhoeke/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waadhoeke/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/zonnepanelen/sudwest-fryslan/"
+      },
+      {
+        "naam": "Harlingen",
+        "url": "/zonnepanelen/harlingen/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/zonnepanelen/noardeast-fryslan/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Waadhoeke",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Waadhoeke nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 13.7
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 23.5
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 50.6
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 52.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 75.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

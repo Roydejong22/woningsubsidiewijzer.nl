@@ -1,0 +1,269 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zwartewaterland",
+  "url": "/monument/zwartewaterland/",
+  "meta_title": "Monumentensubsidie gemeente Zwartewaterland (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor monument via de gemeente Zwartewaterland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Zwartewaterland",
+      "url": "/monument/zwartewaterland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zwartewaterland",
+      "url": "/gemeente/zwartewaterland/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwartewaterland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwartewaterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zwartewaterland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zwartewaterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwartewaterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zwolle",
+        "url": "/monument/zwolle/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/monument/staphorst/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/monument/kampen/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/monument/steenwijkerland/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/monument/hattem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Zwartewaterland",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zwartewaterland heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1010,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736863",
+        "titel": "Subsidieregels monumenten verduurzamingsaanpak voor woningen gemeente Zwartewaterland",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 1250.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Zwartewaterland, en die is een gemeentelijk monument of rijksmonument.",
+          "U krijgt subsidie voor maximaal 2 maatregelen, en nooit meer dan de maatregel kost.",
+          "Een professionele aannemer voert het werk uit, en de isolatie voldoet aan de ISDE-eisen voor monumenten.",
+          "U hebt voor de verduurzaming een vergunning van de gemeente gekregen (niet nodig voor normaal onderhoud).",
+          "U kreeg niet eerder de gewone gemeentelijke subsidie voor woningisolatie van vóór 2025."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 75000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736863/1",
+        "geldig_vanaf": "2025-03-11",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "een aanvrager krijgt €1.250 per maatregel maar nooit meer dan de kosten van de maatregel.",
+          "subsidieplafond": "het subsidieplafond voor deze regeling bedraagt € 75.000, - in het tijdvak van 2025 tot en met 2027."
+        },
+        "bedrag_tekst": "€ 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1013,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR676210",
+        "titel": "Nadere regels subsidie gemeentelijke monumenten Zwartewaterland 2022",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent eigenaar, erfpachter of opstalhouder van een gemeentelijk monument in Zwartewaterland.",
+          "Vraag aan vóór de start; begin niet met het werk voordat over uw aanvraag is beslist.",
+          "Het gaat om instandhouding of herstel van het monument; bij zelf uitvoeren tellen alleen de materiaalkosten.",
+          "Het maximum van € 5.000 geldt hooguit eenmaal per vier jaar, eventueel verdeeld over meerdere aanvragen.",
+          "Nodige vergunningen moeten zijn verleend, en hetzelfde werk mag de afgelopen vier jaar niet met overheidssteun zijn gedaan."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR676210/1",
+        "geldig_vanaf": "2022-05-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt 40% van de door het college vastgestelde subsidiabele kosten",
+          "maximum": "tot een maximum van € 5.000,-"
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregels monumenten verduurzamingsaanpak voor woningen gemeente Zwartewaterland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736863/1"
+      },
+      {
+        "titel": "Nadere regels subsidie gemeentelijke monumenten Zwartewaterland 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR676210/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

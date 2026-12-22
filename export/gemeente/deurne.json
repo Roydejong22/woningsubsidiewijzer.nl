@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "deurne",
+  "url": "/gemeente/deurne/",
+  "meta_title": "Subsidie verduurzaming gemeente Deurne (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Deurne: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Deurne",
+      "url": "/gemeente/deurne/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/deurne/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/deurne/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deurne/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/deurne/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deurne/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/deurne/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Asten",
+        "url": "/gemeente/asten/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/gemeente/gemert-bakel/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/gemeente/helmond/"
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/gemeente/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/gemeente/venray/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Deurne",
+    "cbs_code": "GM0762",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/deurne/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/deurne/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deurne/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/deurne/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deurne/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/deurne/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

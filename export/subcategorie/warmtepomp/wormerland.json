@@ -1,0 +1,201 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wormerland",
+  "url": "/warmtepomp/wormerland/",
+  "meta_title": "Warmtepompsubsidie gemeente Wormerland (2026)",
+  "meta_description": "Subsidie tot € 70 voor warmtepomp via de gemeente Wormerland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Wormerland",
+      "url": "/warmtepomp/wormerland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wormerland",
+      "url": "/gemeente/wormerland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wormerland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wormerland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wormerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wormerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wormerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Purmerend",
+        "url": "/warmtepomp/purmerend/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/warmtepomp/zaanstad/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/warmtepomp/alkmaar/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/warmtepomp/oostzaan/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/warmtepomp/landsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Wormerland",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wormerland heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1588,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR657059",
+        "titel": "Verordening van de gemeenteraad van de gemeente Wormerland houdende regels omtrent het stimuleren van bewoners om kleine of grote energiebesparende en/of energie opwekkende maatregelen in huis te treffen (Verordening Reductie Energiegebruik Wormerland)",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 70.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Wormerland.",
+          "U vraagt aan nadat de maatregel is uitgevoerd, met factuur en betaalbewijs.",
+          "De maatregel wordt direct uw eigendom (huur of lease telt niet).",
+          "U krijgt één keer per woning een voucher van maximaal € 70, en u moet minimaal € 70 hebben geïnvesteerd.",
+          "Materialen die vóór 1 september 2020 zijn gekocht komen niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 93310.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR657059/1",
+        "geldig_vanaf": "2021-04-29",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Het subsidiebedrag per woning bedraagt eenmalig maximaal € 70,-",
+          "maximum": "Het subsidiebedrag per woning bedraagt eenmalig maximaal € 70,-",
+          "subsidieplafond": "totaalbedrag beschikbaar van 93.310 euro"
+        },
+        "bedrag_tekst": "€ 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Wormerland houdende regels omtrent het stimuleren van bewoners om kleine of grote energiebesparende en/of energie opwekkende maatregelen in huis te treffen (Verordening Reductie Energiegebruik Wormerland)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR657059/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

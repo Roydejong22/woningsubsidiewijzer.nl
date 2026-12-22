@@ -1,0 +1,328 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "s-hertogenbosch",
+  "url": "/isolatie/s-hertogenbosch/",
+  "meta_title": "Isolatiesubsidie gemeente 's-Hertogenbosch (2026)",
+  "meta_description": "Subsidie voor isolatie in 's-Hertogenbosch: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "'s-Hertogenbosch",
+      "url": "/isolatie/s-hertogenbosch/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "'s-Hertogenbosch",
+      "url": "/gemeente/s-hertogenbosch/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/s-hertogenbosch/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/s-hertogenbosch/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/isolatie/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/isolatie/oss/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/isolatie/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/isolatie/heusden/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/isolatie/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "'s-Hertogenbosch",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor isolatie in 's-Hertogenbosch nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 720,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR725692",
+        "titel": "Subsidieregeling Aanbod Spouwmuurisolatie gemeente 's-Hertogenbosch 2024-2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent (mede)eigenaar en woont zelf in een grondgebonden koopwoning in 's-Hertogenbosch, geen monument en niet in een VvE.",
+          "Uw woning is van vóór 1993 en heeft een spouwmuur die volgens de schouw geschikt is voor (na)isolatie.",
+          "De WOZ-waarde over 2023 was maximaal € 429.300 en u had energielabel C t/m G (of minstens twee slecht geïsoleerde bouwdelen); beide eisen gelden niet bij energietoeslag over 2023.",
+          "U meldt zich aan binnen 6 maanden na de eerste brief van de gemeente en uiterlijk 1 september 2025.",
+          "Alleen spouwmuurisolatie door de aannemer van de gemeente; die wordt rechtstreeks betaald en het is voor u kosteloos."
+        ],
+        "startdatum": null,
+        "deadline": "2025-09-01",
+        "subsidieplafond": 2000000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR725692/1",
+        "geldig_vanaf": "2024-10-19",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Het subsidiebedrag kan niet meer bedragen dan 100% van de daadwerkelijke kosten",
+          "maximum": "Het maximale uit te betalen subsidiebedrag is €5.000,- per woning.",
+          "deadline": "Een aanvraag voor de aanbod spouwmuurisolatie kan tot uiterlijk 1 september 2025 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond bedraagt €2.000.000,- incl. BTW in totaal."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1562,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR705381",
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 750.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in een voormalige corporatiewoning (bouwjaar 1982 of ouder) in 's-Hertogenbosch; woningen in een VvE zijn uitgesloten.",
+          "U bent uitgenodigd voor een collectief renovatieproject van de woningcorporatie.",
+          "U krijgt subsidie voor maximaal 2 maatregelen, samen maximaal €1.500; bij lagere kosten (na aftrek RVO-subsidie) wordt het bedrag naar rato verlaagd.",
+          "U uploadt een goedgekeurde offerte en factuur van een aannemer of installateur; de maatregelen zijn vóór 31 december 2024 uitgevoerd.",
+          "De maatregelen staan op de ISDE-lijst van het RVO; wie het eerst komt, het eerst maalt."
+        ],
+        "startdatum": "2023-09-01",
+        "deadline": "2025-01-15",
+        "subsidieplafond": 60000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR705381/2",
+        "geldig_vanaf": "2024-04-16",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Per maatregel is een bedrag van maximaal € 750 beschikbaar.",
+          "maximum": "voor een bedrag van maximaal €1500",
+          "startdatum": "Deze subsidieregeling gaat in op 1 september 2023.",
+          "deadline": "uiterlijk 15 januari 2025 hebben ontvangen",
+          "subsidieplafond": "subsidieplafond van € 60.000,-",
+          "stapelen": "verminderd met te ontvangen subsidie van het RVO"
+        },
+        "bedrag_tekst": "€ 750, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2027",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR769964/1"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2026",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR748221/6"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR728156/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/isolatie/sint-michielsgestel/",
+        "afstand_km": 6.9
+      },
+      {
+        "naam": "Vught",
+        "url": "/isolatie/vught/",
+        "afstand_km": 10.6
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/isolatie/bernheze/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Heusden",
+        "url": "/isolatie/heusden/",
+        "afstand_km": 13.4
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/isolatie/boxtel/",
+        "afstand_km": 15.2
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Aanbod Spouwmuurisolatie gemeente 's-Hertogenbosch 2024-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR725692/1"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR705381/2"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR769964/1"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR748221/6"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR728156/2"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

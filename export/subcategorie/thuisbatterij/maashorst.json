@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maashorst",
+  "url": "/thuisbatterij/maashorst/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Maashorst (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Maashorst: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Maashorst",
+      "url": "/thuisbatterij/maashorst/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maashorst",
+      "url": "/gemeente/maashorst/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maashorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maashorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maashorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maashorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maashorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/thuisbatterij/land-van-cuijk/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/thuisbatterij/oss/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/thuisbatterij/bernheze/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/thuisbatterij/boekel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/thuisbatterij/meierijstad/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Maashorst",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Maashorst nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 50.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 63.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 66.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 71.7
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 84.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,147 @@
+{
+  "paginatype": "gemeente",
+  "slug": "voorst",
+  "url": "/gemeente/voorst/",
+  "meta_title": "Subsidie verduurzaming gemeente Voorst (2026)",
+  "meta_description": "Subsidie van de gemeente Voorst voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Voorst",
+      "url": "/gemeente/voorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Apeldoorn",
+        "url": "/gemeente/apeldoorn/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/gemeente/deventer/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/gemeente/lochem/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/gemeente/epe/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/gemeente/brummen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Voorst",
+    "cbs_code": "GM0285",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/voorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.000",
+          "€ 250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voorst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/voorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 8.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

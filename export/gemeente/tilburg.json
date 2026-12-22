@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "tilburg",
+  "url": "/gemeente/tilburg/",
+  "meta_title": "Subsidie verduurzaming gemeente Tilburg (2026)",
+  "meta_description": "Subsidie van de gemeente Tilburg voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Tilburg",
+      "url": "/gemeente/tilburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tilburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tilburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tilburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tilburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tilburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tilburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oisterwijk",
+        "url": "/gemeente/oisterwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/gemeente/loon-op-zand/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/gemeente/gilze-en-rijen/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/gemeente/goirle/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/gemeente/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Tilburg",
+    "cbs_code": "GM0855",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/tilburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.250",
+          "100% van de kosten, maximaal € 20.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tilburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tilburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.250",
+          "100% van de kosten, maximaal € 20.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tilburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tilburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/tilburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 30.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

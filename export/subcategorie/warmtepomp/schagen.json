@@ -1,0 +1,241 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schagen",
+  "url": "/warmtepomp/schagen/",
+  "meta_title": "Warmtepompsubsidie gemeente Schagen (2026)",
+  "meta_description": "Subsidie tot € 70 voor warmtepomp via de gemeente Schagen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Schagen",
+      "url": "/warmtepomp/schagen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schagen",
+      "url": "/gemeente/schagen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schagen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schagen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schagen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schagen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hollands Kroon",
+        "url": "/warmtepomp/hollands-kroon/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/warmtepomp/dijk-en-waard/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/warmtepomp/bergen-nh/"
+      },
+      {
+        "naam": "Den Helder",
+        "url": "/warmtepomp/den-helder/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/warmtepomp/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Schagen",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schagen heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1404,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR620079",
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 25000.0,
+        "voorwaarden": [
+          "Het gaat om een lening, geen subsidie; u betaalt het geleende bedrag terug.",
+          "De lening is minimaal € 2.500 en maximaal € 25.000 en is nooit hoger dan de kosten min andere subsidies.",
+          "U bent meerderjarig en eigenaar, huurder of kleine verhuurder van een bestaande woning in Schagen.",
+          "U vraagt de lening aan vóór de maatregelen worden uitgevoerd, met een offerte die niet ouder is dan zes maanden.",
+          "De lening wordt verstrekt door SVn na een krediettoets en alleen zolang het gemeentelijk budget toereikend is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1",
+        "geldig_vanaf": "2019-01-16",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "kan nooit meer bedragen dan € 25.000,- inclusief BTW",
+          "stapelen": "De Duurzaamheidslening kan nooit meer bedragen dan de werkelijke kosten verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten."
+        },
+        "bedrag_tekst": "lening tot € 25.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1408,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR659913",
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent de subsidie voor de reductie van energieverbruik (Verordening Reductie Energiegebruik – energievoucher Schagen 2020)",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 70.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in de gemeente Schagen.",
+          "U vraagt pas aan nadat de maatregel is uitgevoerd en betaald; factuur en betaalbewijs zijn nodig.",
+          "U moet eerst minimaal € 70,- investeren in duurzaamheidsmaatregelen.",
+          "Er wordt maar één keer subsidie per woning vastgesteld; het bedrag is eenmalig voor alle maatregelen samen.",
+          "Materialen mogen niet vóór 1 januari 2020 zijn aangekocht; geen subsidie voor maatregelen bij een aanbouw."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 261000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR659913/1",
+        "geldig_vanaf": "2021-07-08",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "van € 70,- per woning",
+          "maximum": "eenmalig maximaal € 70,-",
+          "subsidieplafond": "€ 261.000"
+        },
+        "bedrag_tekst": "€ 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1"
+      },
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent de subsidie voor de reductie van energieverbruik (Verordening Reductie Energiegebruik – energievoucher Schagen 2020)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR659913/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

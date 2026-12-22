@@ -1,0 +1,392 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "haarlemmermeer",
+  "url": "/monument/haarlemmermeer/",
+  "meta_title": "Monumentensubsidie gemeente Haarlemmermeer (2026)",
+  "meta_description": "Subsidie voor monument via de gemeente Haarlemmermeer. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Haarlemmermeer",
+      "url": "/monument/haarlemmermeer/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Haarlemmermeer",
+      "url": "/gemeente/haarlemmermeer/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/haarlemmermeer/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/haarlemmermeer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/haarlemmermeer/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/haarlemmermeer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/haarlemmermeer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/monument/amsterdam/"
+      },
+      {
+        "naam": "Aalsmeer",
+        "url": "/monument/aalsmeer/"
+      },
+      {
+        "naam": "Haarlem",
+        "url": "/monument/haarlem/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/monument/kaag-en-braassem/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/monument/lisse/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Haarlemmermeer",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Haarlemmermeer heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1384,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR682558",
+        "titel": "Uitvoeringsprogramma Erfgoedvisie gemeente Haarlemmermeer 2020-2030",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw pand is een gemeentelijk monument.",
+          "De restauratiekosten zijn minstens € 2.500.",
+          "Dien de aanvraag minstens 16 weken voor de start van de werkzaamheden in.",
+          "Begin niet met de werkzaamheden voordat de subsidie is toegekend.",
+          "De werkzaamheden vinden plaats in het deel dat in de redengevende omschrijving als waardevol is aangemerkt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR682558/1",
+        "geldig_vanaf": "2022-10-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie is maximaal 50% van de subsidiabele kosten van de restauratie."
+        },
+        "bedrag_tekst": "50% van de kosten",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1385,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR714558",
+        "titel": "Subsidieverordening restauratie en onderhoud gemeentelijk erfgoed 2024 Gemeente Haarlemmermeer",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw woning is door de gemeente aangewezen als gemeentelijk monument; u krijgt 50% van de subsidiabele kosten.",
+          "Maximum per kalenderjaar: restauratie € 12.500 (minimaal € 1.250), onderhoud € 7.500 (minimaal € 500), voorbereidende werkzaamheden € 10.000 (minimaal € 250).",
+          "Monumentenproject (restauratiekosten minimaal € 100.000): € 50.000 tot € 70.000 per kalenderjaar, maximaal twee opeenvolgende jaren per vijf jaar.",
+          "Vraag de subsidie aan voordat de werkzaamheden beginnen; meld de start minimaal twee weken van tevoren.",
+          "U onderhoudt het monument 15 jaar in goede staat; één aanvraag per type werkzaamheid en één subsidie per monument per jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR714558/1",
+        "geldig_vanaf": "2024-01-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 50% van de subsidiabele kosten van de restauratiewerkzaamheden.",
+          "stapelen": "Kosten die door derden worden vergoed of waarvoor op grond van enige andere regeling subsidie kan worden verkregen of reeds is verkregen zijn geen subsidiabele kosten."
+        },
+        "bedrag_tekst": "50% van de kosten",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 14,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR603235",
+        "titel": "Uitvoeringsregeling subsidie herbestemming, restauratie en verduurzaming monumenten Noord-Holland 2017",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 350000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een rijks-, provinciaal of (onder voorwaarden) gemeentelijk monument in Noord-Holland.",
+          "Het is een lening via het Nationaal Restauratiefonds, die u binnen zes maanden na toekenning moet aanvragen.",
+          "De subsidie moet minimaal € 10.000 bedragen.",
+          "Vraag aan voordat het werk klaar is; voor verduurzaming is een energiescan nodig.",
+          "Rijksmonumenten komen alleen in aanmerking voor herbestemming, als ze niet voor bewoning zijn gebouwd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR603235/4",
+        "geldig_vanaf": "2026-03-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt maximaal €350.000,-",
+          "stapelen": "indien reeds uit andere hoofde subsidie wordt verstrekt voor dezelfde subsidiabele kosten, slechts een zodanig bedrag aan subsidie verstrekt dat het totale bedrag aan subsidies niet meer bedraagt dan op grond van artikel 53"
+        },
+        "bedrag_tekst": "lening tot € 350.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 15,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR699326",
+        "titel": "Uitvoeringsregeling subsidie onderhoud provinciale monumenten Noord-Holland 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 18500.0,
+        "voorwaarden": [
+          "Het moet gaan om een provinciaal monument dat in het provinciale erfgoedregister staat.",
+          "U vraagt achteraf subsidie aan voor onderhoud dat al is uitgevoerd en afgerond; de facturen en betaalbewijzen zijn niet ouder dan 24 maanden.",
+          "U levert een inspectierapport mee dat niet ouder is dan 3 jaar en waaruit blijkt dat het onderhoud nodig was.",
+          "Het monument mag niet in slechte staat verkeren en er mag in het jaar voor uw aanvraag geen provinciale subsidie voor zijn verstrekt.",
+          "Subsidies lager dan € 5.000,- worden niet verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699326/2",
+        "geldig_vanaf": "2025-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 50% van de subsidiabele kosten tot maximaal € 18.500,-.",
+          "maximum": "De subsidie bedraagt 50% van de subsidiabele kosten tot maximaal € 18.500,-."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 18.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 16,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR699289",
+        "titel": "Uitvoeringsregeling subsidie restauratie provinciale monumenten Noord-Holland 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 200000.0,
+        "voorwaarden": [
+          "Het gebouw moet ingeschreven staan in het provinciale erfgoedregister van Noord-Holland.",
+          "U bent eigenaar of beheerder van het monument (is dat niet de eigenaar, dan is toestemming van de eigenaar nodig).",
+          "U heeft een inspectierapport (maximaal 3 jaar oud) waaruit blijkt dat de restauratie technisch urgent is.",
+          "U vraagt aan voordat de werkzaamheden zijn uitgevoerd en heeft een onherroepelijke omgevingsvergunning, indien vereist.",
+          "Subsidies lager dan € 5.000 worden niet verstrekt; voor dezelfde activiteit is binnen 10 jaar geen eerdere subsidie verleend."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699289/2",
+        "geldig_vanaf": "2025-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 40% van de subsidiabele kosten tot maximaal € 200.000,-.",
+          "maximum": "De subsidie bedraagt 40% van de subsidiabele kosten tot maximaal € 200.000,-."
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 200.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Beleid monumentale en waardevolle bomen Haarlemmermeer 2021",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR686821/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Uitvoeringsprogramma Erfgoedvisie gemeente Haarlemmermeer 2020-2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR682558/1"
+      },
+      {
+        "titel": "Subsidieverordening restauratie en onderhoud gemeentelijk erfgoed 2024 Gemeente Haarlemmermeer",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR714558/1"
+      },
+      {
+        "titel": "Beleid monumentale en waardevolle bomen Haarlemmermeer 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR686821/1"
+      },
+      {
+        "titel": "Uitvoeringsregeling subsidie herbestemming, restauratie en verduurzaming monumenten Noord-Holland 2017",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR603235/4"
+      },
+      {
+        "titel": "Uitvoeringsregeling subsidie onderhoud provinciale monumenten Noord-Holland 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699326/2"
+      },
+      {
+        "titel": "Uitvoeringsregeling subsidie restauratie provinciale monumenten Noord-Holland 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699289/2"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tilburg",
+  "url": "/zonnepanelen/tilburg/",
+  "meta_title": "Zonnepanelensubsidie gemeente Tilburg (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Tilburg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Tilburg",
+      "url": "/zonnepanelen/tilburg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tilburg",
+      "url": "/gemeente/tilburg/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tilburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tilburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tilburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tilburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tilburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oisterwijk",
+        "url": "/zonnepanelen/oisterwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/zonnepanelen/loon-op-zand/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/zonnepanelen/gilze-en-rijen/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/zonnepanelen/goirle/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/zonnepanelen/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Tilburg",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Tilburg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 26.0
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 30.0
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 34.6
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 35.5
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 49.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

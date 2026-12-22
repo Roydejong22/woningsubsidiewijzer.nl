@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leidschendam-voorburg",
+  "url": "/zonnepanelen/leidschendam-voorburg/",
+  "meta_title": "Zonnepanelensubsidie gemeente Leidschendam-Voorburg (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Leidschendam-Voorburg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Leidschendam-Voorburg",
+      "url": "/zonnepanelen/leidschendam-voorburg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leidschendam-Voorburg",
+      "url": "/gemeente/leidschendam-voorburg/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leidschendam-voorburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/zonnepanelen/zoetermeer/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/zonnepanelen/voorschoten/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/zonnepanelen/wassenaar/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Leidschendam-Voorburg",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Leidschendam-Voorburg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 6.8
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 19.9
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 37.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 47.8
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 47.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

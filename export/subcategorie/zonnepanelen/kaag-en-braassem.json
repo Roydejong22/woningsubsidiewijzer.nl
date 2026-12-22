@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "kaag-en-braassem",
+  "url": "/zonnepanelen/kaag-en-braassem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Kaag en Braassem (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Kaag en Braassem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Kaag en Braassem",
+      "url": "/zonnepanelen/kaag-en-braassem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Kaag en Braassem",
+      "url": "/gemeente/kaag-en-braassem/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kaag-en-braassem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kaag-en-braassem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kaag-en-braassem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kaag-en-braassem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kaag-en-braassem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/zonnepanelen/haarlemmermeer/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/zonnepanelen/nieuwkoop/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Aalsmeer",
+        "url": "/zonnepanelen/aalsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Kaag en Braassem",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Kaag en Braassem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 11.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 31.4
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 31.6
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 37.0
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 37.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

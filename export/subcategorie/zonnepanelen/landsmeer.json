@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "landsmeer",
+  "url": "/zonnepanelen/landsmeer/",
+  "meta_title": "Zonnepanelensubsidie gemeente Landsmeer (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Landsmeer: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Landsmeer",
+      "url": "/zonnepanelen/landsmeer/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Landsmeer",
+      "url": "/gemeente/landsmeer/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/landsmeer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/landsmeer/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/landsmeer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/landsmeer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/landsmeer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waterland",
+        "url": "/zonnepanelen/waterland/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/zonnepanelen/oostzaan/"
+      },
+      {
+        "naam": "Amsterdam",
+        "url": "/zonnepanelen/amsterdam/"
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/zonnepanelen/purmerend/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Landsmeer",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Landsmeer nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Gemeentelijke Subsidieregeling duurzame energie 2010",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR28984/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 7.4
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 10.4
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 23.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 27.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 39.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Gemeentelijke Subsidieregeling duurzame energie 2010",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR28984/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

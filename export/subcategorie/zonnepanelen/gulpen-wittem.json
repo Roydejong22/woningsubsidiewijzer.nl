@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gulpen-wittem",
+  "url": "/zonnepanelen/gulpen-wittem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Gulpen-Wittem (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Gulpen-Wittem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Gulpen-Wittem",
+      "url": "/zonnepanelen/gulpen-wittem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gulpen-Wittem",
+      "url": "/gemeente/gulpen-wittem/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gulpen-wittem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gulpen-wittem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gulpen-wittem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gulpen-wittem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gulpen-wittem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/zonnepanelen/eijsden-margraten/"
+      },
+      {
+        "naam": "Vaals",
+        "url": "/zonnepanelen/vaals/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/zonnepanelen/voerendaal/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Gulpen-Wittem",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Gulpen-Wittem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 6.8
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 15.7
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 68.8
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 78.5
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 113.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gooise-meren",
+  "url": "/zonnepanelen/gooise-meren/",
+  "meta_title": "Zonnepanelensubsidie gemeente Gooise Meren (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Gooise Meren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Gooise Meren",
+      "url": "/zonnepanelen/gooise-meren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gooise Meren",
+      "url": "/gemeente/gooise-meren/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gooise-meren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gooise-meren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gooise-meren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gooise-meren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gooise-meren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/zonnepanelen/amsterdam/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/zonnepanelen/hilversum/"
+      },
+      {
+        "naam": "Huizen",
+        "url": "/zonnepanelen/huizen/"
+      },
+      {
+        "naam": "Diemen",
+        "url": "/zonnepanelen/diemen/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/zonnepanelen/laren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Gooise Meren",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Gooise Meren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 9.0
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 10.6
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 19.6
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 22.2
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 23.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

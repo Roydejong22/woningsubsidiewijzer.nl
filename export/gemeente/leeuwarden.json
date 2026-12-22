@@ -1,0 +1,189 @@
+{
+  "paginatype": "gemeente",
+  "slug": "leeuwarden",
+  "url": "/gemeente/leeuwarden/",
+  "meta_title": "Subsidie verduurzaming gemeente Leeuwarden (2026)",
+  "meta_description": "Subsidie van de gemeente Leeuwarden voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    {
+      "naam": "Leeuwarden",
+      "url": "/gemeente/leeuwarden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leeuwarden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leeuwarden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leeuwarden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leeuwarden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waadhoeke",
+        "url": "/gemeente/waadhoeke/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/gemeente/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/gemeente/sudwest-fryslan/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/gemeente/smallingerland/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/gemeente/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Leeuwarden",
+    "cbs_code": "GM0080",
+    "provincie": "Fryslân",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/leeuwarden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.150",
+          "maximaal € 2.500",
+          "lening tot € 7.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leeuwarden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 7.500"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leeuwarden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.150",
+          "maximaal € 2.500",
+          "lening tot € 7.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leeuwarden/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leeuwarden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 7.500"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/leeuwarden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.500",
+          "lening"
+        ]
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

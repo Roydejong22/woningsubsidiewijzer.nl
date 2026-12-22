@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "almelo",
+  "url": "/zonnepanelen/almelo/",
+  "meta_title": "Zonnepanelensubsidie gemeente Almelo (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Almelo. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Almelo",
+      "url": "/zonnepanelen/almelo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Almelo",
+      "url": "/gemeente/almelo/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/almelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/almelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/almelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/almelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/almelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/zonnepanelen/tubbergen/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/zonnepanelen/borne/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/zonnepanelen/hof-van-twente/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Almelo",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Almelo.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 6.7
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 11.8
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 16.5
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 27.1
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 30.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

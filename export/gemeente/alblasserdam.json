@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "alblasserdam",
+  "url": "/gemeente/alblasserdam/",
+  "meta_title": "Subsidie verduurzaming gemeente Alblasserdam (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Alblasserdam: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Alblasserdam",
+      "url": "/gemeente/alblasserdam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alblasserdam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alblasserdam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alblasserdam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alblasserdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alblasserdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alblasserdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/gemeente/molenlanden/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/gemeente/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/gemeente/papendrecht/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/gemeente/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Alblasserdam",
+    "cbs_code": "GM0482",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/alblasserdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alblasserdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alblasserdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alblasserdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alblasserdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/alblasserdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

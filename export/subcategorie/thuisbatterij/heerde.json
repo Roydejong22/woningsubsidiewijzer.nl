@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heerde",
+  "url": "/thuisbatterij/heerde/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heerde (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Heerde: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heerde",
+      "url": "/thuisbatterij/heerde/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heerde",
+      "url": "/gemeente/heerde/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heerde/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heerde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heerde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heerde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heerde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/thuisbatterij/olst-wijhe/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/thuisbatterij/epe/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/thuisbatterij/oldebroek/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/thuisbatterij/hattem/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/thuisbatterij/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heerde",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Heerde nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 29.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 32.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 43.6
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 66.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 68.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

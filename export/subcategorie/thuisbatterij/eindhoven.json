@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "eindhoven",
+  "url": "/thuisbatterij/eindhoven/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Eindhoven (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Eindhoven: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Eindhoven",
+      "url": "/thuisbatterij/eindhoven/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Eindhoven",
+      "url": "/gemeente/eindhoven/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/eindhoven/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eindhoven/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eindhoven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eindhoven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veldhoven",
+        "url": "/thuisbatterij/veldhoven/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/thuisbatterij/waalre/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/thuisbatterij/son-en-breugel/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Eindhoven",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Eindhoven nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 62.8
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 78.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 79.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 90.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 93.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

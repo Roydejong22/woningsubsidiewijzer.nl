@@ -1,0 +1,143 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rozendaal",
+  "url": "/zonnepanelen/rozendaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Rozendaal (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor zonnepanelen via de gemeente Rozendaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Rozendaal",
+      "url": "/zonnepanelen/rozendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rozendaal",
+      "url": "/gemeente/rozendaal/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rozendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rozendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rozendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rozendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rozendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rheden",
+        "url": "/zonnepanelen/rheden/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/zonnepanelen/brummen/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/zonnepanelen/westervoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Rozendaal",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rozendaal heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1303,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR633928",
+        "titel": "Verordening van het college van burgemeester en wethouders van de gemeente Rozendaal houdende regels omtrent subsidie energietransitie bestaande woningen",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 33.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de bestaande woning in Rozendaal en bent eigenaar.",
+          "Vraag de subsidie aan vóórdat u de maatregelen laat uitvoeren, met een offerte of koopovereenkomst.",
+          "De minimale investering is € 1.000,- per woning; per woning kunt u maar één keer aanvragen.",
+          "Een gespecialiseerd bedrijf moet de maatregelen installeren, en de isolatie of het glas moet aan de Rc- of U-waarde in de lijst voldoen.",
+          "Voer het werk binnen een jaar uit en dien binnen vier maanden na afronding de gereedmelding in met facturen en betaalbewijzen."
+        ],
+        "startdatum": "2020-01-01",
+        "deadline": null,
+        "subsidieplafond": 300000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR633928/1",
+        "geldig_vanaf": "2019-12-25",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "33% van de investering",
+          "maximum": "Het maximum subsidiebedrag bedraagt € 1.000,- per woning.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend met ingang van 1 januari 2020",
+          "subsidieplafond": "€ 300.000,-",
+          "stapelen": "Er wordt geen subsidie verstrekt als via andere regelingen al subsidie is verkregen voor dezelfde activiteiten."
+        },
+        "bedrag_tekst": "33% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening van het college van burgemeester en wethouders van de gemeente Rozendaal houdende regels omtrent subsidie energietransitie bestaande woningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR633928/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

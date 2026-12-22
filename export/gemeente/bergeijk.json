@@ -1,0 +1,150 @@
+{
+  "paginatype": "gemeente",
+  "slug": "bergeijk",
+  "url": "/gemeente/bergeijk/",
+  "meta_title": "Subsidie verduurzaming gemeente Bergeijk (2026)",
+  "meta_description": "Subsidie van de gemeente Bergeijk voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Bergeijk",
+      "url": "/gemeente/bergeijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergeijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergeijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergeijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergeijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergeijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergeijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Valkenswaard",
+        "url": "/gemeente/valkenswaard/"
+      },
+      {
+        "naam": "Eersel",
+        "url": "/gemeente/eersel/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/gemeente/veldhoven/"
+      },
+      {
+        "naam": "Bladel",
+        "url": "/gemeente/bladel/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/gemeente/waalre/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Bergeijk",
+    "cbs_code": "GM1724",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/bergeijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergeijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 750"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergeijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergeijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergeijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/bergeijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

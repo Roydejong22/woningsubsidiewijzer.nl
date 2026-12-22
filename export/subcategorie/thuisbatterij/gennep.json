@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gennep",
+  "url": "/thuisbatterij/gennep/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Gennep (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Gennep: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Gennep",
+      "url": "/thuisbatterij/gennep/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gennep",
+      "url": "/gemeente/gennep/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gennep/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gennep/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gennep/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gennep/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gennep/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/thuisbatterij/land-van-cuijk/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/thuisbatterij/bergen-li/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/thuisbatterij/mook-en-middelaar/"
+      },
+      {
+        "naam": "Berg en Dal",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/thuisbatterij/heumen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Gennep",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Gennep nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 37.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 51.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 69.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 85.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 86.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

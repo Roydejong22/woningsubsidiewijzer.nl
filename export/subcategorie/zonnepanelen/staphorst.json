@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "staphorst",
+  "url": "/zonnepanelen/staphorst/",
+  "meta_title": "Zonnepanelensubsidie gemeente Staphorst (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Staphorst. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Staphorst",
+      "url": "/zonnepanelen/staphorst/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Staphorst",
+      "url": "/gemeente/staphorst/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/staphorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/staphorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/staphorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/staphorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/staphorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meppel",
+        "url": "/zonnepanelen/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/zonnepanelen/zwartewaterland/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/zonnepanelen/dalfsen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Staphorst",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Staphorst.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 14.1
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 25.4
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 33.6
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 37.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

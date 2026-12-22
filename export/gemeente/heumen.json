@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "heumen",
+  "url": "/gemeente/heumen/",
+  "meta_title": "Subsidie verduurzaming gemeente Heumen (2026)",
+  "meta_description": "Subsidie van de gemeente Heumen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Heumen",
+      "url": "/gemeente/heumen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heumen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heumen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heumen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heumen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heumen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heumen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/gemeente/land-van-cuijk/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/gemeente/nijmegen/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/gemeente/wijchen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/gemeente/mook-en-middelaar/"
+      },
+      {
+        "naam": "Berg en Dal",
+        "url": "/gemeente/berg-en-dal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Heumen",
+    "cbs_code": "GM0252",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/heumen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heumen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heumen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heumen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heumen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/heumen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

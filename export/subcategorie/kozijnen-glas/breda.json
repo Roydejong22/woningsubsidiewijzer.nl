@@ -1,0 +1,312 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "breda",
+  "url": "/kozijnen-glas/breda/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Breda (2026)",
+  "meta_description": "Subsidie tot € 8.500 voor kozijnen en glas via de gemeente Breda. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Breda",
+      "url": "/kozijnen-glas/breda/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Breda",
+      "url": "/gemeente/breda/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/breda/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/breda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/breda/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/breda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/kozijnen-glas/alphen-chaam/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/kozijnen-glas/etten-leur/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/kozijnen-glas/oosterhout/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/kozijnen-glas/zundert/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/kozijnen-glas/drimmelen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Breda",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Breda heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 685,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR717538",
+        "titel": "Subsidieregeling VHF2 verduurzamingsprojecten gespikkeld bezit omgeving Achtervang (Brabantpark-Oost)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 8500.0,
+        "voorwaarden": [
+          "Uw grondgebonden koopwoning staat op een adres uit de straat- en huisnummerlijst van de regeling (Achtervang en omgeving, Brabantpark-Oost).",
+          "De WOZ-waarde in 2024 (peildatum 1-1-2023) is maximaal € 405.000.",
+          "Verhuurt u de woning en bezit u vier of meer panden, dan krijgt u geen subsidie.",
+          "U voert het werk uit tussen 1 september 2024 en 31 december 2027, volgens de ISDE-eisen voor isolatie, en toont het resultaat aan met een definitief energielabel.",
+          "Het maximum van € 8.500 geldt voor alle maatregelen samen; bij uw aanvraag stuurt u een door u en de aannemer getekende offerte, een factuur of een opdrachtbevestiging mee."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 1100000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717538/3",
+        "geldig_vanaf": "2026-04-03",
+        "geldig_tot": "2028-06-30",
+        "citaten": {
+          "bedrag": "is maximaal gelijk aan 50% van het totale bedrag aan renovatiewerkzaamheden",
+          "maximum": "De subsidie bedraagt per aanvraag maximaal € 8.500,-",
+          "deadline": "Subsidie kan worden aangevraagd vanaf de dag na bekendmaking van deze regeling tot en met 31 december 2026.",
+          "subsidieplafond": "Het subsidieplafond op grond van deze regeling is in totaal € 1.100.000,-."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 8.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 687,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR722626",
+        "titel": "Subsidieregeling Verduurzamen woningen Doornbos-Linie 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 19000.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een woning in postcodegebied 4816 met een WOZ-waarde van maximaal € 390.000 (peildatum 1 januari 2022).",
+          "Het maximum geldt per adres voor alle maatregelen samen: € 19.000 voor een grondgebonden woning en € 9.500 voor een appartement.",
+          "Na isolatie haalt uw woning minimaal label B (C bij bouwjaar tot en met 1945), gaat het label 3 stappen omhoog of voldoet u aan de isolatiestandaard; had u al label B (of C) of hoger, dan voldoet u ook.",
+          "De isolatie voldoet aan de ISDE-isolatiewaarden en wordt uitgevoerd van 1 oktober 2024 tot en met 31 december 2027.",
+          "Bij de aanvraag hoort een rapport van een erkend energieprestatie-adviseur (bij een vervolgaanvraag soms niet nodig)."
+        ],
+        "startdatum": "2025-01-02",
+        "deadline": "2025-12-31",
+        "subsidieplafond": 1000000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722626/2",
+        "geldig_vanaf": "2025-03-28",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie is maximaal 50% van de totale kosten van de maatregel.",
+          "maximum": "Op één adres kan maximaal € 19.000,- subsidie worden aangevraagd per grondgebonden woning.",
+          "startdatum": "Subsidie kan worden aangevraagd in de periode 2 januari 2025 tot en met 31 december 2025.",
+          "deadline": "Subsidie kan worden aangevraagd in de periode 2 januari 2025 tot en met 31 december 2025.",
+          "subsidieplafond": "Het maximale subsidiebedrag (subsidieplafond) voor 2025 is € 1.000.000,-."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 19.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 689,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR722715",
+        "titel": "Subsidieregeling Verduurzamen woningen Hoge Vucht 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 19000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning, in postcodegebied 4826 of 4827, met een WOZ-waarde van hoogstens €390.000 (peildatum 1 januari 2022).",
+          "U krijgt hoogstens 50% van de kosten; het maximum voor alle maatregelen samen is €19.000 per grondgebonden woning en €9.500 per appartement.",
+          "Na de isolatie haalt de woning een vereist energieniveau, bijvoorbeeld 3 labelstappen beter, label B (C bij bouw tot en met 1945) of de isolatiestandaard.",
+          "Bij de aanvraag hoort in principe een rapport van een erkend energieadviseur; de isolatie voldoet aan de ISDE-isolatiewaarden.",
+          "Kunt u als appartementsbewoner subsidie krijgen uit de VvE-regeling Hoge Vucht, dan geldt deze regeling niet voor u."
+        ],
+        "startdatum": "2025-01-02",
+        "deadline": "2025-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722715/2",
+        "geldig_vanaf": "2025-03-28",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie is maximaal 50% van de totale kosten van de maatregel.",
+          "maximum": "Op één adres kan maximaal € 19.000,- subsidie worden aangevraagd per grondgebonden woning.",
+          "startdatum": "Subsidie kan worden aangevraagd in de periode 2 januari 2025 tot en met 31 december 2025.",
+          "deadline": "Subsidie kan worden aangevraagd in de periode 2 januari 2025 tot en met 31 december 2025."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 19.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2026",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741810/11"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Doornbos-Linie Breda 2023",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR690901/3"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Hoge Vucht Breda 2024",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699751/3"
+      },
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2027",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764784/4"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling VHF2 verduurzamingsprojecten gespikkeld bezit omgeving Achtervang (Brabantpark-Oost)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717538/3"
+      },
+      {
+        "titel": "Subsidieregeling Verduurzamen woningen Doornbos-Linie 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722626/2"
+      },
+      {
+        "titel": "Subsidieregeling Verduurzamen woningen Hoge Vucht 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722715/2"
+      },
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741810/11"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Doornbos-Linie Breda 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR690901/3"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Hoge Vucht Breda 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699751/3"
+      },
+      {
+        "titel": "Algemene subsidieregeling gemeente Breda 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764784/4"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

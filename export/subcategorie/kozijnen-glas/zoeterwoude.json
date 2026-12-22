@@ -1,0 +1,231 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zoeterwoude",
+  "url": "/kozijnen-glas/zoeterwoude/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Zoeterwoude (2026)",
+  "meta_description": "Subsidie tot € 1.600 voor kozijnen en glas via de gemeente Zoeterwoude. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Zoeterwoude",
+      "url": "/kozijnen-glas/zoeterwoude/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zoeterwoude",
+      "url": "/gemeente/zoeterwoude/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zoeterwoude/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zoeterwoude/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zoeterwoude/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zoeterwoude/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/kozijnen-glas/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/kozijnen-glas/leiden/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/kozijnen-glas/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/kozijnen-glas/zoetermeer/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/kozijnen-glas/leiderdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Zoeterwoude",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zoeterwoude heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 619,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746366",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zoeterwoude 2024-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1600.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in Zoeterwoude (of gaat dat direct na de renovatie doen); VvE's kunnen ook aanvragen.",
+          "De WOZ-waarde is maximaal € 524.000 (peildatum 1 januari 2024); bij VvE's mag maximaal 20% van de woningen daarboven zitten.",
+          "Minstens twee bouwdelen (vloer/bodem, gevel/spouw, dak/zolder, ramen/deuren) zijn niet of slecht geïsoleerd.",
+          "De maatregel is uitgevoerd tussen 1 januari 2024 en 31 december 2027 en voldoet aan de minimale isolatiewaarden en oppervlaktes van de ISDE (VvE: SVVE).",
+          "Het maximum van € 1.600 geldt per woning voor alle maatregelen samen; aanvragen worden op volgorde van binnenkomst behandeld tot het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 472130.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746366/1",
+        "geldig_vanaf": "2025-11-11",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal 1600 euro per woning.",
+          "subsidieplafond": "een subsidieplafond gelijk aan de door Rijksdienst voor Ondernemend Nederland beschikbaar gestelde middelen van maximaal 472.130 euro."
+        },
+        "bedrag_tekst": "maximaal € 1.600",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1494,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR443701",
+        "titel": "Verordening van de gemeenteraad van de gemeente Zoeterwoude houdende regels omtrent subsidie Subsidieverordening Duurzaam Zoeterwoude 2017 -2018",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "Vraag de subsidie aan voordat u met het werk begint; start u eerder, dan kan de aanvraag worden afgewezen.",
+          "Isolatie: 25% van de materiaalkosten (bij uitbesteding incl. arbeid), met een maximum per m² van €10 (bodem, vloer, spouwmuur), €20 (dak) of €30 (gevel). Glas: HR++ max. €35 per m², triple max. €45 per m². Het laagste bedrag geldt.",
+          "Zonnepanelen: 15% van de kosten, met een maximum van €0,25 per Wattpiek. Warmtepomp: 25%, max. €750 (lucht/water, water/water, grond) of €500 (hybride).",
+          "Per woning is de subsidie maximaal €2500; eerdere gemeentelijke subsidie uit 2012-2016 wordt hierop in mindering gebracht.",
+          "U woont in een woning in Zoeterwoude als eigenaar-bewoner, of huurt met toestemming van de verhuurder."
+        ],
+        "startdatum": "2017-02-23",
+        "deadline": null,
+        "subsidieplafond": 140000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR443701/2",
+        "geldig_vanaf": "2018-11-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Echter, nooit meer dan € 1000,- per maatregel.",
+          "startdatum": "Deze verordening treedt in werking op 23 februari 2017",
+          "subsidieplafond": "voor 2018 € 140.000,-"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zoeterwoude 2024-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746366/1"
+      },
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Zoeterwoude houdende regels omtrent subsidie Subsidieverordening Duurzaam Zoeterwoude 2017 -2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR443701/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

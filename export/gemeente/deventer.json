@@ -1,0 +1,150 @@
+{
+  "paginatype": "gemeente",
+  "slug": "deventer",
+  "url": "/gemeente/deventer/",
+  "meta_title": "Subsidie verduurzaming gemeente Deventer (2026)",
+  "meta_description": "Subsidie van de gemeente Deventer voor: isolatie, zonnepanelen, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Deventer",
+      "url": "/gemeente/deventer/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/deventer/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deventer/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/deventer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deventer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/deventer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lochem",
+        "url": "/gemeente/lochem/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/gemeente/voorst/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/gemeente/olst-wijhe/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/gemeente/rijssen-holten/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/gemeente/raalte/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Deventer",
+    "cbs_code": "GM0150",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/deventer/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.300",
+          "maximaal € 4.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/deventer/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deventer/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.300"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/deventer/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deventer/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/deventer/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 150.000",
+          "30% van de kosten, maximaal € 3.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

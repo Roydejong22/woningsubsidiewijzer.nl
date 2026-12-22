@@ -1,0 +1,240 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "aa-en-hunze",
+  "url": "/isolatie/aa-en-hunze/",
+  "meta_title": "Isolatiesubsidie gemeente Aa en Hunze (2026)",
+  "meta_description": "Subsidie tot € 10.500 voor isolatie via de gemeente Aa en Hunze. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Aa en Hunze",
+      "url": "/isolatie/aa-en-hunze/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Aa en Hunze",
+      "url": "/gemeente/aa-en-hunze/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/aa-en-hunze/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aa-en-hunze/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/aa-en-hunze/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aa-en-hunze/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aa-en-hunze/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/isolatie/borger-odoorn/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/isolatie/tynaarlo/"
+      },
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/isolatie/midden-drenthe/"
+      },
+      {
+        "naam": "Assen",
+        "url": "/isolatie/assen/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/isolatie/stadskanaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Aa en Hunze",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Aa en Hunze heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 898,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723040",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Aa en Hunze 2024-2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in de gemeente Aa en Hunze.",
+          "Uw geregistreerd inkomen blijft onder de inkomensgrens voor sociale huur (meerpersoonshuishouden); voor 2024 was dat € 52.671.",
+          "U hebt een energiesubsidieadvies van een aangewezen energieadviseur nodig, en een erkend bedrijf voert het werk uit.",
+          "Aanvragen kan vóór of na het werk; na het werk uiterlijk zes maanden na de factuurdatum, vooraf moet het werk binnen 18 maanden na de beschikking klaar zijn.",
+          "Het maximum van € 4.000 geldt per adres voor alle maatregelen samen, inclusief eerdere subsidie uit deze regeling of haar voorloper."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3250000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723040/2",
+        "geldig_vanaf": "2025-02-12",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Voor elk adres waarvoor een aanvraag wordt ingediend bedraagt de in totaal aan te vragen subsidie maximaal € 4.000,--",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op een maximumbedrag van € 3.250.000,--",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, zoals de Isolatiesubsidie Drenthe, ISDE subsidie en de Subsidieregeling verduurzaming Volkshuisvesting Drenthe"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1655,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR697802",
+        "titel": "Subsidieregeling Volkshuisvestingfonds woningeigenaren ‘Aa en Hunze – Wijk van de Toekomst Gieten’",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 10500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar en hoofdbewoner) in postcodegebied 9461 (Gieten).",
+          "De woning heeft bouwjaar 1993 of ouder en een WOZ-waarde tot en met € 300.000.",
+          "Het energielabel verbetert met minstens 3 labelstappen of tot minimaal label B.",
+          "Een eigen bijdrage van 25% van de kosten incl. btw geldt; het maximum van € 10.500 is per adres.",
+          "U vraagt aan vóór de start van de werkzaamheden; een bij de KvK geregistreerde aannemer voert ze uit."
+        ],
+        "startdatum": "2023-07-04",
+        "deadline": null,
+        "subsidieplafond": 1575000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR697802/2",
+        "geldig_vanaf": "2025-09-13",
+        "geldig_tot": "2031-06-30",
+        "citaten": {
+          "maximum": "bedraagt de subsidie maximaal € 10.500,-",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend vanaf dinsdag 4 juli 2023.",
+          "subsidieplafond": "€ 1.575.000,-"
+        },
+        "bedrag_tekst": "maximaal € 10.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1110,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Aa en Hunze 2024-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723040/2"
+      },
+      {
+        "titel": "Subsidieregeling Volkshuisvestingfonds woningeigenaren ‘Aa en Hunze – Wijk van de Toekomst Gieten’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR697802/2"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

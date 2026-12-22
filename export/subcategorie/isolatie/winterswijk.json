@@ -1,0 +1,314 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "winterswijk",
+  "url": "/isolatie/winterswijk/",
+  "meta_title": "Isolatiesubsidie gemeente Winterswijk (2026)",
+  "meta_description": "Subsidie tot € 1.400 voor isolatie via de gemeente Winterswijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Winterswijk",
+      "url": "/isolatie/winterswijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Winterswijk",
+      "url": "/gemeente/winterswijk/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/winterswijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/winterswijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/winterswijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/winterswijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/winterswijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oost Gelre",
+        "url": "/isolatie/oost-gelre/"
+      },
+      {
+        "naam": "Aalten",
+        "url": "/isolatie/aalten/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/isolatie/berkelland/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/isolatie/haaksbergen/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/isolatie/oude-ijsselstreek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Winterswijk",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Winterswijk heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 288,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760157",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie III, 2026-2027 gemeente Winterswijk",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Winterswijk, gebouwd vóór 2019, met een WOZ-waarde (2022) lager dan € 477.000.",
+          "Uw woning heeft energielabel D t/m G of minimaal twee slecht geïsoleerde onderdelen, of u voert minimaal twee verschillende maatregelen uit.",
+          "U vraagt aan na uitvoering en betaling, met facturen en bewijs; werk en factuur dateren van 1 januari 2025 of later.",
+          "U kreeg voor deze woning niet eerder subsidie via de Lokale Aanpak Isolatie; het aan te vragen bedrag is minimaal € 250 (maximaal € 1.400 per woning voor alle maatregelen samen).",
+          "Zelf klussen mag alleen bij bepaalde maatregelen (vanaf 1 maart 2027 minder); de maatregelen moeten aan de technische eisen van de Maatregelenlijst voldoen."
+        ],
+        "startdatum": null,
+        "deadline": "2027-05-31",
+        "subsidieplafond": 1500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760157/2",
+        "geldig_vanaf": "2026-11-04",
+        "geldig_tot": "2027-05-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt maximaal 70% van de kosten van de Energiebesparende maatregel(en).",
+          "maximum": "De subsidie bedraagt maximaal € 1.400,- inclusief BTW per Woning.",
+          "deadline": "Aanvragen na 31 mei 2027 worden niet in behandeling genomen.",
+          "subsidieplafond": "geldt een Subsidieplafond van € 1.500.000,-.",
+          "stapelen": "Gemeentelijke (subsidie)regelingen voor Energiebesparende maatregelen mogen gecombineerd worden, maar een Aanvrager kan nooit meer dan 100 procent van de kosten gesubsidieerd krijgen."
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 290,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR319375",
+        "titel": "Subsidieverordening Isoleren zonder asbest 2013 – 2014",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "De subsidie is maximaal één derde van de kosten voor asbestverwijdering; u moet op dezelfde plek isoleren (Rd minimaal 2,5).",
+          "U woont zelf in uw eigen woning in Winterswijk, opgeleverd vóór 1 januari 1980.",
+          "U vraagt vooraf aan, met offertes en een asbestinventarisatierapport van een gecertificeerd bedrijf.",
+          "De maatregel moet tussen 4 januari 2013 en 1 augustus 2014 zijn uitgevoerd (factuurdatum telt).",
+          "Verplichte maatregelen en eigen arbeid en materieel krijgen geen subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2014-07-01",
+        "subsidieplafond": 51000.0,
+        "stapelen": "ja",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR319375/1",
+        "geldig_vanaf": "2013-12-18",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 3.000,-",
+          "deadline": "Het aanvraagformulier moet uiterlijk 1 juli 2014 bij de gemeente zijn ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor de periode 4 januari 2013 tot en met 30 september 2014 bedraagt € 51.000,-.",
+          "stapelen": "De subsidie mag gecombineerd worden met de subsidie ‘Achterhoek Bespaart 2013-2014’."
+        },
+        "bedrag_tekst": "maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1310,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR369894",
+        "titel": "Subsidieverordening Achterhoek bespaart 2015",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U woont zelf in de koopwoning in Winterswijk en staat daar ingeschreven.",
+          "U krijgt één derde van de betaalde kosten, samen maximaal € 500 per woning (tot € 750 met de burenbonus bij minimaal zes gezamenlijke aanvragers).",
+          "Voor het maximum moet de investering minimaal € 1.500 zijn.",
+          "De maatregel moet tussen 2 maart 2015 en 16 december 2015 zijn uitgevoerd (factuurdatum).",
+          "Maatregelen die wettelijk verplicht zijn komen niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": "2015-10-01",
+        "subsidieplafond": 50000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR369894/1",
+        "geldig_vanaf": "2015-06-18",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 500,-",
+          "deadline": "De uiterste aanvraagdatum voor een subsidie is 1 oktober 2015.",
+          "subsidieplafond": "bedraagt € 50.000,-"
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie III, 2026-2027 gemeente Winterswijk",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760157/2"
+      },
+      {
+        "titel": "Subsidieverordening Isoleren zonder asbest 2013 – 2014",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR319375/1"
+      },
+      {
+        "titel": "Subsidieverordening Achterhoek bespaart 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR369894/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

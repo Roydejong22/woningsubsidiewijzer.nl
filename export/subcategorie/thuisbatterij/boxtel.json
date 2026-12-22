@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "boxtel",
+  "url": "/thuisbatterij/boxtel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Boxtel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Boxtel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Boxtel",
+      "url": "/thuisbatterij/boxtel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Boxtel",
+      "url": "/gemeente/boxtel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/boxtel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/boxtel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/boxtel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/boxtel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/boxtel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/thuisbatterij/meierijstad/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/thuisbatterij/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/thuisbatterij/oisterwijk/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/thuisbatterij/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Boxtel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Boxtel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 73.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 74.8
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 79.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 82.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 88.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

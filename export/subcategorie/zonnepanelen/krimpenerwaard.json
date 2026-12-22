@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "krimpenerwaard",
+  "url": "/zonnepanelen/krimpenerwaard/",
+  "meta_title": "Zonnepanelensubsidie gemeente Krimpenerwaard (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Krimpenerwaard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Krimpenerwaard",
+      "url": "/zonnepanelen/krimpenerwaard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Krimpenerwaard",
+      "url": "/gemeente/krimpenerwaard/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/krimpenerwaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/krimpenerwaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/krimpenerwaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/krimpenerwaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/krimpenerwaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/zonnepanelen/zuidplas/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/zonnepanelen/oudewater/"
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/zonnepanelen/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/zonnepanelen/gouda/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Krimpenerwaard",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Krimpenerwaard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 13.8
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 23.7
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 29.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 38.7
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 39.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

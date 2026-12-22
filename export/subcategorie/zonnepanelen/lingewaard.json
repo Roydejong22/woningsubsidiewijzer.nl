@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lingewaard",
+  "url": "/zonnepanelen/lingewaard/",
+  "meta_title": "Zonnepanelensubsidie gemeente Lingewaard (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Lingewaard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Lingewaard",
+      "url": "/zonnepanelen/lingewaard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lingewaard",
+      "url": "/gemeente/lingewaard/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lingewaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lingewaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lingewaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lingewaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lingewaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/zonnepanelen/berg-en-dal/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/zonnepanelen/overbetuwe/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Lingewaard",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Lingewaard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Maatregelenlijst Toekomstbestendig wonen lening",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR770434/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 10.1
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 11.6
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 19.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 19.2
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Maatregelenlijst Toekomstbestendig wonen lening",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR770434/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

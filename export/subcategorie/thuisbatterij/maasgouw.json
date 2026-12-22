@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maasgouw",
+  "url": "/thuisbatterij/maasgouw/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Maasgouw (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Maasgouw: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Maasgouw",
+      "url": "/thuisbatterij/maasgouw/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maasgouw",
+      "url": "/gemeente/maasgouw/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maasgouw/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maasgouw/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maasgouw/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasgouw/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maasgouw/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leudal",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Echt-Susteren",
+        "url": "/thuisbatterij/echt-susteren/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/thuisbatterij/roermond/"
+      },
+      {
+        "naam": "Roerdalen",
+        "url": "/thuisbatterij/roerdalen/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/thuisbatterij/weert/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Maasgouw",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Maasgouw nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 26.2
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 37.7
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 97.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 111.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 126.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

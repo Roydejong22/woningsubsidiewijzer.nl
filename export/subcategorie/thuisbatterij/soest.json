@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "soest",
+  "url": "/thuisbatterij/soest/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Soest (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Soest: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Soest",
+      "url": "/thuisbatterij/soest/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Soest",
+      "url": "/gemeente/soest/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/soest/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/soest/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/soest/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/soest/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/soest/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amersfoort",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/thuisbatterij/baarn/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/thuisbatterij/de-bilt/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/thuisbatterij/leusden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Soest",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Soest nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 16.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 29.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 56.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 59.9
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 60.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

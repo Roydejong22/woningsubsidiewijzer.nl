@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "alphen-aan-den-rijn",
+  "url": "/gemeente/alphen-aan-den-rijn/",
+  "meta_title": "Subsidie verduurzaming gemeente Alphen aan den Rijn (2026)",
+  "meta_description": "Subsidie van de gemeente Alphen aan den Rijn voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Alphen aan den Rijn",
+      "url": "/gemeente/alphen-aan-den-rijn/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alphen-aan-den-rijn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nieuwkoop",
+        "url": "/gemeente/nieuwkoop/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/gemeente/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/gemeente/zoeterwoude/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/gemeente/waddinxveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Alphen aan den Rijn",
+    "cbs_code": "GM0484",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-aan-den-rijn/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-aan-den-rijn/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-aan-den-rijn/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/alphen-aan-den-rijn/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

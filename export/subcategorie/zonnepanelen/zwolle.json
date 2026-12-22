@@ -1,0 +1,143 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zwolle",
+  "url": "/zonnepanelen/zwolle/",
+  "meta_title": "Zonnepanelensubsidie gemeente Zwolle (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor zonnepanelen via de gemeente Zwolle. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Zwolle",
+      "url": "/zonnepanelen/zwolle/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zwolle",
+      "url": "/gemeente/zwolle/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwolle/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zwolle/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zwolle/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwolle/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zwolle/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dalfsen",
+        "url": "/zonnepanelen/dalfsen/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/zonnepanelen/zwartewaterland/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/zonnepanelen/kampen/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/zonnepanelen/hattem/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/zonnepanelen/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Zwolle",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zwolle heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1220,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR682993",
+        "titel": "Subsidieregeling Berkum Energieneutraal Zwolle 2022",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 1000.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "Uw woning staat in Berkum, Bruggenhoek, Brinkhoek of Veldhoek (postcodegebied in bijlage 1) en is een bestaande woning.",
+          "Isolatie moet binnen de bestaande thermische schil worden uitgevoerd; nieuwe aanbouw, uitbouw of opbouw telt niet mee.",
+          "Isolatiebedragen: vloer- en bodemisolatie € 850, dakisolatie € 1.250, spouw- of gevelisolatie € 900.",
+          "Zonnepanelen: uitvoering vanaf 1 april 2026, alleen als er op 1 april 2026 nog geen zonnepanelen waren, en 1500 tot 3000 wattpiek.",
+          "U vraagt achteraf aan met factuur en betaalbewijs, uiterlijk twee jaar na uitvoering."
+        ],
+        "startdatum": null,
+        "deadline": "2028-10-31",
+        "subsidieplafond": 500000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR682993/5",
+        "geldig_vanaf": "2026-04-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "€ 1.000",
+          "maximum": "€ 1.000",
+          "deadline": "uiterlijk 31 oktober 2028",
+          "subsidieplafond": "€ 500.000"
+        },
+        "bedrag_tekst": "€ 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Berkum Energieneutraal Zwolle 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR682993/5"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

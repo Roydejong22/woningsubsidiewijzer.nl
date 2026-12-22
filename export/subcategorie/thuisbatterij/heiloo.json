@@ -1,0 +1,167 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heiloo",
+  "url": "/thuisbatterij/heiloo/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heiloo (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Heiloo: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heiloo",
+      "url": "/thuisbatterij/heiloo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heiloo",
+      "url": "/gemeente/heiloo/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heiloo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heiloo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heiloo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heiloo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heiloo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Castricum",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/thuisbatterij/bergen-nh/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/thuisbatterij/uitgeest/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/thuisbatterij/heemskerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heiloo",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Heiloo nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 441,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR645896",
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Heiloo 2020-2022",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U krijgt 20% bij één maatregel (maximaal € 850) of 25% bij twee of meer (maximaal € 2.000), voor alle maatregelen samen.",
+          "U krijgt 50% (maximaal € 2.500) bij twee of meer maatregelen, als ook voor afsluiting van de gasaansluiting subsidie is aangevraagd. De subsidie moet in alle gevallen minstens € 150 zijn.",
+          "U bent eigenaar en bewoner van een woning in Heiloo (geen recreatiewoning).",
+          "Een bedrijf voert het werk uit; doe-het-zelf telt niet (artikel 2 noemt een uitzondering voor maatregel 7, groen dak).",
+          "U vraagt aan na uitvoering, met facturen en betaalbewijzen. Het werk is uitgevoerd van 10-11-2020 t/m 31-12-2023."
+        ],
+        "startdatum": null,
+        "deadline": "2023-12-31",
+        "subsidieplafond": 495000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR645896/4",
+        "geldig_vanaf": "2022-12-31",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum van € 2.500,-",
+          "deadline": "Aanvragen die ná 31-12-2023 worden ingediend, worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond is voor de looptijd van de regeling vastgesteld op € 495.000,-."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 6.4
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 20.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 39.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 48.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 73.9
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Heiloo 2020-2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR645896/4"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

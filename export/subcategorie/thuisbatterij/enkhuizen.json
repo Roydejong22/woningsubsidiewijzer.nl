@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "enkhuizen",
+  "url": "/thuisbatterij/enkhuizen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Enkhuizen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Enkhuizen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Enkhuizen",
+      "url": "/thuisbatterij/enkhuizen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Enkhuizen",
+      "url": "/gemeente/enkhuizen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/enkhuizen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/enkhuizen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/enkhuizen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/enkhuizen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/enkhuizen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Medemblik",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Stede Broec",
+        "url": "/thuisbatterij/stede-broec/"
+      },
+      {
+        "naam": "Drechterland",
+        "url": "/thuisbatterij/drechterland/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/thuisbatterij/hoorn/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Enkhuizen",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Enkhuizen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 34.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 36.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 55.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 56.5
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 70.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "enschede",
+  "url": "/gemeente/enschede/",
+  "meta_title": "Subsidie verduurzaming gemeente Enschede (2026)",
+  "meta_description": "Subsidie van de gemeente Enschede voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Enschede",
+      "url": "/gemeente/enschede/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/enschede/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/enschede/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/enschede/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/enschede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/enschede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/enschede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/gemeente/haaksbergen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/gemeente/losser/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/gemeente/dinkelland/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/gemeente/oldenzaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Enschede",
+    "cbs_code": "GM0153",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/enschede/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.750",
+          "90% van de kosten, maximaal € 36.000",
+          "90% van de kosten, maximaal € 45.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/enschede/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/enschede/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.750",
+          "90% van de kosten, maximaal € 36.000",
+          "90% van de kosten, maximaal € 45.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/enschede/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/enschede/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/enschede/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

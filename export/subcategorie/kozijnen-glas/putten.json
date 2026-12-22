@@ -1,0 +1,228 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "putten",
+  "url": "/kozijnen-glas/putten/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Putten (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor kozijnen en glas via de gemeente Putten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Putten",
+      "url": "/kozijnen-glas/putten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Putten",
+      "url": "/gemeente/putten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/putten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/putten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/putten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/putten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/putten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nijkerk",
+        "url": "/kozijnen-glas/nijkerk/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/kozijnen-glas/ermelo/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/kozijnen-glas/barneveld/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/kozijnen-glas/harderwijk/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/kozijnen-glas/zeewolde/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Putten",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Putten heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 261,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR739467",
+        "titel": "Subsidieregeling ‘Isoleren op maat’",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in Putten en staat op dat adres ingeschreven.",
+          "Uw inkomen is maximaal 130% van de bijstandsnorm en uw vermogen op 1 januari 2025 maximaal € 57.684.",
+          "De gemeente laat eerst een energieadvies opstellen. U kiest maatregelen uit dat rapport; het maximum van € 20.000 geldt per aanvraag, voor alle maatregelen samen.",
+          "Een NVI-gecertificeerd installatiebedrijf voert het werk uit, binnen 6 maanden na vaststelling van de subsidie.",
+          "De subsidie kunt u maar één keer krijgen, per persoon en per adres."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 250000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739467/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Dit tot een maximum bedrag van € 20.000,-.",
+          "subsidieplafond": "Het subsidieplafond van de subsidieregeling 'Maatwerk isoleren' bedraagt € 250.000,- voor de gehele duur van de subsidieregeling."
+        },
+        "bedrag_tekst": "maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1295,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR724651",
+        "titel": "Subsidieregeling 'Putten isoleert 2.0'",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1600.0,
+        "voorwaarden": [
+          "U woont zelf in de grondgebonden woning in Putten die u in eigendom heeft; de woning is geen onderdeel van een VvE.",
+          "De woning is gebouwd in 2001 of eerder en heeft een WOZ-waarde lager dan €482.001 (peildatum 01-01-2022).",
+          "De woning heeft een D-, E-, F- of G-label, of minimaal twee slecht geïsoleerde bouwdelen.",
+          "U kiest één isolatiemaatregel; het maximum van €1.600 geldt per woning en per adres wordt de subsidie maar één keer toegekend.",
+          "Vooraf of achteraf aanvragen kan; buitenkant dak-, spouwmuur- en gevelisolatie moet door een NVI-gecertificeerde installateur worden uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 532000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724651/1",
+        "geldig_vanaf": "2024-09-24",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "maximaal €1.600,-",
+          "subsidieplafond": "€532.000,-"
+        },
+        "bedrag_tekst": "maximaal € 1.600",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling ‘Isoleren op maat’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739467/1"
+      },
+      {
+        "titel": "Subsidieregeling 'Putten isoleert 2.0'",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724651/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

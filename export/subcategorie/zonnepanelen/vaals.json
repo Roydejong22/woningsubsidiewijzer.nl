@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vaals",
+  "url": "/zonnepanelen/vaals/",
+  "meta_title": "Zonnepanelensubsidie gemeente Vaals (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Vaals: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Vaals",
+      "url": "/zonnepanelen/vaals/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vaals",
+      "url": "/gemeente/vaals/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vaals/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vaals/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/vaals/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vaals/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vaals/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/zonnepanelen/gulpen-wittem/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/zonnepanelen/voerendaal/"
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/zonnepanelen/kerkrade/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/zonnepanelen/heerlen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Vaals",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Vaals nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 6.1
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 21.0
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 74.4
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 84.2
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 117.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

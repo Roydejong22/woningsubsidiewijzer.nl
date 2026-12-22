@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "staphorst",
+  "url": "/thuisbatterij/staphorst/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Staphorst (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Staphorst. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Staphorst",
+      "url": "/thuisbatterij/staphorst/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Staphorst",
+      "url": "/gemeente/staphorst/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/staphorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/staphorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/staphorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/staphorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/staphorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meppel",
+        "url": "/thuisbatterij/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/thuisbatterij/zwartewaterland/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/thuisbatterij/de-wolden/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/thuisbatterij/dalfsen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/thuisbatterij/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Staphorst",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Staphorst.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 39.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 53.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 55.3
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 65.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 68.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

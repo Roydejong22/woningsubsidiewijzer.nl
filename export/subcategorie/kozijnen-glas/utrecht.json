@@ -1,0 +1,391 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "utrecht",
+  "url": "/kozijnen-glas/utrecht/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Utrecht (2026)",
+  "meta_description": "Subsidie tot € 14.500 voor kozijnen en glas via de gemeente Utrecht. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Utrecht",
+      "url": "/kozijnen-glas/utrecht/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Utrecht",
+      "url": "/gemeente/utrecht/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/utrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/utrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/utrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/utrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/utrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/kozijnen-glas/stichtse-vecht/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/kozijnen-glas/de-bilt/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/kozijnen-glas/nieuwegein/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/kozijnen-glas/woerden/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/kozijnen-glas/bunnik/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Utrecht",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Utrecht heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 354,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR701795",
+        "titel": "Nadere regel subsidie samen verduurzamen gemeente Utrecht",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U doet mee aan een gezamenlijk initiatief van minimaal 5 woningen en woont zelf in uw grondgebonden woning (geen appartement/VvE).",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "Uw WOZ-waarde is niet hoger dan het gemiddelde uit de landelijke regeling op het moment van aanvragen (€ 488.000 voor 2022).",
+          "U vraagt achteraf aan met factuur; de isolatie moet voldoen aan de minimale isolatiewaarde en oppervlakte.",
+          "Ontving u energietoeslag, dan is tot € 4.000 in totaal mogelijk, inclusief eventuele subsidie uit de collectieve inkoopactie."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR701795/1",
+        "geldig_vanaf": "2023-10-14",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "wordt een tegemoetkoming voor een energiebesparende isolatiemaatregel vergoed tot een maximum van 750 euro",
+          "stapelen": "De subsidie is extra aan te wenden naast eventueel het gebruik van landelijk beschikbare subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 356,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR701793",
+        "titel": "Nadere regel subsidie isolatie bij collectieve inkoop gemeente Utrecht",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning (grondgebonden of in een kleine VvE, woonvereniging of coöperatie van maximaal 7 woningen) en koopt de maatregel via de collectieve inkoopactie van de gemeente Utrecht.",
+          "Uw woning is slecht geïsoleerd (bijv. energielabel D t/m G) en de WOZ-waarde is niet hoger dan het gemiddelde dat bij uw aanvraag geldt (€563.000 voor 2024); met een U-pas gelden deze twee eisen niet.",
+          "U krijgt maximaal €750 per maatregel en €1.500 voor twee; in Overvecht Noord €1.500 en €2.250.",
+          "Met een U-pas is het maximaal €8.000 voor twee maatregelen; dit kan lager zijn bij minder dan 50% eigendom of eerdere gemeentelijke subsidie.",
+          "De subsidie is nooit hoger dan uw kosten na aftrek van landelijke of provinciale subsidies, en wordt na uitvoering verrekend op de factuur."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR701793/5",
+        "geldig_vanaf": "2026-12-16",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "voor woningen gelegen in overige gebieden: maximaal € 750 per energiebesparende isolatiemaatregel",
+          "stapelen": "De subsidie is extra aan te wenden naast eventueel het gebruik van landelijk beschikbare subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 358,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735066",
+        "titel": "Nadere regel subsidie woning isoleren gemeente Utrecht",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U woont zelf in uw slecht geïsoleerde woning, bijvoorbeeld met energielabel D, E, F of G.",
+          "Uw WOZ-waarde is lager dan het Utrechtse gemiddelde dat geldt als u aanvraagt (de tekst noemt € 563.000 voor 2024).",
+          "U vraagt aan na het werk (met een laag inkomen mag het ook vooraf). Het werk is na 1 mei 2024 gedaan en nota's zijn niet ouder dan 1 jaar.",
+          "Maximaal € 750 per maatregel en € 1.500 voor twee; in Overvecht Noord € 1.500 en € 2.250. Nooit meer dan uw kosten na aftrek van andere subsidies.",
+          "Heeft u een laag inkomen (U-Pas), dan is er maximaal € 8.000 voor twee maatregelen. Eerdere subsidie uit bepaalde Utrechtse regelingen gaat daarvan af."
+        ],
+        "startdatum": "2025-03-01",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735066/3",
+        "geldig_vanaf": "2026-02-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "voor woningen gelegen in overige gebieden: maximaal € 750 per energiebesparende isolatiemaatregel",
+          "startdatum": "Deze nadere regel treedt in werking op 1 maart 2025",
+          "deadline": "totdat het budget is uitgeput of uiterlijk tot 31 december 2027",
+          "stapelen": "De subsidie is extra aan te wenden naast eventueel het gebruik van landelijk beschikbare subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 360,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735162",
+        "titel": "Nadere regel subsidie woningisolatie specifieke adressen Overvecht gemeente Utrecht",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 14500.0,
+        "voorwaarden": [
+          "Alleen voor bepaalde grondgebonden woningen in Overvecht Zuid: uw adres staat in bijlage 2, of u woont er zelf en toont aan dat de woning aan de eisen voldoet en al vóór publicatie van uw was.",
+          "U woont zelf in de woning of verhuurt die als particuliere huurwoning; woningen van woningcorporaties tellen niet mee.",
+          "U neemt minstens drie energiebesparende maatregelen, of bereikt met één of twee isolatiemaatregelen minimaal energielabel B.",
+          "Een bij de KvK ingeschreven bedrijf voert het werk uit; u stuurt bij de aanvraag een offerte mee en voert het werk binnen één jaar na toekenning uit.",
+          "Het maximum van € 14.500 geldt per woning voor alle maatregelen samen, ook ventilatie en onderhoud aan de buitenkant (alleen samen met isolatie)."
+        ],
+        "startdatum": null,
+        "deadline": "2029-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735162/2",
+        "geldig_vanaf": "2026-01-16",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "subsidie van 50% van de kosten verleend per maatregel",
+          "maximum": "tot een maximum subsidie van € 14.500 per woning",
+          "deadline": "De subsidieaanvraag kan ingediend worden vanaf de inwerkingtreding van deze regeling tot 31 december 2029, of totdat het subsidieplafond is bereikt.",
+          "stapelen": "Deze subsidie is extra in aanvulling op landelijk en gemeentelijk beschikbare subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 14.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 362,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR728699",
+        "titel": "Nadere regel extra subsidie pilot isolatieaanpak kleine vve’s gemeente Utrecht",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 8000.0,
+        "voorwaarden": [
+          "U bezit en bewoont als hoofdverblijf een woning in een kleine VvE (maximaal 7 appartementen) op de adressenlijst van de pilot, of een sterk gelijkend woningtype.",
+          "U heeft de Utrechtse energievergoeding 2022/2023 ontvangen of heeft een geldige U-pas.",
+          "De € 8.000 geldt samen voor maximaal twee maatregelen, dus niet per maatregel. De maatregelen moeten voldoen aan de SVVE-isolatienormen.",
+          "Tot de volledige kosten van twee maatregelen kan worden vergoed, afhankelijk van uw spaargeld en contanten, of bij aanvullende energievergoeding (bijzondere bijstand), Wsnp of gemeentelijke schuldhulp.",
+          "Andere rijks-, provinciale of gemeentelijke subsidies worden van de kosten afgetrokken. U vraagt aan met DigiD, met offertes of facturen van maximaal 12 maanden oud en recente bankafschriften."
+        ],
+        "startdatum": "2024-12-01",
+        "deadline": "2026-12-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR728699/1",
+        "geldig_vanaf": "2024-12-01",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "maximaal 8.000 euro beschikbaar voor maximaal twee energiebesparende isolatiemaatregelen",
+          "startdatum": "Deze nadere regel geldt van 1 december 2024 tot en met 31 december 2026.",
+          "deadline": "totdat het budget is uitgeput of uiterlijk tot 31 december 2026",
+          "stapelen": "De aan te vragen subsidie is nooit hoger dan de uitvoeringskosten van de betreffende maatregel met aftrek van rijks- of provinciale of gemeentelijke subsidies"
+        },
+        "bedrag_tekst": "maximaal € 8.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1354,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR729360",
+        "titel": "Nadere regel financiering restauratie en energiemaatregelen voor monumenten uit het Utrechts Restauratiefonds (URF)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar",
+          "VvE"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 30000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gemeentelijk monument in Utrecht.",
+          "U vraagt de lening aan voordat de werkzaamheden beginnen.",
+          "De kosten van de voorzieningen zijn minimaal € 10.000.",
+          "Het is een laagrentende lening (maximaal 30 jaar) via het Nationaal Restauratiefonds, met een kredietwaardigheidstoets en hypotheek op het monument.",
+          "Voor energiemaatregelen is het maximum € 100.000 bij een pand van 5000 m3 of meer."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729360/1",
+        "geldig_vanaf": "2025-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 30.000,- voor energiemaatregelen",
+          "stapelen": "Kosten waarvoor op grond van enige andere – door burgemeester en wethouders aan te wijzen -regeling of lening in de kosten van dezelfde voorzieningen kan worden verkregen."
+        },
+        "bedrag_tekst": "lening tot € 30.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regel subsidie samen verduurzamen gemeente Utrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR701795/1"
+      },
+      {
+        "titel": "Nadere regel subsidie isolatie bij collectieve inkoop gemeente Utrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR701793/5"
+      },
+      {
+        "titel": "Nadere regel subsidie woning isoleren gemeente Utrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735066/3"
+      },
+      {
+        "titel": "Nadere regel subsidie woningisolatie specifieke adressen Overvecht gemeente Utrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735162/2"
+      },
+      {
+        "titel": "Nadere regel extra subsidie pilot isolatieaanpak kleine vve’s gemeente Utrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR728699/1"
+      },
+      {
+        "titel": "Nadere regel financiering restauratie en energiemaatregelen voor monumenten uit het Utrechts Restauratiefonds (URF)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729360/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

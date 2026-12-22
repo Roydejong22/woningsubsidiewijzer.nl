@@ -1,0 +1,143 @@
+{
+  "paginatype": "gemeente",
+  "slug": "sint-michielsgestel",
+  "url": "/gemeente/sint-michielsgestel/",
+  "meta_title": "Subsidie verduurzaming gemeente Sint-Michielsgestel (2026)",
+  "meta_description": "Subsidie van de gemeente Sint-Michielsgestel voor: isolatie. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Sint-Michielsgestel",
+      "url": "/gemeente/sint-michielsgestel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sint-michielsgestel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sint-michielsgestel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sint-michielsgestel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sint-michielsgestel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sint-michielsgestel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sint-michielsgestel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/gemeente/s-hertogenbosch/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/gemeente/boxtel/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/gemeente/vught/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/gemeente/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Sint-Michielsgestel",
+    "cbs_code": "GM0845",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/sint-michielsgestel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 6.000",
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sint-michielsgestel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sint-michielsgestel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sint-michielsgestel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sint-michielsgestel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/sint-michielsgestel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "s-hertogenbosch",
+  "url": "/thuisbatterij/s-hertogenbosch/",
+  "meta_title": "Thuisbatterijsubsidie gemeente 's-Hertogenbosch (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in 's-Hertogenbosch: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "'s-Hertogenbosch",
+      "url": "/thuisbatterij/s-hertogenbosch/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "'s-Hertogenbosch",
+      "url": "/gemeente/s-hertogenbosch/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/s-hertogenbosch/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/s-hertogenbosch/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/s-hertogenbosch/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/thuisbatterij/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/thuisbatterij/oss/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/thuisbatterij/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/thuisbatterij/heusden/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/thuisbatterij/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "'s-Hertogenbosch",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in 's-Hertogenbosch nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 59.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 64.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 67.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 76.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 85.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

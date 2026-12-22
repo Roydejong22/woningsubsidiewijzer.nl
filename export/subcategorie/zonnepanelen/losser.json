@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "losser",
+  "url": "/zonnepanelen/losser/",
+  "meta_title": "Zonnepanelensubsidie gemeente Losser (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Losser. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Losser",
+      "url": "/zonnepanelen/losser/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Losser",
+      "url": "/gemeente/losser/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/losser/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/losser/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/losser/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/losser/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/losser/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/zonnepanelen/enschede/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/zonnepanelen/oldenzaal/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/zonnepanelen/hengelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/zonnepanelen/borne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Losser",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Losser.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 30.5
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 31.9
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 38.8
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 42.9
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 51.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

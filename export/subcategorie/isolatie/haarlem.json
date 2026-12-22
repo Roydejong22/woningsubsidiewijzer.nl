@@ -1,0 +1,276 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "haarlem",
+  "url": "/isolatie/haarlem/",
+  "meta_title": "Isolatiesubsidie gemeente Haarlem (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor isolatie via de gemeente Haarlem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Haarlem",
+      "url": "/isolatie/haarlem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Haarlem",
+      "url": "/gemeente/haarlem/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/haarlem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/haarlem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/haarlem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/haarlem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/haarlem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/isolatie/haarlemmermeer/"
+      },
+      {
+        "naam": "Bloemendaal",
+        "url": "/isolatie/bloemendaal/"
+      },
+      {
+        "naam": "Velsen",
+        "url": "/isolatie/velsen/"
+      },
+      {
+        "naam": "Heemstede",
+        "url": "/isolatie/heemstede/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/isolatie/zandvoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Haarlem",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Haarlem heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 427,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736507",
+        "titel": "Subsidieregeling lokale aanpak isolatie Haarlem",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Haarlem (of gaat er direct na de renovatie wonen).",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen die niet of slecht geïsoleerd zijn.",
+          "U hebt een Haarlempas (maximaal €7.000), of uw WOZ-waarde is lager dan €596.000 op peildatum 1 januari 2023 (maximaal €4.000). Dit maximum geldt voor alle maatregelen samen.",
+          "U vraagt aan via 'Winst uit je woning': met de offerte uit hun huisadvies, of met een offerte van een erkend isolatiebedrijf dat u zelf kiest (u betaalt dan eerst zelf).",
+          "De maatregelen voldoen aan de landelijke isolatie-eisen en de ecologische regels (vergunningscheck); het werk is uiterlijk 31 december 2028 klaar."
+        ],
+        "startdatum": "2026-06-10",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 8219413.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736507/2",
+        "geldig_vanaf": "2026-06-19",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 100% van de werkelijke kosten",
+          "maximum": "voor doelgroep 2: maximaal €4.000,- inclusief BTW.",
+          "startdatum": "De aanvraagperiode vangt aan op 10 juni 2026.",
+          "deadline": "Aanvragen kunnen ingediend worden tot en met 31 december 2027 of zolang het subsidieplafond niet is bereikt.",
+          "subsidieplafond": "Het subsidieplafond bedraagt €8.219.413,- gedurende de looptijd van de regeling.",
+          "stapelen": "De subsidie kan worden gecombineerd met subsidies van rijkswege en van de provincie die gericht zijn op energiebesparing en woningverbetering. Hierbij geldt dat de totale subsidie voor de betreffende maatregel niet meer dan 100% van de kosten mag bedragen"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 429,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR720867",
+        "titel": "Subsidieregeling Energiebesparende Maatregelen Haarlemse VvE’s",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "VvE",
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont of verhuurt in een Haarlemse VvE, gebouwd vóór 1995, met een WOZ-waarde onder € 596.000 (peildatum 1 januari 2023).",
+          "Uw woning is slecht geïsoleerd (label D t/m G of twee slechte bouwdelen) en voldoet aan de SpUk LAI-voorwaarden.",
+          "Vraag aan vóór de start; een bouw- of installatiebedrijf voert het werk uit. Bij VvE's vanaf 8 woningen zijn ALV-besluit en onderhoudsplan nodig.",
+          "Per m²: spouw €6, gevel €40/€60, dak €30, zoldervloer €8, vloer €16, bodem €12; glas/kozijn/deur €20–€200; extra voor biobased.",
+          "Maximaal €4.000 per woning voor alle maatregelen samen; dit wordt €2.000 zodra de reserve voor hogere bedragen op is."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 1660000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720867/3",
+        "geldig_vanaf": "2026-12-15",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De hoogte van de subsidie bedraagt maximaal € 4.000,00 per woning",
+          "deadline": "Aanvragen voor subsidie kunnen gedurende de looptijd van deze subsidieregeling worden ingediend (vanaf inwerkingtreding van deze subsidieregeling tot en met 31 december 2028).",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.660.000,-.",
+          "stapelen": "Een subsidie vanuit de Rijksoverheid (RVO) die te combineren is met deze subsidieregeling"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Haarlem",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736507/2"
+      },
+      {
+        "titel": "Subsidieregeling Energiebesparende Maatregelen Haarlemse VvE’s",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720867/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

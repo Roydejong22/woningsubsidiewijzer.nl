@@ -1,0 +1,369 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dordrecht",
+  "url": "/isolatie/dordrecht/",
+  "meta_title": "Isolatiesubsidie gemeente Dordrecht (2026)",
+  "meta_description": "Subsidie tot € 15.000 voor isolatie via de gemeente Dordrecht. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Dordrecht",
+      "url": "/isolatie/dordrecht/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dordrecht",
+      "url": "/gemeente/dordrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dordrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dordrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dordrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dordrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dordrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Altena",
+        "url": "/isolatie/altena/"
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/isolatie/hoeksche-waard/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/isolatie/sliedrecht/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/isolatie/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/isolatie/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Dordrecht",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Dordrecht heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1437,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768151",
+        "titel": "SUBSIDIEREGELING 'Crabbehof isoleert' GEMEENTE DORDRECHT",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "Uw woning staat in de wijk Crabbehof in Dordrecht en heeft een WOZ-waarde van maximaal € 380.000 (peildatum 1 januari 2024).",
+          "Uw woning heeft minimaal twee slecht geïsoleerde bouwdelen en u laat er minimaal twee isoleren (alleen gevelisolatie, niet spouwmuur, is ook toegestaan).",
+          "Een huisbezoek van een isolatieadviseur is verplicht voor de aanvraag.",
+          "Het werk wordt uitgevoerd door een bouwbedrijf met 10 jaar garantie en, waar van toepassing, een Insula- of SKG IKOB-procescertificaat.",
+          "De subsidie is de subsidiabele kosten minus de ISDE-subsidie (of SVOH voor verhuurders); er is tot € 10.000 extra voor noodzakelijk onderhoud, en woningen in een VvE zijn uitgesloten."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 4724180.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768151/1",
+        "geldig_vanaf": "2026-10-21",
+        "geldig_tot": "2033-12-30",
+        "citaten": {
+          "maximum": "tot maximaal € 15.000,- per woning",
+          "subsidieplafond": "€ 4.724.180,-",
+          "stapelen": "de opgevoerde subsidiabele kosten voor de maatregelen minus de subsidie die op grond van de ISDE subsidieregeling verstrekt wordt"
+        },
+        "bedrag_tekst": "maximaal € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1439,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768162",
+        "titel": "SUBSIDIEREGELING 'Krispijn isoleert’ GEMEENTE DORDRECHT",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "De woning staat in de wijk Krispijn, heeft een WOZ-waarde van maximaal € 380.000 (peildatum 1 januari 2024) en is slecht geïsoleerd (minstens twee slecht geïsoleerde bouwdelen).",
+          "U laat in principe minstens twee slecht geïsoleerde bouwdelen isoleren; alleen gevelisolatie van buitenaf kan ook.",
+          "De subsidie is de kosten minus de ISDE-subsidie, met een maximum van € 9.000 per woning; voor noodzakelijk onderhoud is aanvullend maximaal € 10.000 beschikbaar.",
+          "Een isolatieadviseur moet eerst bij u thuis komen; de werkzaamheden voert een bouwbedrijf uit met procescertificaat (Insula of SKG IKOB) en minimaal 10 jaar garantie.",
+          "Woningen in een VvE, woonboten en woonwagens zijn uitgesloten; subsidie wordt uitbetaald aan het bouwbedrijf."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 5102500.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768162/1",
+        "geldig_vanaf": "2026-10-21",
+        "geldig_tot": "2034-12-30",
+        "citaten": {
+          "maximum": "tot maximaal € 9.000,- per woning",
+          "subsidieplafond": "€ 5.102.500,-",
+          "stapelen": "minus de subsidie die verstrekt wordt onder de ISDE-subsidieregeling, tot maximaal € 9.000,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1441,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768137",
+        "titel": "SUBSIDIEREGELING ‘Dordt isoleert’ GEMEENTE DORDRECHT",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) in Dordrecht en de WOZ-waarde is maximaal € 380.000 (peildatum 1 januari 2024).",
+          "De woning heeft minimaal twee slecht geïsoleerde bouwdelen; bepaalde buurten, VvE-woningen, woonwagens en woonboten zijn uitgesloten (uitzonderingen voor de doelgroep energiearmoede).",
+          "De subsidie is de kosten min de ISDE-subsidie, met een maximum van € 2.250 bij biobased isolatiemateriaal; de doelgroep energiearmoede (minima Dordtpas) kan tot € 15.000 krijgen, plus tot € 10.000 voor noodzakelijk achterstallig onderhoud.",
+          "Een bouwbedrijf voert het werk uit, geeft minimaal 10 jaar garantie en heeft waar nodig een Insula- of SKG IKOB-procescertificaat.",
+          "Aanvragen gaat via het subsidieportaal met een offerte, vóór of na de uitvoering; subsidie wordt verleend op volgorde van binnenkomst tot het plafond bereikt is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 7518340.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768137/2",
+        "geldig_vanaf": "2026-10-21",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "tot maximaal € 2.000,- per woning",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 7.518.340,-",
+          "stapelen": "de opgevoerde subsidiabele kosten voor de maatregelen minus de subsidie die op grond van de ISDE subsidieregeling verstrekt wordt, tot maximaal € 2.000,- per woning;"
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1445,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768161",
+        "titel": "VOUCHERREGELING Doe-Het-Zelf isolatie GEMEENTE DORDRECHT",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van.",
+          "De woning heeft een WOZ-waarde van maximaal € 380.000 (peildatum 1 januari 2024).",
+          "Er zijn minstens twee bouwdelen niet, matig of slecht geïsoleerd.",
+          "Bij biobased isolatiemateriaal is de voucher maximaal € 1.250.",
+          "Niet voor monumenten, VvE-woningen, bepaalde buurten (o.a. Crabbehof, Krispijnse Driehoek) of woningen met subsidie uit Dordt isoleert."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 565030.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768161/1",
+        "geldig_vanaf": "2026-10-21",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "De voucher heeft een maximale waarde van € 1.000,-",
+          "deadline": "vervalt van rechtswege op 31 december 2028 om 23.59 uur",
+          "subsidieplafond": "€ 565.030.-"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Warmteprogramma Dordrecht",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751745/1"
+      },
+      {
+        "titel": "Subsidie- en laagrentende leningverordening particuliere woningverbetering Dichterskwartier",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR91635/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "SUBSIDIEREGELING 'Crabbehof isoleert' GEMEENTE DORDRECHT",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768151/1"
+      },
+      {
+        "titel": "SUBSIDIEREGELING 'Krispijn isoleert’ GEMEENTE DORDRECHT",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768162/1"
+      },
+      {
+        "titel": "SUBSIDIEREGELING ‘Dordt isoleert’ GEMEENTE DORDRECHT",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768137/2"
+      },
+      {
+        "titel": "VOUCHERREGELING Doe-Het-Zelf isolatie GEMEENTE DORDRECHT",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768161/1"
+      },
+      {
+        "titel": "Warmteprogramma Dordrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751745/1"
+      },
+      {
+        "titel": "Subsidie- en laagrentende leningverordening particuliere woningverbetering Dichterskwartier",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR91635/2"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

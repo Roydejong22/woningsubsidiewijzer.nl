@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maassluis",
+  "url": "/thuisbatterij/maassluis/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Maassluis (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Maassluis: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Maassluis",
+      "url": "/thuisbatterij/maassluis/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maassluis",
+      "url": "/gemeente/maassluis/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maassluis/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maassluis/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maassluis/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maassluis/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maassluis/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/thuisbatterij/midden-delfland/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/thuisbatterij/vlaardingen/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/thuisbatterij/westland/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/thuisbatterij/schiedam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Maassluis",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Maassluis nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 35.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 41.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 66.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 84.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 101.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

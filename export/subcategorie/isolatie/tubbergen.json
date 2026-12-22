@@ -1,0 +1,324 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tubbergen",
+  "url": "/isolatie/tubbergen/",
+  "meta_title": "Isolatiesubsidie gemeente Tubbergen (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Tubbergen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Tubbergen",
+      "url": "/isolatie/tubbergen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tubbergen",
+      "url": "/gemeente/tubbergen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tubbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tubbergen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tubbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tubbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tubbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/isolatie/dinkelland/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/isolatie/twenterand/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/isolatie/almelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/isolatie/borne/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/isolatie/oldenzaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Tubbergen",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tubbergen heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 156,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762694",
+        "titel": "Subsidieregeling isolatie eigen woningen (lagere prijssegment) gemeente Tubbergen (aangepast)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar van een koopwoning in Tubbergen die uw hoofdverblijf is (of dat direct na de renovatie wordt).",
+          "De woning is slecht geïsoleerd (label D t/m G of bouwjaar 1992 of ouder met minstens twee slecht geïsoleerde bouwdelen) en heeft een WOZ-waarde onder € 477.000 (peildatum 2024).",
+          "Een bouwbedrijf voert de maatregelen uit; zelf uitvoeren komt niet in aanmerking. De maatregelen worden na 1-1-2026 uitgevoerd.",
+          "Tarieven per m2 verschillen per maatregel: o.a. gevelisolatie € 20,25, spouwmuur € 5,25, dak € 16,25, vloer € 5,50, HR++ glas € 25,00 en triple glas € 111,00 (triple alleen met isolerende kozijnen); biobased materiaal geeft een bonus.",
+          "Aanvragen kan vooraf (minimaal vier weken voor aanvang, met offerte) of achteraf (binnen 26 weken na uitvoering, met factuur, betaalbewijs en foto's)."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2028-10-01",
+        "subsidieplafond": 92000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762694/1",
+        "geldig_vanaf": "2026-06-11",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag bedraagt € 750,- per woning",
+          "startdatum": "Deze regeling treedt in werking vanaf 1-1-2026",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 1 oktober 2028 of totdat het subsidieplafond is bereikt.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 92.000",
+          "stapelen": "de aanvrager gebruik maakt van een andere gemeentelijke isolatiesubsidieregeling voor dezelfde woning;"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 158,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768489",
+        "titel": "Subsidieregeling Doe-het-zelf aanpak isolatie gemeente Tubbergen 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden woning in de gemeente Tubbergen.",
+          "Uw woning is slecht geïsoleerd (label D t/m G, of bouwjaar 1992 of ouder met twee slecht geïsoleerde bouwdelen) en heeft een WOZ-waarde onder €429.300 (peildatum 2022).",
+          "U ontvangt een brief van de gemeente en vraagt daarmee zelf online een kadokaart aan; u isoleert zelf (doe-het-zelf).",
+          "Subsidie voor vloer- of bodemisolatie, voorzetwand, dakisolatie binnenkant of zolder/vliering; u kiest één van vloer/bodem en één van dak/zolder.",
+          "Maximaal €1500 voor normale isolatiematerialen en maximaal €2000 voor biobased isolatiemateriaal; na uitvoering levert u foto's aan."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 219454.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768489/1",
+        "geldig_vanaf": "2026-10-31",
+        "geldig_tot": "2027-06-30",
+        "citaten": {
+          "maximum": "maximaal €1500 aan subsidie aanvragen voor normale isolatiematerialen",
+          "subsidieplafond": "€ 219.454",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten;"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1120,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR679264",
+        "titel": "Uitvoeringsbesluit subsidies Overijssel 2022",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 450.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning. Het adres staat op de provinciale meervleermuislijst, of u toont aan dat er meervleermuizen in de woning zijn.",
+          "U voert alle geadviseerde maatregelen uit, inclusief een verblijf voor meervleermuizen. Alleen isoleren komt niet in aanmerking.",
+          "Vraag vóór uw aanvraag een bezoek van de bouwkundig adviseur van de provincie aan (kan vanaf 1 november 2026).",
+          "De totale subsidie is maximaal € 15.000, waarvan hooguit € 450 voor isolatie. Per kraamkolonie krijgt alleen de eerste aanvrager subsidie.",
+          "Laat het werk buiten 1 april tot 31 juli uitvoeren, binnen 24 maanden na toekenning."
+        ],
+        "startdatum": "2027-05-03",
+        "deadline": "2027-05-28",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR679264/55",
+        "geldig_vanaf": "2026-11-24",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie voor realisatie van het kraamverblijf en na-isolatie van de woning is maximaal 100% van de subsidiabele kosten",
+          "maximum": "Hiervan is maximaal € 450,- voor na-isolatie van de woning.",
+          "startdatum": "De aanvraag kan ingediend worden vanaf 3 mei 2027 9.00 uur en moet uiterlijk 28 mei 2027 vóór 17.00 uur ontvangen zijn.",
+          "deadline": "De aanvraag kan ingediend worden vanaf 3 mei 2027 9.00 uur en moet uiterlijk 28 mei 2027 vóór 17.00 uur ontvangen zijn.",
+          "stapelen": "Voor dezelfde activiteiten of kosten wordt niet meer dan één keer subsidie verleend."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 450",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Tubbergen houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR636654/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie eigen woningen (lagere prijssegment) gemeente Tubbergen (aangepast)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762694/1"
+      },
+      {
+        "titel": "Subsidieregeling Doe-het-zelf aanpak isolatie gemeente Tubbergen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768489/1"
+      },
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Tubbergen houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR636654/1"
+      },
+      {
+        "titel": "Uitvoeringsbesluit subsidies Overijssel 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR679264/55"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

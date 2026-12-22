@@ -1,0 +1,521 @@
+{
+  "paginatype": "provincie",
+  "slug": "limburg",
+  "url": "/provincie/limburg/",
+  "meta_title": "Subsidie verduurzaming provincie Limburg (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Limburg: bekijk alle 31 gemeenten en de provinciale regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": [
+      {
+        "naam": "Beek",
+        "url": "/gemeente/beek/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/gemeente/beekdaelen/"
+      },
+      {
+        "naam": "Beesel",
+        "url": "/gemeente/beesel/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/gemeente/bergen-li/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/gemeente/brunssum/"
+      },
+      {
+        "naam": "Echt-Susteren",
+        "url": "/gemeente/echt-susteren/"
+      },
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/gemeente/eijsden-margraten/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/gemeente/gennep/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/gemeente/gulpen-wittem/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/gemeente/heerlen/"
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/gemeente/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/gemeente/kerkrade/"
+      },
+      {
+        "naam": "Landgraaf",
+        "url": "/gemeente/landgraaf/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/gemeente/leudal/"
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/gemeente/maasgouw/"
+      },
+      {
+        "naam": "Maastricht",
+        "url": "/gemeente/maastricht/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/gemeente/meerssen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/gemeente/mook-en-middelaar/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/gemeente/nederweert/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/gemeente/peel-en-maas/"
+      },
+      {
+        "naam": "Roerdalen",
+        "url": "/gemeente/roerdalen/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/gemeente/roermond/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/gemeente/simpelveld/"
+      },
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/gemeente/sittard-geleen/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/gemeente/stein/"
+      },
+      {
+        "naam": "Vaals",
+        "url": "/gemeente/vaals/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/gemeente/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/gemeente/venlo/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/gemeente/venray/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/gemeente/voerendaal/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/gemeente/weert/"
+      }
+    ]
+  },
+  "inhoud": {
+    "provincie": "Limburg",
+    "provinciaal": [
+      {
+        "id": 6,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 7,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1118,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR735428",
+        "titel": "Nadere subsidieregels Monulisa 2025-2028",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 60000.0,
+        "voorwaarden": [
+          "Alleen voor rijksmonumenten in Limburg die een molen, een groen monument (zoals een park of tuin) of een gebouw voor de eredienst zijn; een gewone monumentale woning valt hier niet onder.",
+          "U heeft voor het normale onderhoud van dit monument al rijkssubsidie (SIM) ontvangen van de Rijksdienst voor het Cultureel Erfgoed (RCE).",
+          "U krijgt maximaal 10% van de vastgestelde onderhoudskosten bij een RCE-beschikking uit 2024 of eerder, en maximaal 15% bij een beschikking uit 2025 of later.",
+          "Alle overheidssubsidies samen zijn hoogstens 90% van de vastgestelde onderhoudskosten.",
+          "U krijgt niets als de Provincie Limburg dezelfde werkzaamheden al op een andere manier subsidieert of financiert."
+        ],
+        "startdatum": "2025-02-25",
+        "deadline": "2028-12-15",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735428/1",
+        "geldig_vanaf": "2025-02-25",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het te verstrekken subsidiebedrag bedraagt maximaal € 60.000,00.",
+          "startdatum": "Deze Nadere subsidieregels treden in werking met ingang met ingang van 25 februari 2025.",
+          "deadline": "dient uiterlijk 15 december 2028 te zijn ontvangen door Gedeputeerde Staten.",
+          "stapelen": "De doelstelling van de regeling is om een financiële aanvulling te geven op de rijkssubsidie in het kader van de SIM-regeling"
+        },
+        "bedrag_tekst": "maximaal € 60.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "gemeenten": [
+      {
+        "naam": "Beek",
+        "url": "/gemeente/beek/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "thuisbatterij",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/gemeente/beekdaelen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Beesel",
+        "url": "/gemeente/beesel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/gemeente/bergen-li/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/gemeente/brunssum/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Echt-Susteren",
+        "url": "/gemeente/echt-susteren/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/gemeente/eijsden-margraten/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Gennep",
+        "url": "/gemeente/gennep/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/gemeente/gulpen-wittem/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/gemeente/heerlen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/gemeente/horst-aan-de-maas/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/gemeente/kerkrade/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Landgraaf",
+        "url": "/gemeente/landgraaf/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Leudal",
+        "url": "/gemeente/leudal/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/gemeente/maasgouw/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Maastricht",
+        "url": "/gemeente/maastricht/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/gemeente/meerssen/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/gemeente/mook-en-middelaar/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/gemeente/nederweert/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/gemeente/peel-en-maas/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Roerdalen",
+        "url": "/gemeente/roerdalen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Roermond",
+        "url": "/gemeente/roermond/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/gemeente/simpelveld/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "thuisbatterij",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/gemeente/sittard-geleen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Stein",
+        "url": "/gemeente/stein/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Vaals",
+        "url": "/gemeente/vaals/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/gemeente/valkenburg-aan-de-geul/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Venlo",
+        "url": "/gemeente/venlo/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Venray",
+        "url": "/gemeente/venray/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/gemeente/voerendaal/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Weert",
+        "url": "/gemeente/weert/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

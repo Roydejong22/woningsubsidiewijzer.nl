@@ -1,0 +1,274 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beuningen",
+  "url": "/kozijnen-glas/beuningen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Beuningen (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor kozijnen en glas via de gemeente Beuningen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Beuningen",
+      "url": "/kozijnen-glas/beuningen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beuningen",
+      "url": "/gemeente/beuningen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beuningen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beuningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/beuningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beuningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beuningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wijchen",
+        "url": "/kozijnen-glas/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/kozijnen-glas/overbetuwe/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/kozijnen-glas/nijmegen/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/kozijnen-glas/druten/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/kozijnen-glas/neder-betuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Beuningen",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Beuningen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 187,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767832",
+        "titel": "Subsidieregeling smalle beurs woningisolatie",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in een bestaande grondgebonden koopwoning in Beuningen (geen VvE, woonboot, woonwagen of monument).",
+          "U heeft een smalle beurs (inkomen maximaal 160% van het sociaal minimum), heeft in 2022 en/of 2023 energietoeslag ontvangen, of gebruikt schuldhulpverlening of schuldsanering.",
+          "Uw woning is slecht geïsoleerd (energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen) en heeft een WOZ-waarde van maximaal € 477.000 (peiljaar 2024).",
+          "Een erkend isolatiebedrijf voert de maatregelen uit met materiaal met een meldcode.",
+          "De maatregelen zijn nog niet uitgevoerd bij aanvraag, of zijn uitgevoerd tussen 1 oktober 2025 en inwerkingtreding van de regeling."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 350000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767832/1",
+        "geldig_vanaf": "2026-10-15",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de werkelijke kosten tot een maximum van € 4.000,- per adres",
+          "maximum": "100% van de werkelijke kosten tot een maximum van € 4.000,- per adres",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 350.000, -.",
+          "stapelen": "Deze subsidieregeling kan worden gestapeld met “Subsidieregeling doe-het-zelf woningisolatie”, waarbij voor de som van beide regelingen een maximale subsidiehoogte van € 4.000,- per adres geldt."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 189,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767827",
+        "titel": "Subsidieregeling regel-het-zelf woningisolatie",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in een grondgebonden koopwoning in Beuningen (geen VvE, woonboot, woonwagen of monument).",
+          "De woning is slecht geïsoleerd (energielabel D, E, F of G of vergelijkbaar).",
+          "De WOZ-waarde is maximaal € 477.000 (peiljaar 2024).",
+          "Een erkend isolatiebedrijf voert de isolatie uit met goedgekeurd materiaal (meldcode).",
+          "Het werk is nog niet uitgevoerd, of is uitgevoerd vanaf 1 oktober 2025. Het maximum van € 1.500 geldt per adres en kan maar één keer worden ontvangen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767827/1",
+        "geldig_vanaf": "2026-10-15",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de subsidiabele activiteiten tot een maximum van € 1.500 per adres",
+          "maximum": "100% van de subsidiabele activiteiten tot een maximum van € 1.500 per adres",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 300.000,-",
+          "stapelen": "Deze subsidieregeling kan niet worden gestapeld met “Subsidieregeling smalle beurs woningisolatie” of “Subsidieregeling doe-het-zelf woningisolatie”."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 191,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR663512",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen RREW 2021",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en staat daar ingeschreven (eigenaar-bewoner of huurder).",
+          "U heeft een waardeboncode van de gemeente nodig.",
+          "U vraagt aan na aanschaf en betaling, met betaalbewijs.",
+          "De subsidie is maximaal €70 per woning en minimaal €40; u kunt één keer aanvragen.",
+          "Het maximum van €70 geldt voor alle maatregelen samen (ook losse spullen zoals ledlampen, tochtstrips)."
+        ],
+        "startdatum": null,
+        "deadline": "2022-07-31",
+        "subsidieplafond": 237505.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR663512/1",
+        "geldig_vanaf": "2021-11-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "voor 100% gesubsidieerd worden per woning",
+          "maximum": "maximaal €70 inclusief BTW per bestaande woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 juli 2022",
+          "subsidieplafond": "Subsidieplafond van €237.505,-"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling smalle beurs woningisolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767832/1"
+      },
+      {
+        "titel": "Subsidieregeling regel-het-zelf woningisolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767827/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen RREW 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR663512/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

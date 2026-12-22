@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zaltbommel",
+  "url": "/thuisbatterij/zaltbommel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zaltbommel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zaltbommel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zaltbommel",
+      "url": "/thuisbatterij/zaltbommel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zaltbommel",
+      "url": "/gemeente/zaltbommel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zaltbommel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zaltbommel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zaltbommel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zaltbommel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zaltbommel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/thuisbatterij/altena/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/thuisbatterij/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/thuisbatterij/heusden/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/thuisbatterij/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zaltbommel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zaltbommel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 48.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 65.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 70.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 72.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 83.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,151 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rijssen-holten",
+  "url": "/zonnepanelen/rijssen-holten/",
+  "meta_title": "Zonnepanelensubsidie gemeente Rijssen-Holten (2026)",
+  "meta_description": "Subsidie tot € 6.000 voor zonnepanelen via de gemeente Rijssen-Holten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Rijssen-Holten",
+      "url": "/zonnepanelen/rijssen-holten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rijssen-Holten",
+      "url": "/gemeente/rijssen-holten/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rijssen-holten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rijssen-holten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rijssen-holten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rijssen-holten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rijssen-holten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hof van Twente",
+        "url": "/zonnepanelen/hof-van-twente/"
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/zonnepanelen/hellendoorn/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/zonnepanelen/raalte/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Rijssen-Holten",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rijssen-Holten heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1718,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR732333",
+        "titel": "Nadere regels - 1 gratis energiebesparende maatregel 2024",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 6000.0,
+        "voorwaarden": [
+          "U woont in Rijssen-Holten, bent eigenaar van de woning en woont er zelf met een zelfstandig huishouden (geen recreatiewoning).",
+          "Uw inkomen is lager dan 150% van de bijstandsnorm.",
+          "U heeft niet meer spaargeld dan het vermogen volgens artikel 34 van de Participatiewet.",
+          "U krijgt 1 gratis maatregel; isolatie heeft altijd voorrang. Een energiecoach adviseert welke maatregel past.",
+          "Een bedrijf voert de maatregel uit; de gemeente betaalt de subsidie rechtstreeks aan dat bedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2027-11-01",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR732333/1",
+        "geldig_vanaf": "2024-12-25",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Per woning is maximaal € 6.000,- beschikbaar",
+          "deadline": "Een aanvraag voor deze actie kan vooralsnog worden ingediend tot 1 november 2027.",
+          "subsidieplafond": "In totaal is beschikbaar €300.000,- beschikbaar."
+        },
+        "bedrag_tekst": "maximaal € 6.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Bevordering van de doorstroming in de woningmarkt 2014",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR327228/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels - 1 gratis energiebesparende maatregel 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR732333/1"
+      },
+      {
+        "titel": "Bevordering van de doorstroming in de woningmarkt 2014",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR327228/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,144 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zeist",
+  "url": "/zonnepanelen/zeist/",
+  "meta_title": "Zonnepanelensubsidie gemeente Zeist (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor zonnepanelen via de gemeente Zeist. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Zeist",
+      "url": "/zonnepanelen/zeist/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zeist",
+      "url": "/gemeente/zeist/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zeist/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zeist/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zeist/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zeist/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Bilt",
+        "url": "/zonnepanelen/de-bilt/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/zonnepanelen/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/zonnepanelen/bunnik/"
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Zeist",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zeist heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 381,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR703468",
+        "titel": "Subsidieregeling leges duurzaamheidsmaatregelen Zeist 2024",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "De subsidie is alleen een vergoeding van betaalde leges voor een omgevingsvergunning, niet van de kosten van de maatregel zelf.",
+          "De maatregel is vergunningplichtig en u hebt de leges voor de vergunning betaald.",
+          "Bij een gewone bestaande woning moet minimaal 50% van de leges direct komen door maatregelen die energie besparen of duurzame energie opwekken.",
+          "Monument: 50% van de leges bij een rijksmonument of rijksbeschermd dorpsgezicht, 100% bij een gemeentelijk monument; installaties zoals zonnepanelen of warmtepomp daar: 50%, maximaal € 2.000 per 10 jaar.",
+          "Aanvragen worden op volgorde van binnenkomst behandeld; is het subsidieplafond bereikt, dan wordt uw aanvraag afgewezen."
+        ],
+        "startdatum": "2024-01-01",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR703468/1",
+        "geldig_vanaf": "2024-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "geldt een teruggave van 50% van de betaalde leges",
+          "maximum": "Het maximale subsidiebedrag per adres/object waarop de aanvraag omgevingsvergunning betrekking heeft is € 2.000,00.",
+          "startdatum": "Deze regeling treedt in werking op 1 januari 2024."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling leges duurzaamheidsmaatregelen Zeist 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR703468/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

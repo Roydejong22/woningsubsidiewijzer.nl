@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "voorst",
+  "url": "/zonnepanelen/voorst/",
+  "meta_title": "Zonnepanelensubsidie gemeente Voorst (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Voorst: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Voorst",
+      "url": "/zonnepanelen/voorst/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Voorst",
+      "url": "/gemeente/voorst/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Apeldoorn",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/zonnepanelen/lochem/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/zonnepanelen/epe/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/zonnepanelen/brummen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Voorst",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Voorst nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 10.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 13.5
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 22.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 24.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

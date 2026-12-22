@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "voorschoten",
+  "url": "/thuisbatterij/voorschoten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Voorschoten (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Voorschoten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Voorschoten",
+      "url": "/thuisbatterij/voorschoten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Voorschoten",
+      "url": "/gemeente/voorschoten/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voorschoten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorschoten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorschoten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorschoten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voorschoten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/thuisbatterij/leiden/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/thuisbatterij/wassenaar/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/thuisbatterij/zoeterwoude/"
+      },
+      {
+        "naam": "Oegstgeest",
+        "url": "/thuisbatterij/oegstgeest/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Voorschoten",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Voorschoten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 16.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 45.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 58.6
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 61.2
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 76.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,505 @@
+{
+  "regelingen": [
+    {
+      "id": "isde-isolatie",
+      "maatregel": "isolatie",
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "stapelen": {
+        "waarde": "ja",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen",
+        "citaat": "kunt u als woningeigenaar ISDE combineren met gemeentelijke of provinciale subsidies"
+      },
+      "versies": [
+        {
+          "geldig_vanaf": "2026-01-01",
+          "geldig_tot": "2026-12-31",
+          "budget_op": true,
+          "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+          "tarieven": [
+            {
+              "omschrijving": "Spouwmuurisolatie",
+              "bedrag": 5.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor spouwmuurisolatie kunt u € 5,25 per m2 ontvangen.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Gevelisolatie",
+              "bedrag": 20.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Dakisolatie",
+              "bedrag": 16.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 200
+            },
+            {
+              "omschrijving": "Zolder- of vlieringvloerisolatie",
+              "bedrag": 4,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Vloerisolatie",
+              "bedrag": 5.5,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Bodemisolatie",
+              "bedrag": 3,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            }
+          ]
+        },
+        {
+          "geldig_vanaf": "2027-01-01",
+          "geldig_tot": "2027-12-31",
+          "aanvragen_vanaf": "2027-01-05",
+          "toelichting": "Aanvragen kan vanaf 5 januari 2027, 12:00 uur.",
+          "tarieven": [
+            {
+              "omschrijving": "Spouwmuurisolatie",
+              "bedrag": 6,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+              "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Gevelisolatie",
+              "bedrag": 20.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Dakisolatie",
+              "bedrag": 16.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 200
+            },
+            {
+              "omschrijving": "Zolder- of vlieringvloerisolatie",
+              "bedrag": 4,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Vloerisolatie",
+              "bedrag": 5.5,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Bodemisolatie",
+              "bedrag": 3,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            }
+          ]
+        }
+      ],
+      "uitgesloten": {
+        "provincies": [
+          "groningen"
+        ],
+        "gemeenten": [
+          "aa-en-hunze",
+          "noordenveld",
+          "tynaarlo"
+        ],
+        "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN).",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+        "citaat": "Bezit u een koopwoning in de provincie Groningen of de Noord-Drentse gemeenten Aa en Hunze, Noordenveld en Tynaarlo? Dan komt u niet in aanmerking voor subsidie voor isolatie bij de ISDE."
+      }
+    },
+    {
+      "id": "isde-kozijnen-glas",
+      "maatregel": "kozijnen-glas",
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "stapelen": {
+        "waarde": "ja",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen",
+        "citaat": "kunt u als woningeigenaar ISDE combineren met gemeentelijke of provinciale subsidies"
+      },
+      "versies": [
+        {
+          "geldig_vanaf": "2026-01-01",
+          "geldig_tot": "2026-12-31",
+          "budget_op": true,
+          "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+          "tarieven": [
+            {
+              "omschrijving": "HR++ glas, of triple/vacuümglas zonder nieuwe kozijnen",
+              "bedrag": 25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor HR++ glas, Triple glas of vacuümglas zonder kozijnen ontvangt u € 25 per m2.",
+              "min_m2": 3,
+              "max_m2": 45
+            },
+            {
+              "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+              "bedrag": 111,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor Triple glas of vacuümglas in nieuwe kozijnen ontvangt u € 111 per m2.",
+              "min_m2": 3,
+              "max_m2": 45
+            }
+          ]
+        },
+        {
+          "geldig_vanaf": "2027-01-01",
+          "geldig_tot": "2027-12-31",
+          "aanvragen_vanaf": "2027-01-05",
+          "toelichting": "Aanvragen kan vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+          "tarieven": [
+            {
+              "omschrijving": "HR++ glas",
+              "bedrag": 30,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+              "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+              "min_m2": 3,
+              "max_m2": 45
+            },
+            {
+              "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+              "bedrag": 55,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+              "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+              "min_m2": 3,
+              "max_m2": 45
+            }
+          ]
+        }
+      ],
+      "uitgesloten": {
+        "provincies": [
+          "groningen"
+        ],
+        "gemeenten": [
+          "aa-en-hunze",
+          "noordenveld",
+          "tynaarlo"
+        ],
+        "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN).",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+        "citaat": "Bezit u een koopwoning in de provincie Groningen of de Noord-Drentse gemeenten Aa en Hunze, Noordenveld en Tynaarlo? Dan komt u niet in aanmerking voor subsidie voor isolatie bij de ISDE."
+      }
+    },
+    {
+      "id": "isde-warmtepomp",
+      "maatregel": "warmtepomp",
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "stapelen": {
+        "waarde": "ja",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen",
+        "citaat": "kunt u als woningeigenaar ISDE combineren met gemeentelijke of provinciale subsidies"
+      },
+      "versies": [
+        {
+          "geldig_vanaf": "2026-01-01",
+          "geldig_tot": "2026-12-31",
+          "budget_op": true,
+          "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+          "tarieven": [
+            {
+              "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+              "bedrag": 500,
+              "eenheid": "vast",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+              "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp."
+            }
+          ]
+        },
+        {
+          "geldig_vanaf": "2027-01-01",
+          "geldig_tot": "2027-12-31",
+          "aanvragen_vanaf": "2027-01-05",
+          "toelichting": "Aanvragen kan vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+          "tarieven": [
+            {
+              "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+              "bedrag": 500,
+              "eenheid": "vast",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+              "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp."
+            },
+            {
+              "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+              "bedrag": 120,
+              "eenheid": "kW",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+              "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW."
+            },
+            {
+              "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+              "bedrag": 200,
+              "eenheid": "vast",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+              "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isde-monument",
+      "maatregel": "monument",
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "stapelen": {
+        "waarde": "ja",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen",
+        "citaat": "kunt u als woningeigenaar ISDE combineren met gemeentelijke of provinciale subsidies"
+      },
+      "versies": [
+        {
+          "geldig_vanaf": "2026-01-01",
+          "geldig_tot": "2026-12-31",
+          "budget_op": true,
+          "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+          "tarieven": [
+            {
+              "omschrijving": "Spouwmuurisolatie",
+              "bedrag": 5.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Voor spouwmuurisolatie kunt u € 5,25 per m2 ontvangen.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Gevelisolatie",
+              "bedrag": 20.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Dakisolatie",
+              "bedrag": 16.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 200
+            },
+            {
+              "omschrijving": "Zolder- of vlieringvloerisolatie",
+              "bedrag": 4,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Vloerisolatie",
+              "bedrag": 5.5,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Bodemisolatie",
+              "bedrag": 3,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "HR++ glas of achterzetbeglazing met U-waarde tot 1,2",
+              "bedrag": 46,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "HR++-glas >0,7 en ≤ 1,2 € 42,50 € 46",
+              "min_m2": 3,
+              "max_m2": 45
+            },
+            {
+              "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+              "bedrag": 111,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+              "citaat": "Triple glas of vacuümglas in nieuwe kozijnen ≤0,7 € 65,50 € 111",
+              "min_m2": 3,
+              "max_m2": 45
+            }
+          ]
+        },
+        {
+          "geldig_vanaf": "2027-01-01",
+          "geldig_tot": "2027-12-31",
+          "aanvragen_vanaf": "2027-01-05",
+          "toelichting": "Aanvragen kan vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+          "tarieven": [
+            {
+              "omschrijving": "Spouwmuurisolatie",
+              "bedrag": 6,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+              "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Gevelisolatie",
+              "bedrag": 20.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+              "min_m2": 10,
+              "max_m2": 170
+            },
+            {
+              "omschrijving": "Dakisolatie",
+              "bedrag": 16.25,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 200
+            },
+            {
+              "omschrijving": "Zolder- of vlieringvloerisolatie",
+              "bedrag": 4,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Vloerisolatie",
+              "bedrag": 5.5,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            },
+            {
+              "omschrijving": "Bodemisolatie",
+              "bedrag": 3,
+              "eenheid": "m2",
+              "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+              "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+              "min_m2": 20,
+              "max_m2": 130
+            }
+          ]
+        }
+      ],
+      "uitgesloten": {
+        "provincies": [
+          "groningen"
+        ],
+        "gemeenten": [
+          "aa-en-hunze",
+          "noordenveld",
+          "tynaarlo"
+        ],
+        "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN).",
+        "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+        "citaat": "Bezit u een koopwoning in de provincie Groningen of de Noord-Drentse gemeenten Aa en Hunze, Noordenveld en Tynaarlo? Dan komt u niet in aanmerking voor subsidie voor isolatie bij de ISDE."
+      }
+    }
+  ],
+  "geen_landelijke_regeling": {
+    "zonnepanelen": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "thuisbatterij": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren."
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gulpen-wittem",
+  "url": "/isolatie/gulpen-wittem/",
+  "meta_title": "Isolatiesubsidie gemeente Gulpen-Wittem (2026)",
+  "meta_description": "Subsidie tot € 2.240 voor isolatie via de gemeente Gulpen-Wittem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Gulpen-Wittem",
+      "url": "/isolatie/gulpen-wittem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gulpen-Wittem",
+      "url": "/gemeente/gulpen-wittem/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gulpen-wittem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gulpen-wittem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gulpen-wittem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gulpen-wittem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gulpen-wittem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/isolatie/eijsden-margraten/"
+      },
+      {
+        "naam": "Vaals",
+        "url": "/isolatie/vaals/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/isolatie/voerendaal/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/isolatie/simpelveld/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/isolatie/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Gulpen-Wittem",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Gulpen-Wittem heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 945,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737884",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie – Gulpen-Wittem IsolatieKLAAR",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2240.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Gulpen-Wittem, met een WOZ-waarde lager dan € 429.300.",
+          "Uw woning is slecht geïsoleerd: energielabel D, E, F of G (of vergelijkbaar), of minstens twee bouwdelen zijn niet of slecht geïsoleerd.",
+          "WoonWijzerWinkel Limburg (WWWL) geeft advies en een offerte, en de door WWWL ingeschakelde aannemer voert het werk uit.",
+          "Vraag de subsidie uiterlijk 3 weken vóór de uitvoering aan bij WWWL.",
+          "Het maximum van € 2.240 geldt voor alle maatregelen samen; kiest u het ISDE-KLAAR-pakket (€ 55) of FINANCIEEL-KLAAR-pakket (€ 295), dan gaat dat hiervan af."
+        ],
+        "startdatum": null,
+        "deadline": "2028-08-31",
+        "subsidieplafond": 638538.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737884/1",
+        "geldig_vanaf": "2025-04-11",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "kan Aanvrager per Aanvraag en Woning maximaal € 2.240,- subsidie krijgen",
+          "deadline": "Aanvragen tot subsidieverlening kunnen worden ingediend vanaf inwerkingtreding van deze regeling tot en met 31 augustus 2028.",
+          "subsidieplafond": "Eerste tranche lopende tot en met 31 december 2026: € 638.538,-",
+          "stapelen": "De Subsidie mag gecombineerd worden met andere subsidies, bijvoorbeeld met de ISDE-subsidie."
+        },
+        "bedrag_tekst": "maximaal € 2.240",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1711,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763667",
+        "titel": "Regeling Lokale Aanpak Isolatie Doe-Het-Zelf Woningisolatie gemeente Gulpen-Wittem",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Gulpen-Wittem en bent er eigenaar van.",
+          "De woning heeft energielabel D, E, F of G; zonder label moet de woning twee slecht of niet geïsoleerde bouwdelen hebben.",
+          "De WOZ-waarde van de woning is lager dan € 429.300,-.",
+          "U brengt de isolatie zelf aan, zonder bedrijf, met materialen die u via de voucher bij Hubo XL Margraten koopt.",
+          "Bij biobased isolatiemateriaal is het maximum € 1.500,-; eenmalig per woning, op volgorde van binnenkomst."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 72115.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763667/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal € 1.000,-.",
+          "subsidieplafond": "Het subsidieplafond bedraagt in 2026 € 72.115,-."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 6,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie – Gulpen-Wittem IsolatieKLAAR",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737884/1"
+      },
+      {
+        "titel": "Regeling Lokale Aanpak Isolatie Doe-Het-Zelf Woningisolatie gemeente Gulpen-Wittem",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763667/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

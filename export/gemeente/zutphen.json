@@ -1,0 +1,157 @@
+{
+  "paginatype": "gemeente",
+  "slug": "zutphen",
+  "url": "/gemeente/zutphen/",
+  "meta_title": "Subsidie verduurzaming gemeente Zutphen (2026)",
+  "meta_description": "Subsidie van de gemeente Zutphen voor: isolatie, zonnepanelen, kozijnen en glas, thuisbatterij, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Zutphen",
+      "url": "/gemeente/zutphen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zutphen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zutphen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zutphen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zutphen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zutphen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zutphen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brummen",
+        "url": "/gemeente/brummen/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/gemeente/lochem/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/gemeente/bronckhorst/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/gemeente/voorst/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/gemeente/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Zutphen",
+    "cbs_code": "GM0301",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/zutphen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.500",
+          "lening tot € 35.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zutphen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zutphen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.500",
+          "lening tot € 35.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zutphen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zutphen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/zutphen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000",
+          "lening"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

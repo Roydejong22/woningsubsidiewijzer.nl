@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "someren",
+  "url": "/gemeente/someren/",
+  "meta_title": "Subsidie verduurzaming gemeente Someren (2026)",
+  "meta_description": "Subsidie van de gemeente Someren voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Someren",
+      "url": "/gemeente/someren/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/someren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/someren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/someren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/someren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/someren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/someren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Asten",
+        "url": "/gemeente/asten/"
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/gemeente/heeze-leende/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/gemeente/nederweert/"
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/gemeente/cranendonck/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/gemeente/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Someren",
+    "cbs_code": "GM0847",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/someren/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/someren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/someren/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/someren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/someren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/someren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

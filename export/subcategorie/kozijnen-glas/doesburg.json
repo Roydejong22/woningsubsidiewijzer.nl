@@ -1,0 +1,314 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "doesburg",
+  "url": "/kozijnen-glas/doesburg/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Doesburg (2026)",
+  "meta_description": "Subsidie tot € 4.500 voor kozijnen en glas via de gemeente Doesburg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Doesburg",
+      "url": "/kozijnen-glas/doesburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Doesburg",
+      "url": "/gemeente/doesburg/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doesburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doesburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doesburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doesburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doesburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/kozijnen-glas/rheden/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/kozijnen-glas/brummen/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/kozijnen-glas/doetinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Doesburg",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Doesburg heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 199,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743563",
+        "titel": "Subsidieregeling Isolatie Subsidie Achterhoek (ISA) – Doesburg 2025-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Doesburg en de woning is slecht geïsoleerd (energielabel D of lager, of minimaal 2 slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde (peildatum 1 januari 2024) is niet hoger dan €477.000.",
+          "De maatregelen voert u uit op of na 1 januari 2025, met materialen van de ISDE-meldcodelijst, door NVI-gecertificeerde bedrijven; uiterlijk 31 december 2028 klaar.",
+          "Per adres wordt maar één keer subsidie verleend; aanvragen gaat via het portaal van Energieloket Achterhoek, op volgorde van binnenkomst.",
+          "Voor bio-based isolatiemateriaal geldt een extra bedrag per m2 (bijv. dak € 5, gevel € 6, vloer € 2, spouwmuur € 1,50, bodem € 1)."
+        ],
+        "startdatum": "2025-09-01",
+        "deadline": "2028-09-30",
+        "subsidieplafond": 975504.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743563/1",
+        "geldig_vanaf": "2025-09-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "Een subsidie bedraagt 100% van de subsidiabele kosten met een maximum van €2.000,- per adres.",
+          "maximum": "Een subsidie bedraagt 100% van de subsidiabele kosten met een maximum van €2.000,- per adres.",
+          "startdatum": "Deze regeling treedt in werking op 1 september 2025 en is geldig tot en met 31 december 2028.",
+          "deadline": "De uiterste aanvraagdatum voor een aanvraag is 30 september 2028.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling (tranches 1, 2 en 3) is vastgesteld op € 975.504,-.",
+          "stapelen": "Voor één maatregel kan niet van meerdere gemeentelijke subsidieregelingen gebruik gemaakt worden."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1241,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749101",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Doesburg 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening, geen subsidie: de gewone Toekomstbestendig Wonen Lening is €2.500 tot €35.000 met 2,6% rente (looptijd max. 10 jaar tot €15.000, max. 15 jaar daarboven). Het maximum van €35.000 geldt voor alle maatregelen samen.",
+          "U bent eigenaar-bewoner of kleine verhuurder (max. drie woningen) van een grondgebonden woning in Doesburg; bij de gewone lening is minstens één aanvrager jonger dan 76.",
+          "De woning heeft in de regel energielabel C of lager (D, E, F of G); uitzonderingen zijn mogelijk.",
+          "U combineert de lening met minimaal één energiebesparende maatregel.",
+          "U vraagt aan vóór de werkzaamheden beginnen; de gemeente verwijst u door naar SVn, die een eigen financiële toets doet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749101/1",
+        "geldig_vanaf": "2025-12-10",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1245,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723930",
+        "titel": "Subsidieverordening Aardgasvrij of aardgasvrij-klaar 2024 -2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 4500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van.",
+          "De woning ligt in Doesburg, maar niet in de wijk De Ooi (zie de lijst met postcodes).",
+          "Begin pas met de werkzaamheden nadat u de aanvraag heeft ingediend en er is beslist.",
+          "U dient een offerte in; isolatie en glas moeten voldoen aan de minimale isolatiewaarden uit de maatregelenlijst.",
+          "Het maximum van € 4.500 geldt per woning voor alle maatregelen samen; er wordt geen subsidie gegeven voor activiteiten waarvoor al andere subsidie is verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 355000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723930/2",
+        "geldig_vanaf": "2025-04-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "30% van de kosten van de subsidiabele activiteiten",
+          "maximum": "maximum van € 4.500 per woning",
+          "subsidieplafond": "subsidieplafond van € 355.000",
+          "stapelen": "Voor de activiteiten waarvoor al een (andere) subsidie is verstrekt."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 4.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1248,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR701465",
+        "titel": "Subsidieverordening Programma Aardgasvrije Wijk De Ooi",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 4500.0,
+        "voorwaarden": [
+          "Uw woning staat in het projectgebied van De Ooi in Doesburg (vaste lijst postcodes 6982).",
+          "Het maximum van €4.500 per woning geldt voor alle maatregelen samen.",
+          "Vraag aan voordat u begint met de werkzaamheden; u dient offertes in.",
+          "Isolatie en glas moeten voldoen aan minimale isolatiewaarden uit de maatregelenlijst.",
+          "Huurders hebben schriftelijke toestemming van de eigenaar nodig; de aanvraag wordt behandeld op volgorde van binnenkomst zolang het budget strekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2745000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR701465/2",
+        "geldig_vanaf": "2025-04-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "30% van de kosten van de subsidiabele activiteiten",
+          "maximum": "met een maximum van €4.500 per woning of bedrijfsruimte",
+          "subsidieplafond": "Er geldt een subsidieplafond van € 2.745.000."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 4.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Isolatie Subsidie Achterhoek (ISA) – Doesburg 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743563/1"
+      },
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Doesburg 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749101/1"
+      },
+      {
+        "titel": "Subsidieverordening Aardgasvrij of aardgasvrij-klaar 2024 -2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723930/2"
+      },
+      {
+        "titel": "Subsidieverordening Programma Aardgasvrije Wijk De Ooi",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR701465/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

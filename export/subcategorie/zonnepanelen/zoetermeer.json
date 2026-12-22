@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zoetermeer",
+  "url": "/zonnepanelen/zoetermeer/",
+  "meta_title": "Zonnepanelensubsidie gemeente Zoetermeer (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Zoetermeer: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Zoetermeer",
+      "url": "/zonnepanelen/zoetermeer/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zoetermeer",
+      "url": "/gemeente/zoetermeer/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zoetermeer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zoetermeer/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zoetermeer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zoetermeer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zoetermeer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lansingerland",
+        "url": "/zonnepanelen/lansingerland/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/zonnepanelen/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Zoetermeer",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Zoetermeer nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 6.2
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 19.6
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 32.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 44.7
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 48.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

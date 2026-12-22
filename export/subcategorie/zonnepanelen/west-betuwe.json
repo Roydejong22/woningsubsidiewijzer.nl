@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "west-betuwe",
+  "url": "/zonnepanelen/west-betuwe/",
+  "meta_title": "Zonnepanelensubsidie gemeente West Betuwe (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in West Betuwe: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "West Betuwe",
+      "url": "/zonnepanelen/west-betuwe/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "West Betuwe",
+      "url": "/gemeente/west-betuwe/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/west-betuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/west-betuwe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/west-betuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/west-betuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/zonnepanelen/zaltbommel/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/zonnepanelen/buren/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/zonnepanelen/maasdriel/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/zonnepanelen/culemborg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "West Betuwe",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in West Betuwe nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 26.7
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 26.9
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 27.8
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 28.6
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 30.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,221 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schagen",
+  "url": "/zonnepanelen/schagen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Schagen (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor zonnepanelen via de gemeente Schagen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Schagen",
+      "url": "/zonnepanelen/schagen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schagen",
+      "url": "/gemeente/schagen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schagen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schagen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schagen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schagen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hollands Kroon",
+        "url": "/zonnepanelen/hollands-kroon/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/zonnepanelen/dijk-en-waard/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/zonnepanelen/bergen-nh/"
+      },
+      {
+        "naam": "Den Helder",
+        "url": "/zonnepanelen/den-helder/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/zonnepanelen/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Schagen",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schagen heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 491,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR455865",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Schagen houdende regels omtrent energiebesparing bestaande koopwoningen Uitvoeringsregeling subsidiëring energiebesparing bestaande koopwoningen 2016 - 2018",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "Let op: deze regeling is vervallen. Aanvragen ingediend op of na 1 januari 2019 worden niet in behandeling genomen.",
+          "U krijgt maximaal 10% van de kosten (tot € 500) bij één maatregel, of maximaal 15% (tot € 750) bij twee of meer maatregelen, per adres per kalenderjaar.",
+          "U bent eigenaar van een bestaande woning in de gemeente Schagen en woont er zelf.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen, met een offerte of koopovereenkomst.",
+          "Een gespecialiseerd bedrijf voert het werk uit en de maatregel voldoet aan de eisen van de Duurzame Energielijst."
+        ],
+        "startdatum": "2016-05-12",
+        "deadline": null,
+        "subsidieplafond": 30000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR455865/2",
+        "geldig_vanaf": "2017-06-21",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum van € 500, -",
+          "startdatum": "Subsidieaanvragen voor 2016 kunnen worden ingediend met ingang van 12 mei 2016.",
+          "subsidieplafond": "Het subsidieplafond voor 2016 is vastgesteld op € 30.000,--",
+          "stapelen": "Voor zover aan de eigenaar-bewoner subsidie is toegekend op grond van een andere regeling, wordt dit bedrag in mindering gebracht op het bedrag waarop de eigenaar-bewoner recht heeft op grond van deze regeling."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1401,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR620079",
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 25000.0,
+        "voorwaarden": [
+          "Het gaat om een lening, geen subsidie; u betaalt het geleende bedrag terug.",
+          "De lening is minimaal € 2.500 en maximaal € 25.000 en is nooit hoger dan de kosten min andere subsidies.",
+          "U bent meerderjarig en eigenaar, huurder of kleine verhuurder van een bestaande woning in Schagen.",
+          "U vraagt de lening aan vóór de maatregelen worden uitgevoerd, met een offerte die niet ouder is dan zes maanden.",
+          "De lening wordt verstrekt door SVn na een krediettoets en alleen zolang het gemeentelijk budget toereikend is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1",
+        "geldig_vanaf": "2019-01-16",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "kan nooit meer bedragen dan € 25.000,- inclusief BTW",
+          "stapelen": "De Duurzaamheidslening kan nooit meer bedragen dan de werkelijke kosten verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten."
+        },
+        "bedrag_tekst": "lening tot € 25.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1409,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR455859",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Schagen houdende regels omtrent asbest eraf, zon en/of groen erop Uitvoeringsregeling Subsidie asbest eraf, zon en/of groen erop! 2017",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 20.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in de gemeente Schagen en bent eigenaar.",
+          "Subsidie voor zonnepanelen krijgt u alleen in combinatie met het laten verwijderen van asbest van een dak tot 55 m2.",
+          "Er moet een asbestinventarisatierapport zijn opgesteld, niet eerder dan 1 mei 2017.",
+          "De zonnepanelen moeten door een gespecialiseerd bedrijf zijn geïnstalleerd en u moet dit met facturen en betaalbewijzen aantonen.",
+          "De regeling gold tot 1 januari 2018; aanvragen op of na die datum worden niet behandeld."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 30000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR455859/1",
+        "geldig_vanaf": "2017-06-24",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "20% van de daadwerkelijk gemaakte kosten inclusief BTW",
+          "maximum": "€ 1.000,- voor de aanschaf en installatie van zonnepanelen en/of zonnecollector",
+          "subsidieplafond": "Het subsidieplafond voor 2017 is vastgesteld op € 30.000,-."
+        },
+        "bedrag_tekst": "20% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Schagen houdende regels omtrent energiebesparing bestaande koopwoningen Uitvoeringsregeling subsidiëring energiebesparing bestaande koopwoningen 2016 - 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR455865/2"
+      },
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1"
+      },
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Schagen houdende regels omtrent asbest eraf, zon en/of groen erop Uitvoeringsregeling Subsidie asbest eraf, zon en/of groen erop! 2017",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR455859/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

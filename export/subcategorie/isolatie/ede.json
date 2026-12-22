@@ -1,0 +1,273 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ede",
+  "url": "/isolatie/ede/",
+  "meta_title": "Isolatiesubsidie gemeente Ede (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Ede. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Ede",
+      "url": "/isolatie/ede/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ede",
+      "url": "/gemeente/ede/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ede/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ede/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Barneveld",
+        "url": "/isolatie/barneveld/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/isolatie/apeldoorn/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/isolatie/arnhem/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/isolatie/wageningen/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/isolatie/renkum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Ede",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ede heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 214,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR740494",
+        "titel": "Subsidieregeling lokale aanpak isolatie Ede",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) en de woning is slecht geïsoleerd (energielabel D of lager, of minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde van de woning is lager dan € 488.000 (peiljaar 2024).",
+          "Bij een laag inkomen (maximaal 150% van het sociaal minimum), schuldhulpverlening of bijzondere bijstand is het maximum € 6.000 en geldt de WOZ-grens niet.",
+          "Doe-het-zelf isolatie (gevel, dak, vloer) levert maximaal € 1.000 op, als cadeaukaart; glas valt hier niet onder.",
+          "Aanvragen via het Regionaal Energieloket met een unieke bewonerscode; maatregelen vanaf 1 januari 2023; per adres één keer subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 7223000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR740494/2",
+        "geldig_vanaf": "2026-06-09",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "maximaal € 1.500,-",
+          "deadline": "Een aanvraag kan worden ingediend tot en met 31 december 2028.",
+          "subsidieplafond": "bedraagt in totaal € 7.223.000,-",
+          "stapelen": "de subsidie is extra aan te wenden naast eventueel het gebruik van landelijk beschikbare subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 216,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755647",
+        "titel": "Subsidieregeling Biobased isolatie Ede",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) in de gemeente Ede.",
+          "Het gaat om biobased isolatie van dak, gevel of vloer; spouwmuurisolatie is uitgesloten.",
+          "De maatregel is uitgevoerd op of na 1 januari 2026 en u hebt de factuur en het betaalbewijs.",
+          "Laat het doen: uitvoering door een bouw(installatie)bedrijf. Doe het zelf: alleen materiaalkosten, met minimale Rd-waarde 3,5.",
+          "Aanvragen via het Regionaal Energieloket met een unieke bewonerscode; op=op."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 75000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755647/1",
+        "geldig_vanaf": "2026-01-30",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "maximaal €750,-",
+          "deadline": "Een aanvraag kan worden ingediend tot en met 31 december 2026.",
+          "subsidieplafond": "€75.000,- voor 2026",
+          "stapelen": "de subsidie is extra aan te wenden naast eventueel gebruik van de landelijke en gemeentelijke beschikbare subsidies voor energiebesparende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Ede",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR740494/2"
+      },
+      {
+        "titel": "Subsidieregeling Biobased isolatie Ede",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755647/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

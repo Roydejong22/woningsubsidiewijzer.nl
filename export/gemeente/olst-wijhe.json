@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "olst-wijhe",
+  "url": "/gemeente/olst-wijhe/",
+  "meta_title": "Subsidie verduurzaming gemeente Olst-Wijhe (2026)",
+  "meta_description": "Subsidie van de gemeente Olst-Wijhe voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Olst-Wijhe",
+      "url": "/gemeente/olst-wijhe/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/olst-wijhe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/olst-wijhe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/olst-wijhe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/olst-wijhe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/olst-wijhe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/olst-wijhe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Raalte",
+        "url": "/gemeente/raalte/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/gemeente/heerde/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/gemeente/deventer/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/gemeente/voorst/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/gemeente/epe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Olst-Wijhe",
+    "cbs_code": "GM1773",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/olst-wijhe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.300"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/olst-wijhe/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/olst-wijhe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.300"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/olst-wijhe/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/olst-wijhe/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/olst-wijhe/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tiel",
+  "url": "/zonnepanelen/tiel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Tiel (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Tiel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Tiel",
+      "url": "/zonnepanelen/tiel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tiel",
+      "url": "/gemeente/tiel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tiel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tiel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tiel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tiel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tiel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/zonnepanelen/buren/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/zonnepanelen/west-betuwe/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/zonnepanelen/west-maas-en-waal/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/zonnepanelen/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Tiel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Tiel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 12.8
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 14.2
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 21.7
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 21.9
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 26.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

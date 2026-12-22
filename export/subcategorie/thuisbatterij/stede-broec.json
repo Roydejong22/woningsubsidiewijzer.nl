@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stede-broec",
+  "url": "/thuisbatterij/stede-broec/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Stede Broec (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Stede Broec: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Stede Broec",
+      "url": "/thuisbatterij/stede-broec/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stede Broec",
+      "url": "/gemeente/stede-broec/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stede-broec/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/stede-broec/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stede-broec/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stede-broec/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stede-broec/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drechterland",
+        "url": "/thuisbatterij/drechterland/"
+      },
+      {
+        "naam": "Medemblik",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/thuisbatterij/enkhuizen/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/thuisbatterij/hoorn/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Stede Broec",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Stede Broec nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 30.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 33.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 53.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 55.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 69.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

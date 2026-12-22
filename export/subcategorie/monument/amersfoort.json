@@ -1,0 +1,282 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "amersfoort",
+  "url": "/monument/amersfoort/",
+  "meta_title": "Monumentensubsidie gemeente Amersfoort (2026)",
+  "meta_description": "Subsidie tot € 6.000 voor monument via de gemeente Amersfoort. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Amersfoort",
+      "url": "/monument/amersfoort/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Amersfoort",
+      "url": "/gemeente/amersfoort/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/amersfoort/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/amersfoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/amersfoort/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/amersfoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leusden",
+        "url": "/monument/leusden/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/monument/soest/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/monument/nijkerk/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/monument/bunschoten/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/monument/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Amersfoort",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Amersfoort heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 319,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR715451",
+        "titel": "Subsidieregeling monumenten Amersfoort",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 6000.0,
+        "voorwaarden": [
+          "Uw pand is een gemeentelijk monument, rijksmonument of beeldbepalend pand in Amersfoort; een rijksmonument dat voor rijkssubsidie in aanmerking komt, wordt geweigerd.",
+          "Vraag aan vóór de start en begin pas na de subsidiebeschikking; u kunt maar één keer per kalenderjaar subsidie krijgen.",
+          "Restauratie en verduurzaming: ten hoogste 20%, elk maximaal €6.000. Onderzoek: ten hoogste 50%, maximaal €1.000. Onder €200 wordt niets uitgekeerd.",
+          "Werk dat u zelf doet en normaal onderhoud tellen niet mee; zonnepanelen en warmtepompen zijn in de basis uitgesloten.",
+          "Kosten die een andere regeling (zoals ISDE) kan subsidiëren, worden niet vergoed."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 150545.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR715451/2",
+        "geldig_vanaf": "2025-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt ten hoogste 20% van de subsidiabele kosten met een maximum van €6.000,-.",
+          "subsidieplafond": "Het subsidieplafond bedraagt in 2025 € 150.545,-",
+          "stapelen": "Komt u in aanmerking voor subsidie bij een landelijke of Provinciale regeling dan gaat die regeling voor. Gemeente Amersfoort subsidieert niet nog een keer boven op die regelingen."
+        },
+        "bedrag_tekst": "maximaal € 6.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 322,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR701972",
+        "titel": "Subsidieregeling woningisolatie voor woningeigenaren",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner (of gaat er direct na renovatie wonen) van een grondgebonden woning in Amersfoort, gebouwd vóór 1995.",
+          "De WOZ-waarde is maximaal €504.000 (peildatum januari 2022), of is daarna tot uw aanvraag aantoonbaar onder die grens gekomen.",
+          "Inkomen tot 150% van de bijstandsnorm: maximaal €10.000. Hoger inkomen: maximaal €2.000 en minstens twee slecht geïsoleerde bouwdelen.",
+          "Maximaal twee maatregelen voor slecht geïsoleerde delen, meestal door een bouwbedrijf (soms zelf doen mag, niet bij monumenten). Kozijnen tellen alleen bij triple glas.",
+          "Mogelijk extra: €250 bij volledig biobased materiaal, en €1.250 voor monument of beeldbepalend pand (hoger inkomen, tweede maatregel boven €2.000)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR701972/8",
+        "geldig_vanaf": "2026-07-15",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De subsidie van de gemeente Amersfoort bedraagt ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "een maximum van €2.000,- voor een aanvrager als bedoeld in artikel 4, onder b. en d.",
+          "stapelen": "De totale subsidie van landelijke, provinciale en gemeentelijke subsidieregelingen mag nooit meer zijn dan de echte kosten van de isolatiemaatregel(en), inclusief arbeidskosten."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Omgevingsprogramma Erfgoed 2026-2040",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763268/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling monumenten Amersfoort",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR715451/2"
+      },
+      {
+        "titel": "Subsidieregeling woningisolatie voor woningeigenaren",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR701972/8"
+      },
+      {
+        "titel": "Omgevingsprogramma Erfgoed 2026-2040",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763268/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

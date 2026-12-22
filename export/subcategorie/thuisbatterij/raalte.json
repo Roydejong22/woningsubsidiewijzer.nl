@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "raalte",
+  "url": "/thuisbatterij/raalte/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Raalte (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Raalte: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Raalte",
+      "url": "/thuisbatterij/raalte/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Raalte",
+      "url": "/gemeente/raalte/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/raalte/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/raalte/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/raalte/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/raalte/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/raalte/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/thuisbatterij/olst-wijhe/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/thuisbatterij/dalfsen/"
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/thuisbatterij/hellendoorn/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/thuisbatterij/deventer/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/thuisbatterij/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Raalte",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Raalte nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 28.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 42.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 43.1
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 66.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 83.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "bergen-op-zoom",
+  "url": "/gemeente/bergen-op-zoom/",
+  "meta_title": "Subsidie verduurzaming gemeente Bergen op Zoom (2026)",
+  "meta_description": "Subsidie van de gemeente Bergen op Zoom voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Bergen op Zoom",
+      "url": "/gemeente/bergen-op-zoom/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-op-zoom/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergen-op-zoom/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergen-op-zoom/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergen-op-zoom/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-op-zoom/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergen-op-zoom/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/gemeente/woensdrecht/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/gemeente/steenbergen/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/gemeente/tholen/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/gemeente/reimerswaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Bergen op Zoom",
+    "cbs_code": "GM0748",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-op-zoom/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergen-op-zoom/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergen-op-zoom/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergen-op-zoom/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-op-zoom/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/bergen-op-zoom/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

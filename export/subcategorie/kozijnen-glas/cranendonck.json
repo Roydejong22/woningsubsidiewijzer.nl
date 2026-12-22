@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "cranendonck",
+  "url": "/kozijnen-glas/cranendonck/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Cranendonck (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Cranendonck. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Cranendonck",
+      "url": "/kozijnen-glas/cranendonck/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Cranendonck",
+      "url": "/gemeente/cranendonck/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/cranendonck/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/cranendonck/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/cranendonck/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/cranendonck/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/cranendonck/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/kozijnen-glas/heeze-leende/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/kozijnen-glas/weert/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/kozijnen-glas/someren/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/kozijnen-glas/nederweert/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/kozijnen-glas/valkenswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Cranendonck",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Cranendonck heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 922,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756820",
+        "titel": "Subsidieregeling lokale aanpak isolatie Cranendonck",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Cranendonck; de woning is slecht geïsoleerd en de WOZ-waarde (peildatum 1 januari 2022) ligt onder de NHG-grens uit de landelijke regeling.",
+          "U vraagt pas aan nadat de isolatie is aangebracht (na 1 januari 2023), met factuur, betaalbewijs en foto's van tijdens het werk.",
+          "De maatregelen voldoen aan de ISDE-eisen en zijn natuurvriendelijk uitgevoerd; dak-, gevel- en spouwisolatie door een bedrijf van Isolerend Nederland, tenzij u dit zelf mag doen (spouw en glas niet).",
+          "Maximaal € 4.000 bij een inkomen tot 130% van het sociaal minimum, schuldhulpverlening, schuldsanering of bijzondere bijstand.",
+          "Isolerende deuren en kozijnpanelen tellen alleen mee als u ook HR++, triple of vacuümglas laat plaatsen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1000000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756820/1",
+        "geldig_vanaf": "2026-02-12",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "De subsidie bedraagt voor een subsidieontvanger zoals bedoeld in artikel 1.5, eerste lid van dit hoofdstuk maximaal € 2.000.",
+          "subsidieplafond": "Het subsidieplafond van de subsidieregeling is vastgesteld op €1.000.000",
+          "stapelen": "Subsidie op grond van hoofdstukken 1 en 2 is niet hoger dan de daadwerkelijk gemaakte subsidiabele kosten voor het realiseren van de subsidiabele activiteiten verminderd met andere voor de subsidiabele activiteiten verleende of vastgestelde subsidies."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Cranendonck",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756820/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

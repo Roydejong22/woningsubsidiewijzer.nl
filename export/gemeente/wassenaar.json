@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "wassenaar",
+  "url": "/gemeente/wassenaar/",
+  "meta_title": "Subsidie verduurzaming gemeente Wassenaar (2026)",
+  "meta_description": "Subsidie van de gemeente Wassenaar voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Wassenaar",
+      "url": "/gemeente/wassenaar/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wassenaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wassenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wassenaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wassenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wassenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wassenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/gemeente/den-haag/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/gemeente/katwijk/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/gemeente/voorschoten/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/gemeente/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/gemeente/leiden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Wassenaar",
+    "cbs_code": "GM0629",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/wassenaar/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wassenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wassenaar/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wassenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wassenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/wassenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

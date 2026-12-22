@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "gouda",
+  "url": "/gemeente/gouda/",
+  "meta_title": "Subsidie verduurzaming gemeente Gouda (2026)",
+  "meta_description": "Subsidie van de gemeente Gouda voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Gouda",
+      "url": "/gemeente/gouda/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gouda/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gouda/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gouda/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gouda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gouda/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gouda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/gemeente/krimpenerwaard/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/gemeente/waddinxveen/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/gemeente/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/gemeente/zuidplas/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/gemeente/oudewater/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Gouda",
+    "cbs_code": "GM0513",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/gouda/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gouda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gouda/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gouda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gouda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/gouda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

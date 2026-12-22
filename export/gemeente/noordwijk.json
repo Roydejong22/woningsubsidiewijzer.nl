@@ -1,0 +1,151 @@
+{
+  "paginatype": "gemeente",
+  "slug": "noordwijk",
+  "url": "/gemeente/noordwijk/",
+  "meta_title": "Subsidie verduurzaming gemeente Noordwijk (2026)",
+  "meta_description": "Subsidie van de gemeente Noordwijk voor: isolatie, kozijnen en glas, thuisbatterij, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Noordwijk",
+      "url": "/gemeente/noordwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/gemeente/katwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/gemeente/lisse/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/gemeente/zandvoort/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/gemeente/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Noordwijk",
+    "cbs_code": "GM0575",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/noordwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.857,90",
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.857,90",
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.000",
+          "25% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/noordwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 7.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "drechterland",
+  "url": "/thuisbatterij/drechterland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Drechterland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Drechterland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Drechterland",
+      "url": "/thuisbatterij/drechterland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Drechterland",
+      "url": "/gemeente/drechterland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/drechterland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/drechterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/drechterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/drechterland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/drechterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoorn",
+        "url": "/thuisbatterij/hoorn/"
+      },
+      {
+        "naam": "Medemblik",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Stede Broec",
+        "url": "/thuisbatterij/stede-broec/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/thuisbatterij/enkhuizen/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Drechterland",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Drechterland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 25.4
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 31.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 49.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 54.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 63.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

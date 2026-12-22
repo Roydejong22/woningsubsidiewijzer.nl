@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oegstgeest",
+  "url": "/zonnepanelen/oegstgeest/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oegstgeest (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Oegstgeest: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oegstgeest",
+      "url": "/zonnepanelen/oegstgeest/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oegstgeest",
+      "url": "/gemeente/oegstgeest/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oegstgeest/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oegstgeest/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oegstgeest/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oegstgeest/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oegstgeest/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Katwijk",
+        "url": "/zonnepanelen/katwijk/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/zonnepanelen/leiden/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/zonnepanelen/leiderdorp/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/zonnepanelen/voorschoten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oegstgeest",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Oegstgeest nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 8.4
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 31.0
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 37.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 42.2
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 43.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

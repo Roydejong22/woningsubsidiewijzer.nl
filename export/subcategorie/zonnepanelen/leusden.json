@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leusden",
+  "url": "/zonnepanelen/leusden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Leusden (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Leusden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Leusden",
+      "url": "/zonnepanelen/leusden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leusden",
+      "url": "/gemeente/leusden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leusden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leusden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leusden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leusden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leusden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/zonnepanelen/barneveld/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/zonnepanelen/scherpenzeel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Leusden",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Leusden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 4.6
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 6.1
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 9.1
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 11.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 25.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

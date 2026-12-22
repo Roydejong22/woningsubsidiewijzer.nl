@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "steenwijkerland",
+  "url": "/gemeente/steenwijkerland/",
+  "meta_title": "Subsidie verduurzaming gemeente Steenwijkerland (2026)",
+  "meta_description": "Subsidie van de gemeente Steenwijkerland voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Steenwijkerland",
+      "url": "/gemeente/steenwijkerland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/steenwijkerland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/steenwijkerland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenwijkerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenwijkerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenwijkerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/steenwijkerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Weststellingwerf",
+        "url": "/gemeente/weststellingwerf/"
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/gemeente/noordoostpolder/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/gemeente/westerveld/"
+      },
+      {
+        "naam": "Meppel",
+        "url": "/gemeente/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/gemeente/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Steenwijkerland",
+    "cbs_code": "GM1708",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/steenwijkerland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/steenwijkerland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenwijkerland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenwijkerland/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenwijkerland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/steenwijkerland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

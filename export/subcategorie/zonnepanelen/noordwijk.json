@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordwijk",
+  "url": "/zonnepanelen/noordwijk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Noordwijk (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Noordwijk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Noordwijk",
+      "url": "/zonnepanelen/noordwijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordwijk",
+      "url": "/gemeente/noordwijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Teylingen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/zonnepanelen/katwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/zonnepanelen/lisse/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/zonnepanelen/zandvoort/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/zonnepanelen/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Noordwijk",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Noordwijk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 17.4
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 29.1
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 36.1
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 40.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 41.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

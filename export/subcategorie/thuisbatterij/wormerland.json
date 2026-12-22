@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wormerland",
+  "url": "/thuisbatterij/wormerland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Wormerland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Wormerland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Wormerland",
+      "url": "/thuisbatterij/wormerland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wormerland",
+      "url": "/gemeente/wormerland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wormerland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wormerland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wormerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wormerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wormerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Purmerend",
+        "url": "/thuisbatterij/purmerend/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/thuisbatterij/zaanstad/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/thuisbatterij/oostzaan/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/thuisbatterij/landsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Wormerland",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Wormerland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 11.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 32.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 34.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 36.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 60.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

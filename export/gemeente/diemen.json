@@ -1,0 +1,247 @@
+{
+  "paginatype": "gemeente",
+  "slug": "diemen",
+  "url": "/gemeente/diemen/",
+  "meta_title": "Subsidie verduurzaming gemeente Diemen (2026)",
+  "meta_description": "Subsidie van de gemeente Diemen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    {
+      "naam": "Diemen",
+      "url": "/gemeente/diemen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/diemen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/diemen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/diemen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/diemen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/diemen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/diemen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/gemeente/amsterdam/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/gemeente/gooise-meren/"
+      },
+      {
+        "naam": "Ouder-Amstel",
+        "url": "/gemeente/ouder-amstel/"
+      },
+      {
+        "naam": "Amstelveen",
+        "url": "/gemeente/amstelveen/"
+      },
+      {
+        "naam": "Waterland",
+        "url": "/gemeente/waterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Diemen",
+    "cbs_code": "GM0384",
+    "provincie": "Noord-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/diemen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/diemen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/diemen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/diemen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/diemen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/diemen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 14,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR603235",
+        "titel": "Uitvoeringsregeling subsidie herbestemming, restauratie en verduurzaming monumenten Noord-Holland 2017",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 350000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een rijks-, provinciaal of (onder voorwaarden) gemeentelijk monument in Noord-Holland.",
+          "Het is een lening via het Nationaal Restauratiefonds, die u binnen zes maanden na toekenning moet aanvragen.",
+          "De subsidie moet minimaal € 10.000 bedragen.",
+          "Vraag aan voordat het werk klaar is; voor verduurzaming is een energiescan nodig.",
+          "Rijksmonumenten komen alleen in aanmerking voor herbestemming, als ze niet voor bewoning zijn gebouwd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR603235/4",
+        "geldig_vanaf": "2026-03-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt maximaal €350.000,-",
+          "stapelen": "indien reeds uit andere hoofde subsidie wordt verstrekt voor dezelfde subsidiabele kosten, slechts een zodanig bedrag aan subsidie verstrekt dat het totale bedrag aan subsidies niet meer bedraagt dan op grond van artikel 53"
+        },
+        "bedrag_tekst": "lening tot € 350.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 15,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR699326",
+        "titel": "Uitvoeringsregeling subsidie onderhoud provinciale monumenten Noord-Holland 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 18500.0,
+        "voorwaarden": [
+          "Het moet gaan om een provinciaal monument dat in het provinciale erfgoedregister staat.",
+          "U vraagt achteraf subsidie aan voor onderhoud dat al is uitgevoerd en afgerond; de facturen en betaalbewijzen zijn niet ouder dan 24 maanden.",
+          "U levert een inspectierapport mee dat niet ouder is dan 3 jaar en waaruit blijkt dat het onderhoud nodig was.",
+          "Het monument mag niet in slechte staat verkeren en er mag in het jaar voor uw aanvraag geen provinciale subsidie voor zijn verstrekt.",
+          "Subsidies lager dan € 5.000,- worden niet verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699326/2",
+        "geldig_vanaf": "2025-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 50% van de subsidiabele kosten tot maximaal € 18.500,-.",
+          "maximum": "De subsidie bedraagt 50% van de subsidiabele kosten tot maximaal € 18.500,-."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 18.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 16,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR699289",
+        "titel": "Uitvoeringsregeling subsidie restauratie provinciale monumenten Noord-Holland 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 200000.0,
+        "voorwaarden": [
+          "Het gebouw moet ingeschreven staan in het provinciale erfgoedregister van Noord-Holland.",
+          "U bent eigenaar of beheerder van het monument (is dat niet de eigenaar, dan is toestemming van de eigenaar nodig).",
+          "U heeft een inspectierapport (maximaal 3 jaar oud) waaruit blijkt dat de restauratie technisch urgent is.",
+          "U vraagt aan voordat de werkzaamheden zijn uitgevoerd en heeft een onherroepelijke omgevingsvergunning, indien vereist.",
+          "Subsidies lager dan € 5.000 worden niet verstrekt; voor dezelfde activiteit is binnen 10 jaar geen eerdere subsidie verleend."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699289/2",
+        "geldig_vanaf": "2025-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 40% van de subsidiabele kosten tot maximaal € 200.000,-.",
+          "maximum": "De subsidie bedraagt 40% van de subsidiabele kosten tot maximaal € 200.000,-."
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 200.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

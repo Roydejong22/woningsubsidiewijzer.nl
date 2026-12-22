@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "reimerswaal",
+  "url": "/gemeente/reimerswaal/",
+  "meta_title": "Subsidie verduurzaming gemeente Reimerswaal (2026)",
+  "meta_description": "Subsidie van de gemeente Reimerswaal voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Reimerswaal",
+      "url": "/gemeente/reimerswaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/reimerswaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/reimerswaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/reimerswaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/reimerswaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/reimerswaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/reimerswaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/gemeente/woensdrecht/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/gemeente/bergen-op-zoom/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/gemeente/tholen/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/gemeente/hulst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Reimerswaal",
+    "cbs_code": "GM0703",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/reimerswaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.050",
+          "maximaal € 2.050"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/reimerswaal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/reimerswaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.050",
+          "maximaal € 2.050"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/reimerswaal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/reimerswaal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/reimerswaal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

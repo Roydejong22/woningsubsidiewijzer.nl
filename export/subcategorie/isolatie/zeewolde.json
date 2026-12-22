@@ -1,0 +1,315 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zeewolde",
+  "url": "/isolatie/zeewolde/",
+  "meta_title": "Isolatiesubsidie gemeente Zeewolde (2026)",
+  "meta_description": "Subsidie tot € 1.925 voor isolatie via de gemeente Zeewolde. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Zeewolde",
+      "url": "/isolatie/zeewolde/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zeewolde",
+      "url": "/gemeente/zeewolde/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zeewolde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zeewolde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zeewolde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zeewolde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zeewolde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lelystad",
+        "url": "/isolatie/lelystad/"
+      },
+      {
+        "naam": "Almere",
+        "url": "/isolatie/almere/"
+      },
+      {
+        "naam": "Dronten",
+        "url": "/isolatie/dronten/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/isolatie/nijkerk/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/isolatie/bunschoten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Zeewolde",
+    "provincie": "Flevoland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zeewolde heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 43,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749311",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Zeewolde 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1925.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden woning in de gemeente Zeewolde.",
+          "Uw woning heeft energielabel D, E, F of G en een WOZ-waarde van maximaal € 477.000 (peildatum 1 januari 2022). Zonder label of met label A, B of C moeten minstens twee bouwdelen slecht geïsoleerd zijn.",
+          "De maatregel is uitgevoerd na 31 december 2024 en voldoet aan de ISDE-voorwaarden.",
+          "U vraagt aan via de aanmeldpagina van Duurzaam Bouwloket. De subsidie is nooit hoger dan de factuur voor de uitvoering.",
+          "Het maximum van € 1.925 geldt per woning. Uw woning kan maar één keer subsidie krijgen uit deze regeling of de regeling 2025-2026."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 177749.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749311/1",
+        "geldig_vanaf": "2025-12-12",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "100% van de werkelijke kosten",
+          "maximum": "maximaal bedrag van € 1.925,- per woning",
+          "deadline": "tot en met 31-12-2026",
+          "subsidieplafond": "€ 177.749,-",
+          "stapelen": "De subsidie is te combineren met de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.925",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 45,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR771341",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Zeewolde 2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1925.0,
+        "voorwaarden": [
+          "U woont zelf in een bestaande grondgebonden koopwoning in Zeewolde.",
+          "De woning heeft energielabel D, E, F of G, of bij geen label of label A, B, C minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde is maximaal € 477.000 (peildatum 1 januari 2022).",
+          "Het maximum van € 1.925 geldt per woning, niet per maatregel; de maatregel is uitgevoerd na 31 december 2024 en voldoet aan de ISDE-voorwaarden.",
+          "U vraagt aan via de aanmeldpagina van Duurzaam Bouwloket; de maatregel moet binnen 6 maanden na het besluit zijn uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 17000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR771341/1",
+        "geldig_vanaf": "2026-12-05",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "100% van de werkelijke kosten",
+          "maximum": "maximaal bedrag van € 1.925,- per woning",
+          "deadline": "vanaf inwerkingtreding van deze regeling tot en met 31-12-2027",
+          "subsidieplafond": "subsidieplafond van € 17.000,-",
+          "stapelen": "De subsidie is te combineren met de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.925",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1113,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Zeewolde 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749311/1"
+      },
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Zeewolde 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR771341/1"
+      },
+      {
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

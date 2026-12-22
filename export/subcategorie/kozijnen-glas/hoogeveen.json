@@ -1,0 +1,250 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hoogeveen",
+  "url": "/kozijnen-glas/hoogeveen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Hoogeveen (2026)",
+  "meta_description": "Subsidie tot € 2.160 voor kozijnen en glas via de gemeente Hoogeveen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Hoogeveen",
+      "url": "/kozijnen-glas/hoogeveen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hoogeveen",
+      "url": "/gemeente/hoogeveen/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hoogeveen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hoogeveen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hoogeveen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hoogeveen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hoogeveen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Wolden",
+        "url": "/kozijnen-glas/de-wolden/"
+      },
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/kozijnen-glas/midden-drenthe/"
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/kozijnen-glas/coevorden/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/kozijnen-glas/hardenberg/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/kozijnen-glas/westerveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Hoogeveen",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hoogeveen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 99,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR748668",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Hoogeveen 2025-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2160.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar; de woning is slecht geïsoleerd (label D-G, of label C of hoger met minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde van de woning is lager dan € 477.000.",
+          "U heeft een maatwerkadvies van een door de gemeente aangewezen energieadviseur en vraagt aan vóór de uitvoering.",
+          "Een erkend bedrijf voert de isolatie uit, uiterlijk 12 maanden na de subsidiebeschikking.",
+          "Het maximum van € 2.160 geldt eenmalig per woonadres voor alle maatregelen samen; met gecertificeerd biobased isolatiemateriaal komt er € 300 bij. Woningen in een VvE komen meestal niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 5393579.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR748668/2",
+        "geldig_vanaf": "2026-11-10",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 2.160,-",
+          "subsidieplafond": "€ 5.393.579,-",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, voor zover aanvrager daarvoor in aanmerking komt"
+        },
+        "bedrag_tekst": "maximaal € 2.160",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 101,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723237",
+        "titel": "Doe-het-zelf isolatievouchersubsidieregeling gemeente Hoogeveen 2024-2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 2160.0,
+        "maximum": 2160.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van; de woning ligt in Hoogeveen en is geen onderdeel van een VvE.",
+          "De woning is slecht geïsoleerd (energielabel D of lager, of minstens twee slecht geïsoleerde bouwdelen) en heeft een WOZ-waarde lager dan € 477.000.",
+          "U krijgt eerst verplicht een advies van de energieadviseur van de gemeente.",
+          "U brengt de isolatiematerialen zelf aan (of laat dit op eigen kosten doen) binnen 5 maanden en uploadt foto's van voor, tijdens en na.",
+          "Eén voucher van maximaal € 2.160 per woonadres voor alle maatregelen samen (vloer, dak, gevel, raam, kierdichting); het is een voucher voor materialen bij een deelnemende bouwmarkt, en maximaal 30% mag naar niet-isolerende afwerkmaterialen."
+        ],
+        "startdatum": null,
+        "deadline": "2028-05-31",
+        "subsidieplafond": 2483112.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723237/2",
+        "geldig_vanaf": "2025-12-05",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "subsidievoucher ter waarde van € 2.160,-",
+          "maximum": "bedraagt maximaal € 2.160,-",
+          "deadline": "tot en met 31 mei 2028",
+          "subsidieplafond": "€2.483.112,-"
+        },
+        "bedrag_tekst": "€ 2.160",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen Hoogeveen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717692/2"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Hoogeveen 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR748668/2"
+      },
+      {
+        "titel": "Doe-het-zelf isolatievouchersubsidieregeling gemeente Hoogeveen 2024-2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723237/2"
+      },
+      {
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen Hoogeveen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717692/2"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

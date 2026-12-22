@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stadskanaal",
+  "url": "/thuisbatterij/stadskanaal/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Stadskanaal (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Stadskanaal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Stadskanaal",
+      "url": "/thuisbatterij/stadskanaal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stadskanaal",
+      "url": "/gemeente/stadskanaal/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stadskanaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stadskanaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stadskanaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stadskanaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Westerwolde",
+        "url": "/thuisbatterij/westerwolde/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/thuisbatterij/pekela/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/thuisbatterij/borger-odoorn/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/thuisbatterij/aa-en-hunze/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/thuisbatterij/veendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Stadskanaal",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Stadskanaal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 48.9
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 73.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 109.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 120.7
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 124.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

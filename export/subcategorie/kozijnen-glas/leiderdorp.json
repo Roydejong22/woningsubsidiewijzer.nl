@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leiderdorp",
+  "url": "/kozijnen-glas/leiderdorp/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Leiderdorp (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Leiderdorp. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Leiderdorp",
+      "url": "/kozijnen-glas/leiderdorp/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leiderdorp",
+      "url": "/gemeente/leiderdorp/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leiderdorp/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiderdorp/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiderdorp/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiderdorp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leiderdorp/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/kozijnen-glas/kaag-en-braassem/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/kozijnen-glas/leiden/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/kozijnen-glas/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/kozijnen-glas/zoeterwoude/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/kozijnen-glas/teylingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Leiderdorp",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leiderdorp heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 564,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR753476",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Leiderdorp 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bezit en bewoont een grondgebonden woning in Leiderdorp (geen appartement), met een WOZ-waarde van maximaal € 489.000 (peildatum 1 januari 2022).",
+          "Uw woning heeft energielabel D, E, F of G, of twee slecht geïsoleerde bouwdelen. Bij een ander of geen label moet de woning van vóór 1992 zijn en moeten minimaal twee bouwdelen te isoleren zijn.",
+          "Het maximum van €1.500 geldt per woning voor alle maatregelen samen (€3.000 als uw huishouden energietoeslag ontving). U krijgt één keer subsidie per woning.",
+          "U vraagt aan via de aanmeldpagina van Duurzaam Bouwloket. U kiest een aangeboden maatregel: via het geselecteerde bedrijf, een eigen bedrijf of zelf doen. Spouwmuurisolatie kan alleen via de ontzorgingsroute.",
+          "Na toekenning voert u de maatregel binnen 6 maanden uit. Maatregelen die vóór 1 januari 2023 zijn uitgevoerd, tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 749886.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR753476/1",
+        "geldig_vanaf": "2025-12-30",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "bedrag": "bedraagt 100% van de werkelijke kosten tot maximaal €1.500 per woning",
+          "maximum": "tot maximaal €1.500 per woning",
+          "subsidieplafond": "Voor deze regeling geldt een maximaal bedrag van €749.886,-.",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijk beschikbare Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Leiderdorp 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR753476/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

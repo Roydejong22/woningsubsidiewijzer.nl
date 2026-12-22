@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "achtkarspelen",
+  "url": "/zonnepanelen/achtkarspelen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Achtkarspelen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Achtkarspelen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Achtkarspelen",
+      "url": "/zonnepanelen/achtkarspelen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Achtkarspelen",
+      "url": "/gemeente/achtkarspelen/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/achtkarspelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/achtkarspelen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/achtkarspelen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/achtkarspelen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/achtkarspelen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/zonnepanelen/noardeast-fryslan/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/zonnepanelen/westerkwartier/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/zonnepanelen/smallingerland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/zonnepanelen/dantumadiel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Achtkarspelen",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Achtkarspelen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 23.7
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 27.7
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 31.1
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 46.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

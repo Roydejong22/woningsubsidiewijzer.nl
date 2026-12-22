@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "waalre",
+  "url": "/gemeente/waalre/",
+  "meta_title": "Subsidie verduurzaming gemeente Waalre (2026)",
+  "meta_description": "Subsidie van de gemeente Waalre voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Waalre",
+      "url": "/gemeente/waalre/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waalre/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waalre/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waalre/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waalre/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waalre/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waalre/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Valkenswaard",
+        "url": "/gemeente/valkenswaard/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/gemeente/veldhoven/"
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/gemeente/heeze-leende/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/gemeente/bergeijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Waalre",
+    "cbs_code": "GM0866",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/waalre/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waalre/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waalre/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "70% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waalre/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waalre/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/waalre/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,218 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "koggenland",
+  "url": "/kozijnen-glas/koggenland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Koggenland (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas in Koggenland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Koggenland",
+      "url": "/kozijnen-glas/koggenland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Koggenland",
+      "url": "/gemeente/koggenland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/koggenland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/koggenland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/koggenland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/koggenland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/koggenland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Opmeer",
+        "url": "/kozijnen-glas/opmeer/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/kozijnen-glas/dijk-en-waard/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Edam-Volendam",
+        "url": "/kozijnen-glas/edam-volendam/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/kozijnen-glas/hoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Koggenland",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor kozijnen en glas in Koggenland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 862,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736762",
+        "titel": "Subsidieverordening Lokale Aanpak Isolatie Koopwoningen Koggenland",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2307.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Koggenland en woont er zelf.",
+          "De WOZ-waarde van uw woning op 1 januari 2022 was lager dan €429.300.",
+          "Uw woning heeft energielabel D, E, F of G. Heeft zij label A, B, C of geen label, dan moeten minstens twee bouwdelen niet of slecht geïsoleerd zijn.",
+          "U mag zelf isoleren (alleen isolatiemateriaal wordt vergoed) of een bedrijf inschakelen. Spouwmuurisolatie kan alleen via het ontzorgingsaanbod.",
+          "U kunt één keer per woning aanvragen. Het maximum van €2.307 geldt voor alle maatregelen samen, voor facturen vanaf 1 januari 2025."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 900050.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736762/1",
+        "geldig_vanaf": "2025-03-18",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "bedrag": "maximaal 100% van de kosten van de Energiebesparende maatregel(en)",
+          "maximum": "Hierbij geldt een maximum van €2.307 euro per woning",
+          "deadline": "Aanvragen kunnen worden ingediend tot uiterlijk 30 juni 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling beslaat €900.050."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.307",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Dijk en Waard",
+        "url": "/kozijnen-glas/dijk-en-waard/",
+        "afstand_km": 9.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/kozijnen-glas/alkmaar/",
+        "afstand_km": 10.9
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/kozijnen-glas/purmerend/",
+        "afstand_km": 11.3
+      },
+      {
+        "naam": "Edam-Volendam",
+        "url": "/kozijnen-glas/edam-volendam/",
+        "afstand_km": 12.5
+      },
+      {
+        "naam": "Medemblik",
+        "url": "/kozijnen-glas/medemblik/",
+        "afstand_km": 13.3
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Lokale Aanpak Isolatie Koopwoningen Koggenland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736762/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

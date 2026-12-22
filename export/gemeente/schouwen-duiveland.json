@@ -1,0 +1,153 @@
+{
+  "paginatype": "gemeente",
+  "slug": "schouwen-duiveland",
+  "url": "/gemeente/schouwen-duiveland/",
+  "meta_title": "Subsidie verduurzaming gemeente Schouwen-Duiveland (2026)",
+  "meta_description": "Subsidie van de gemeente Schouwen-Duiveland voor: isolatie, zonnepanelen, kozijnen en glas, thuisbatterij, warmtepomp. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Schouwen-Duiveland",
+      "url": "/gemeente/schouwen-duiveland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schouwen-duiveland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schouwen-duiveland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schouwen-duiveland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schouwen-duiveland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schouwen-duiveland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schouwen-duiveland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/gemeente/goeree-overflakkee/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/gemeente/veere/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/gemeente/noord-beveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/gemeente/goes/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/gemeente/tholen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Schouwen-Duiveland",
+    "cbs_code": "GM1676",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/schouwen-duiveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 3.000",
+          "maximaal € 4.000",
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schouwen-duiveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 3.000",
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schouwen-duiveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/schouwen-duiveland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

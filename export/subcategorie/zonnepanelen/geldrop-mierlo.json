@@ -1,0 +1,167 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "geldrop-mierlo",
+  "url": "/zonnepanelen/geldrop-mierlo/",
+  "meta_title": "Zonnepanelensubsidie gemeente Geldrop-Mierlo (2026)",
+  "meta_description": "Gemeentesubsidie nu niet open en geen ISDE voor zonnepanelen in Geldrop-Mierlo. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Geldrop-Mierlo",
+      "url": "/zonnepanelen/geldrop-mierlo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Geldrop-Mierlo",
+      "url": "/gemeente/geldrop-mierlo/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geldrop-mierlo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geldrop-mierlo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geldrop-mierlo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geldrop-mierlo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/zonnepanelen/heeze-leende/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/zonnepanelen/helmond/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/zonnepanelen/eindhoven/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/zonnepanelen/someren/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Geldrop-Mierlo",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "De gemeentelijke regeling voor zonnepanelen in Geldrop-Mierlo is nu niet open voor aanvragen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 962,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR643648",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Geldrop-Mierlo",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Geldrop-Mierlo en staat op dat adres ingeschreven.",
+          "U heeft een vouchercode van de gemeente nodig en kunt maar één aanvraag per woning doen.",
+          "U koopt voor minimaal € 35 aan maatregelen van de gemeentelijke lijst, na 1 september 2020; de subsidie is nooit hoger dan uw aankoopbedrag.",
+          "De maatregelen moeten voldoen aan de eisen op de lijst, zoals minimale isolatiewaarden.",
+          "De maatregelen moeten binnen 6 maanden zijn aangebracht, door uzelf of een bedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 278465.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR643648/2",
+        "geldig_vanaf": "2020-09-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt minimaal € 35 en maximaal € 70 inclusief BTW per bestaande woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "geldt een Subsidieplafond van € 278.465"
+        },
+        "bedrag_tekst": "maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 21.9
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 25.1
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 43.6
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 48.5
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 49.4
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Geldrop-Mierlo",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR643648/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

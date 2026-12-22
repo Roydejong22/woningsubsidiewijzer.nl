@@ -1,0 +1,197 @@
+{
+  "paginatype": "provincie",
+  "slug": "zeeland",
+  "url": "/provincie/zeeland/",
+  "meta_title": "Subsidie verduurzaming provincie Zeeland (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Zeeland: bekijk alle 13 gemeenten en de provinciale regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": [
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/gemeente/goes/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/gemeente/hulst/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/gemeente/middelburg/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/gemeente/noord-beveland/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/gemeente/reimerswaal/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/gemeente/schouwen-duiveland/"
+      },
+      {
+        "naam": "Sluis",
+        "url": "/gemeente/sluis/"
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/gemeente/terneuzen/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/gemeente/tholen/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/gemeente/veere/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/gemeente/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "provincie": "Zeeland",
+    "provinciaal": [],
+    "gemeenten": [
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Goes",
+        "url": "/gemeente/goes/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Hulst",
+        "url": "/gemeente/hulst/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/gemeente/middelburg/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/gemeente/noord-beveland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/gemeente/reimerswaal/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/gemeente/schouwen-duiveland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "thuisbatterij",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Sluis",
+        "url": "/gemeente/sluis/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/gemeente/terneuzen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Tholen",
+        "url": "/gemeente/tholen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Veere",
+        "url": "/gemeente/veere/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/gemeente/vlissingen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

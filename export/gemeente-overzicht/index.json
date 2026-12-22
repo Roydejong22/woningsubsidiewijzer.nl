@@ -1,0 +1,1494 @@
+{
+  "paginatype": "gemeente-overzicht",
+  "slug": "index",
+  "url": "/gemeente/",
+  "meta_title": "Subsidie verduurzaming per gemeente (2026)",
+  "meta_description": "Alle 342 gemeenten van A tot Z. Zoek uw gemeente en bekijk welke subsidies er zijn voor uw woning.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/"
+      }
+    ]
+  },
+  "inhoud": {
+    "per_provincie": [
+      {
+        "provincie": "Drenthe",
+        "url": "/provincie/drenthe/",
+        "gemeenten": [
+          {
+            "naam": "Aa en Hunze",
+            "url": "/gemeente/aa-en-hunze/"
+          },
+          {
+            "naam": "Assen",
+            "url": "/gemeente/assen/"
+          },
+          {
+            "naam": "Borger-Odoorn",
+            "url": "/gemeente/borger-odoorn/"
+          },
+          {
+            "naam": "Coevorden",
+            "url": "/gemeente/coevorden/"
+          },
+          {
+            "naam": "De Wolden",
+            "url": "/gemeente/de-wolden/"
+          },
+          {
+            "naam": "Emmen",
+            "url": "/gemeente/emmen/"
+          },
+          {
+            "naam": "Hoogeveen",
+            "url": "/gemeente/hoogeveen/"
+          },
+          {
+            "naam": "Meppel",
+            "url": "/gemeente/meppel/"
+          },
+          {
+            "naam": "Midden-Drenthe",
+            "url": "/gemeente/midden-drenthe/"
+          },
+          {
+            "naam": "Noordenveld",
+            "url": "/gemeente/noordenveld/"
+          },
+          {
+            "naam": "Tynaarlo",
+            "url": "/gemeente/tynaarlo/"
+          },
+          {
+            "naam": "Westerveld",
+            "url": "/gemeente/westerveld/"
+          }
+        ]
+      },
+      {
+        "provincie": "Flevoland",
+        "url": "/provincie/flevoland/",
+        "gemeenten": [
+          {
+            "naam": "Almere",
+            "url": "/gemeente/almere/"
+          },
+          {
+            "naam": "Dronten",
+            "url": "/gemeente/dronten/"
+          },
+          {
+            "naam": "Lelystad",
+            "url": "/gemeente/lelystad/"
+          },
+          {
+            "naam": "Noordoostpolder",
+            "url": "/gemeente/noordoostpolder/"
+          },
+          {
+            "naam": "Urk",
+            "url": "/gemeente/urk/"
+          },
+          {
+            "naam": "Zeewolde",
+            "url": "/gemeente/zeewolde/"
+          }
+        ]
+      },
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Achtkarspelen",
+            "url": "/gemeente/achtkarspelen/"
+          },
+          {
+            "naam": "Ameland",
+            "url": "/gemeente/ameland/"
+          },
+          {
+            "naam": "Dantumadiel",
+            "url": "/gemeente/dantumadiel/"
+          },
+          {
+            "naam": "De Fryske Marren",
+            "url": "/gemeente/de-fryske-marren/"
+          },
+          {
+            "naam": "Harlingen",
+            "url": "/gemeente/harlingen/"
+          },
+          {
+            "naam": "Heerenveen",
+            "url": "/gemeente/heerenveen/"
+          },
+          {
+            "naam": "Leeuwarden",
+            "url": "/gemeente/leeuwarden/"
+          },
+          {
+            "naam": "Noardeast-Fryslân",
+            "url": "/gemeente/noardeast-fryslan/"
+          },
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/gemeente/ooststellingwerf/"
+          },
+          {
+            "naam": "Opsterland",
+            "url": "/gemeente/opsterland/"
+          },
+          {
+            "naam": "Schiermonnikoog",
+            "url": "/gemeente/schiermonnikoog/"
+          },
+          {
+            "naam": "Smallingerland",
+            "url": "/gemeente/smallingerland/"
+          },
+          {
+            "naam": "Súdwest-Fryslân",
+            "url": "/gemeente/sudwest-fryslan/"
+          },
+          {
+            "naam": "Terschelling",
+            "url": "/gemeente/terschelling/"
+          },
+          {
+            "naam": "Tytsjerksteradiel",
+            "url": "/gemeente/tytsjerksteradiel/"
+          },
+          {
+            "naam": "Vlieland",
+            "url": "/gemeente/vlieland/"
+          },
+          {
+            "naam": "Waadhoeke",
+            "url": "/gemeente/waadhoeke/"
+          },
+          {
+            "naam": "Weststellingwerf",
+            "url": "/gemeente/weststellingwerf/"
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Aalten",
+            "url": "/gemeente/aalten/"
+          },
+          {
+            "naam": "Apeldoorn",
+            "url": "/gemeente/apeldoorn/"
+          },
+          {
+            "naam": "Arnhem",
+            "url": "/gemeente/arnhem/"
+          },
+          {
+            "naam": "Barneveld",
+            "url": "/gemeente/barneveld/"
+          },
+          {
+            "naam": "Berg en Dal",
+            "url": "/gemeente/berg-en-dal/"
+          },
+          {
+            "naam": "Berkelland",
+            "url": "/gemeente/berkelland/"
+          },
+          {
+            "naam": "Beuningen",
+            "url": "/gemeente/beuningen/"
+          },
+          {
+            "naam": "Bronckhorst",
+            "url": "/gemeente/bronckhorst/"
+          },
+          {
+            "naam": "Brummen",
+            "url": "/gemeente/brummen/"
+          },
+          {
+            "naam": "Buren",
+            "url": "/gemeente/buren/"
+          },
+          {
+            "naam": "Culemborg",
+            "url": "/gemeente/culemborg/"
+          },
+          {
+            "naam": "Doesburg",
+            "url": "/gemeente/doesburg/"
+          },
+          {
+            "naam": "Doetinchem",
+            "url": "/gemeente/doetinchem/"
+          },
+          {
+            "naam": "Druten",
+            "url": "/gemeente/druten/"
+          },
+          {
+            "naam": "Duiven",
+            "url": "/gemeente/duiven/"
+          },
+          {
+            "naam": "Ede",
+            "url": "/gemeente/ede/"
+          },
+          {
+            "naam": "Elburg",
+            "url": "/gemeente/elburg/"
+          },
+          {
+            "naam": "Epe",
+            "url": "/gemeente/epe/"
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/gemeente/ermelo/"
+          },
+          {
+            "naam": "Harderwijk",
+            "url": "/gemeente/harderwijk/"
+          },
+          {
+            "naam": "Hattem",
+            "url": "/gemeente/hattem/"
+          },
+          {
+            "naam": "Heerde",
+            "url": "/gemeente/heerde/"
+          },
+          {
+            "naam": "Heumen",
+            "url": "/gemeente/heumen/"
+          },
+          {
+            "naam": "Lingewaard",
+            "url": "/gemeente/lingewaard/"
+          },
+          {
+            "naam": "Lochem",
+            "url": "/gemeente/lochem/"
+          },
+          {
+            "naam": "Maasdriel",
+            "url": "/gemeente/maasdriel/"
+          },
+          {
+            "naam": "Montferland",
+            "url": "/gemeente/montferland/"
+          },
+          {
+            "naam": "Neder-Betuwe",
+            "url": "/gemeente/neder-betuwe/"
+          },
+          {
+            "naam": "Nijkerk",
+            "url": "/gemeente/nijkerk/"
+          },
+          {
+            "naam": "Nijmegen",
+            "url": "/gemeente/nijmegen/"
+          },
+          {
+            "naam": "Nunspeet",
+            "url": "/gemeente/nunspeet/"
+          },
+          {
+            "naam": "Oldebroek",
+            "url": "/gemeente/oldebroek/"
+          },
+          {
+            "naam": "Oost Gelre",
+            "url": "/gemeente/oost-gelre/"
+          },
+          {
+            "naam": "Oude IJsselstreek",
+            "url": "/gemeente/oude-ijsselstreek/"
+          },
+          {
+            "naam": "Overbetuwe",
+            "url": "/gemeente/overbetuwe/"
+          },
+          {
+            "naam": "Putten",
+            "url": "/gemeente/putten/"
+          },
+          {
+            "naam": "Renkum",
+            "url": "/gemeente/renkum/"
+          },
+          {
+            "naam": "Rheden",
+            "url": "/gemeente/rheden/"
+          },
+          {
+            "naam": "Rozendaal",
+            "url": "/gemeente/rozendaal/"
+          },
+          {
+            "naam": "Scherpenzeel",
+            "url": "/gemeente/scherpenzeel/"
+          },
+          {
+            "naam": "Tiel",
+            "url": "/gemeente/tiel/"
+          },
+          {
+            "naam": "Voorst",
+            "url": "/gemeente/voorst/"
+          },
+          {
+            "naam": "Wageningen",
+            "url": "/gemeente/wageningen/"
+          },
+          {
+            "naam": "West Betuwe",
+            "url": "/gemeente/west-betuwe/"
+          },
+          {
+            "naam": "West Maas en Waal",
+            "url": "/gemeente/west-maas-en-waal/"
+          },
+          {
+            "naam": "Westervoort",
+            "url": "/gemeente/westervoort/"
+          },
+          {
+            "naam": "Wijchen",
+            "url": "/gemeente/wijchen/"
+          },
+          {
+            "naam": "Winterswijk",
+            "url": "/gemeente/winterswijk/"
+          },
+          {
+            "naam": "Zaltbommel",
+            "url": "/gemeente/zaltbommel/"
+          },
+          {
+            "naam": "Zevenaar",
+            "url": "/gemeente/zevenaar/"
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/gemeente/zutphen/"
+          }
+        ]
+      },
+      {
+        "provincie": "Groningen",
+        "url": "/provincie/groningen/",
+        "gemeenten": [
+          {
+            "naam": "Eemsdelta",
+            "url": "/gemeente/eemsdelta/"
+          },
+          {
+            "naam": "Groningen",
+            "url": "/gemeente/groningen/"
+          },
+          {
+            "naam": "Het Hogeland",
+            "url": "/gemeente/het-hogeland/"
+          },
+          {
+            "naam": "Midden-Groningen",
+            "url": "/gemeente/midden-groningen/"
+          },
+          {
+            "naam": "Oldambt",
+            "url": "/gemeente/oldambt/"
+          },
+          {
+            "naam": "Pekela",
+            "url": "/gemeente/pekela/"
+          },
+          {
+            "naam": "Stadskanaal",
+            "url": "/gemeente/stadskanaal/"
+          },
+          {
+            "naam": "Veendam",
+            "url": "/gemeente/veendam/"
+          },
+          {
+            "naam": "Westerkwartier",
+            "url": "/gemeente/westerkwartier/"
+          },
+          {
+            "naam": "Westerwolde",
+            "url": "/gemeente/westerwolde/"
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Beek",
+            "url": "/gemeente/beek/"
+          },
+          {
+            "naam": "Beekdaelen",
+            "url": "/gemeente/beekdaelen/"
+          },
+          {
+            "naam": "Beesel",
+            "url": "/gemeente/beesel/"
+          },
+          {
+            "naam": "Bergen (LI)",
+            "url": "/gemeente/bergen-li/"
+          },
+          {
+            "naam": "Brunssum",
+            "url": "/gemeente/brunssum/"
+          },
+          {
+            "naam": "Echt-Susteren",
+            "url": "/gemeente/echt-susteren/"
+          },
+          {
+            "naam": "Eijsden-Margraten",
+            "url": "/gemeente/eijsden-margraten/"
+          },
+          {
+            "naam": "Gennep",
+            "url": "/gemeente/gennep/"
+          },
+          {
+            "naam": "Gulpen-Wittem",
+            "url": "/gemeente/gulpen-wittem/"
+          },
+          {
+            "naam": "Heerlen",
+            "url": "/gemeente/heerlen/"
+          },
+          {
+            "naam": "Horst aan de Maas",
+            "url": "/gemeente/horst-aan-de-maas/"
+          },
+          {
+            "naam": "Kerkrade",
+            "url": "/gemeente/kerkrade/"
+          },
+          {
+            "naam": "Landgraaf",
+            "url": "/gemeente/landgraaf/"
+          },
+          {
+            "naam": "Leudal",
+            "url": "/gemeente/leudal/"
+          },
+          {
+            "naam": "Maasgouw",
+            "url": "/gemeente/maasgouw/"
+          },
+          {
+            "naam": "Maastricht",
+            "url": "/gemeente/maastricht/"
+          },
+          {
+            "naam": "Meerssen",
+            "url": "/gemeente/meerssen/"
+          },
+          {
+            "naam": "Mook en Middelaar",
+            "url": "/gemeente/mook-en-middelaar/"
+          },
+          {
+            "naam": "Nederweert",
+            "url": "/gemeente/nederweert/"
+          },
+          {
+            "naam": "Peel en Maas",
+            "url": "/gemeente/peel-en-maas/"
+          },
+          {
+            "naam": "Roerdalen",
+            "url": "/gemeente/roerdalen/"
+          },
+          {
+            "naam": "Roermond",
+            "url": "/gemeente/roermond/"
+          },
+          {
+            "naam": "Simpelveld",
+            "url": "/gemeente/simpelveld/"
+          },
+          {
+            "naam": "Sittard-Geleen",
+            "url": "/gemeente/sittard-geleen/"
+          },
+          {
+            "naam": "Stein",
+            "url": "/gemeente/stein/"
+          },
+          {
+            "naam": "Vaals",
+            "url": "/gemeente/vaals/"
+          },
+          {
+            "naam": "Valkenburg aan de Geul",
+            "url": "/gemeente/valkenburg-aan-de-geul/"
+          },
+          {
+            "naam": "Venlo",
+            "url": "/gemeente/venlo/"
+          },
+          {
+            "naam": "Venray",
+            "url": "/gemeente/venray/"
+          },
+          {
+            "naam": "Voerendaal",
+            "url": "/gemeente/voerendaal/"
+          },
+          {
+            "naam": "Weert",
+            "url": "/gemeente/weert/"
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Brabant",
+        "url": "/provincie/noord-brabant/",
+        "gemeenten": [
+          {
+            "naam": "Alphen-Chaam",
+            "url": "/gemeente/alphen-chaam/"
+          },
+          {
+            "naam": "Altena",
+            "url": "/gemeente/altena/"
+          },
+          {
+            "naam": "Asten",
+            "url": "/gemeente/asten/"
+          },
+          {
+            "naam": "Baarle-Nassau",
+            "url": "/gemeente/baarle-nassau/"
+          },
+          {
+            "naam": "Bergeijk",
+            "url": "/gemeente/bergeijk/"
+          },
+          {
+            "naam": "Bergen op Zoom",
+            "url": "/gemeente/bergen-op-zoom/"
+          },
+          {
+            "naam": "Bernheze",
+            "url": "/gemeente/bernheze/"
+          },
+          {
+            "naam": "Best",
+            "url": "/gemeente/best/"
+          },
+          {
+            "naam": "Bladel",
+            "url": "/gemeente/bladel/"
+          },
+          {
+            "naam": "Boekel",
+            "url": "/gemeente/boekel/"
+          },
+          {
+            "naam": "Boxtel",
+            "url": "/gemeente/boxtel/"
+          },
+          {
+            "naam": "Breda",
+            "url": "/gemeente/breda/"
+          },
+          {
+            "naam": "Cranendonck",
+            "url": "/gemeente/cranendonck/"
+          },
+          {
+            "naam": "Deurne",
+            "url": "/gemeente/deurne/"
+          },
+          {
+            "naam": "Dongen",
+            "url": "/gemeente/dongen/"
+          },
+          {
+            "naam": "Drimmelen",
+            "url": "/gemeente/drimmelen/"
+          },
+          {
+            "naam": "Eersel",
+            "url": "/gemeente/eersel/"
+          },
+          {
+            "naam": "Eindhoven",
+            "url": "/gemeente/eindhoven/"
+          },
+          {
+            "naam": "Etten-Leur",
+            "url": "/gemeente/etten-leur/"
+          },
+          {
+            "naam": "Geertruidenberg",
+            "url": "/gemeente/geertruidenberg/"
+          },
+          {
+            "naam": "Geldrop-Mierlo",
+            "url": "/gemeente/geldrop-mierlo/"
+          },
+          {
+            "naam": "Gemert-Bakel",
+            "url": "/gemeente/gemert-bakel/"
+          },
+          {
+            "naam": "Gilze en Rijen",
+            "url": "/gemeente/gilze-en-rijen/"
+          },
+          {
+            "naam": "Goirle",
+            "url": "/gemeente/goirle/"
+          },
+          {
+            "naam": "Halderberge",
+            "url": "/gemeente/halderberge/"
+          },
+          {
+            "naam": "Heeze-Leende",
+            "url": "/gemeente/heeze-leende/"
+          },
+          {
+            "naam": "Helmond",
+            "url": "/gemeente/helmond/"
+          },
+          {
+            "naam": "Heusden",
+            "url": "/gemeente/heusden/"
+          },
+          {
+            "naam": "Hilvarenbeek",
+            "url": "/gemeente/hilvarenbeek/"
+          },
+          {
+            "naam": "Laarbeek",
+            "url": "/gemeente/laarbeek/"
+          },
+          {
+            "naam": "Land van Cuijk",
+            "url": "/gemeente/land-van-cuijk/"
+          },
+          {
+            "naam": "Loon op Zand",
+            "url": "/gemeente/loon-op-zand/"
+          },
+          {
+            "naam": "Maashorst",
+            "url": "/gemeente/maashorst/"
+          },
+          {
+            "naam": "Meierijstad",
+            "url": "/gemeente/meierijstad/"
+          },
+          {
+            "naam": "Moerdijk",
+            "url": "/gemeente/moerdijk/"
+          },
+          {
+            "naam": "Nuenen, Gerwen en Nederwetten",
+            "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+          },
+          {
+            "naam": "Oirschot",
+            "url": "/gemeente/oirschot/"
+          },
+          {
+            "naam": "Oisterwijk",
+            "url": "/gemeente/oisterwijk/"
+          },
+          {
+            "naam": "Oosterhout",
+            "url": "/gemeente/oosterhout/"
+          },
+          {
+            "naam": "Oss",
+            "url": "/gemeente/oss/"
+          },
+          {
+            "naam": "Reusel-De Mierden",
+            "url": "/gemeente/reusel-de-mierden/"
+          },
+          {
+            "naam": "Roosendaal",
+            "url": "/gemeente/roosendaal/"
+          },
+          {
+            "naam": "Rucphen",
+            "url": "/gemeente/rucphen/"
+          },
+          {
+            "naam": "'s-Hertogenbosch",
+            "url": "/gemeente/s-hertogenbosch/"
+          },
+          {
+            "naam": "Sint-Michielsgestel",
+            "url": "/gemeente/sint-michielsgestel/"
+          },
+          {
+            "naam": "Someren",
+            "url": "/gemeente/someren/"
+          },
+          {
+            "naam": "Son en Breugel",
+            "url": "/gemeente/son-en-breugel/"
+          },
+          {
+            "naam": "Steenbergen",
+            "url": "/gemeente/steenbergen/"
+          },
+          {
+            "naam": "Tilburg",
+            "url": "/gemeente/tilburg/"
+          },
+          {
+            "naam": "Valkenswaard",
+            "url": "/gemeente/valkenswaard/"
+          },
+          {
+            "naam": "Veldhoven",
+            "url": "/gemeente/veldhoven/"
+          },
+          {
+            "naam": "Vught",
+            "url": "/gemeente/vught/"
+          },
+          {
+            "naam": "Waalre",
+            "url": "/gemeente/waalre/"
+          },
+          {
+            "naam": "Waalwijk",
+            "url": "/gemeente/waalwijk/"
+          },
+          {
+            "naam": "Woensdrecht",
+            "url": "/gemeente/woensdrecht/"
+          },
+          {
+            "naam": "Zundert",
+            "url": "/gemeente/zundert/"
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Aalsmeer",
+            "url": "/gemeente/aalsmeer/"
+          },
+          {
+            "naam": "Alkmaar",
+            "url": "/gemeente/alkmaar/"
+          },
+          {
+            "naam": "Amstelveen",
+            "url": "/gemeente/amstelveen/"
+          },
+          {
+            "naam": "Amsterdam",
+            "url": "/gemeente/amsterdam/"
+          },
+          {
+            "naam": "Bergen (NH)",
+            "url": "/gemeente/bergen-nh/"
+          },
+          {
+            "naam": "Beverwijk",
+            "url": "/gemeente/beverwijk/"
+          },
+          {
+            "naam": "Blaricum",
+            "url": "/gemeente/blaricum/"
+          },
+          {
+            "naam": "Bloemendaal",
+            "url": "/gemeente/bloemendaal/"
+          },
+          {
+            "naam": "Castricum",
+            "url": "/gemeente/castricum/"
+          },
+          {
+            "naam": "Den Helder",
+            "url": "/gemeente/den-helder/"
+          },
+          {
+            "naam": "Diemen",
+            "url": "/gemeente/diemen/"
+          },
+          {
+            "naam": "Dijk en Waard",
+            "url": "/gemeente/dijk-en-waard/"
+          },
+          {
+            "naam": "Drechterland",
+            "url": "/gemeente/drechterland/"
+          },
+          {
+            "naam": "Edam-Volendam",
+            "url": "/gemeente/edam-volendam/"
+          },
+          {
+            "naam": "Enkhuizen",
+            "url": "/gemeente/enkhuizen/"
+          },
+          {
+            "naam": "Gooise Meren",
+            "url": "/gemeente/gooise-meren/"
+          },
+          {
+            "naam": "Haarlem",
+            "url": "/gemeente/haarlem/"
+          },
+          {
+            "naam": "Haarlemmermeer",
+            "url": "/gemeente/haarlemmermeer/"
+          },
+          {
+            "naam": "Heemskerk",
+            "url": "/gemeente/heemskerk/"
+          },
+          {
+            "naam": "Heemstede",
+            "url": "/gemeente/heemstede/"
+          },
+          {
+            "naam": "Heiloo",
+            "url": "/gemeente/heiloo/"
+          },
+          {
+            "naam": "Hilversum",
+            "url": "/gemeente/hilversum/"
+          },
+          {
+            "naam": "Hollands Kroon",
+            "url": "/gemeente/hollands-kroon/"
+          },
+          {
+            "naam": "Hoorn",
+            "url": "/gemeente/hoorn/"
+          },
+          {
+            "naam": "Huizen",
+            "url": "/gemeente/huizen/"
+          },
+          {
+            "naam": "Koggenland",
+            "url": "/gemeente/koggenland/"
+          },
+          {
+            "naam": "Landsmeer",
+            "url": "/gemeente/landsmeer/"
+          },
+          {
+            "naam": "Laren",
+            "url": "/gemeente/laren/"
+          },
+          {
+            "naam": "Medemblik",
+            "url": "/gemeente/medemblik/"
+          },
+          {
+            "naam": "Oostzaan",
+            "url": "/gemeente/oostzaan/"
+          },
+          {
+            "naam": "Opmeer",
+            "url": "/gemeente/opmeer/"
+          },
+          {
+            "naam": "Ouder-Amstel",
+            "url": "/gemeente/ouder-amstel/"
+          },
+          {
+            "naam": "Purmerend",
+            "url": "/gemeente/purmerend/"
+          },
+          {
+            "naam": "Schagen",
+            "url": "/gemeente/schagen/"
+          },
+          {
+            "naam": "Stede Broec",
+            "url": "/gemeente/stede-broec/"
+          },
+          {
+            "naam": "Texel",
+            "url": "/gemeente/texel/"
+          },
+          {
+            "naam": "Uitgeest",
+            "url": "/gemeente/uitgeest/"
+          },
+          {
+            "naam": "Uithoorn",
+            "url": "/gemeente/uithoorn/"
+          },
+          {
+            "naam": "Velsen",
+            "url": "/gemeente/velsen/"
+          },
+          {
+            "naam": "Waterland",
+            "url": "/gemeente/waterland/"
+          },
+          {
+            "naam": "Wijdemeren",
+            "url": "/gemeente/wijdemeren/"
+          },
+          {
+            "naam": "Wormerland",
+            "url": "/gemeente/wormerland/"
+          },
+          {
+            "naam": "Zaanstad",
+            "url": "/gemeente/zaanstad/"
+          },
+          {
+            "naam": "Zandvoort",
+            "url": "/gemeente/zandvoort/"
+          }
+        ]
+      },
+      {
+        "provincie": "Overijssel",
+        "url": "/provincie/overijssel/",
+        "gemeenten": [
+          {
+            "naam": "Almelo",
+            "url": "/gemeente/almelo/"
+          },
+          {
+            "naam": "Borne",
+            "url": "/gemeente/borne/"
+          },
+          {
+            "naam": "Dalfsen",
+            "url": "/gemeente/dalfsen/"
+          },
+          {
+            "naam": "Deventer",
+            "url": "/gemeente/deventer/"
+          },
+          {
+            "naam": "Dinkelland",
+            "url": "/gemeente/dinkelland/"
+          },
+          {
+            "naam": "Enschede",
+            "url": "/gemeente/enschede/"
+          },
+          {
+            "naam": "Haaksbergen",
+            "url": "/gemeente/haaksbergen/"
+          },
+          {
+            "naam": "Hardenberg",
+            "url": "/gemeente/hardenberg/"
+          },
+          {
+            "naam": "Hellendoorn",
+            "url": "/gemeente/hellendoorn/"
+          },
+          {
+            "naam": "Hengelo",
+            "url": "/gemeente/hengelo/"
+          },
+          {
+            "naam": "Hof van Twente",
+            "url": "/gemeente/hof-van-twente/"
+          },
+          {
+            "naam": "Kampen",
+            "url": "/gemeente/kampen/"
+          },
+          {
+            "naam": "Losser",
+            "url": "/gemeente/losser/"
+          },
+          {
+            "naam": "Oldenzaal",
+            "url": "/gemeente/oldenzaal/"
+          },
+          {
+            "naam": "Olst-Wijhe",
+            "url": "/gemeente/olst-wijhe/"
+          },
+          {
+            "naam": "Ommen",
+            "url": "/gemeente/ommen/"
+          },
+          {
+            "naam": "Raalte",
+            "url": "/gemeente/raalte/"
+          },
+          {
+            "naam": "Rijssen-Holten",
+            "url": "/gemeente/rijssen-holten/"
+          },
+          {
+            "naam": "Staphorst",
+            "url": "/gemeente/staphorst/"
+          },
+          {
+            "naam": "Steenwijkerland",
+            "url": "/gemeente/steenwijkerland/"
+          },
+          {
+            "naam": "Tubbergen",
+            "url": "/gemeente/tubbergen/"
+          },
+          {
+            "naam": "Twenterand",
+            "url": "/gemeente/twenterand/"
+          },
+          {
+            "naam": "Wierden",
+            "url": "/gemeente/wierden/"
+          },
+          {
+            "naam": "Zwartewaterland",
+            "url": "/gemeente/zwartewaterland/"
+          },
+          {
+            "naam": "Zwolle",
+            "url": "/gemeente/zwolle/"
+          }
+        ]
+      },
+      {
+        "provincie": "Utrecht",
+        "url": "/provincie/utrecht/",
+        "gemeenten": [
+          {
+            "naam": "Amersfoort",
+            "url": "/gemeente/amersfoort/"
+          },
+          {
+            "naam": "Baarn",
+            "url": "/gemeente/baarn/"
+          },
+          {
+            "naam": "Bunnik",
+            "url": "/gemeente/bunnik/"
+          },
+          {
+            "naam": "Bunschoten",
+            "url": "/gemeente/bunschoten/"
+          },
+          {
+            "naam": "De Bilt",
+            "url": "/gemeente/de-bilt/"
+          },
+          {
+            "naam": "De Ronde Venen",
+            "url": "/gemeente/de-ronde-venen/"
+          },
+          {
+            "naam": "Eemnes",
+            "url": "/gemeente/eemnes/"
+          },
+          {
+            "naam": "Houten",
+            "url": "/gemeente/houten/"
+          },
+          {
+            "naam": "IJsselstein",
+            "url": "/gemeente/ijsselstein/"
+          },
+          {
+            "naam": "Leusden",
+            "url": "/gemeente/leusden/"
+          },
+          {
+            "naam": "Lopik",
+            "url": "/gemeente/lopik/"
+          },
+          {
+            "naam": "Montfoort",
+            "url": "/gemeente/montfoort/"
+          },
+          {
+            "naam": "Nieuwegein",
+            "url": "/gemeente/nieuwegein/"
+          },
+          {
+            "naam": "Oudewater",
+            "url": "/gemeente/oudewater/"
+          },
+          {
+            "naam": "Renswoude",
+            "url": "/gemeente/renswoude/"
+          },
+          {
+            "naam": "Rhenen",
+            "url": "/gemeente/rhenen/"
+          },
+          {
+            "naam": "Soest",
+            "url": "/gemeente/soest/"
+          },
+          {
+            "naam": "Stichtse Vecht",
+            "url": "/gemeente/stichtse-vecht/"
+          },
+          {
+            "naam": "Utrecht",
+            "url": "/gemeente/utrecht/"
+          },
+          {
+            "naam": "Utrechtse Heuvelrug",
+            "url": "/gemeente/utrechtse-heuvelrug/"
+          },
+          {
+            "naam": "Veenendaal",
+            "url": "/gemeente/veenendaal/"
+          },
+          {
+            "naam": "Vijfheerenlanden",
+            "url": "/gemeente/vijfheerenlanden/"
+          },
+          {
+            "naam": "Wijk bij Duurstede",
+            "url": "/gemeente/wijk-bij-duurstede/"
+          },
+          {
+            "naam": "Woerden",
+            "url": "/gemeente/woerden/"
+          },
+          {
+            "naam": "Woudenberg",
+            "url": "/gemeente/woudenberg/"
+          },
+          {
+            "naam": "Zeist",
+            "url": "/gemeente/zeist/"
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Borsele",
+            "url": "/gemeente/borsele/"
+          },
+          {
+            "naam": "Goes",
+            "url": "/gemeente/goes/"
+          },
+          {
+            "naam": "Hulst",
+            "url": "/gemeente/hulst/"
+          },
+          {
+            "naam": "Kapelle",
+            "url": "/gemeente/kapelle/"
+          },
+          {
+            "naam": "Middelburg",
+            "url": "/gemeente/middelburg/"
+          },
+          {
+            "naam": "Noord-Beveland",
+            "url": "/gemeente/noord-beveland/"
+          },
+          {
+            "naam": "Reimerswaal",
+            "url": "/gemeente/reimerswaal/"
+          },
+          {
+            "naam": "Schouwen-Duiveland",
+            "url": "/gemeente/schouwen-duiveland/"
+          },
+          {
+            "naam": "Sluis",
+            "url": "/gemeente/sluis/"
+          },
+          {
+            "naam": "Terneuzen",
+            "url": "/gemeente/terneuzen/"
+          },
+          {
+            "naam": "Tholen",
+            "url": "/gemeente/tholen/"
+          },
+          {
+            "naam": "Veere",
+            "url": "/gemeente/veere/"
+          },
+          {
+            "naam": "Vlissingen",
+            "url": "/gemeente/vlissingen/"
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Alblasserdam",
+            "url": "/gemeente/alblasserdam/"
+          },
+          {
+            "naam": "Albrandswaard",
+            "url": "/gemeente/albrandswaard/"
+          },
+          {
+            "naam": "Alphen aan den Rijn",
+            "url": "/gemeente/alphen-aan-den-rijn/"
+          },
+          {
+            "naam": "Barendrecht",
+            "url": "/gemeente/barendrecht/"
+          },
+          {
+            "naam": "Bodegraven-Reeuwijk",
+            "url": "/gemeente/bodegraven-reeuwijk/"
+          },
+          {
+            "naam": "Capelle aan den IJssel",
+            "url": "/gemeente/capelle-aan-den-ijssel/"
+          },
+          {
+            "naam": "Delft",
+            "url": "/gemeente/delft/"
+          },
+          {
+            "naam": "Den Haag",
+            "url": "/gemeente/den-haag/"
+          },
+          {
+            "naam": "Dordrecht",
+            "url": "/gemeente/dordrecht/"
+          },
+          {
+            "naam": "Goeree-Overflakkee",
+            "url": "/gemeente/goeree-overflakkee/"
+          },
+          {
+            "naam": "Gorinchem",
+            "url": "/gemeente/gorinchem/"
+          },
+          {
+            "naam": "Gouda",
+            "url": "/gemeente/gouda/"
+          },
+          {
+            "naam": "Hardinxveld-Giessendam",
+            "url": "/gemeente/hardinxveld-giessendam/"
+          },
+          {
+            "naam": "Hendrik-Ido-Ambacht",
+            "url": "/gemeente/hendrik-ido-ambacht/"
+          },
+          {
+            "naam": "Hillegom",
+            "url": "/gemeente/hillegom/"
+          },
+          {
+            "naam": "Hoeksche Waard",
+            "url": "/gemeente/hoeksche-waard/"
+          },
+          {
+            "naam": "Kaag en Braassem",
+            "url": "/gemeente/kaag-en-braassem/"
+          },
+          {
+            "naam": "Katwijk",
+            "url": "/gemeente/katwijk/"
+          },
+          {
+            "naam": "Krimpen aan den IJssel",
+            "url": "/gemeente/krimpen-aan-den-ijssel/"
+          },
+          {
+            "naam": "Krimpenerwaard",
+            "url": "/gemeente/krimpenerwaard/"
+          },
+          {
+            "naam": "Lansingerland",
+            "url": "/gemeente/lansingerland/"
+          },
+          {
+            "naam": "Leiden",
+            "url": "/gemeente/leiden/"
+          },
+          {
+            "naam": "Leiderdorp",
+            "url": "/gemeente/leiderdorp/"
+          },
+          {
+            "naam": "Leidschendam-Voorburg",
+            "url": "/gemeente/leidschendam-voorburg/"
+          },
+          {
+            "naam": "Lisse",
+            "url": "/gemeente/lisse/"
+          },
+          {
+            "naam": "Maassluis",
+            "url": "/gemeente/maassluis/"
+          },
+          {
+            "naam": "Midden-Delfland",
+            "url": "/gemeente/midden-delfland/"
+          },
+          {
+            "naam": "Molenlanden",
+            "url": "/gemeente/molenlanden/"
+          },
+          {
+            "naam": "Nieuwkoop",
+            "url": "/gemeente/nieuwkoop/"
+          },
+          {
+            "naam": "Nissewaard",
+            "url": "/gemeente/nissewaard/"
+          },
+          {
+            "naam": "Noordwijk",
+            "url": "/gemeente/noordwijk/"
+          },
+          {
+            "naam": "Oegstgeest",
+            "url": "/gemeente/oegstgeest/"
+          },
+          {
+            "naam": "Papendrecht",
+            "url": "/gemeente/papendrecht/"
+          },
+          {
+            "naam": "Pijnacker-Nootdorp",
+            "url": "/gemeente/pijnacker-nootdorp/"
+          },
+          {
+            "naam": "Ridderkerk",
+            "url": "/gemeente/ridderkerk/"
+          },
+          {
+            "naam": "Rijswijk",
+            "url": "/gemeente/rijswijk/"
+          },
+          {
+            "naam": "Rotterdam",
+            "url": "/gemeente/rotterdam/"
+          },
+          {
+            "naam": "Schiedam",
+            "url": "/gemeente/schiedam/"
+          },
+          {
+            "naam": "Sliedrecht",
+            "url": "/gemeente/sliedrecht/"
+          },
+          {
+            "naam": "Teylingen",
+            "url": "/gemeente/teylingen/"
+          },
+          {
+            "naam": "Vlaardingen",
+            "url": "/gemeente/vlaardingen/"
+          },
+          {
+            "naam": "Voorne aan Zee",
+            "url": "/gemeente/voorne-aan-zee/"
+          },
+          {
+            "naam": "Voorschoten",
+            "url": "/gemeente/voorschoten/"
+          },
+          {
+            "naam": "Waddinxveen",
+            "url": "/gemeente/waddinxveen/"
+          },
+          {
+            "naam": "Wassenaar",
+            "url": "/gemeente/wassenaar/"
+          },
+          {
+            "naam": "Westland",
+            "url": "/gemeente/westland/"
+          },
+          {
+            "naam": "Zoetermeer",
+            "url": "/gemeente/zoetermeer/"
+          },
+          {
+            "naam": "Zoeterwoude",
+            "url": "/gemeente/zoeterwoude/"
+          },
+          {
+            "naam": "Zuidplas",
+            "url": "/gemeente/zuidplas/"
+          },
+          {
+            "naam": "Zwijndrecht",
+            "url": "/gemeente/zwijndrecht/"
+          }
+        ]
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

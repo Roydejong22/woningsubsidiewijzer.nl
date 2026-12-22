@@ -1,0 +1,210 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rotterdam",
+  "url": "/kozijnen-glas/rotterdam/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Rotterdam (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Rotterdam. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Rotterdam",
+      "url": "/kozijnen-glas/rotterdam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rotterdam",
+      "url": "/gemeente/rotterdam/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rotterdam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rotterdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rotterdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/kozijnen-glas/voorne-aan-zee/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/kozijnen-glas/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/kozijnen-glas/schiedam/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/kozijnen-glas/lansingerland/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/kozijnen-glas/zuidplas/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Rotterdam",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rotterdam heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 589,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742147",
+        "titel": "Subsidieregeling collectieve aanpak isolatie voor eigenaar-bewoners",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in een Rotterdams gebied waar een door de gemeente ingehuurde organisatie (intermediair) de isolatieaanpak uitvoert; geen monument.",
+          "Uw woning is van vóór 1993, de WOZ-waarde is maximaal €477.000 (peildatum 1 januari 2024) en minstens twee van dak, gevel, vloer en glas zijn slecht geïsoleerd.",
+          "Vraag aan vóór de start van het werk, via de intermediair; het werk moet binnen 8 maanden na toekenning klaar zijn. Eerdere gemeentesubsidie kan u uitsluiten.",
+          "Per m²: gevel €50, dak €35, vloer en spouw €25, zolder €15, bodem €10, HR++ €100, triple €200, panelen/deuren €100 of €200. Bij twee maatregelen tegelijk: €200 bonus.",
+          "Het maximum van €2.000 geldt voor alle maatregelen samen. Bij een appartement alleen glas en kozijnen, als die volgens de splitsingsakte voor uw rekening zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 3500000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742147/2",
+        "geldig_vanaf": "2026-09-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Per grondgebonden woning dan wel appartement geldt een maximum van € 2.000 voor het totaal aan energiebesparende isolatiemaatregelen.",
+          "deadline": "Aanvragen kunnen worden ingediend tot en met 31 december 2027.",
+          "subsidieplafond": "geldt een subsidieplafond van € 3.500.000, voor de periode tot en met 31 december 2027."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling isolatie voor eigenaar-bewoners van grondgebonden woningen tot en met 429.300 euro",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716641/3"
+      },
+      {
+        "titel": "Subsidieregeling basiskwaliteit particuliere woningvoorraad Rotterdam 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741742/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling collectieve aanpak isolatie voor eigenaar-bewoners",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742147/2"
+      },
+      {
+        "titel": "Subsidieregeling isolatie voor eigenaar-bewoners van grondgebonden woningen tot en met 429.300 euro",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716641/3"
+      },
+      {
+        "titel": "Subsidieregeling basiskwaliteit particuliere woningvoorraad Rotterdam 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741742/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

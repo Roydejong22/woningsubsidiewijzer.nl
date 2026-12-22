@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lansingerland",
+  "url": "/zonnepanelen/lansingerland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Lansingerland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Lansingerland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Lansingerland",
+      "url": "/zonnepanelen/lansingerland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lansingerland",
+      "url": "/gemeente/lansingerland/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lansingerland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lansingerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lansingerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lansingerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lansingerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/zonnepanelen/zuidplas/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/zonnepanelen/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/zonnepanelen/zoetermeer/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Lansingerland",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Lansingerland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 12.3
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 16.3
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 26.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 46.7
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 48.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

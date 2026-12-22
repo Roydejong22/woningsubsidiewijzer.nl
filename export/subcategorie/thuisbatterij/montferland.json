@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "montferland",
+  "url": "/thuisbatterij/montferland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Montferland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Montferland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Montferland",
+      "url": "/thuisbatterij/montferland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Montferland",
+      "url": "/gemeente/montferland/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/montferland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/montferland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/montferland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montferland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/montferland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zevenaar",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/"
+      },
+      {
+        "naam": "Duiven",
+        "url": "/thuisbatterij/duiven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Montferland",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Montferland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 24.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 55.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 84.7
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 113.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

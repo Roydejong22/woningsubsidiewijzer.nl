@@ -1,0 +1,313 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "het-hogeland",
+  "url": "/monument/het-hogeland/",
+  "meta_title": "Monumentensubsidie gemeente Het Hogeland (2026)",
+  "meta_description": "Subsidie voor monument in Het Hogeland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Het Hogeland",
+      "url": "/monument/het-hogeland/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Het Hogeland",
+      "url": "/gemeente/het-hogeland/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/het-hogeland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/het-hogeland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/het-hogeland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/het-hogeland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/het-hogeland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eemsdelta",
+        "url": "/monument/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/monument/westerkwartier/"
+      },
+      {
+        "naam": "Groningen",
+        "url": "/monument/groningen/"
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/monument/schiermonnikoog/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/monument/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Het Hogeland",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor monument in Het Hogeland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 11,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR759405",
+        "titel": "Subsidieregeling onderhoud karakteristieke panden en gemeentelijke monumenten provincie Groningen 2026",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 10000.0,
+        "voorwaarden": [
+          "Uw pand is een gemeentelijk monument of een karakteristiek pand in de provincie Groningen.",
+          "Het gaat om sober en doelmatig onderhoud aan de buitenzijde dat technisch noodzakelijk is, zoals schilderwerk, voegwerk, goten, dakbedekking of houtrot. Energiebesparing en verduurzaming vallen er niet onder.",
+          "De subsidiabele kosten zijn minimaal € 1.000 en de offerte of factuur is opgesteld door een deskundige.",
+          "Voor een boerderij geldt een hoger maximum van € 50.000 (ook 50% van de kosten).",
+          "Het werk moet binnen anderhalf jaar na verlening klaar zijn. Kosten met een factuurdatum vanaf 25 januari 2024 kunnen meetellen."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR759405/2",
+        "geldig_vanaf": "2026-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie voor het onderhoud bedraagt 50% van de subsidiabele kosten met een maximum van € 10.000.",
+          "maximum": "maximum van € 10.000",
+          "deadline": "Aanvragen kunnen tot en met 31 december 2026 digitaal en per post worden ingediend",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, al een andere subsidie is verstrekt door het Rijk of de provincie Groningen voor de instandhouding van het pand"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 10.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 12,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR749289",
+        "titel": "Subsidieregeling regulier onderhoud rijksmonumenten provincie Groningen 2026",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 24500.0,
+        "voorwaarden": [
+          "Het moet gaan om een rijksmonument met woonfunctie (minstens de helft van het gebruiksoppervlak is woning) in de provincie Groningen.",
+          "Het gaat alleen om regulier onderhoud aan de buitenkant, zoals schilderwerk, voegwerk, goten en plaatselijk dakherstel.",
+          "De subsidiabele kosten zijn minimaal € 1.000 en maximaal € 35.000.",
+          "Werk door doe-het-zelvers, energiebesparing, comfortverbetering, groot onderhoud en restauratie worden niet vergoed.",
+          "U voegt een gespecificeerde offerte van een deskundige toe en heeft de benodigde vergunningen (omgevingsvergunning, flora en fauna)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749289/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 70% van de subsidiabele kosten",
+          "maximum": "De hoogte van de totale subsidie is maximaal € 24.500,- per rijksmonument met woonfunctie.",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, reeds een andere subsidie is verstrekt door gemeente, Rijk of provincie Groningen voor de instandhouding van het rijksmonument;"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 24.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1115,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR745342",
+        "titel": "Subsidieregeling Kwaliteitsimpuls Erfgoed",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 80.0,
+        "maximum": 24999.0,
+        "voorwaarden": [
+          "De subsidie is alleen voor onderzoek en plannen door een deskundige, niet voor de uitvoering van werkzaamheden of regulier onderhoud.",
+          "Uw pand in de provincie Groningen is cultuurhistorisch waardevol. Staat het niet op een monumentenlijst of in gemeentelijke regels, dan is een verklaring van de gemeente nodig.",
+          "Vraag aan vóór u begint met de activiteiten.",
+          "Plannen voor alleen wooncomfort of aardbevingsschade tellen niet mee. Verduurzaming telt alleen als die de ruimtelijke kwaliteit raakt of nodig is voor herbestemming.",
+          "Aanvragen worden op volgorde van binnenkomst behandeld, zolang er budget is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR745342/2",
+        "geldig_vanaf": "2026-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 80% van de subsidiabele kosten, met een maximum van € 24.999 per eigenaar.",
+          "maximum": "De subsidie bedraagt 80% van de subsidiabele kosten, met een maximum van € 24.999 per eigenaar.",
+          "stapelen": "er voor de activiteiten waarvoor subsidie wordt aangevraagd al leningen en subsidies zijn verstrekt die in combinatie met de subsidieaanvraag het totaal van de subsidiabele kosten overstijgen;"
+        },
+        "bedrag_tekst": "80% van de kosten, maximaal € 24.999",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1117,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR719968",
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 120000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een pand in Overschild (postcode 9625) dat de gemeente als karakteristiek heeft aangewezen.",
+          "De NCG moet positief adviseren over het versterkingsadvies en de projectuitwerking, en instemmen met uw projectplan.",
+          "Werk waarvoor een omgevingsvergunning nodig is, moet vergund zijn; een architect of erfgoeddeskundige leidt de werkzaamheden.",
+          "U kunt aanvragen tot 1 januari 2031, zolang er budget is; volgorde van volledige aanvragen telt.",
+          "U start binnen zes maanden na de subsidieverlening en rondt het werk binnen twee jaar na de start af (verlenging is mogelijk)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1695700.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3",
+        "geldig_vanaf": "2026-06-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt maximaal 70% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 120.000",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.695.700, -",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, al een andere subsidie is verstrekt door het Rijk of de provincie Groningen voor de instandhouding van het karakteristiek pand;"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 120.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling groot onderhoud en restauratie rijksmonumenten provincie Groningen 2024",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724996/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/monument/midden-groningen/",
+        "afstand_km": 27.5
+      },
+      {
+        "naam": "Veendam",
+        "url": "/monument/veendam/",
+        "afstand_km": 39.8
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/monument/smallingerland/",
+        "afstand_km": 44.2
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/monument/opsterland/",
+        "afstand_km": 46.1
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/monument/ooststellingwerf/",
+        "afstand_km": 47.1
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling onderhoud karakteristieke panden en gemeentelijke monumenten provincie Groningen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR759405/2"
+      },
+      {
+        "titel": "Subsidieregeling regulier onderhoud rijksmonumenten provincie Groningen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749289/1"
+      },
+      {
+        "titel": "Subsidieregeling Kwaliteitsimpuls Erfgoed",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR745342/2"
+      },
+      {
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3"
+      },
+      {
+        "titel": "Subsidieregeling groot onderhoud en restauratie rijksmonumenten provincie Groningen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724996/2"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

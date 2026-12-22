@@ -1,0 +1,312 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waterland",
+  "url": "/isolatie/waterland/",
+  "meta_title": "Isolatiesubsidie gemeente Waterland (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor isolatie via de gemeente Waterland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Waterland",
+      "url": "/isolatie/waterland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waterland",
+      "url": "/gemeente/waterland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waterland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waterland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/isolatie/amsterdam/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/isolatie/landsmeer/"
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/isolatie/purmerend/"
+      },
+      {
+        "naam": "Edam-Volendam",
+        "url": "/isolatie/edam-volendam/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/isolatie/oostzaan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Waterland",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Waterland heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 761,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR726538",
+        "titel": "Uitvoeringsregeling isolatiesubsidie gemeente Waterland 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Waterland (geen appartement), gebouwd in 1992 of eerder.",
+          "Minstens twee onderdelen (vloer/bodem, gevel, dak, ramen) zijn niet of slecht geïsoleerd; spouwmuurisolatie wordt niet vergoed.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is maximaal € 390.000; met energietoeslag 2023 maximaal € 429.300 en tot € 4.000 subsidie.",
+          "Een monument komt alleen in aanmerking als u de energietoeslag 2023 van de gemeente kreeg.",
+          "Het maximum geldt voor alle maatregelen samen, één keer per woning; laat u het door een bedrijf doen, dan moet dat erkend zijn (zelf doen mag alleen bij schuin dak)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR726538/1",
+        "geldig_vanaf": "2024-11-15",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De aangeschafte maatregel(-en) kunnen maximaal voor 100% gesubsidieerd worden per woning.",
+          "maximum": "voor doelgroep 2 maximaal €2.000 inclusief btw"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1577,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR771277",
+        "titel": "Uitvoeringsregeling duurzaamheidsfonds bestaande woningen gemeente Waterland 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont in Waterland en staat geregistreerd als eigenaar-bewoner van een bestaande woning.",
+          "Voor grote isolatiemaatregelen (vloer, bodem, dak, gevel, HR++ en triple glas) moet de woning grondgebonden zijn, een WOZ-waarde hoger dan €390.000 en maximaal €450.000 hebben (peildatum 1 januari 2022), bouwjaar 1992 of eerder zijn en energielabel A of slechter hebben.",
+          "Monumentenglas en vacuümglas kunt u alleen aanvragen als eigenaar-bewoner van een gemeentelijk monument of rijksmonument, en alleen vóór plaatsing.",
+          "De subsidie is nooit hoger dan de werkelijk gemaakte kosten en u houdt de maatregelen minimaal 5 jaar in stand.",
+          "Sociale huurders kunnen alleen subsidie (maximaal €400) aanvragen voor een elektrische of inductiekookplaat."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR771277/1",
+        "geldig_vanaf": "2026-12-11",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal €1.500 per woning voor de looptijd van deze regeling."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 759,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR644919",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Waterland houdende regels omtrent subsidie energiebesparende maatregelen woningen (Uitvoeringsregeling subsidie energiebesparende maatregelen woningen Waterland)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van een bestaande woning in Waterland en staat op dat adres ingeschreven.",
+          "U heeft een vouchercode van de gemeente nodig; u kunt per woning maar één keer aanvragen.",
+          "U vraagt aan na aankoop en betaling, met een betaalbewijs; de maatregel staat op de maatregelenlijst en voldoet aan de eisen.",
+          "Het bedrag van maximaal €70 geldt voor alle maatregelen samen; u vraagt minimaal €35 aan.",
+          "De maatregelen moeten uiterlijk 6 maanden na de subsidieverlening zijn aangebracht."
+        ],
+        "startdatum": "2020-10-21",
+        "deadline": "2021-03-31",
+        "subsidieplafond": 70038.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR644919/1",
+        "geldig_vanaf": "2020-10-21",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De aangeschafte maatregel(-en) en of diensten kunnen voor 100% gesubsidieerd worden per Bestaande woning.",
+          "maximum": "De maximale totale subsidie bedraagt 70 euro inclusief BTW per Bestaande woning.",
+          "startdatum": "Subsidie kan worden aangevraagd vanaf 21 oktober 2020",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "Voor de toekenning van subsidies van de Maatregelenlijst Subsidie geldt een Subsidieplafond van €70.038."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Uitvoeringsregeling isolatiesubsidie gemeente Waterland 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR726538/1"
+      },
+      {
+        "titel": "Uitvoeringsregeling duurzaamheidsfonds bestaande woningen gemeente Waterland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR771277/1"
+      },
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Waterland houdende regels omtrent subsidie energiebesparende maatregelen woningen (Uitvoeringsregeling subsidie energiebesparende maatregelen woningen Waterland)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR644919/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

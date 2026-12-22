@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "houten",
+  "url": "/thuisbatterij/houten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Houten (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Houten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Houten",
+      "url": "/thuisbatterij/houten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Houten",
+      "url": "/gemeente/houten/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/houten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/houten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/houten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/houten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/houten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bunnik",
+        "url": "/thuisbatterij/bunnik/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/thuisbatterij/nieuwegein/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/thuisbatterij/culemborg/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/thuisbatterij/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Houten",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Houten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 25.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 45.9
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 56.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 66.3
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 71.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "dongen",
+  "url": "/gemeente/dongen/",
+  "meta_title": "Subsidie verduurzaming gemeente Dongen (2026)",
+  "meta_description": "Subsidie van de gemeente Dongen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Dongen",
+      "url": "/gemeente/dongen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dongen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dongen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dongen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dongen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dongen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dongen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/gemeente/waalwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/gemeente/loon-op-zand/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/gemeente/tilburg/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/gemeente/gilze-en-rijen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Dongen",
+    "cbs_code": "GM0766",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/dongen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dongen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dongen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dongen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dongen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/dongen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

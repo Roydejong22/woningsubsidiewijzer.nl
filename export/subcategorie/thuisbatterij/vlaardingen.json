@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vlaardingen",
+  "url": "/thuisbatterij/vlaardingen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Vlaardingen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Vlaardingen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Vlaardingen",
+      "url": "/thuisbatterij/vlaardingen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vlaardingen",
+      "url": "/gemeente/vlaardingen/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vlaardingen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vlaardingen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vlaardingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vlaardingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vlaardingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/thuisbatterij/schiedam/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/thuisbatterij/midden-delfland/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/thuisbatterij/maassluis/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/thuisbatterij/delft/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Vlaardingen",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Vlaardingen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 39.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 40.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 62.2
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 82.8
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 100.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

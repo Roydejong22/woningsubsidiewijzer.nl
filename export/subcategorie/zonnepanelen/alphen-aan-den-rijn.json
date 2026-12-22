@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alphen-aan-den-rijn",
+  "url": "/zonnepanelen/alphen-aan-den-rijn/",
+  "meta_title": "Zonnepanelensubsidie gemeente Alphen aan den Rijn (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Alphen aan den Rijn: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Alphen aan den Rijn",
+      "url": "/zonnepanelen/alphen-aan-den-rijn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alphen aan den Rijn",
+      "url": "/gemeente/alphen-aan-den-rijn/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alphen-aan-den-rijn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nieuwkoop",
+        "url": "/zonnepanelen/nieuwkoop/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/zonnepanelen/kaag-en-braassem/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/zonnepanelen/waddinxveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Alphen aan den Rijn",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Alphen aan den Rijn nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Woonvisie 2021-2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR675904/2"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 8.7
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 31.0
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 32.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 32.9
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 39.9
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Woonvisie 2021-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR675904/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

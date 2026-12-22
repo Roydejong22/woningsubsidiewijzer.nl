@@ -1,0 +1,177 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "best",
+  "url": "/kozijnen-glas/best/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Best (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas in Best: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Best",
+      "url": "/kozijnen-glas/best/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Best",
+      "url": "/gemeente/best/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/best/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/best/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/best/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/best/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/best/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oirschot",
+        "url": "/kozijnen-glas/oirschot/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/kozijnen-glas/son-en-breugel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/kozijnen-glas/boxtel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/kozijnen-glas/meierijstad/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Best",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor kozijnen en glas in Best nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Son en Breugel",
+        "url": "/kozijnen-glas/son-en-breugel/",
+        "afstand_km": 6.0
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/kozijnen-glas/eindhoven/",
+        "afstand_km": 8.3
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/",
+        "afstand_km": 11.3
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/kozijnen-glas/veldhoven/",
+        "afstand_km": 11.4
+      },
+      {
+        "naam": "Eersel",
+        "url": "/kozijnen-glas/eersel/",
+        "afstand_km": 14.3
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

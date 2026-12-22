@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "utrecht",
+  "url": "/zonnepanelen/utrecht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Utrecht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Utrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Utrecht",
+      "url": "/zonnepanelen/utrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Utrecht",
+      "url": "/gemeente/utrecht/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/utrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/utrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/utrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/utrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/utrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/zonnepanelen/stichtse-vecht/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/zonnepanelen/de-bilt/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/zonnepanelen/nieuwegein/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/zonnepanelen/woerden/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/zonnepanelen/bunnik/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Utrecht",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Utrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 12.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 15.0
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 16.8
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 23.1
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 24.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

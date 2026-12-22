@@ -1,0 +1,255 @@
+{
+  "paginatype": "gemeente",
+  "slug": "venray",
+  "url": "/gemeente/venray/",
+  "meta_title": "Subsidie verduurzaming gemeente Venray (2026)",
+  "meta_description": "Subsidie van de gemeente Venray voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    {
+      "naam": "Venray",
+      "url": "/gemeente/venray/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/venray/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/venray/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/venray/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/venray/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/venray/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/venray/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/gemeente/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/gemeente/land-van-cuijk/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/gemeente/bergen-li/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/gemeente/gemert-bakel/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/gemeente/deurne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Venray",
+    "cbs_code": "GM0984",
+    "provincie": "Limburg",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/venray/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/venray/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/venray/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/venray/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/venray/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/venray/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten"
+        ]
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 6,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 7,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1118,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR735428",
+        "titel": "Nadere subsidieregels Monulisa 2025-2028",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 60000.0,
+        "voorwaarden": [
+          "Alleen voor rijksmonumenten in Limburg die een molen, een groen monument (zoals een park of tuin) of een gebouw voor de eredienst zijn; een gewone monumentale woning valt hier niet onder.",
+          "U heeft voor het normale onderhoud van dit monument al rijkssubsidie (SIM) ontvangen van de Rijksdienst voor het Cultureel Erfgoed (RCE).",
+          "U krijgt maximaal 10% van de vastgestelde onderhoudskosten bij een RCE-beschikking uit 2024 of eerder, en maximaal 15% bij een beschikking uit 2025 of later.",
+          "Alle overheidssubsidies samen zijn hoogstens 90% van de vastgestelde onderhoudskosten.",
+          "U krijgt niets als de Provincie Limburg dezelfde werkzaamheden al op een andere manier subsidieert of financiert."
+        ],
+        "startdatum": "2025-02-25",
+        "deadline": "2028-12-15",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735428/1",
+        "geldig_vanaf": "2025-02-25",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het te verstrekken subsidiebedrag bedraagt maximaal € 60.000,00.",
+          "startdatum": "Deze Nadere subsidieregels treden in werking met ingang met ingang van 25 februari 2025.",
+          "deadline": "dient uiterlijk 15 december 2028 te zijn ontvangen door Gedeputeerde Staten.",
+          "stapelen": "De doelstelling van de regeling is om een financiële aanvulling te geven op de rijkssubsidie in het kader van de SIM-regeling"
+        },
+        "bedrag_tekst": "maximaal € 60.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

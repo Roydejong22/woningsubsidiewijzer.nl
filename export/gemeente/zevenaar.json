@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "zevenaar",
+  "url": "/gemeente/zevenaar/",
+  "meta_title": "Subsidie verduurzaming gemeente Zevenaar (2026)",
+  "meta_description": "Subsidie van de gemeente Zevenaar voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Zevenaar",
+      "url": "/gemeente/zevenaar/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zevenaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zevenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zevenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Duiven",
+        "url": "/gemeente/duiven/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/gemeente/montferland/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/gemeente/rheden/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/gemeente/lingewaard/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/gemeente/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Zevenaar",
+    "cbs_code": "GM0299",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/zevenaar/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zevenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zevenaar/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zevenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zevenaar/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/zevenaar/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 3.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

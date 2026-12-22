@@ -1,0 +1,154 @@
+{
+  "paginatype": "gemeente",
+  "slug": "doetinchem",
+  "url": "/gemeente/doetinchem/",
+  "meta_title": "Subsidie verduurzaming gemeente Doetinchem (2026)",
+  "meta_description": "Subsidie van de gemeente Doetinchem voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Doetinchem",
+      "url": "/gemeente/doetinchem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doetinchem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doetinchem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doetinchem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doetinchem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/gemeente/bronckhorst/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/gemeente/montferland/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/gemeente/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/gemeente/zevenaar/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/gemeente/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Doetinchem",
+    "cbs_code": "GM0222",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/doetinchem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "77% van de kosten",
+          "maximaal € 2.500",
+          "70% van de kosten"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doetinchem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doetinchem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "77% van de kosten",
+          "maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doetinchem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doetinchem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "70% van de kosten"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/doetinchem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 12.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

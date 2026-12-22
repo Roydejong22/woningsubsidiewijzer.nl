@@ -1,0 +1,311 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ermelo",
+  "url": "/isolatie/ermelo/",
+  "meta_title": "Isolatiesubsidie gemeente Ermelo (2026)",
+  "meta_description": "Subsidie tot € 1.800 voor isolatie via de gemeente Ermelo. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Ermelo",
+      "url": "/isolatie/ermelo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ermelo",
+      "url": "/gemeente/ermelo/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ermelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ermelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ermelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ermelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ermelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Harderwijk",
+        "url": "/isolatie/harderwijk/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/isolatie/putten/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/isolatie/nunspeet/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/isolatie/apeldoorn/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/isolatie/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Ermelo",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ermelo heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 220,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760683",
+        "titel": "Subsidieregeling lokale aanpak isolatie Ermelo 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Ermelo, en de woning is slecht geïsoleerd (energielabel D t/m G of geen label, of minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde is maximaal €525.000 (peildatum 1 januari 2024).",
+          "Maximaal €1.800 per aanvraag, of €2.000 bij biobased isolatiemateriaal; het maximum geldt per woning voor alle maatregelen samen, via één aanvraagroute.",
+          "Bij de route kadokaart (doe-het-zelf) krijgt u 100% van de aanschafkosten van isolatiemateriaal, maximaal €1.000.",
+          "Bij vrije keuze installateur moet een erkend bouwbedrijf alle werk doen; aanvragen kan alleen via de projectwebsite, op volgorde van binnenkomst."
+        ],
+        "startdatum": null,
+        "deadline": "2030-12-31",
+        "subsidieplafond": 1500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760683/1",
+        "geldig_vanaf": "2026-04-18",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "maximaal €1.800,-",
+          "deadline": "een looptijd tot en met 31 december 2030",
+          "subsidieplafond": "Het subsidieplafond bedraagt €1.500.000,-",
+          "stapelen": "De gemeentelijke subsidie kan aanvullend worden aangevraagd (stapelen) naast landelijke of regionale subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1265,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768587",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Ermelo",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening (geen subsidie) via SVn: de gewone lening is € 2.500 tot € 35.000 met 2,6% rente; de verzilverlening 1,7% rente.",
+          "U bent eigenaar-bewoner of kleine verhuurder (maximaal drie woningen) van een grondgebonden woning in Ermelo; bij de gewone lening is minimaal één aanvrager jonger dan 76 jaar.",
+          "De woning heeft in principe energielabel C of lager en is 2 jaar of ouder.",
+          "U combineert elke investering met minimaal één energiebesparende maatregel en vraagt aan voordat de werkzaamheden beginnen.",
+          "Het budget is beperkt en SVn doet een eigen financiële toets; de maatwerklening is alleen voor noodzakelijke investeringen zoals asbestsanering of funderingsherstel."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768587/1",
+        "geldig_vanaf": "2026-11-03",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Bedraagt minimaal € 2.500, - en maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1270,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR674893",
+        "titel": "Subsidieregeling proeftuin aardgasvrij wonen Wijk van de Toekomst Ermelo 2022",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 6000.0,
+        "voorwaarden": [
+          "Uw woning staat in de Wijk van de Toekomst in Ermelo (adressenlijst in bijlage 1) en is een bestaande woning in particulier eigendom.",
+          "De subsidie is de helft van de werkelijke kosten, voor isolatie en voor installatie (zoals een (hybride) warmtepomp, zonneboiler of PVT-panelen).",
+          "Isolatie voert u minimaal uit conform het energieadvies van de door de gemeente gecontracteerde adviseur.",
+          "Per woning is in totaal maximaal € 12.000,00 beschikbaar; ongebruikt isolatiebudget mag naar installatie.",
+          "Werkzaamheden moeten uiterlijk één jaar na de verleningsbeschikking klaar zijn, uiterlijk 31 december 2026."
+        ],
+        "startdatum": null,
+        "deadline": "2025-12-31",
+        "subsidieplafond": 2040000.0,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR674893/1",
+        "geldig_vanaf": "2022-03-30",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Voor de isolatiemaatregelen wordt maximaal € 6.000,00 verleend per bestaande woning.",
+          "deadline": "Er kunnen per bestaande woning tot en met uiterlijk 31 december 2025 meerdere aanvragen worden ingediend",
+          "subsidieplafond": "Het subsidieplafond bedraagt €2.040.000,00",
+          "stapelen": "Als de aanvrager voor dezelfde activiteit ook andere subsidie ontvangt, wordt de hoogte van de subsidie zodanig vastgesteld dat de totale subsidie niet meer bedraagt dan 100% van de totale subsidiabele kosten."
+        },
+        "bedrag_tekst": "maximaal € 6.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Ermelo 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760683/1"
+      },
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Ermelo",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768587/1"
+      },
+      {
+        "titel": "Subsidieregeling proeftuin aardgasvrij wonen Wijk van de Toekomst Ermelo 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR674893/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

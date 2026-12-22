@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "tiel",
+  "url": "/gemeente/tiel/",
+  "meta_title": "Subsidie verduurzaming gemeente Tiel (2026)",
+  "meta_description": "Subsidie van de gemeente Tiel voor: monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Tiel",
+      "url": "/gemeente/tiel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tiel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tiel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tiel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tiel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tiel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tiel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/gemeente/buren/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/gemeente/west-betuwe/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/gemeente/neder-betuwe/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/gemeente/west-maas-en-waal/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/gemeente/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Tiel",
+    "cbs_code": "GM0281",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/tiel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tiel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tiel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tiel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tiel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/tiel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten, maximaal € 3.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

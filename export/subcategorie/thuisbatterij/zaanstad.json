@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zaanstad",
+  "url": "/thuisbatterij/zaanstad/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zaanstad (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zaanstad: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zaanstad",
+      "url": "/thuisbatterij/zaanstad/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zaanstad",
+      "url": "/gemeente/zaanstad/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zaanstad/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zaanstad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zaanstad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zaanstad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zaanstad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/thuisbatterij/amsterdam/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/thuisbatterij/wormerland/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/thuisbatterij/uitgeest/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/thuisbatterij/oostzaan/"
+      },
+      {
+        "naam": "Beverwijk",
+        "url": "/thuisbatterij/beverwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zaanstad",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zaanstad nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 15.6
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 29.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 33.8
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 35.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 64.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

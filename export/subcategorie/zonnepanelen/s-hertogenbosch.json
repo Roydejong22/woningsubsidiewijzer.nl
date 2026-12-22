@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "s-hertogenbosch",
+  "url": "/zonnepanelen/s-hertogenbosch/",
+  "meta_title": "Zonnepanelensubsidie gemeente 's-Hertogenbosch (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in 's-Hertogenbosch: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "'s-Hertogenbosch",
+      "url": "/zonnepanelen/s-hertogenbosch/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "'s-Hertogenbosch",
+      "url": "/gemeente/s-hertogenbosch/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/s-hertogenbosch/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/s-hertogenbosch/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/s-hertogenbosch/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/zonnepanelen/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/zonnepanelen/oss/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/zonnepanelen/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/zonnepanelen/heusden/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/zonnepanelen/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "'s-Hertogenbosch",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in 's-Hertogenbosch nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 25.1
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 26.6
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 27.4
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 36.1
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 39.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

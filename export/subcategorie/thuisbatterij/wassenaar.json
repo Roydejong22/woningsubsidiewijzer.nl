@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wassenaar",
+  "url": "/thuisbatterij/wassenaar/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Wassenaar (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Wassenaar: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Wassenaar",
+      "url": "/thuisbatterij/wassenaar/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wassenaar",
+      "url": "/gemeente/wassenaar/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wassenaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wassenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wassenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wassenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wassenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/thuisbatterij/den-haag/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/thuisbatterij/katwijk/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/thuisbatterij/voorschoten/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/thuisbatterij/leiden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Wassenaar",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Wassenaar nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 16.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 49.7
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 59.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 59.7
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 76.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

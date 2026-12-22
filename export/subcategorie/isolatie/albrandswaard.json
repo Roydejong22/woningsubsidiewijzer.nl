@@ -1,0 +1,269 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "albrandswaard",
+  "url": "/isolatie/albrandswaard/",
+  "meta_title": "Isolatiesubsidie gemeente Albrandswaard (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor isolatie via de gemeente Albrandswaard. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Albrandswaard",
+      "url": "/isolatie/albrandswaard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Albrandswaard",
+      "url": "/gemeente/albrandswaard/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/albrandswaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/albrandswaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/albrandswaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/albrandswaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/albrandswaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/isolatie/rotterdam/"
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/isolatie/hoeksche-waard/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/isolatie/barendrecht/"
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/isolatie/nissewaard/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/isolatie/schiedam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Albrandswaard",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Albrandswaard heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 596,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR772291",
+        "titel": "Subsidieregeling lokale aanpak isolatie Albrandswaard 2026 – 2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Albrandswaard, gebouwd vóór 1992 (geen appartement), met een WOZ-waarde van maximaal € 477.000 (peildatum 1-1-2024).",
+          "Uw woning heeft energielabel D, E, F of G, of heeft geen label en minstens twee slecht geïsoleerde bouwdelen.",
+          "Maximaal € 2.000 voor één maatregel en € 2.500 voor twee (bijvoorbeeld glas plus dak); doet u het zelf, dan maximaal € 1.750, alleen voor materiaal.",
+          "Heeft u energietoeslag van de gemeente ontvangen, dan is het maximum € 5.000, alleen via de collectieve inkooproute.",
+          "Via de collectieve inkoop vraagt u vooraf aan; via een eigen vakbedrijf of zelf doen achteraf. Kreeg u al subsidie uit de regeling van 2025, dan komt u niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR772291/1",
+        "geldig_vanaf": "2026-12-17",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "twee verschillende maatregelen aan verschillende bouwdelen, conform de combinatieregels (artikel 1.1, onder n): maximaal € 2.500 per adres",
+          "stapelen": "Cumulatie van publieke bijdragen van Rijk (waaronder ISDE), provincie, gemeente en Europese Unie is toegestaan tot maximaal 100% van de werkelijke kosten."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 598,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR765497",
+        "titel": "Subsidieregeling lokale aanpak isolatie Albrandswaard 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Albrandswaard (geen appartement), gebouwd vóór 1992, met een WOZ-waarde van hoogstens € 470.000 (peildatum 1-1-2024).",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde onderdelen (gevel, dak/zolder, vloer/bodem, glas).",
+          "Eén maatregel: maximaal € 2.000; twee verschillende: samen maximaal € 2.500; doe-het-zelf: maximaal € 1.750, alleen materiaal. Nooit meer dan uw werkelijke kosten.",
+          "Heeft u in 2022 of 2023 energietoeslag van de gemeente ontvangen, dan is het maximum € 5.000 per woning.",
+          "Via de collectieve inkoop vraagt u vóór het werk aan; met een eigen vakbedrijf achteraf (werk vanaf 1-1-2022). Eén aanvraag per adres, op volgorde van binnenkomst."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 274377.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR765497/1",
+        "geldig_vanaf": "2026-08-14",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "bedraagt de totale gemeentelijke subsidie per adres over de looptijd van deze regeling maximaal € 2.500 (inclusief btw)",
+          "subsidieplafond": "2025: € 274.377 (indicatief 142 woningen) op basis van derde tranche",
+          "stapelen": "Cumulatie van publieke bijdragen van Rijk (waaronder ISDE), provincie, gemeente en Europese Unie is toegestaan tot maximaal 100% van de werkelijke kosten."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Albrandswaard 2026 – 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR772291/1"
+      },
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Albrandswaard 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR765497/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

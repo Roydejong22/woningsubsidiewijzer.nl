@@ -1,0 +1,357 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veenendaal",
+  "url": "/isolatie/veenendaal/",
+  "meta_title": "Isolatiesubsidie gemeente Veenendaal (2026)",
+  "meta_description": "Subsidie tot € 1.185 voor isolatie via de gemeente Veenendaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Veenendaal",
+      "url": "/isolatie/veenendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veenendaal",
+      "url": "/gemeente/veenendaal/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veenendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veenendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veenendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veenendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veenendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rhenen",
+        "url": "/isolatie/rhenen/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/isolatie/ede/"
+      },
+      {
+        "naam": "Renswoude",
+        "url": "/isolatie/renswoude/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/isolatie/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/isolatie/scherpenzeel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Veenendaal",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Veenendaal heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 363,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737643",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Veenendaal tot vaststelling van de Subsidieregeling isolatie grondgebonden koopwoningen gemeente Veenendaal",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1185.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Veenendaal (geen monument, geen VvE).",
+          "De woning is van vóór 1995, is maximaal € 477.000 waard (WOZ) en is slecht geïsoleerd (label D t/m G of minstens twee slecht geïsoleerde bouwdelen).",
+          "Is uw inkomen maximaal 150% van het sociaal minimum, dan is het maximum € 4.000 in plaats van € 1.185.",
+          "Bij biobased isolatiemateriaal kan het maximum tot € 500 hoger zijn, maar nooit meer dan uw kosten.",
+          "Kosten die andere subsidies vergoeden, krijgt u niet nogmaals; de isolatie moet aan de ISDE-eisen voldoen (voor de laagste inkomens geldt geen minimum oppervlakte)."
+        ],
+        "startdatum": "2025-04-01",
+        "deadline": "2028-06-30",
+        "subsidieplafond": 1350000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737643/3",
+        "geldig_vanaf": "2026-11-07",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie is per woning niet hoger dan 100% van de kosten van de aangeschafte maatregel of maatregelen",
+          "maximum": "waarbij voor doelgroep 2 een maximale hoogte geldt van € 1.185,- inclusief btw.",
+          "startdatum": "Een aanvraag voor subsidie door doelgroep 1 en 2 wordt ingediend vanaf 1 april 2025 tot en met 30 juni 2028.",
+          "deadline": "Een aanvraag voor subsidie door doelgroep 1 en 2 wordt ingediend vanaf 1 april 2025 tot en met 30 juni 2028.",
+          "subsidieplafond": "Het subsidieplafond voor doelgroep 1 en 2 bedraagt € 1.350.000,- voor de periode van 2024 t/m 31 december 2028.",
+          "stapelen": "Indien er andere (subsidie)regelingen mogelijk zijn voor energiebesparende maatregelen, dan kan er alleen subsidie worden verkregen voor het deel van de kosten dat niet vergoed wordt door andere (subsidie)regelingen."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.185",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 17,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR723084",
+        "titel": "Besluit van Gedeputeerde Staten van Utrecht van 9 juli 2024, UTSP-697139623-2296, tot vaststelling van de Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht (Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, in een deelnemende Utrechtse gemeente, en valt onder doelgroep 2 van de gemeentelijke isolatieregeling (lage WOZ-waarde).",
+          "Uw grondgebonden woning is slecht geïsoleerd: energielabel D, E, F of G, of minimaal twee niet of slecht geïsoleerde bouwdelen.",
+          "U treft minimaal twee isolatiemaatregelen; de subsidie is €1.000 tot €1.250 voor die twee samen.",
+          "Bij biobased isolatiemateriaal komt er maximaal €500 per woning bij, alleen voor aanvragen op of na 1 september 2026.",
+          "Aanvragen loopt via de intermediair van uw gemeente, en de subsidie komt bovenop de gemeentelijke subsidie."
+        ],
+        "startdatum": "2024-09-01",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 9175000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723084/4",
+        "geldig_vanaf": "2026-09-29",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "De subsidie voor twee isolatiemaatregelen bedraagt minimaal € 1.000 en maximaal € 1.250.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 september 2024",
+          "deadline": "Een subsidieaanvraag kan uiterlijk tot en met 31 december 2027 worden ingediend.",
+          "subsidieplafond": "in de periode 2026 tot en met 2027 €9.175.000",
+          "stapelen": "De subsidie, bedoeld in het eerste lid, wordt slechts verstrekt ter aanvulling van een subsidie op grond van een gemeentelijke subsidieregeling isolatie koopwoningen"
+        },
+        "bedrag_tekst": "maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [
+      {
+        "id": 365,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR717185",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Veenendaal",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1185.0,
+        "voorwaarden": [
+          "U bent eigenaar van een grondgebonden woning in Veenendaal en woont er zelf; de WOZ-waarde (peildatum 1-1-2022) is maximaal € 429.300.",
+          "Uw woning heeft energielabel D, E, F of G, of minimaal twee slecht of matig geïsoleerde bouwdelen.",
+          "Is uw inkomen maximaal 150% van het wettelijk minimumloon, dan kunt u tot € 4.000 krijgen voor één maatregel.",
+          "Vraag eerst aan en voer daarna pas uit (binnen 12 maanden); zelf klussen mag, maar uw eigen uren worden niet vergoed.",
+          "U vraagt minimaal € 1.000 (incl. btw) aan, kunt maar één keer per woning aanvragen en gespoten schuim zoals PUR telt niet."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 935234.0,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717185/1",
+        "geldig_vanaf": "2024-03-19",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "Een aanvraag voor deze categorie kan gedaan worden tot maximaal € 1.185,- per woning.",
+          "deadline": "Aanvragen die na 30 juni 2026 worden ingediend worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond voor 2024 bedraagt € 935.234,-.",
+          "stapelen": "Indien er andere (subsidie)regelingen mogelijk zijn voor energiebesparende maatregelen, dan kan er alleen subsidie worden verkregen voor het deel van de kosten dat niet vergoed wordt door andere (subsidie)regelingen."
+        },
+        "bedrag_tekst": "maximaal € 1.185",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 367,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR720178",
+        "titel": "Vaststellen Subsidieregeling biobased isoleren gemeente Veenendaal",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Veenendaal, met energielabel B tot en met G of minstens één slecht geïsoleerd bouwdeel.",
+          "U isoleert met biobased materiaal (minimaal 70% natuurlijk) van de ISDE-meldcodelijst, binnen de bestaande thermische schil.",
+          "U haalt de minimale isolatiewaarde en oppervlakte: 10 m2 voor spouw of gevel, 20 m2 voor dak, vloer, bodem of zolder.",
+          "Voor uw aanvraag doorloopt u eerst een traject bij het energieloket Veenendaal.",
+          "Zelf klussen mag, maar uw eigen uren worden niet vergoed en u maakt foto's voor, tijdens en na het werk."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 25000.0,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720178/1",
+        "geldig_vanaf": "2024-05-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Er kan eenmaal per woning een subsidie van maximaal € 500 worden aangevraagd.",
+          "deadline": "ingediend tussen het moment van inwerkingtreding van de subsidieregeling en 30 juni 2026.",
+          "subsidieplafond": "Het totale subsidieplafond voor 2024 is € 25.000.",
+          "stapelen": "Indien er andere (subsidie)regelingen mogelijk zijn voor (biobased)isolatie, dan kan er alleen subsidie worden verkregen voor het deel van de kosten dat niet vergoed wordt door andere (subsidie)regelingen."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Veenendaal tot vaststelling van de Subsidieregeling isolatie grondgebonden koopwoningen gemeente Veenendaal",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737643/3"
+      },
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Veenendaal",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717185/1"
+      },
+      {
+        "titel": "Vaststellen Subsidieregeling biobased isoleren gemeente Veenendaal",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720178/1"
+      },
+      {
+        "titel": "Besluit van Gedeputeerde Staten van Utrecht van 9 juli 2024, UTSP-697139623-2296, tot vaststelling van de Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht (Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723084/4"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

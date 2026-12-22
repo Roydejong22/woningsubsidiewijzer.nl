@@ -1,0 +1,147 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tynaarlo",
+  "url": "/kozijnen-glas/tynaarlo/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Tynaarlo (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas in Tynaarlo: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Tynaarlo",
+      "url": "/kozijnen-glas/tynaarlo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tynaarlo",
+      "url": "/gemeente/tynaarlo/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tynaarlo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tynaarlo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tynaarlo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tynaarlo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tynaarlo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noordenveld",
+        "url": "/kozijnen-glas/noordenveld/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/kozijnen-glas/aa-en-hunze/"
+      },
+      {
+        "naam": "Groningen",
+        "url": "/kozijnen-glas/groningen/"
+      },
+      {
+        "naam": "Assen",
+        "url": "/kozijnen-glas/assen/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/kozijnen-glas/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Tynaarlo",
+    "provincie": "Drenthe",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor kozijnen en glas in Tynaarlo nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Assen",
+        "url": "/kozijnen-glas/assen/",
+        "afstand_km": 11.2
+      },
+      {
+        "naam": "Groningen",
+        "url": "/kozijnen-glas/groningen/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/kozijnen-glas/aa-en-hunze/",
+        "afstand_km": 14.2
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/kozijnen-glas/midden-groningen/",
+        "afstand_km": 17.4
+      },
+      {
+        "naam": "Veendam",
+        "url": "/kozijnen-glas/veendam/",
+        "afstand_km": 18.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "lisse",
+  "url": "/gemeente/lisse/",
+  "meta_title": "Subsidie verduurzaming gemeente Lisse (2026)",
+  "meta_description": "Subsidie van de gemeente Lisse voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Lisse",
+      "url": "/gemeente/lisse/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lisse/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lisse/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lisse/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lisse/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lisse/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lisse/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/gemeente/haarlemmermeer/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/gemeente/noordwijk/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/gemeente/hillegom/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Lisse",
+    "cbs_code": "GM0553",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/lisse/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lisse/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lisse/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lisse/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lisse/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/lisse/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "montferland",
+  "url": "/gemeente/montferland/",
+  "meta_title": "Subsidie verduurzaming gemeente Montferland (2026)",
+  "meta_description": "Subsidie van de gemeente Montferland voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Montferland",
+      "url": "/gemeente/montferland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/montferland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/montferland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/montferland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/montferland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montferland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/montferland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zevenaar",
+        "url": "/gemeente/zevenaar/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/gemeente/doetinchem/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/gemeente/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/gemeente/doesburg/"
+      },
+      {
+        "naam": "Duiven",
+        "url": "/gemeente/duiven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Montferland",
+    "cbs_code": "GM1955",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/montferland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/montferland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/montferland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/montferland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montferland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/montferland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 40.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

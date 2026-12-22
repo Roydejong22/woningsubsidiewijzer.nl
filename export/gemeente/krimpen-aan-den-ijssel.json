@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "krimpen-aan-den-ijssel",
+  "url": "/gemeente/krimpen-aan-den-ijssel/",
+  "meta_title": "Subsidie verduurzaming gemeente Krimpen aan den IJssel (2026)",
+  "meta_description": "Subsidie van de gemeente Krimpen aan den IJssel voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Krimpen aan den IJssel",
+      "url": "/gemeente/krimpen-aan-den-ijssel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/krimpen-aan-den-ijssel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/gemeente/krimpenerwaard/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/gemeente/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/gemeente/alblasserdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Krimpen aan den IJssel",
+    "cbs_code": "GM0542",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/krimpen-aan-den-ijssel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/krimpen-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/krimpen-aan-den-ijssel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/krimpen-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/krimpen-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/krimpen-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

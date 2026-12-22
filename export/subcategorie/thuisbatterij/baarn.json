@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "baarn",
+  "url": "/thuisbatterij/baarn/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Baarn (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Baarn: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Baarn",
+      "url": "/thuisbatterij/baarn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Baarn",
+      "url": "/gemeente/baarn/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/baarn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/baarn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/baarn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/baarn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/baarn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eemnes",
+        "url": "/thuisbatterij/eemnes/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/thuisbatterij/soest/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/thuisbatterij/de-bilt/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/thuisbatterij/bunschoten/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/thuisbatterij/amersfoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Baarn",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Baarn nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 12.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 29.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 53.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 54.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 63.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

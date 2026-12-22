@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "haaksbergen",
+  "url": "/gemeente/haaksbergen/",
+  "meta_title": "Subsidie verduurzaming gemeente Haaksbergen (2026)",
+  "meta_description": "Subsidie van de gemeente Haaksbergen voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Haaksbergen",
+      "url": "/gemeente/haaksbergen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/haaksbergen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/haaksbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/haaksbergen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/haaksbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/haaksbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/haaksbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berkelland",
+        "url": "/gemeente/berkelland/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/gemeente/enschede/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/gemeente/borne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Haaksbergen",
+    "cbs_code": "GM0158",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/haaksbergen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/haaksbergen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/haaksbergen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/haaksbergen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/haaksbergen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/haaksbergen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "40% van de kosten, maximaal € 7.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

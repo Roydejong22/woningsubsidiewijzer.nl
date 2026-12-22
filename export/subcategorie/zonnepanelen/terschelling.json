@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "terschelling",
+  "url": "/zonnepanelen/terschelling/",
+  "meta_title": "Zonnepanelensubsidie gemeente Terschelling (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Terschelling. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Terschelling",
+      "url": "/zonnepanelen/terschelling/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Terschelling",
+      "url": "/gemeente/terschelling/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/terschelling/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/terschelling/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terschelling/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terschelling/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terschelling/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Harlingen",
+        "url": "/zonnepanelen/harlingen/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/zonnepanelen/waadhoeke/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/zonnepanelen/vlieland/"
+      },
+      {
+        "naam": "Ameland",
+        "url": "/zonnepanelen/ameland/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Terschelling",
+    "provincie": "Fryslân",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Terschelling.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 40.3
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 47.7
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 60.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 78.6
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 78.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "nunspeet",
+  "url": "/gemeente/nunspeet/",
+  "meta_title": "Subsidie verduurzaming gemeente Nunspeet (2026)",
+  "meta_description": "Subsidie van de gemeente Nunspeet voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Nunspeet",
+      "url": "/gemeente/nunspeet/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nunspeet/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nunspeet/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nunspeet/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nunspeet/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nunspeet/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nunspeet/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Elburg",
+        "url": "/gemeente/elburg/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/gemeente/epe/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/gemeente/ermelo/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/gemeente/apeldoorn/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/gemeente/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Nunspeet",
+    "cbs_code": "GM0302",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/nunspeet/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.790"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nunspeet/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nunspeet/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.790"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nunspeet/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nunspeet/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/nunspeet/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

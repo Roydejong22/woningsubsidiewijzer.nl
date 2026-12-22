@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nunspeet",
+  "url": "/zonnepanelen/nunspeet/",
+  "meta_title": "Zonnepanelensubsidie gemeente Nunspeet (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Nunspeet: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Nunspeet",
+      "url": "/zonnepanelen/nunspeet/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nunspeet",
+      "url": "/gemeente/nunspeet/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nunspeet/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nunspeet/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nunspeet/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nunspeet/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nunspeet/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Elburg",
+        "url": "/zonnepanelen/elburg/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/zonnepanelen/epe/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/zonnepanelen/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Nunspeet",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Nunspeet nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 9.9
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 30.1
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 31.6
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 33.0
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 35.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

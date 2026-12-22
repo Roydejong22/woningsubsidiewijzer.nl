@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "culemborg",
+  "url": "/kozijnen-glas/culemborg/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Culemborg (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor kozijnen en glas via de gemeente Culemborg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Culemborg",
+      "url": "/kozijnen-glas/culemborg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Culemborg",
+      "url": "/gemeente/culemborg/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/culemborg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/culemborg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/culemborg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/culemborg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/culemborg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/kozijnen-glas/west-betuwe/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/kozijnen-glas/houten/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/kozijnen-glas/vijfheerenlanden/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/kozijnen-glas/buren/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/kozijnen-glas/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Culemborg",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Culemborg heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 196,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764440",
+        "titel": "Subsidieregeling ‘Woningisolatie Culemborg 2024’",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Culemborg (eigenaar-bewoner) of bent een VvE met grondgebonden woning.",
+          "De woning had een laag energielabel (D t/m G) of twee slecht geïsoleerde bouwdelen, en de WOZ-waarde is maximaal € 450.000 (peildatum 1 januari 2024).",
+          "Een gecertificeerd bedrijf voert het werk uit volgens Natuurvriendelijk isoleren en voldoet aan de minimale isolatiewaarden en oppervlakte.",
+          "Aanvragen na uitvoering: uiterlijk 6 weken erna (cat. 2 en 4); eerder genomen maatregelen vanaf 1 januari 2023 uiterlijk 6 maanden na bekendmaking (cat. 1).",
+          "Hoger maximum: € 1.400 per woning bij collectieve inkoop (min. 4 eigenaar-bewoners, cat. 3 en 4) en € 6.000 bij inkomen tot 200% van de bijstandsnorm (cat. 5)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764440/1",
+        "geldig_vanaf": "2026-07-16",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 100% van de subsidiabele kosten",
+          "maximum": "met een maximum van € 1.000",
+          "stapelen": "Kosten die al gedekt zijn door een andere subsidie."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling ‘Woningisolatie Culemborg 2024’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764440/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

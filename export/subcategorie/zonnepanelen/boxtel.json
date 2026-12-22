@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "boxtel",
+  "url": "/zonnepanelen/boxtel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Boxtel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Boxtel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Boxtel",
+      "url": "/zonnepanelen/boxtel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Boxtel",
+      "url": "/gemeente/boxtel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/boxtel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/boxtel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/boxtel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/boxtel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/boxtel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/zonnepanelen/meierijstad/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/zonnepanelen/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/zonnepanelen/oisterwijk/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/zonnepanelen/oirschot/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/zonnepanelen/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Boxtel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Boxtel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 24.0
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 30.2
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 37.0
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 38.3
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 41.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

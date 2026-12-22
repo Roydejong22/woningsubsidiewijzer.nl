@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "altena",
+  "url": "/gemeente/altena/",
+  "meta_title": "Subsidie verduurzaming gemeente Altena (2026)",
+  "meta_description": "Subsidie van de gemeente Altena voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Altena",
+      "url": "/gemeente/altena/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/altena/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/altena/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/altena/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/altena/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/altena/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drimmelen",
+        "url": "/gemeente/drimmelen/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/gemeente/zaltbommel/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/gemeente/waalwijk/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/gemeente/geertruidenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Altena",
+    "cbs_code": "GM1959",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/altena/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/altena/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/altena/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/altena/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/altena/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/altena/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

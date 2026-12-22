@@ -1,0 +1,243 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tiel",
+  "url": "/monument/tiel/",
+  "meta_title": "Monumentensubsidie gemeente Tiel (2026)",
+  "meta_description": "Subsidie tot € 3.000 voor monument via de gemeente Tiel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Tiel",
+      "url": "/monument/tiel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tiel",
+      "url": "/gemeente/tiel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tiel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tiel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tiel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tiel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tiel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/monument/buren/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/monument/west-betuwe/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/monument/neder-betuwe/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/monument/west-maas-en-waal/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/monument/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Tiel",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tiel heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1305,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR640086",
+        "titel": "Verordening van de gemeenteraad van de gemeente Tiel houdende regels omtrent duurzaam en aantrekkelijk erfgoed (Deelverordening Aantrekkelijkheid Erfgoed, Tiel 2020)",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "Uw woning is een gemeentelijk monument in Tiel (of een aangewezen beeldbepalend object, alleen voor beschermde delen).",
+          "U heeft een omgevingsvergunning voor de activiteit monument of een schriftelijke verklaring van de gemeente dat deze vergunningsvrij is.",
+          "Alleen genoemde maatregelen komen in aanmerking, zoals monumentenglas, bijzondere isolatie, herstel van gevelornamenten of leien/rieten dak.",
+          "Het werk wordt gedaan door een deskundig aannemer (ERM-richtlijnen) en u begint pas na ontvangst van de aanvraag.",
+          "Minimale subsidie is € 400; maximaal 1 aanvraag per monument per jaar en 3 aanvragen per eigenaar per jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 100000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR640086/1",
+        "geldig_vanaf": "2020-05-07",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 30% van de door de gemeente goedgekeurde subsidiabele kosten",
+          "maximum": "een maximum van € 3000,-",
+          "subsidieplafond": "vastgestelde plafond van € 100.000,- voor de gehele beleidsperiode",
+          "stapelen": "Exclusief een eventuele bijdrage van derden, zoals een koppelsubsidie vanuit de Provincie Gelderland."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Deelverordening instandhoudingssubsidie gemeentelijke monumenten Tiel 2012",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR164721/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Tiel houdende regels omtrent duurzaam en aantrekkelijk erfgoed (Deelverordening Aantrekkelijkheid Erfgoed, Tiel 2020)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR640086/1"
+      },
+      {
+        "titel": "Deelverordening instandhoudingssubsidie gemeentelijke monumenten Tiel 2012",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR164721/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

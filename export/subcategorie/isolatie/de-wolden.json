@@ -1,0 +1,404 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-wolden",
+  "url": "/isolatie/de-wolden/",
+  "meta_title": "Isolatiesubsidie gemeente De Wolden (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor isolatie via de gemeente De Wolden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "De Wolden",
+      "url": "/isolatie/de-wolden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Wolden",
+      "url": "/gemeente/de-wolden/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/de-wolden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-wolden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/de-wolden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-wolden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/de-wolden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoogeveen",
+        "url": "/isolatie/hoogeveen/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/isolatie/westerveld/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/isolatie/hardenberg/"
+      },
+      {
+        "naam": "Meppel",
+        "url": "/isolatie/meppel/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/isolatie/staphorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "De Wolden",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente De Wolden heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 910,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757541",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente De Wolden 2026-2028",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2160.0,
+        "voorwaarden": [
+          "U bezit en bewoont een woning in De Wolden met een WOZ-waarde onder € 477.000 op 1 januari 2022.",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee bouwdelen zijn niet of slecht geïsoleerd.",
+          "Vraag aan vóór uitvoering, met een offerte en maatwerkadvies van een door de gemeente aangewezen energieadviseur.",
+          "Een erkend bedrijf voert het werk uit, binnen 12 maanden na het subsidiebesluit, volgens de ISDE-eisen.",
+          "Het maximum geldt eenmalig per adres voor alle maatregelen samen; voor biobased materiaal komt er € 300 bij, zolang daar budget voor is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2692053.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757541/1",
+        "geldig_vanaf": "2026-02-24",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "€ 2.160 voor het laten aanbrengen van minimaal één energiebesparende maatregel.",
+          "subsidieplafond": "Het subsidieplafond voor deze gehele regeling is vastgesteld op € 2.692.053.",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, voor zover aanvrager daarvoor in aanmerking komt en voor zover dat toegestaan is vanuit andere regelingen en tot maximaal het totale investeringsbedrag. Met uitzondering van de Doe-het-zelf subsidievoucherregeling 2024-2028."
+        },
+        "bedrag_tekst": "maximaal € 2.160",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 912,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR717691",
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen De Wolden",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont in uw eigen koopwoning in De Wolden, of gaat er direct na de renovatie wonen. Een bestaand appartement telt niet mee.",
+          "Uw geregistreerd inkomen (samen met mede-eigenaar-bewoners) van het jaar vóór de aanvraag is lager dan € 40.000.",
+          "U vraagt aan vóór de uitvoering, met een door u en het bouwbedrijf ondertekende offerte of opdrachtbevestiging.",
+          "Een bouwbedrijf brengt de isolatie aan, en het werk is uiterlijk binnen één jaar na ontvangst van de subsidie uitgevoerd.",
+          "U krijgt maximaal € 2.500 per woning voor alle maatregelen en aanvragen samen, ook voor glasisolatie."
+        ],
+        "startdatum": "2024-02-01",
+        "deadline": "2026-12-31",
+        "subsidieplafond": 220000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717691/3",
+        "geldig_vanaf": "2026-12-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 2.500,- per woning",
+          "startdatum": "van 1 februari 2024 tot en met 31 december 2026",
+          "deadline": "van 1 februari 2024 tot en met 31 december 2026",
+          "subsidieplafond": "voor de looptijd van deze regeling: € 220.000",
+          "stapelen": "de toe te kennen subsidie samen met andere subsidies die de aanvrager heeft ontvangen of nog zal ontvangen het maximum van 100% van de subsidiabele kosten van de betreffende activiteit overstijgt"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1659,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723530",
+        "titel": "Doe-het-zelf isolatieregeling gemeente De Wolden 2024-2028",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 1790.0,
+        "maximum": 1790.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar; de woning is geen onderdeel van een VvE.",
+          "Uw woning heeft energielabel D of lager, of minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde op 1 januari 2022 is lager dan € 477.000.",
+          "U krijgt één voucher van € 1.790 per woonadres voor alle maatregelen samen, te besteden aan materialen bij een aangemelde bouwmarkt (u isoleert zelf of laat het uitvoeren op eigen kosten).",
+          "De voucher vervalt na 6 maanden; maximaal 30% mag naar niet-isolerende materialen; foto's voor, tijdens en na uitvoering zijn verplicht."
+        ],
+        "startdatum": null,
+        "deadline": "2028-05-31",
+        "subsidieplafond": 1228025.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723530/2",
+        "geldig_vanaf": "2026-02-24",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "subsidievoucher ter waarde van € 1.790,-",
+          "maximum": "bedraagt maximaal € 1.790,-",
+          "deadline": "tot en met 31 mei 2028",
+          "subsidieplafond": "€ 1.228.025"
+        },
+        "bedrag_tekst": "€ 1.790",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1661,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR690193",
+        "titel": "Regeling duurzaamheidssubsidie voor starters 2023 - 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent starter: het is de eerste koopwoning van alle hoofdbewoners.",
+          "U woont zelf in de woning (eigendom en hoofdverblijf), in De Wolden, gebouwd vóór 1 januari 2006.",
+          "De woning is gekocht na 31 december 2021 voor maximaal € 305.000 excl. kosten koper.",
+          "Zonnepanelen, warmtepomp en zonneboiler krijgen alleen subsidie samen met isolatie of HR++/triple glas.",
+          "Een deskundig bedrijf voert het werk uit; u vraagt aan na uitvoering met factuur en koopakte. De subsidie is minimaal € 1.000 per woning."
+        ],
+        "startdatum": "2023-01-02",
+        "deadline": null,
+        "subsidieplafond": 20000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR690193/2",
+        "geldig_vanaf": "2025-07-10",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 30% van de subsidiabele kosten",
+          "maximum": "een maximum van € 5.000,- per woning",
+          "startdatum": "Deze regeling treedt in werking op 2 januari 2023.",
+          "subsidieplafond": "€ 20.000,- per kalenderjaar",
+          "stapelen": "De subsidie is stapelbaar met subsidies van rijkswege en provincie gericht op energiebesparing en woningverbetering."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1110,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente De Wolden 2026-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757541/1"
+      },
+      {
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen De Wolden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717691/3"
+      },
+      {
+        "titel": "Doe-het-zelf isolatieregeling gemeente De Wolden 2024-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723530/2"
+      },
+      {
+        "titel": "Regeling duurzaamheidssubsidie voor starters 2023 - 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR690193/2"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

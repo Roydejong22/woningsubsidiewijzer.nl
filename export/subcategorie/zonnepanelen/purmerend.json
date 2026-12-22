@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "purmerend",
+  "url": "/zonnepanelen/purmerend/",
+  "meta_title": "Zonnepanelensubsidie gemeente Purmerend (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Purmerend: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Purmerend",
+      "url": "/zonnepanelen/purmerend/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Purmerend",
+      "url": "/gemeente/purmerend/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/purmerend/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/purmerend/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/purmerend/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/purmerend/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/purmerend/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Edam-Volendam",
+        "url": "/zonnepanelen/edam-volendam/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/zonnepanelen/alkmaar/"
+      },
+      {
+        "naam": "Waterland",
+        "url": "/zonnepanelen/waterland/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/zonnepanelen/koggenland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Purmerend",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Purmerend nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 6.9
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 14.0
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 29.1
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 29.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 36.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

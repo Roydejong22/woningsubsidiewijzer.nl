@@ -1,0 +1,169 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oirschot",
+  "url": "/zonnepanelen/oirschot/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oirschot (2026)",
+  "meta_description": "Gemeentesubsidie nu niet open en geen ISDE voor zonnepanelen in Oirschot. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oirschot",
+      "url": "/zonnepanelen/oirschot/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oirschot",
+      "url": "/gemeente/oirschot/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oirschot/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oirschot/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oirschot/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oirschot/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/zonnepanelen/hilvarenbeek/"
+      },
+      {
+        "naam": "Eersel",
+        "url": "/zonnepanelen/eersel/"
+      },
+      {
+        "naam": "Best",
+        "url": "/zonnepanelen/best/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/zonnepanelen/oisterwijk/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/zonnepanelen/boxtel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oirschot",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "De gemeentelijke regeling voor zonnepanelen in Oirschot is nu niet open voor aanvragen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1569,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR676729",
+        "titel": "Subsidieverordening reductie energiegebruik particuliere woningen en huurwoningen Oirschot 2021",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 75.0,
+        "voorwaarden": [
+          "U krijgt één voucher per woning en per aanvrager, met een waarde tot maximaal €75 inclusief BTW.",
+          "De voucher is alleen geldig voor producten en diensten op de maatregelenlijst (bijlage 1) en voor het adres op uw aanvraag.",
+          "U moet de voucher inwisselen bij een (web)winkel die is aangemeld voor het OHIS-systeem.",
+          "U vraagt de voucher aan via www.regionaalenergieloket.nl.",
+          "Een restbedrag van de voucher vervalt en de voucher is niet inwisselbaar voor geld."
+        ],
+        "startdatum": null,
+        "deadline": "2022-12-31",
+        "subsidieplafond": 73500.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR676729/3",
+        "geldig_vanaf": "2022-08-03",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De Energiebesparende maatregelen worden voor 100% gesubsidieerd",
+          "maximum": "met een maximum van €75,- inclusief BTW per Bestaande woning",
+          "deadline": "Vouchers kunnen worden aangevraagd en verzilverd tot en met 31 december 2022",
+          "subsidieplafond": "een subsidieplafond van € 73.500,-"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 75",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 13.8
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 45.7
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 46.0
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 48.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening reductie energiegebruik particuliere woningen en huurwoningen Oirschot 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR676729/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

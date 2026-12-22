@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dijk-en-waard",
+  "url": "/thuisbatterij/dijk-en-waard/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Dijk en Waard (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Dijk en Waard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Dijk en Waard",
+      "url": "/thuisbatterij/dijk-en-waard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dijk en Waard",
+      "url": "/gemeente/dijk-en-waard/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dijk-en-waard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dijk-en-waard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dijk-en-waard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dijk-en-waard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dijk-en-waard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/thuisbatterij/bergen-nh/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Dijk en Waard",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Dijk en Waard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 9.0
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 12.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 51.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 53.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 72.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

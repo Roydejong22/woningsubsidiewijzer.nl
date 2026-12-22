@@ -1,0 +1,161 @@
+{
+  "paginatype": "gemeente",
+  "slug": "doesburg",
+  "url": "/gemeente/doesburg/",
+  "meta_title": "Subsidie verduurzaming gemeente Doesburg (2026)",
+  "meta_description": "Subsidie van de gemeente Doesburg voor: isolatie, zonnepanelen, kozijnen en glas, thuisbatterij, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Doesburg",
+      "url": "/gemeente/doesburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doesburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doesburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doesburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doesburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doesburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doesburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/gemeente/bronckhorst/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/gemeente/rheden/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/gemeente/zevenaar/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/gemeente/brummen/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/gemeente/doetinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Doesburg",
+    "cbs_code": "GM0221",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/doesburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.000",
+          "maximaal € 5.000",
+          "lening tot € 35.000",
+          "30% van de kosten, maximaal € 4.500",
+          "30% van de kosten, maximaal € 4.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doesburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doesburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.000",
+          "lening tot € 35.000",
+          "30% van de kosten, maximaal € 4.500",
+          "30% van de kosten, maximaal € 4.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doesburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doesburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000",
+          "30% van de kosten, maximaal € 4.500",
+          "30% van de kosten, maximaal € 4.500"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/doesburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

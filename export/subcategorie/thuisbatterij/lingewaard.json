@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lingewaard",
+  "url": "/thuisbatterij/lingewaard/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Lingewaard (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Lingewaard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Lingewaard",
+      "url": "/thuisbatterij/lingewaard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lingewaard",
+      "url": "/gemeente/lingewaard/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lingewaard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lingewaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lingewaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lingewaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lingewaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/thuisbatterij/overbetuwe/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/thuisbatterij/arnhem/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/thuisbatterij/nijmegen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Lingewaard",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Lingewaard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Maatregelenlijst Toekomstbestendig wonen lening",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR770434/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 19.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 32.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 46.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 69.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 108.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Maatregelenlijst Toekomstbestendig wonen lening",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR770434/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,234 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "barneveld",
+  "url": "/isolatie/barneveld/",
+  "meta_title": "Isolatiesubsidie gemeente Barneveld (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Barneveld. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Barneveld",
+      "url": "/isolatie/barneveld/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Barneveld",
+      "url": "/gemeente/barneveld/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/barneveld/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/barneveld/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/barneveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/barneveld/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/barneveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ede",
+        "url": "/isolatie/ede/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/isolatie/nijkerk/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/isolatie/apeldoorn/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/isolatie/leusden/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/isolatie/putten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Barneveld",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Barneveld heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 183,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760463",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Barneveld",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Barneveld en de woning is slecht geïsoleerd (energielabel D t/m G of vergelijkbaar).",
+          "De WOZ-waarde van de woning was in 2024 maximaal € 527.000; bij een hogere WOZ-waarde krijgt u alleen een gesubsidieerd adviesgesprek van € 300.",
+          "De subsidie dekt de kosten van de maatregelen tot het maximum; het maximum van € 1.500 geldt per woning voor alle maatregelen samen.",
+          "Isolatie moet een Rd-waarde van minimaal 3,5 halen (spouwmuur 1,1) en glas moet HR++ of triple zijn; er gelden minimale oppervlaktes.",
+          "Doe-het-zelf kan ook: maximaal € 1.000 met standaard materiaal of € 1.500 met bio-based materiaal, uitbetaald via een cadeaukaart."
+        ],
+        "startdatum": "2024-10-14",
+        "deadline": "2028-12-31",
+        "subsidieplafond": 1758265.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760463/1",
+        "geldig_vanaf": "2026-04-16",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "maximaal € 1.500,-",
+          "startdatum": "met ingang van 14 oktober 2024",
+          "deadline": "Een aanvraag kan worden ingediend tot en met 31 december 2028",
+          "subsidieplafond": "€ 1.758.265",
+          "stapelen": "Subsidie kan worden gecombineerd met andere subsidieregelingen die hetzelfde doel dienen als deze regeling (zoals de ISDE)"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Barneveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760463/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

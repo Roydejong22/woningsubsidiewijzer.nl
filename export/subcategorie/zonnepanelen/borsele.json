@@ -1,0 +1,198 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "borsele",
+  "url": "/zonnepanelen/borsele/",
+  "meta_title": "Zonnepanelensubsidie gemeente Borsele (2026)",
+  "meta_description": "Subsidie tot € 2.800 voor zonnepanelen via de gemeente Borsele. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Borsele",
+      "url": "/zonnepanelen/borsele/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Borsele",
+      "url": "/gemeente/borsele/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/borsele/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/borsele/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/borsele/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/borsele/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/borsele/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goes",
+        "url": "/zonnepanelen/goes/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/zonnepanelen/vlissingen/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/zonnepanelen/kapelle/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/zonnepanelen/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Borsele",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Borsele heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 628,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR308347",
+        "titel": "Tijdelijke subsidieverordening combinatieproject geluidsisolatie/energiebesparing bestaande woningen gemeente Borsele 2013",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "De regeling gold tot 1 januari 2015 en is volgens de tekst niet meer geldig.",
+          "U bent eigenaar-bewoner van een woning die in het combinatieproject van 17 september 2013 is aangewezen.",
+          "U krijgt €700 per labelsprong, maximaal €1.400 per woning; zonnepanelen en cv-ketel tellen alleen bij een tweede labelsprong.",
+          "U neemt ook maatregelen tegen geluid, volgens een maatwerkadvies van een gecertificeerd adviseur.",
+          "U vraagt aan na uitvoering van de werkzaamheden en vaststelling van het nieuwe energielabel."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 5600.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR308347/1",
+        "geldig_vanaf": "2013-11-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het college stelt een subsidiebedrag van maximaal €1400,- per woning ter beschikking.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieverordening is vastgesteld op €5600,-",
+          "stapelen": "Per woning kan eenmaal gemeentelijke subsidie worden toegekend betrekking hebbende op de verbetering van het energielabel."
+        },
+        "bedrag_tekst": "maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1503,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR95915",
+        "titel": "Subsidieverordening 'Zonnig wonen in Oostgaarde\"",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "Alleen voor nieuwbouwwoningen in het plan Oostgaarde te 's-Gravenpolder.",
+          "De subsidie is € 4,- per Wattpiek, met een maximum van € 2800,-.",
+          "Vraag de subsidie aan op het aanvraagformulier, gelijktijdig met de aanvraag voor de bouwvergunning.",
+          "Subsidie wordt eenmalig per adres of aanvrager verleend.",
+          "U mag de gesubsidieerde panelen niet verkopen of schenken, anders wordt de subsidie teruggevorderd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR95915/1",
+        "geldig_vanaf": "2010-06-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 4,- per Wattpiek met een maximum van € 2800,-",
+          "stapelen": "Als subsidie van andere instanties voor deze voorziening kan worden verkregen kan het college de hoogte van de subsidie voor deze voorziening verrekenen met de subsidie verstrekt door derden."
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Gebiedsinvesteringen Netten op Zee",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736847/4"
+      },
+      {
+        "titel": "Asbest van het dak Borsele 2016",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR412333/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Tijdelijke subsidieverordening combinatieproject geluidsisolatie/energiebesparing bestaande woningen gemeente Borsele 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR308347/1"
+      },
+      {
+        "titel": "Subsidieverordening 'Zonnig wonen in Oostgaarde\"",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR95915/1"
+      },
+      {
+        "titel": "Subsidieregeling Gebiedsinvesteringen Netten op Zee",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736847/4"
+      },
+      {
+        "titel": "Asbest van het dak Borsele 2016",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR412333/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

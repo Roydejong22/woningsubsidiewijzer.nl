@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "overbetuwe",
+  "url": "/thuisbatterij/overbetuwe/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Overbetuwe (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Overbetuwe: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Overbetuwe",
+      "url": "/thuisbatterij/overbetuwe/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Overbetuwe",
+      "url": "/gemeente/overbetuwe/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/overbetuwe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/overbetuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/overbetuwe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/overbetuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/overbetuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/thuisbatterij/neder-betuwe/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/thuisbatterij/arnhem/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/thuisbatterij/renkum/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/thuisbatterij/beuningen/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/thuisbatterij/lingewaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Overbetuwe",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Overbetuwe nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 27.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 39.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 41.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 58.2
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 96.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

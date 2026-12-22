@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "berkelland",
+  "url": "/thuisbatterij/berkelland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Berkelland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Berkelland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Berkelland",
+      "url": "/thuisbatterij/berkelland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Berkelland",
+      "url": "/gemeente/berkelland/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/berkelland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/berkelland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/berkelland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berkelland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/berkelland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oost Gelre",
+        "url": "/thuisbatterij/oost-gelre/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/thuisbatterij/hof-van-twente/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/thuisbatterij/haaksbergen/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/thuisbatterij/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Berkelland",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Berkelland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 23.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 30.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 65.1
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 100.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 102.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

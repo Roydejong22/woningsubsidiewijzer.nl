@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "middelburg",
+  "url": "/gemeente/middelburg/",
+  "meta_title": "Subsidie verduurzaming gemeente Middelburg (2026)",
+  "meta_description": "Subsidie van de gemeente Middelburg voor: isolatie, zonnepanelen, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Middelburg",
+      "url": "/gemeente/middelburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/middelburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/middelburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/middelburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/middelburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/middelburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/middelburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veere",
+        "url": "/gemeente/veere/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/gemeente/vlissingen/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/gemeente/goes/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/gemeente/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Middelburg",
+    "cbs_code": "GM0687",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/middelburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.050"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/middelburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 90"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/middelburg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.050"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/middelburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/middelburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/middelburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

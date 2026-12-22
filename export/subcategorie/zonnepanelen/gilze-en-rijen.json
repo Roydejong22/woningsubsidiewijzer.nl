@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gilze-en-rijen",
+  "url": "/zonnepanelen/gilze-en-rijen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Gilze en Rijen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Gilze en Rijen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Gilze en Rijen",
+      "url": "/zonnepanelen/gilze-en-rijen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gilze en Rijen",
+      "url": "/gemeente/gilze-en-rijen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gilze-en-rijen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gilze-en-rijen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gilze-en-rijen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gilze-en-rijen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/zonnepanelen/alphen-chaam/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/zonnepanelen/tilburg/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/zonnepanelen/oosterhout/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/zonnepanelen/dongen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Gilze en Rijen",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Gilze en Rijen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 19.1
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 30.5
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 31.8
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 40.4
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 58.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

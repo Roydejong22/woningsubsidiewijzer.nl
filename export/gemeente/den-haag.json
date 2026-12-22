@@ -1,0 +1,155 @@
+{
+  "paginatype": "gemeente",
+  "slug": "den-haag",
+  "url": "/gemeente/den-haag/",
+  "meta_title": "Subsidie verduurzaming gemeente Den Haag (2026)",
+  "meta_description": "Subsidie van de gemeente Den Haag voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Den Haag",
+      "url": "/gemeente/den-haag/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/den-haag/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-haag/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/den-haag/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-haag/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/den-haag/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/gemeente/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/gemeente/westland/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/gemeente/rijswijk/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/gemeente/wassenaar/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/gemeente/pijnacker-nootdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Den Haag",
+    "cbs_code": "GM0518",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/den-haag/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "70% van de kosten, maximaal € 2.300",
+          "maximaal € 750",
+          "50% van de kosten, maximaal € 500",
+          "maximaal € 20.000",
+          "90% van de kosten, maximaal € 2.300",
+          "90% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/den-haag/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-haag/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "70% van de kosten, maximaal € 2.300",
+          "50% van de kosten, maximaal € 500",
+          "maximaal € 20.000",
+          "90% van de kosten, maximaal € 2.300",
+          "90% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/den-haag/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-haag/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/den-haag/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 20.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

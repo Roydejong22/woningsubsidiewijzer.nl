@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zwolle",
+  "url": "/kozijnen-glas/zwolle/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Zwolle (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor kozijnen en glas via de gemeente Zwolle. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Zwolle",
+      "url": "/kozijnen-glas/zwolle/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zwolle",
+      "url": "/gemeente/zwolle/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwolle/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwolle/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zwolle/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwolle/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zwolle/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dalfsen",
+        "url": "/kozijnen-glas/dalfsen/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/kozijnen-glas/zwartewaterland/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/kozijnen-glas/kampen/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/kozijnen-glas/hattem/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/kozijnen-glas/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Zwolle",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zwolle heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 166,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR705000",
+        "titel": "Subsidieregeling woningisolatie Zwolle 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Zwolle (buiten Berkum) en de woning is slecht geïsoleerd (minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde is maximaal € 443.000 (peildatum 1 januari 2024), of maximaal € 374.000 (peildatum 1 januari 2022) bij uitvoering uiterlijk 31 december 2025.",
+          "De werkzaamheden zijn niet voor 1 september 2023 uitgevoerd en u vraagt uiterlijk 6 maanden na uitvoering aan.",
+          "Het maximum is € 1.300 bij een georganiseerde inkoopactie (minimaal vijf Zwolse eigenaar-bewoners) en € 500 als niet aan de minimale oppervlakte kan worden voldaan.",
+          "Voor VvE's geldt maximaal € 1.300 per appartement, en € 1.600 bij een samenwerkingsverband van minimaal drie VvE's."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR705000/5",
+        "geldig_vanaf": "2026-04-16",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 100% van de subsidiabele kosten met een maximum van € 1.000",
+          "maximum": "maximaal 100% van de subsidiabele kosten met een maximum van € 1.000"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1219,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR682993",
+        "titel": "Subsidieregeling Berkum Energieneutraal Zwolle 2022",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 750.0,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "Uw woning staat in Berkum, Bruggenhoek, Brinkhoek of Veldhoek (postcodegebied in bijlage 1) en is een bestaande woning.",
+          "Isolatie moet binnen de bestaande thermische schil worden uitgevoerd; nieuwe aanbouw, uitbouw of opbouw telt niet mee.",
+          "Isolatiebedragen: vloer- en bodemisolatie € 850, dakisolatie € 1.250, spouw- of gevelisolatie € 900.",
+          "Zonnepanelen: uitvoering vanaf 1 april 2026, alleen als er op 1 april 2026 nog geen zonnepanelen waren, en 1500 tot 3000 wattpiek.",
+          "U vraagt achteraf aan met factuur en betaalbewijs, uiterlijk twee jaar na uitvoering."
+        ],
+        "startdatum": null,
+        "deadline": "2028-10-31",
+        "subsidieplafond": 500000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR682993/5",
+        "geldig_vanaf": "2026-04-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "€ 750",
+          "maximum": "€ 750",
+          "deadline": "uiterlijk 31 oktober 2028",
+          "subsidieplafond": "€ 500.000"
+        },
+        "bedrag_tekst": "€ 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling woningisolatie Zwolle 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR705000/5"
+      },
+      {
+        "titel": "Subsidieregeling Berkum Energieneutraal Zwolle 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR682993/5"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

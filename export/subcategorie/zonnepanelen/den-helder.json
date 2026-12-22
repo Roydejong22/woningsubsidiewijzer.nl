@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "den-helder",
+  "url": "/zonnepanelen/den-helder/",
+  "meta_title": "Zonnepanelensubsidie gemeente Den Helder (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Den Helder: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Den Helder",
+      "url": "/zonnepanelen/den-helder/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Den Helder",
+      "url": "/gemeente/den-helder/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/den-helder/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-helder/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/den-helder/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-helder/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/den-helder/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hollands Kroon",
+        "url": "/zonnepanelen/hollands-kroon/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/"
+      },
+      {
+        "naam": "Texel",
+        "url": "/zonnepanelen/texel/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/zonnepanelen/opmeer/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/zonnepanelen/dijk-en-waard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Den Helder",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Den Helder nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 15.4
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 47.3
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 51.2
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 70.2
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 75.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

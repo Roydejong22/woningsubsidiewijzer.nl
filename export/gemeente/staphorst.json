@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "staphorst",
+  "url": "/gemeente/staphorst/",
+  "meta_title": "Subsidie verduurzaming gemeente Staphorst (2026)",
+  "meta_description": "Subsidie van de gemeente Staphorst voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Staphorst",
+      "url": "/gemeente/staphorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/staphorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/staphorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/staphorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/staphorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/staphorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/staphorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meppel",
+        "url": "/gemeente/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/gemeente/zwartewaterland/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/gemeente/de-wolden/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/gemeente/dalfsen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/gemeente/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Staphorst",
+    "cbs_code": "GM0180",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/staphorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 1.812",
+          "maximaal € 4.000",
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/staphorst/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/staphorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 1.812",
+          "maximaal € 4.000",
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/staphorst/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/staphorst/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/staphorst/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

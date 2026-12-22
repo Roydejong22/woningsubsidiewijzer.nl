@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "moerdijk",
+  "url": "/zonnepanelen/moerdijk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Moerdijk (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Moerdijk. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Moerdijk",
+      "url": "/zonnepanelen/moerdijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Moerdijk",
+      "url": "/gemeente/moerdijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/moerdijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/moerdijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/moerdijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/moerdijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/moerdijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drimmelen",
+        "url": "/zonnepanelen/drimmelen/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/zonnepanelen/halderberge/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/zonnepanelen/steenbergen/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/zonnepanelen/breda/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Moerdijk",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Moerdijk.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 11.5
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 24.9
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 34.0
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 44.5
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 49.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ommen",
+  "url": "/zonnepanelen/ommen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Ommen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Ommen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Ommen",
+      "url": "/zonnepanelen/ommen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ommen",
+      "url": "/gemeente/ommen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ommen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ommen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ommen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ommen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ommen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/zonnepanelen/dalfsen/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/zonnepanelen/hellendoorn/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/zonnepanelen/raalte/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Ommen",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Ommen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 13.4
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 20.9
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 21.1
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 21.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rheden",
+  "url": "/zonnepanelen/rheden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Rheden (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Rheden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Rheden",
+      "url": "/zonnepanelen/rheden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rheden",
+      "url": "/gemeente/rheden/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rheden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rheden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rheden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rheden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rheden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brummen",
+        "url": "/zonnepanelen/brummen/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Rheden",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Rheden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 5.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 6.8
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 11.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 17.0
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 17.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

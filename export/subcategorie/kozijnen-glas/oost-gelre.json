@@ -1,0 +1,316 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oost-gelre",
+  "url": "/kozijnen-glas/oost-gelre/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Oost Gelre (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor kozijnen en glas via de gemeente Oost Gelre. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Oost Gelre",
+      "url": "/kozijnen-glas/oost-gelre/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oost Gelre",
+      "url": "/gemeente/oost-gelre/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oost-gelre/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oost-gelre/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oost-gelre/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oost-gelre/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oost-gelre/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berkelland",
+        "url": "/kozijnen-glas/berkelland/"
+      },
+      {
+        "naam": "Winterswijk",
+        "url": "/kozijnen-glas/winterswijk/"
+      },
+      {
+        "naam": "Aalten",
+        "url": "/kozijnen-glas/aalten/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Oost Gelre",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Oost Gelre heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 856,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743055",
+        "titel": "Regeling Isolatie Subsidie Achterhoek (ISA) Oost Gelre",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Oost Gelre; recreatiewoningen tellen niet mee.",
+          "De WOZ-waarde was op 1 januari 2024 niet hoger dan € 477.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D of lager, of minstens 2 bouwdelen niet of slecht geïsoleerd.",
+          "De maatregelen zijn na 1 januari 2025 uitgevoerd, uiterlijk 31 december 2027, met materialen van de ISDE-meldcodelijst.",
+          "Zelf klussen mag (alleen kosten zoals materiaal worden vergoed, geen werkuren); per adres is er maar één keer subsidie."
+        ],
+        "startdatum": "2025-09-01",
+        "deadline": "2027-09-30",
+        "subsidieplafond": 3375376.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743055/2",
+        "geldig_vanaf": "2026-11-26",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Een subsidie bedraagt maximaal € 2.000.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend vanaf 1 september 2025.",
+          "deadline": "De uiterste aanvraagdatum voor een aanvraag is 30 september 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is vastgesteld op € 3.375.376.",
+          "stapelen": "Voor dezelfde maatregel kan niet van meerdere gemeentelijke subsidieregelingen gebruik worden gemaakt."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 860,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757166",
+        "titel": "Subsidieregeling Isolatiesubsidie laag inkomen Achterhoek",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Oost Gelre, gebouwd vóór 2000.",
+          "Het gezamenlijk inkomen van u en uw eventuele fiscale partner is niet meer dan € 46.500.",
+          "De maatregel is na 1 juli 2025 en vóór 31 december 2027 uitgevoerd, en na een voorlopige beschikking heeft u hiervoor maximaal 12 maanden.",
+          "Een bedrijf voert het werk uit, met materialen die op de ISDE-meldcodelijst staan.",
+          "Het maximum van € 2.500 geldt per woning, dus voor isolatie en glas samen."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 100000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757166/1",
+        "geldig_vanaf": "2026-02-19",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag per woning is maximaal € 2.500,- inclusief btw.",
+          "deadline": "Een aanvrager kan tot en met 30 september 2027 een aanvraag doen.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieregeling is € 100.000,-.",
+          "stapelen": "De aanvrager mag voor dezelfde maatregel niet meerdere gemeentelijke subsidies aanvragen."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 858,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735048",
+        "titel": "Tijdelijke regeling isolatiesubsidie voor eigenaar-bewoners Oost Gelre met een laag besteedbaar inkomen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een woning in Oost Gelre, gebouwd vóór 2000 en zonder recreatieve bestemming.",
+          "Het gezamenlijke bruto jaarinkomen van uw huishouden in 2024 was niet hoger dan € 44.000, inclusief vakantiegeld.",
+          "Dakisolatie: maximaal € 5.000. Spouwmuur-, vloer- of bodemisolatie en isolerend glas: maximaal € 3.000. Waterzijdig inregelen van de cv: maximaal € 800.",
+          "U vraagt aan met een door u en het bedrijf ondertekende offerte; de maatregelen mogen niet vóór 1 januari 2025 zijn uitgevoerd en moeten vóór 31 december 2025 klaar zijn.",
+          "De maatregelen voldoen aan de isolatie-eisen (Rd- of U-waarde) en u toont dit na afloop aan met facturen en foto's."
+        ],
+        "startdatum": "2025-01-01",
+        "deadline": "2025-11-30",
+        "subsidieplafond": 150000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735048/1",
+        "geldig_vanaf": "2025-02-06",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "isolerend glas worden 100% van de gemaakte kosten vergoed",
+          "maximum": "isolerend glas worden 100% van de gemaakte kosten vergoed met een maximum van € 3.000,00 euro.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend met ingang van 1 januari 2025.",
+          "deadline": "De uiterste aanvraagdatum voor de subsidie is 30 november 2025.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is vastgesteld op € 150.000,00"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1644,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR349633",
+        "titel": "Subsidieverordening Achterhoek bespaart 2015",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van; de woning staat in Oost Gelre en heeft een woonbestemming.",
+          "U krijgt 1/3 van de betaalde kosten, maximaal € 500 per woning. Voor het maximum moet u minimaal € 1.500 investeren.",
+          "Minimaal 1 maatregel: dak-, vloer-, gevel- of spouwmuurisolatie of HR++-glas ter vervanging van bestaand glas.",
+          "Aanvragen met offerte, en daarna uitkeren met facturen en betaalbewijzen; kosten vóór 1 januari 2013 tellen niet.",
+          "Met Burenbonus (6 of meer eigenaar-bewoners tegelijk) is het maximum € 750 per woning."
+        ],
+        "startdatum": "2014-12-01",
+        "deadline": "2015-10-01",
+        "subsidieplafond": 400000.0,
+        "stapelen": "ja",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR349633/1",
+        "geldig_vanaf": "2014-12-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 500,--",
+          "startdatum": "treedt met terugwerkende kracht in werking op 1 december 2014",
+          "deadline": "De uiterste aanvraagdatum voor een subsidie is 1 oktober 2015.",
+          "subsidieplafond": "bedraagt € 400.000,00",
+          "stapelen": "Deze subsidieregeling mag gestapeld worden met andere subsidieregelingen."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Regeling Isolatie Subsidie Achterhoek (ISA) Oost Gelre",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743055/2"
+      },
+      {
+        "titel": "Subsidieregeling Isolatiesubsidie laag inkomen Achterhoek",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757166/1"
+      },
+      {
+        "titel": "Tijdelijke regeling isolatiesubsidie voor eigenaar-bewoners Oost Gelre met een laag besteedbaar inkomen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735048/1"
+      },
+      {
+        "titel": "Subsidieverordening Achterhoek bespaart 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR349633/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veere",
+  "url": "/thuisbatterij/veere/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Veere (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Veere: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Veere",
+      "url": "/thuisbatterij/veere/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veere",
+      "url": "/gemeente/veere/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veere/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veere/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veere/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veere/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Middelburg",
+        "url": "/thuisbatterij/middelburg/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/thuisbatterij/vlissingen/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/thuisbatterij/noord-beveland/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/thuisbatterij/goes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Veere",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Veere nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 29.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 103.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 130.1
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 146.0
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 160.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "barendrecht",
+  "url": "/zonnepanelen/barendrecht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Barendrecht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Barendrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Barendrecht",
+      "url": "/zonnepanelen/barendrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Barendrecht",
+      "url": "/gemeente/barendrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/barendrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/barendrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/barendrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/barendrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/barendrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/zonnepanelen/hoeksche-waard/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/zonnepanelen/albrandswaard/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/zonnepanelen/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/zonnepanelen/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Barendrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Barendrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 17.2
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 17.4
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 29.4
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 31.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 46.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

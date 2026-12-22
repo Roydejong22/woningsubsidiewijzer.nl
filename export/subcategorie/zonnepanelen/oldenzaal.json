@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oldenzaal",
+  "url": "/zonnepanelen/oldenzaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oldenzaal (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Oldenzaal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oldenzaal",
+      "url": "/zonnepanelen/oldenzaal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oldenzaal",
+      "url": "/gemeente/oldenzaal/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oldenzaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oldenzaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oldenzaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oldenzaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oldenzaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/zonnepanelen/losser/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/zonnepanelen/enschede/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/zonnepanelen/hengelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/zonnepanelen/borne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oldenzaal",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Oldenzaal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Energieke Buurt",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR744609/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 24.2
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 26.4
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 32.6
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 38.5
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 46.3
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Energieke Buurt",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR744609/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

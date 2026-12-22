@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hoeksche-waard",
+  "url": "/gemeente/hoeksche-waard/",
+  "meta_title": "Subsidie verduurzaming gemeente Hoeksche Waard (2026)",
+  "meta_description": "Subsidie van de gemeente Hoeksche Waard voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Hoeksche Waard",
+      "url": "/gemeente/hoeksche-waard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hoeksche-waard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hoeksche-waard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hoeksche-waard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hoeksche-waard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hoeksche-waard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hoeksche-waard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nissewaard",
+        "url": "/gemeente/nissewaard/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/gemeente/zwijndrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/gemeente/barendrecht/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/gemeente/albrandswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hoeksche Waard",
+    "cbs_code": "GM1963",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hoeksche-waard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.800"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hoeksche-waard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hoeksche-waard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.800"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hoeksche-waard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hoeksche-waard/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hoeksche-waard/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 1.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

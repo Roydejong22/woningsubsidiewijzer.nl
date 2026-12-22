@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ouder-amstel",
+  "url": "/thuisbatterij/ouder-amstel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Ouder-Amstel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Ouder-Amstel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Ouder-Amstel",
+      "url": "/thuisbatterij/ouder-amstel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ouder-Amstel",
+      "url": "/gemeente/ouder-amstel/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ouder-amstel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ouder-amstel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ouder-amstel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ouder-amstel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ouder-amstel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/thuisbatterij/amsterdam/"
+      },
+      {
+        "naam": "Amstelveen",
+        "url": "/thuisbatterij/amstelveen/"
+      },
+      {
+        "naam": "De Ronde Venen",
+        "url": "/thuisbatterij/de-ronde-venen/"
+      },
+      {
+        "naam": "Diemen",
+        "url": "/thuisbatterij/diemen/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/thuisbatterij/uithoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Ouder-Amstel",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Ouder-Amstel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 29.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 35.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 51.5
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 56.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

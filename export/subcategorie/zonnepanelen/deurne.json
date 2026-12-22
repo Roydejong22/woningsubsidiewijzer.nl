@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "deurne",
+  "url": "/zonnepanelen/deurne/",
+  "meta_title": "Zonnepanelensubsidie gemeente Deurne (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Deurne. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Deurne",
+      "url": "/zonnepanelen/deurne/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Deurne",
+      "url": "/gemeente/deurne/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/deurne/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/deurne/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/deurne/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/deurne/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/deurne/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Asten",
+        "url": "/zonnepanelen/asten/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/zonnepanelen/gemert-bakel/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/zonnepanelen/helmond/"
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/zonnepanelen/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/zonnepanelen/venray/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Deurne",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Deurne.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 36.7
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 41.5
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 43.2
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 44.8
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 51.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

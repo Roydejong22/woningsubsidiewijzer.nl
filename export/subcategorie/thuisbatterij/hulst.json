@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hulst",
+  "url": "/thuisbatterij/hulst/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Hulst (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Hulst: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Hulst",
+      "url": "/thuisbatterij/hulst/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hulst",
+      "url": "/gemeente/hulst/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hulst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hulst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hulst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hulst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hulst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Terneuzen",
+        "url": "/thuisbatterij/terneuzen/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/thuisbatterij/reimerswaal/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/thuisbatterij/kapelle/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/thuisbatterij/woensdrecht/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/thuisbatterij/borsele/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Hulst",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Hulst nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Verordening ‘Langer Duurzaam Thuis Zeeland gemeente Hulst’",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR769872/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 42.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 109.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 122.6
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 129.4
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 145.2
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Verordening ‘Langer Duurzaam Thuis Zeeland gemeente Hulst’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR769872/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

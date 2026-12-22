@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leusden",
+  "url": "/thuisbatterij/leusden/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Leusden (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Leusden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Leusden",
+      "url": "/thuisbatterij/leusden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leusden",
+      "url": "/gemeente/leusden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leusden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leusden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leusden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leusden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leusden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/thuisbatterij/woudenberg/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/thuisbatterij/barneveld/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/thuisbatterij/scherpenzeel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Leusden",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Leusden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 25.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 25.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 51.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 56.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 65.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

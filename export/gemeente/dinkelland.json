@@ -1,0 +1,147 @@
+{
+  "paginatype": "gemeente",
+  "slug": "dinkelland",
+  "url": "/gemeente/dinkelland/",
+  "meta_title": "Subsidie verduurzaming gemeente Dinkelland (2026)",
+  "meta_description": "Subsidie van de gemeente Dinkelland voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Dinkelland",
+      "url": "/gemeente/dinkelland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dinkelland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dinkelland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dinkelland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dinkelland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dinkelland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tubbergen",
+        "url": "/gemeente/tubbergen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/gemeente/losser/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/gemeente/oldenzaal/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/gemeente/enschede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Dinkelland",
+    "cbs_code": "GM1774",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/dinkelland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750",
+          "maximaal € 1.500",
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dinkelland/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dinkelland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750",
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dinkelland/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dinkelland/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/dinkelland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

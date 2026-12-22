@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gorinchem",
+  "url": "/zonnepanelen/gorinchem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Gorinchem (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Gorinchem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Gorinchem",
+      "url": "/zonnepanelen/gorinchem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gorinchem",
+      "url": "/gemeente/gorinchem/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gorinchem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gorinchem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gorinchem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gorinchem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gorinchem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/zonnepanelen/west-betuwe/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/zonnepanelen/zaltbommel/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/zonnepanelen/hardinxveld-giessendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Gorinchem",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Gorinchem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 14.1
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 35.0
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 36.9
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 41.0
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 41.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

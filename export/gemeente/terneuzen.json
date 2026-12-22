@@ -1,0 +1,152 @@
+{
+  "paginatype": "gemeente",
+  "slug": "terneuzen",
+  "url": "/gemeente/terneuzen/",
+  "meta_title": "Subsidie verduurzaming gemeente Terneuzen (2026)",
+  "meta_description": "Subsidie van de gemeente Terneuzen voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Terneuzen",
+      "url": "/gemeente/terneuzen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/terneuzen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/terneuzen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/terneuzen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terneuzen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terneuzen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terneuzen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sluis",
+        "url": "/gemeente/sluis/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/gemeente/hulst/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/gemeente/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Terneuzen",
+    "cbs_code": "GM0715",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/terneuzen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 26.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/terneuzen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/terneuzen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 26.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terneuzen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terneuzen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/terneuzen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

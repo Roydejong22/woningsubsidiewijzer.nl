@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "oldebroek",
+  "url": "/gemeente/oldebroek/",
+  "meta_title": "Subsidie verduurzaming gemeente Oldebroek (2026)",
+  "meta_description": "Subsidie van de gemeente Oldebroek voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Oldebroek",
+      "url": "/gemeente/oldebroek/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oldebroek/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oldebroek/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oldebroek/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oldebroek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oldebroek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oldebroek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kampen",
+        "url": "/gemeente/kampen/"
+      },
+      {
+        "naam": "Elburg",
+        "url": "/gemeente/elburg/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/gemeente/hattem/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/gemeente/heerde/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/gemeente/epe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Oldebroek",
+    "cbs_code": "GM0269",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/oldebroek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oldebroek/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oldebroek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oldebroek/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oldebroek/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/oldebroek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

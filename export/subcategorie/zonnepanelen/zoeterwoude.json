@@ -1,0 +1,142 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zoeterwoude",
+  "url": "/zonnepanelen/zoeterwoude/",
+  "meta_title": "Zonnepanelensubsidie gemeente Zoeterwoude (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor zonnepanelen via de gemeente Zoeterwoude. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Zoeterwoude",
+      "url": "/zonnepanelen/zoeterwoude/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zoeterwoude",
+      "url": "/gemeente/zoeterwoude/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zoeterwoude/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zoeterwoude/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zoeterwoude/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zoeterwoude/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zoeterwoude/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/zonnepanelen/leiden/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/zonnepanelen/zoetermeer/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/zonnepanelen/leiderdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Zoeterwoude",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zoeterwoude heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1495,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR443701",
+        "titel": "Verordening van de gemeenteraad van de gemeente Zoeterwoude houdende regels omtrent subsidie Subsidieverordening Duurzaam Zoeterwoude 2017 -2018",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "Vraag de subsidie aan voordat u met het werk begint; start u eerder, dan kan de aanvraag worden afgewezen.",
+          "Isolatie: 25% van de materiaalkosten (bij uitbesteding incl. arbeid), met een maximum per m² van €10 (bodem, vloer, spouwmuur), €20 (dak) of €30 (gevel). Glas: HR++ max. €35 per m², triple max. €45 per m². Het laagste bedrag geldt.",
+          "Zonnepanelen: 15% van de kosten, met een maximum van €0,25 per Wattpiek. Warmtepomp: 25%, max. €750 (lucht/water, water/water, grond) of €500 (hybride).",
+          "Per woning is de subsidie maximaal €2500; eerdere gemeentelijke subsidie uit 2012-2016 wordt hierop in mindering gebracht.",
+          "U woont in een woning in Zoeterwoude als eigenaar-bewoner, of huurt met toestemming van de verhuurder."
+        ],
+        "startdatum": "2017-02-23",
+        "deadline": null,
+        "subsidieplafond": 140000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR443701/2",
+        "geldig_vanaf": "2018-11-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "nooit meer dan €1000,- per maatregel",
+          "startdatum": "Deze verordening treedt in werking op 23 februari 2017",
+          "subsidieplafond": "voor 2018 € 140.000,-"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Zoeterwoude houdende regels omtrent subsidie Subsidieverordening Duurzaam Zoeterwoude 2017 -2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR443701/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

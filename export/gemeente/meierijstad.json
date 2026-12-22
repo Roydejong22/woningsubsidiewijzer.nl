@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "meierijstad",
+  "url": "/gemeente/meierijstad/",
+  "meta_title": "Subsidie verduurzaming gemeente Meierijstad (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Meierijstad: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Meierijstad",
+      "url": "/gemeente/meierijstad/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/meierijstad/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/meierijstad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meierijstad/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/meierijstad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meierijstad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/meierijstad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/gemeente/sint-michielsgestel/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/gemeente/bernheze/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/gemeente/son-en-breugel/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/gemeente/boxtel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Meierijstad",
+    "cbs_code": "GM1948",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/meierijstad/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/meierijstad/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meierijstad/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/meierijstad/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meierijstad/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/meierijstad/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

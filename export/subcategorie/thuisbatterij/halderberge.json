@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "halderberge",
+  "url": "/thuisbatterij/halderberge/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Halderberge (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Halderberge: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Halderberge",
+      "url": "/thuisbatterij/halderberge/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Halderberge",
+      "url": "/gemeente/halderberge/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/halderberge/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/halderberge/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/halderberge/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/halderberge/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/halderberge/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Moerdijk",
+        "url": "/thuisbatterij/moerdijk/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/thuisbatterij/rucphen/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/thuisbatterij/etten-leur/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/thuisbatterij/steenbergen/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/thuisbatterij/roosendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Halderberge",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Halderberge nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 44.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 75.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 80.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 110.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 114.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "midden-delfland",
+  "url": "/kozijnen-glas/midden-delfland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Midden-Delfland (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Midden-Delfland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Midden-Delfland",
+      "url": "/kozijnen-glas/midden-delfland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Midden-Delfland",
+      "url": "/gemeente/midden-delfland/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/midden-delfland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/midden-delfland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/midden-delfland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/midden-delfland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/midden-delfland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Westland",
+        "url": "/kozijnen-glas/westland/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/kozijnen-glas/delft/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/kozijnen-glas/vlaardingen/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/kozijnen-glas/maassluis/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/kozijnen-glas/schiedam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Midden-Delfland",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Midden-Delfland heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 977,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR714807",
+        "titel": "Subsidieregeling lokale aanpak isolatie Midden-Delfland",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 1000.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bezit en bewoont de woning in Midden-Delfland, gebouwd vóór 1992, met energielabel D, E, F of G (of vergelijkbaar) en minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2022) ligt onder €429.300.",
+          "U krijgt €1.000 per maatregel, samen maximaal €2.000 per woning en niet meer dan uw werkelijke kosten. Had u recht op energietoeslag, dan kan bij twee of meer maatregelen door een vakspecialist tot €4.500 gelden.",
+          "De maatregelen moeten voldoen aan minimale isolatiewaarden en oppervlaktes. Deuren en kozijnpanelen tellen alleen samen met HR++, triple of vacuümglas.",
+          "U laat het werk door een vakspecialist doen of doet het zelf (dan geen arbeidskosten). Werk van vóór 1 januari 2023 kan worden geweigerd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 201480.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR714807/1",
+        "geldig_vanaf": "2024-02-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "subsidie voor glas en kozijnpanelen (met isolatiewaarde van U ≤ 1,2 W/m2K,) bedraagt €1000",
+          "maximum": "Eigenaar-bewoners mogen voor maximaal €2000 aan subsidie aanvragen voor de woning.",
+          "subsidieplafond": "€201.480 in 2026",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten;"
+        },
+        "bedrag_tekst": "€ 1.000, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Midden-Delfland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR714807/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,150 @@
+{
+  "paginatype": "gemeente",
+  "slug": "twenterand",
+  "url": "/gemeente/twenterand/",
+  "meta_title": "Subsidie verduurzaming gemeente Twenterand (2026)",
+  "meta_description": "Subsidie van de gemeente Twenterand voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Twenterand",
+      "url": "/gemeente/twenterand/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/twenterand/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/twenterand/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/twenterand/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/twenterand/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/twenterand/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hellendoorn",
+        "url": "/gemeente/hellendoorn/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/gemeente/ommen/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/gemeente/tubbergen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/gemeente/hardenberg/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/gemeente/almelo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Twenterand",
+    "cbs_code": "GM1700",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/twenterand/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 7.500",
+          "maximaal € 3.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/twenterand/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 7.500"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/twenterand/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 7.500",
+          "maximaal € 3.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/twenterand/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/twenterand/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 7.500"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/twenterand/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

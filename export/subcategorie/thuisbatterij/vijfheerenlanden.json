@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vijfheerenlanden",
+  "url": "/thuisbatterij/vijfheerenlanden/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Vijfheerenlanden (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Vijfheerenlanden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Vijfheerenlanden",
+      "url": "/thuisbatterij/vijfheerenlanden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vijfheerenlanden",
+      "url": "/gemeente/vijfheerenlanden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vijfheerenlanden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vijfheerenlanden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vijfheerenlanden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vijfheerenlanden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/thuisbatterij/molenlanden/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/thuisbatterij/lopik/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/thuisbatterij/houten/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/thuisbatterij/culemborg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Vijfheerenlanden",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Vijfheerenlanden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 32.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 54.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 57.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 75.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 76.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

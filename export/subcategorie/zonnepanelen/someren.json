@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "someren",
+  "url": "/zonnepanelen/someren/",
+  "meta_title": "Zonnepanelensubsidie gemeente Someren (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Someren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Someren",
+      "url": "/zonnepanelen/someren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Someren",
+      "url": "/gemeente/someren/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/someren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/someren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/someren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/someren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/someren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Asten",
+        "url": "/zonnepanelen/asten/"
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/zonnepanelen/heeze-leende/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/zonnepanelen/nederweert/"
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/zonnepanelen/cranendonck/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Someren",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Someren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 25.6
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 31.5
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 48.7
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 50.5
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 52.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "borne",
+  "url": "/gemeente/borne/",
+  "meta_title": "Subsidie verduurzaming gemeente Borne (2026)",
+  "meta_description": "Subsidie van de gemeente Borne voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Borne",
+      "url": "/gemeente/borne/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/borne/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/borne/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/borne/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/borne/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/borne/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/borne/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/gemeente/almelo/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/gemeente/dinkelland/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/gemeente/tubbergen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Borne",
+    "cbs_code": "GM0147",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/borne/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/borne/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/borne/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/borne/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/borne/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/borne/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

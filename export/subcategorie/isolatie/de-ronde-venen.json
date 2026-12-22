@@ -1,0 +1,273 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-ronde-venen",
+  "url": "/isolatie/de-ronde-venen/",
+  "meta_title": "Isolatiesubsidie gemeente De Ronde Venen (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente De Ronde Venen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "De Ronde Venen",
+      "url": "/isolatie/de-ronde-venen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Ronde Venen",
+      "url": "/gemeente/de-ronde-venen/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/de-ronde-venen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-ronde-venen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/de-ronde-venen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-ronde-venen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/de-ronde-venen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/isolatie/stichtse-vecht/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/isolatie/nieuwkoop/"
+      },
+      {
+        "naam": "Ouder-Amstel",
+        "url": "/isolatie/ouder-amstel/"
+      },
+      {
+        "naam": "Amsterdam",
+        "url": "/isolatie/amsterdam/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/isolatie/uithoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "De Ronde Venen",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente De Ronde Venen heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 662,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762370",
+        "titel": "Subsidieregeling isolatie koopwoningen gemeente De Ronde Venen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden woning in De Ronde Venen; monumenten en woningen in een VvE doen niet mee.",
+          "Uw WOZ-waarde (peildatum 1 januari 2022) is maximaal € 498.200.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of label A, B, C of onbekend, gebouwd vóór 1995 en met minstens twee slecht geïsoleerde bouwdelen.",
+          "Een gecertificeerd isolatiebedrijf voert het werk uit; alleen dakisolatie van binnenuit mag u zelf doen. U vraagt aan via de door de gemeente aangewezen organisatie.",
+          "Ontving u in 2022 en/of 2023 energietoeslag, dan is het maximum € 10.000 in plaats van € 1.500. U krijgt één waardebon per huishouden en adres, voor alle maatregelen samen."
+        ],
+        "startdatum": null,
+        "deadline": "2028-10-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762370/1",
+        "geldig_vanaf": "2026-06-03",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Een waardebon voor doelgroep 2 heeft een maximale waarde van € 1.500 inclusief BTW.",
+          "deadline": "kan een subsidieaanvraag uiterlijk tot en met 31 oktober 2028 worden ingediend",
+          "stapelen": "De aangeschafte maatregel(-en) kunnen maximaal voor 100% gesubsidieerd worden per woning,waarbij ISDE al is verrekend."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 17,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR723084",
+        "titel": "Besluit van Gedeputeerde Staten van Utrecht van 9 juli 2024, UTSP-697139623-2296, tot vaststelling van de Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht (Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, in een deelnemende Utrechtse gemeente, en valt onder doelgroep 2 van de gemeentelijke isolatieregeling (lage WOZ-waarde).",
+          "Uw grondgebonden woning is slecht geïsoleerd: energielabel D, E, F of G, of minimaal twee niet of slecht geïsoleerde bouwdelen.",
+          "U treft minimaal twee isolatiemaatregelen; de subsidie is €1.000 tot €1.250 voor die twee samen.",
+          "Bij biobased isolatiemateriaal komt er maximaal €500 per woning bij, alleen voor aanvragen op of na 1 september 2026.",
+          "Aanvragen loopt via de intermediair van uw gemeente, en de subsidie komt bovenop de gemeentelijke subsidie."
+        ],
+        "startdatum": "2024-09-01",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 9175000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723084/4",
+        "geldig_vanaf": "2026-09-29",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "De subsidie voor twee isolatiemaatregelen bedraagt minimaal € 1.000 en maximaal € 1.250.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 september 2024",
+          "deadline": "Een subsidieaanvraag kan uiterlijk tot en met 31 december 2027 worden ingediend.",
+          "subsidieplafond": "in de periode 2026 tot en met 2027 €9.175.000",
+          "stapelen": "De subsidie, bedoeld in het eerste lid, wordt slechts verstrekt ter aanvulling van een subsidie op grond van een gemeentelijke subsidieregeling isolatie koopwoningen"
+        },
+        "bedrag_tekst": "maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie koopwoningen gemeente De Ronde Venen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762370/1"
+      },
+      {
+        "titel": "Besluit van Gedeputeerde Staten van Utrecht van 9 juli 2024, UTSP-697139623-2296, tot vaststelling van de Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht (Subsidieregeling cofinanciering isolatie koopwoningen provincie Utrecht)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723084/4"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

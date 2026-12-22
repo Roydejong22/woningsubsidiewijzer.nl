@@ -1,0 +1,289 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sudwest-fryslan",
+  "url": "/monument/sudwest-fryslan/",
+  "meta_title": "Monumentensubsidie gemeente Súdwest-Fryslân (2026)",
+  "meta_description": "Subsidie voor monument in Súdwest-Fryslân: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Súdwest-Fryslân",
+      "url": "/monument/sudwest-fryslan/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Súdwest-Fryslân",
+      "url": "/gemeente/sudwest-fryslan/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sudwest-fryslan/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sudwest-fryslan/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sudwest-fryslan/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sudwest-fryslan/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sudwest-fryslan/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Fryske Marren",
+        "url": "/monument/de-fryske-marren/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/monument/leeuwarden/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/monument/waadhoeke/"
+      },
+      {
+        "naam": "Harlingen",
+        "url": "/monument/harlingen/"
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/monument/heerenveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Súdwest-Fryslân",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor monument in Súdwest-Fryslân nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1114,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR697000",
+        "titel": "Subsydzjeregeling Dakken Fryske Pleatsen 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 24999.0,
+        "voorwaarden": [
+          "U bent eigenaar van een boerderij in agrarisch gebruik, met meerdere wooneenheden of met een andere hoofdfunctie dan wonen; een boerderij met één woning als hoofdfunctie valt erbuiten.",
+          "De boerderij is een rijks- of gemeentelijk monument, of in het bestemmings- of omgevingsplan als karakteristiek aangewezen met een sloopverbodsregeling.",
+          "Het gaat om een traditioneel dak (riet of pannen) of houten uilenbord op het hoofdgebouw; bij daken minstens één heel dakvlak, en bij restauratie moet die technisch urgent zijn.",
+          "U vraagt aan vóór de start van het werk, met minstens € 10.000 aan subsidiabele kosten.",
+          "Bij zelf uitvoeren telt alleen het materiaal mee."
+        ],
+        "startdatum": "2023-07-03",
+        "deadline": "2023-07-24",
+        "subsidieplafond": 600000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR697000/3",
+        "geldig_vanaf": "2023-09-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 50% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 24.999,- per boerderij",
+          "startdatum": "Een aanvraag om subsidie kan worden ingediend van 3 juli 2023 tot en met 24 juli 2023",
+          "deadline": "Een aanvraag om subsidie kan worden ingediend van 3 juli 2023 tot en met 24 juli 2023",
+          "subsidieplafond": "Omdat de financiële ruimte voor een subsidieregeling niet groot is (€ 600.000)",
+          "stapelen": "voor het dakvlak of uilenbord waarvoor een subsidie wordt aangevraagd op het moment van ontvangst van de aanvraag reeds een andere subsidie is verstrekt of aangevraagd bij de provincie Fryslân"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 24.999",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregelingen 2027 gemeente Súdwest-Fryslân",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768260/2"
+      },
+      {
+        "titel": "Subsidieregelingen 2026 gemeente Súdwest-Fryslân",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746162/4"
+      },
+      {
+        "titel": "Openstellingsbesluit Subsidieregeling monumenten Fryslân 2026",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR761844/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "De Fryske Marren",
+        "url": "/monument/de-fryske-marren/",
+        "afstand_km": 16.8
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/monument/leeuwarden/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/monument/smallingerland/",
+        "afstand_km": 34.3
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/monument/weststellingwerf/",
+        "afstand_km": 35.6
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/monument/noordoostpolder/",
+        "afstand_km": 37.7
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregelingen 2027 gemeente Súdwest-Fryslân",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768260/2"
+      },
+      {
+        "titel": "Subsidieregelingen 2026 gemeente Súdwest-Fryslân",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746162/4"
+      },
+      {
+        "titel": "Subsydzjeregeling Dakken Fryske Pleatsen 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR697000/3"
+      },
+      {
+        "titel": "Openstellingsbesluit Subsidieregeling monumenten Fryslân 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR761844/2"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

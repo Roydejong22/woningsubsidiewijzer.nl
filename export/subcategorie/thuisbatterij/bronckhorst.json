@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bronckhorst",
+  "url": "/thuisbatterij/bronckhorst/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bronckhorst (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Bronckhorst: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bronckhorst",
+      "url": "/thuisbatterij/bronckhorst/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bronckhorst",
+      "url": "/gemeente/bronckhorst/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bronckhorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bronckhorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bronckhorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bronckhorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Doetinchem",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/thuisbatterij/berkelland/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bronckhorst",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Bronckhorst nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 11.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 11.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 51.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 85.8
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 104.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

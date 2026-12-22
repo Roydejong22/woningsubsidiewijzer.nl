@@ -1,0 +1,139 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wierden",
+  "url": "/zonnepanelen/wierden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Wierden (2026)",
+  "meta_description": "Subsidie tot € 15.000 voor zonnepanelen via de gemeente Wierden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Wierden",
+      "url": "/zonnepanelen/wierden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wierden",
+      "url": "/gemeente/wierden/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wierden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wierden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wierden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wierden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wierden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hellendoorn",
+        "url": "/zonnepanelen/hellendoorn/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/zonnepanelen/almelo/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/zonnepanelen/hof-van-twente/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Wierden",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wierden heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1216,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR726689",
+        "titel": "Subsidieregeling maatregelen verlagen energierekening particuliere woningeigenaren gemeente Wierden 2024",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Wierden, en bent 21 jaar of ouder.",
+          "Uw inkomen is niet hoger dan 150% van de bijstandsnorm.",
+          "Uw vermogen is maximaal €10.000 (alleenstaand) of €15.000 (alleenstaande ouder, samenwonenden); bij meer vermogen wordt het meerdere op de subsidie in mindering gebracht.",
+          "Het werk wordt uitgevoerd door een erkende installateur of isolatiebedrijf; de subsidie wordt aan dat bedrijf uitbetaald.",
+          "U vraagt maar één keer aan; de woning is ouder dan 5 jaar en isolatie omvat minimaal 15 m² (glas 8 m²)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR726689/1",
+        "geldig_vanaf": "2024-11-16",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het subsidiebedrag per eigenaar-bewoner bedraagt maximaal €15.000,-"
+        },
+        "bedrag_tekst": "maximaal € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling maatregelen verlagen energierekening particuliere woningeigenaren gemeente Wierden 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR726689/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

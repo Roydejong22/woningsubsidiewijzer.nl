@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westerveld",
+  "url": "/thuisbatterij/westerveld/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Westerveld (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Westerveld. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Westerveld",
+      "url": "/thuisbatterij/westerveld/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westerveld",
+      "url": "/gemeente/westerveld/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westerveld/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westerveld/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westerveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westerveld/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westerveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/thuisbatterij/midden-drenthe/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/thuisbatterij/de-wolden/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/thuisbatterij/steenwijkerland/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/thuisbatterij/weststellingwerf/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Westerveld",
+    "provincie": "Drenthe",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Westerveld.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 16.1
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 46.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 74.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 78.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 91.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

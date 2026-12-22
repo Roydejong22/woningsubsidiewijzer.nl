@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "losser",
+  "url": "/gemeente/losser/",
+  "meta_title": "Subsidie verduurzaming gemeente Losser (2026)",
+  "meta_description": "Subsidie van de gemeente Losser voor: isolatie. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Losser",
+      "url": "/gemeente/losser/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/losser/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/losser/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/losser/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/losser/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/losser/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/losser/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/gemeente/dinkelland/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/gemeente/enschede/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/gemeente/oldenzaal/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/gemeente/borne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Losser",
+    "cbs_code": "GM0168",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/losser/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/losser/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/losser/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/losser/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/losser/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/losser/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

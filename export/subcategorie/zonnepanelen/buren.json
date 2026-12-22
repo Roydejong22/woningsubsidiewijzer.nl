@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "buren",
+  "url": "/zonnepanelen/buren/",
+  "meta_title": "Zonnepanelensubsidie gemeente Buren (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Buren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Buren",
+      "url": "/zonnepanelen/buren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Buren",
+      "url": "/gemeente/buren/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/buren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/buren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/buren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/buren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/buren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/zonnepanelen/west-betuwe/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/zonnepanelen/tiel/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/zonnepanelen/wijk-bij-duurstede/"
+      },
+      {
+        "naam": "Rhenen",
+        "url": "/zonnepanelen/rhenen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Buren",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Buren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 12.8
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 16.0
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 16.0
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 20.9
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 24.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "putten",
+  "url": "/thuisbatterij/putten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Putten (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Putten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Putten",
+      "url": "/thuisbatterij/putten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Putten",
+      "url": "/gemeente/putten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/putten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/putten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/putten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/putten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/putten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nijkerk",
+        "url": "/thuisbatterij/nijkerk/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/thuisbatterij/barneveld/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/thuisbatterij/harderwijk/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/thuisbatterij/zeewolde/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Putten",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Putten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 7.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 34.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 45.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 46.0
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 66.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

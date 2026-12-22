@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "montfoort",
+  "url": "/zonnepanelen/montfoort/",
+  "meta_title": "Zonnepanelensubsidie gemeente Montfoort (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Montfoort: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Montfoort",
+      "url": "/zonnepanelen/montfoort/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Montfoort",
+      "url": "/gemeente/montfoort/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/montfoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/montfoort/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/montfoort/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montfoort/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/montfoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oudewater",
+        "url": "/zonnepanelen/oudewater/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/zonnepanelen/woerden/"
+      },
+      {
+        "naam": "IJsselstein",
+        "url": "/zonnepanelen/ijsselstein/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/zonnepanelen/lopik/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/zonnepanelen/utrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Montfoort",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Montfoort nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 22.1
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 22.2
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 26.9
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 27.0
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 30.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

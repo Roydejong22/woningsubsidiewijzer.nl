@@ -1,0 +1,242 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hardenberg",
+  "url": "/warmtepomp/hardenberg/",
+  "meta_title": "Warmtepompsubsidie gemeente Hardenberg (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor warmtepomp via de gemeente Hardenberg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Hardenberg",
+      "url": "/warmtepomp/hardenberg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hardenberg",
+      "url": "/gemeente/hardenberg/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hardenberg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hardenberg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hardenberg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hardenberg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hardenberg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ommen",
+        "url": "/warmtepomp/ommen/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/warmtepomp/de-wolden/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/warmtepomp/twenterand/"
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/warmtepomp/coevorden/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/warmtepomp/hoogeveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Hardenberg",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hardenberg heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 126,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723145",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Hardenberg 2024-2025",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van (koopwoning in Hardenberg).",
+          "Uw geregistreerde jaarinkomen is maximaal de inkomensgrens voor een sociale huurwoning (meerpersoonshuishouden); voor 2024 is dat € 52.671.",
+          "Bij uw aanvraag voegt u een energiesubsidieadvies van een energieadviseur; zonder dit advies wordt de aanvraag niet behandeld.",
+          "Een erkend (en indien nodig gecertificeerd) bedrijf voert de werkzaamheden uit.",
+          "Het maximum van € 4.000 geldt in totaal per adres, voor alle maatregelen samen (ook samen met eerdere subsidie uit deze regeling of voorgangers)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3250000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723145/2",
+        "geldig_vanaf": "2025-02-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 4.000 van de daadwerkelijk gemaakte kosten inclusief BTW",
+          "subsidieplafond": "€ 3.250.000,--",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, zoals de Isolatiesubsidie Drenthe, ISDE subsidie en de Subsidieregeling verduurzaming Volkshuisvesting Drenthe"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 119,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR643146",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar en staat ingeschreven op het adres van de woning in Hardenberg.",
+          "U heeft een vouchercode van de gemeente en vraagt pas aan nadat u de maatregel heeft aangeschaft en betaald.",
+          "De maatregel staat in de Productenlijst RRE vouchers en voldoet aan de eisen daarin (bijvoorbeeld isolatiewaarde).",
+          "U kunt maar één keer subsidie aanvragen per woning; het minimale bedrag is 35 euro en het maximum 70 euro inclusief BTW.",
+          "De maatregel moet binnen 6 maanden na de subsidieverlening zijn aangebracht."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 448904.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR643146/2",
+        "geldig_vanaf": "2020-09-19",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "kunnen voor 100% gesubsidieerd worden per bestaande woning",
+          "maximum": "De maximale totale subsidie bedraagt 70 euro inclusief BTW per Bestaande woning.",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "Subsidieplafond van € 448.904"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Hardenberg 2024-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723145/2"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR643146/2"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

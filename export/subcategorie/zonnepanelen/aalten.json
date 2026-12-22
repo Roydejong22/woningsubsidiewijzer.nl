@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "aalten",
+  "url": "/zonnepanelen/aalten/",
+  "meta_title": "Zonnepanelensubsidie gemeente Aalten (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Aalten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Aalten",
+      "url": "/zonnepanelen/aalten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Aalten",
+      "url": "/gemeente/aalten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/aalten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aalten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/aalten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aalten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aalten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Winterswijk",
+        "url": "/zonnepanelen/winterswijk/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/zonnepanelen/oost-gelre/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/zonnepanelen/berkelland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Aalten",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Aalten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/",
+        "afstand_km": 10.5
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 19.3
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 22.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 30.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 32.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

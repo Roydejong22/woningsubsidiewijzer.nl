@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dalfsen",
+  "url": "/thuisbatterij/dalfsen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Dalfsen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Dalfsen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Dalfsen",
+      "url": "/thuisbatterij/dalfsen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dalfsen",
+      "url": "/gemeente/dalfsen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dalfsen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dalfsen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dalfsen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dalfsen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dalfsen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ommen",
+        "url": "/thuisbatterij/ommen/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/thuisbatterij/raalte/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/thuisbatterij/zwolle/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/thuisbatterij/staphorst/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/thuisbatterij/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Dalfsen",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Dalfsen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 42.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 48.5
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 52.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 55.9
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 79.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

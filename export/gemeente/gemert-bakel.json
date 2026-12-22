@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "gemert-bakel",
+  "url": "/gemeente/gemert-bakel/",
+  "meta_title": "Subsidie verduurzaming gemeente Gemert-Bakel (2026)",
+  "meta_description": "Subsidie van de gemeente Gemert-Bakel voor: isolatie. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Gemert-Bakel",
+      "url": "/gemeente/gemert-bakel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gemert-bakel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gemert-bakel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gemert-bakel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gemert-bakel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gemert-bakel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gemert-bakel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/gemeente/deurne/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/gemeente/boekel/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/gemeente/land-van-cuijk/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/gemeente/venray/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Gemert-Bakel",
+    "cbs_code": "GM1652",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/gemert-bakel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.200",
+          "maximaal € 2.200",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gemert-bakel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gemert-bakel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gemert-bakel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gemert-bakel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/gemert-bakel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

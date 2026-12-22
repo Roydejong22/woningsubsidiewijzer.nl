@@ -1,0 +1,317 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "terneuzen",
+  "url": "/isolatie/terneuzen/",
+  "meta_title": "Isolatiesubsidie gemeente Terneuzen (2026)",
+  "meta_description": "Subsidie tot € 26.000 voor isolatie via de gemeente Terneuzen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Terneuzen",
+      "url": "/isolatie/terneuzen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Terneuzen",
+      "url": "/gemeente/terneuzen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/terneuzen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/terneuzen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terneuzen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terneuzen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terneuzen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sluis",
+        "url": "/isolatie/sluis/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/isolatie/hulst/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/isolatie/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/isolatie/kapelle/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/isolatie/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Terneuzen",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Terneuzen heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 648,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768224",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Terneuzen 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Terneuzen, met energielabel D, E, F of G of minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is maximaal €500.000.",
+          "U vraagt binnen 12 maanden na de factuurdatum aan. Arbeidskosten in de aanvraag tellen niet mee; het bedrag is nooit hoger dan de factuur.",
+          "U doet zelf maximaal twee isolatiemaatregelen of laat een bouwbedrijf er maximaal één uitvoeren, natuurvriendelijk. Bij inblazen of inspuiten met factuur vanaf 1 november 2026 moet het een toegelaten bedrijf zijn.",
+          "Tarieven: bodem maximaal €26,34 per m²; spouwmuur maximaal €18,28 per m² plus €300 voor natuuronderzoek (minimaal €1.100). Voor biobased materiaal geldt een toeslag per m²."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 8624000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768224/1",
+        "geldig_vanaf": "2026-10-21",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend is €2.000",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van €8.624.000"
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1515,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743342",
+        "titel": "Subsidieregeling Energievouchers Terneuzen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in de woning in de gemeente Terneuzen en bent eigenaar.",
+          "Uw woning heeft energielabel E, F of G, of een Energieadviesplan/ZIP-rapport toont aan dat de woning slecht geïsoleerd is.",
+          "De WOZ-waarde (peildatum 1-1-2022) is niet hoger dan de NHG-grens.",
+          "Een erkend bouwbedrijf voert de maatregelen uit (geen doe-het-zelf).",
+          "U vraagt de subsidie aan voordat de maatregelen worden uitgevoerd. Voor isolatie van vloer, bodem of binnenkant dak is maximaal € 1.350,00 beschikbaar; voor isolatie van buitenkant dak en muren maximaal € 2.000,00."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 508065.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743342/1",
+        "geldig_vanaf": "2025-08-08",
+        "geldig_tot": null,
+        "citaten": {
+          "subsidieplafond": "€ 508.065,00",
+          "stapelen": "De onder a en b genoemde Energievouchers zijn stapelbaar met alle andere subsidies, leningen en financiële regelingen van het Rijk, van de provincie Zeeland en van de gemeente Terneuzen"
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1519,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755722",
+        "titel": "Subsidieregeling volkshuisvestingsfonds gemeente Terneuzen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 26000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van.",
+          "De woning staat in de Raadsledenbuurt (postcodes 4531 AA t/m CR, zie bijlage 1 van de regeling).",
+          "Het maximum van € 26.000 geldt voor verduurzamen (schuindak-, buitengevel- en vloerisolatie en triple glas in nieuwe kozijnen) samen.",
+          "Aanpak van achterstallig onderhoud (o.a. kozijnen, glas, dak, vloer) kan apart tot € 15.000 en levensloopbestendig maken tot € 25.000.",
+          "Aanvragen worden op volgorde van binnenkomst behandeld en alleen verleend zolang het budget toereikend is (maximaal 100 woningen voor verduurzamen)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755722/1",
+        "geldig_vanaf": "2026-01-23",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 26.000,- inclusief BTW"
+        },
+        "bedrag_tekst": "maximaal € 26.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Collegebesluit tweede wijziging Subsidieregeling Lokale Aanpak Isolatie gemeente Terneuzen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752783/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Terneuzen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768224/1"
+      },
+      {
+        "titel": "Subsidieregeling Energievouchers Terneuzen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743342/1"
+      },
+      {
+        "titel": "Subsidieregeling volkshuisvestingsfonds gemeente Terneuzen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755722/1"
+      },
+      {
+        "titel": "Collegebesluit tweede wijziging Subsidieregeling Lokale Aanpak Isolatie gemeente Terneuzen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752783/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

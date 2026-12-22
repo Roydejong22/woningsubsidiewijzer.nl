@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "zwijndrecht",
+  "url": "/gemeente/zwijndrecht/",
+  "meta_title": "Subsidie verduurzaming gemeente Zwijndrecht (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Zwijndrecht: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Zwijndrecht",
+      "url": "/gemeente/zwijndrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwijndrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwijndrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zwijndrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zwijndrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwijndrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zwijndrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/gemeente/hoeksche-waard/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/gemeente/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/gemeente/barendrecht/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Zwijndrecht",
+    "cbs_code": "GM0642",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/zwijndrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwijndrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zwijndrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zwijndrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwijndrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/zwijndrecht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

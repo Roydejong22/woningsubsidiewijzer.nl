@@ -1,0 +1,202 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alkmaar",
+  "url": "/warmtepomp/alkmaar/",
+  "meta_title": "Warmtepompsubsidie gemeente Alkmaar (2026)",
+  "meta_description": "Subsidie tot € 1.350 voor warmtepomp via de gemeente Alkmaar. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Alkmaar",
+      "url": "/warmtepomp/alkmaar/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alkmaar",
+      "url": "/gemeente/alkmaar/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alkmaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alkmaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alkmaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dijk en Waard",
+        "url": "/warmtepomp/dijk-en-waard/"
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/warmtepomp/purmerend/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/warmtepomp/bergen-nh/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/warmtepomp/castricum/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/warmtepomp/koggenland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Alkmaar",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Alkmaar heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 387,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758662",
+        "titel": "Nadere regels Subsidie Verduurzamen",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1350.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in de gemeente Alkmaar en het is uw hoofdverblijf.",
+          "U vraagt aan met DigiD nadat het werk is uitgevoerd en betaald; facturen vanaf 1 januari 2025 tellen mee.",
+          "Het maximum geldt eenmalig voor alle maatregelen samen; bij een monument of beeldbepalend pand is er € 650 extra, voor energieadvies of maatregelen.",
+          "Gebruikte u eerder de subsidie lokale aanpak isolatie, dan kunt u niet aanvragen; monumenteigenaren kunnen soms nog de extra € 650 krijgen.",
+          "Er gelden technische eisen, zoals een installatiebedrijf voor warmtepomp of zonneboiler; thuisbatterijen alleen van bepaalde typen en voor maximaal 50 woningen per jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758662/2",
+        "geldig_vanaf": "2026-08-27",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie is 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 1.350,- per woning",
+          "stapelen": "Subsidie op grond van deze regeling wordt alleen verleend voor zover de kosten van de energiebesparende maatregelen niet al volledig door een andere subsidieregeling zijn vergoed."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.350",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels Subsidie Verduurzamen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758662/2"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

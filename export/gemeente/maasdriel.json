@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "maasdriel",
+  "url": "/gemeente/maasdriel/",
+  "meta_title": "Subsidie verduurzaming gemeente Maasdriel (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Maasdriel: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Maasdriel",
+      "url": "/gemeente/maasdriel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maasdriel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maasdriel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maasdriel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maasdriel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasdriel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maasdriel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/gemeente/zaltbommel/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/gemeente/s-hertogenbosch/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/gemeente/west-betuwe/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/gemeente/west-maas-en-waal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Maasdriel",
+    "cbs_code": "GM0263",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/maasdriel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maasdriel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maasdriel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maasdriel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasdriel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/maasdriel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

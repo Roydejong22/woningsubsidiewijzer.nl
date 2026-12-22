@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vijfheerenlanden",
+  "url": "/zonnepanelen/vijfheerenlanden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Vijfheerenlanden (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Vijfheerenlanden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Vijfheerenlanden",
+      "url": "/zonnepanelen/vijfheerenlanden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vijfheerenlanden",
+      "url": "/gemeente/vijfheerenlanden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vijfheerenlanden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vijfheerenlanden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vijfheerenlanden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vijfheerenlanden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/zonnepanelen/west-betuwe/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/zonnepanelen/lopik/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/zonnepanelen/houten/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/zonnepanelen/culemborg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Vijfheerenlanden",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Vijfheerenlanden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 22.8
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 22.9
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 29.5
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 30.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 32.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

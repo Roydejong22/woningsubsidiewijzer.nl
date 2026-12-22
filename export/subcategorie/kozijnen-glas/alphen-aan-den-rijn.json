@@ -1,0 +1,245 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alphen-aan-den-rijn",
+  "url": "/kozijnen-glas/alphen-aan-den-rijn/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Alphen aan den Rijn (2026)",
+  "meta_description": "Subsidie tot € 1.460 voor kozijnen en glas via de gemeente Alphen aan den Rijn. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Alphen aan den Rijn",
+      "url": "/kozijnen-glas/alphen-aan-den-rijn/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alphen aan den Rijn",
+      "url": "/gemeente/alphen-aan-den-rijn/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alphen-aan-den-rijn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nieuwkoop",
+        "url": "/kozijnen-glas/nieuwkoop/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/kozijnen-glas/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/kozijnen-glas/kaag-en-braassem/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/kozijnen-glas/zoeterwoude/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/kozijnen-glas/waddinxveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Alphen aan den Rijn",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Alphen aan den Rijn heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 513,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR754513",
+        "titel": "Isolatiesubsidie Alphen aan den Rijn 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1460.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Alphen aan den Rijn (of vraagt aan als VvE); de woning is van vóór 1992 en slecht geïsoleerd.",
+          "De WOZ-waarde is lager dan € 429.300 (peildatum 1-1-2022) of € 477.000 (peildatum 1-1-2024); bij een VvE geldt een gemiddelde.",
+          "Het maximum van € 1.460 geldt per woning voor alle maatregelen samen. Met een laag inkomen (tot 130% sociaal minimum) of ontvangen gemeentelijke energietoeslag is het € 4.000; VvE's met 2 of meer isolatiemaatregelen krijgen maximaal € 2.920 per appartement.",
+          "Stuur een offerte mee van een bouwbedrijf (eigenaar-bewoner: maximaal 3 maanden oud). Zelf klussen mag voor eigenaar-bewoners; dan telt alleen het materiaal.",
+          "De maatregelen voldoen aan minimale oppervlaktes en isolatiewaarden. U krijgt één keer subsidie per adres, op volgorde van binnenkomst zolang er budget is."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 5000000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR754513/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "De subsidie voor eigenaar- bewoners van een grondgebonden koopwoning bedraagt maximaal € 1.460 per woning.",
+          "deadline": "Subsidie kan worden aangevraagd vanaf de dag na de dag van publicatie in het gemeenteblad tot 31 december 2028.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling bedraagt €5.000.000.",
+          "stapelen": "Subsidies mogen worden gestapeld met ISDE en SVVE zolang niet meer dan 100% van de kosten worden vergoed."
+        },
+        "bedrag_tekst": "maximaal € 1.460",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 515,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR671520",
+        "titel": "Subsidieregeling Vouchers Kleine Energiebesparende Maatregelen Alphen aan den Rijn (VKEM-AR)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 70.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "Koopwoning of particuliere huur: de WOZ-waarde is maximaal € 250.000 (peiljaar 2020). Voor sociale huurders geldt geen WOZ-grens.",
+          "De woning ligt in Alphen aan den Rijn, binnen het bestaand stads- en dorpsgebied.",
+          "Eén voucher van maximaal € 70 per woning, voor alle maatregelen samen, alleen voor aanschaf van producten van de lijst bij deelnemende winkels.",
+          "U besteedt de voucher binnen 1 maand na verlening; aankopen vallen in de periode 17 januari t/m 31 juli 2022.",
+          "Op is op: aanvragen gaan op volgorde van binnenkomst, en u wordt in stappen uitgenodigd op basis van huurtype, WOZ-waarde en bouwjaar."
+        ],
+        "startdatum": null,
+        "deadline": "2022-07-31",
+        "subsidieplafond": 665000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR671520/1",
+        "geldig_vanaf": "2022-01-18",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "met een maximum van €70,00 (inclusief BTW) per woning",
+          "maximum": "met een maximum van €70,00 (inclusief BTW) per woning",
+          "deadline": "De subsidiabele periode loopt tot en met 31 juli 2022, of tot het subsidieplafond is bereikt.",
+          "subsidieplafond": "geldt een subsidieplafond van 665.000 euro"
+        },
+        "bedrag_tekst": "€ 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Woonvisie 2021-2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR675904/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Isolatiesubsidie Alphen aan den Rijn 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR754513/1"
+      },
+      {
+        "titel": "Subsidieregeling Vouchers Kleine Energiebesparende Maatregelen Alphen aan den Rijn (VKEM-AR)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR671520/1"
+      },
+      {
+        "titel": "Woonvisie 2021-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR675904/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

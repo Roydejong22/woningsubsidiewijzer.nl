@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "bodegraven-reeuwijk",
+  "url": "/gemeente/bodegraven-reeuwijk/",
+  "meta_title": "Subsidie verduurzaming gemeente Bodegraven-Reeuwijk (2026)",
+  "meta_description": "Subsidie van de gemeente Bodegraven-Reeuwijk voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Bodegraven-Reeuwijk",
+      "url": "/gemeente/bodegraven-reeuwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bodegraven-reeuwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/gemeente/woerden/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/gemeente/oudewater/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/gemeente/gouda/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/gemeente/waddinxveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Bodegraven-Reeuwijk",
+    "cbs_code": "GM1901",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/bodegraven-reeuwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bodegraven-reeuwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bodegraven-reeuwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bodegraven-reeuwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/bodegraven-reeuwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

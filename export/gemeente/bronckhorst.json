@@ -1,0 +1,154 @@
+{
+  "paginatype": "gemeente",
+  "slug": "bronckhorst",
+  "url": "/gemeente/bronckhorst/",
+  "meta_title": "Subsidie verduurzaming gemeente Bronckhorst (2026)",
+  "meta_description": "Subsidie van de gemeente Bronckhorst voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Bronckhorst",
+      "url": "/gemeente/bronckhorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bronckhorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bronckhorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bronckhorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bronckhorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bronckhorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Doetinchem",
+        "url": "/gemeente/doetinchem/"
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/gemeente/zutphen/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/gemeente/berkelland/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/gemeente/lochem/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/gemeente/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Bronckhorst",
+    "cbs_code": "GM1876",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/bronckhorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "40% van de kosten, maximaal € 11.212",
+          "70% van de kosten"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bronckhorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 750"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bronckhorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "40% van de kosten, maximaal € 11.212"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bronckhorst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bronckhorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "40% van de kosten, maximaal € 11.212",
+          "70% van de kosten"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/bronckhorst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

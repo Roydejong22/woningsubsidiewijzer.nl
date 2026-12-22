@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "geldrop-mierlo",
+  "url": "/thuisbatterij/geldrop-mierlo/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Geldrop-Mierlo (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Geldrop-Mierlo. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Geldrop-Mierlo",
+      "url": "/thuisbatterij/geldrop-mierlo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Geldrop-Mierlo",
+      "url": "/gemeente/geldrop-mierlo/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geldrop-mierlo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geldrop-mierlo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geldrop-mierlo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geldrop-mierlo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/thuisbatterij/heeze-leende/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/thuisbatterij/helmond/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/thuisbatterij/someren/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Geldrop-Mierlo",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Geldrop-Mierlo.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 57.8
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 72.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 75.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 90.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 95.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

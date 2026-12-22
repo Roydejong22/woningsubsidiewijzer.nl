@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gulpen-wittem",
+  "url": "/thuisbatterij/gulpen-wittem/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Gulpen-Wittem (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Gulpen-Wittem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Gulpen-Wittem",
+      "url": "/thuisbatterij/gulpen-wittem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gulpen-Wittem",
+      "url": "/gemeente/gulpen-wittem/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gulpen-wittem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gulpen-wittem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gulpen-wittem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gulpen-wittem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gulpen-wittem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/thuisbatterij/eijsden-margraten/"
+      },
+      {
+        "naam": "Vaals",
+        "url": "/thuisbatterij/vaals/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Gulpen-Wittem",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Gulpen-Wittem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 6.8
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 15.7
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 136.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 150.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 166.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

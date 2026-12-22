@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "emmen",
+  "url": "/thuisbatterij/emmen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Emmen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Emmen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Emmen",
+      "url": "/thuisbatterij/emmen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Emmen",
+      "url": "/gemeente/emmen/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/emmen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/emmen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/emmen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/emmen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/emmen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Coevorden",
+        "url": "/thuisbatterij/coevorden/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/thuisbatterij/borger-odoorn/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/thuisbatterij/westerwolde/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/thuisbatterij/hoogeveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Emmen",
+    "provincie": "Drenthe",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Emmen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 52.5
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 83.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 84.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 98.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 101.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

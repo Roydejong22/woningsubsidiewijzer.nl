@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ijsselstein",
+  "url": "/thuisbatterij/ijsselstein/",
+  "meta_title": "Thuisbatterijsubsidie gemeente IJsselstein (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in IJsselstein: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "IJsselstein",
+      "url": "/thuisbatterij/ijsselstein/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "IJsselstein",
+      "url": "/gemeente/ijsselstein/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ijsselstein/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ijsselstein/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ijsselstein/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ijsselstein/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ijsselstein/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Montfoort",
+        "url": "/thuisbatterij/montfoort/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/thuisbatterij/lopik/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/thuisbatterij/utrecht/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/thuisbatterij/nieuwegein/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "IJsselstein",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in IJsselstein nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 22.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 46.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 52.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 65.7
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 76.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

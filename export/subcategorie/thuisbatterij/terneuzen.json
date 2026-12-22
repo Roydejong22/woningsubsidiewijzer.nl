@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "terneuzen",
+  "url": "/thuisbatterij/terneuzen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Terneuzen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Terneuzen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Terneuzen",
+      "url": "/thuisbatterij/terneuzen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Terneuzen",
+      "url": "/gemeente/terneuzen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/terneuzen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/terneuzen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/terneuzen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terneuzen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terneuzen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sluis",
+        "url": "/thuisbatterij/sluis/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/thuisbatterij/hulst/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/thuisbatterij/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/thuisbatterij/kapelle/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/thuisbatterij/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Terneuzen",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Terneuzen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 44.6
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 117.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 135.0
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 143.1
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 158.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

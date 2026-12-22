@@ -1,0 +1,279 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leeuwarden",
+  "url": "/kozijnen-glas/leeuwarden/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Leeuwarden (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor kozijnen en glas via de gemeente Leeuwarden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Leeuwarden",
+      "url": "/kozijnen-glas/leeuwarden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leeuwarden",
+      "url": "/gemeente/leeuwarden/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leeuwarden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leeuwarden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leeuwarden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waadhoeke",
+        "url": "/kozijnen-glas/waadhoeke/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/kozijnen-glas/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/kozijnen-glas/sudwest-fryslan/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/kozijnen-glas/smallingerland/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/kozijnen-glas/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Leeuwarden",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leeuwarden heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 55,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR720513",
+        "titel": "Subsidieregeling isolatie eigen woning gemeente Leeuwarden",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2150.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) en de woning ligt in Leeuwarden.",
+          "De WOZ-waarde is niet hoger dan € 350.000 (peildatum 1 januari 2022).",
+          "De woning heeft energielabel D, E, F of G, of is slecht geïsoleerd in minimaal twee bouwdelen.",
+          "De subsidie dekt de kosten tot het maximum van € 2.150 per woning (€ 2.500 voor een monument), samen voor alle maatregelen; bij biobased isolatiemateriaal 10% extra, maximaal € 200.",
+          "Werkzaamheden vanaf 1 januari 2024 en uiterlijk 31 december 2028 uitgevoerd; bij een monument is een omgevingsvergunning nodig."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 16465977.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720513/5",
+        "geldig_vanaf": "2026-04-16",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "€ 2.150 per woning (niet-monument)",
+          "subsidieplafond": "€ 16.465.977,--",
+          "stapelen": "Als voor een maatregel uit andere regelingen (ook) subsidies zijn toegekend en daardoor het totaal aan subsidies meer bedraagt dan de kosten van die maatregel, wordt het bedrag van de subsidie navenant verlaagd."
+        },
+        "bedrag_tekst": "maximaal € 2.150",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 58,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR698992",
+        "titel": "Subsidieregeling energiebesparende woningmaatregelen gemeente Leeuwarden",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Leeuwarden en bent eigenaar.",
+          "De WOZ-waarde is maximaal € 268.000 (peildatum 1 januari 2022).",
+          "Het verzamelinkomen van uw huishouden is maximaal € 48.625 bruto.",
+          "De woning had vooraf energielabel D, E, F of G, of geen of slechte isolatie in minimaal twee bouwdelen.",
+          "Bij HR++ of HR+++ glas met nieuwe kozijnen rekent u met € 300,00 per m² glasoppervlak; de maatregelen moeten na 15 juli 2023 zijn uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3320000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR698992/7",
+        "geldig_vanaf": "2026-11-06",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500 per aanvrager",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt: € 3.320.000."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1143,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR285922",
+        "titel": "Verordening Duurzaamheidslening Gemeente Leeuwarden 2015",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 7500.0,
+        "voorwaarden": [
+          "Het is een laagrentende lening (via SVn) met 3% rentekorting, geen gift; de lening is minimaal € 2.500 en de kosten moeten minimaal € 2.500 zijn.",
+          "U moet de lening aanvragen vóórdat de maatregelen worden uitgevoerd.",
+          "U bent meerderjarig en woont als eigenaar in de bestaande woning in Leeuwarden.",
+          "Toekenning gebeurt onder voorbehoud van een positieve krediettoets van SVn.",
+          "Een VvE kan een Stimuleringslening aanvragen (minimaal € 7.500 en maximaal € 250.000 in totaal, per appartement € 2.500 tot € 7.500)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR285922/4",
+        "geldig_vanaf": "2026-06-02",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "niet minder dan € 2.500,00 en niet meer dan € 7.500,00",
+          "stapelen": "reeds eerder voor de betreffende duurzaamheidsmaatregelen en woningverbetering door de gemeente een subsidie is verstrekt"
+        },
+        "bedrag_tekst": "lening tot € 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Verduurzaming Leeuwarden Oost",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741404/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie eigen woning gemeente Leeuwarden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720513/5"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende woningmaatregelen gemeente Leeuwarden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR698992/7"
+      },
+      {
+        "titel": "Verordening Duurzaamheidslening Gemeente Leeuwarden 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR285922/4"
+      },
+      {
+        "titel": "Subsidieregeling Verduurzaming Leeuwarden Oost",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741404/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

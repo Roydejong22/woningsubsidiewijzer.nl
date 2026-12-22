@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wassenaar",
+  "url": "/zonnepanelen/wassenaar/",
+  "meta_title": "Zonnepanelensubsidie gemeente Wassenaar (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Wassenaar: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Wassenaar",
+      "url": "/zonnepanelen/wassenaar/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wassenaar",
+      "url": "/gemeente/wassenaar/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wassenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wassenaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wassenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wassenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wassenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/zonnepanelen/katwijk/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/zonnepanelen/voorschoten/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/zonnepanelen/leiden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Wassenaar",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Wassenaar nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 10.0
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 23.9
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 43.8
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 45.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 49.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

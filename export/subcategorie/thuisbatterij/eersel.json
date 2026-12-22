@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "eersel",
+  "url": "/thuisbatterij/eersel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Eersel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Eersel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Eersel",
+      "url": "/thuisbatterij/eersel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Eersel",
+      "url": "/gemeente/eersel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/eersel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eersel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eersel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eersel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eersel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bladel",
+        "url": "/thuisbatterij/bladel/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/thuisbatterij/bergeijk/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/thuisbatterij/veldhoven/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/thuisbatterij/eindhoven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Eersel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Eersel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 62.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 78.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 90.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 93.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 102.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

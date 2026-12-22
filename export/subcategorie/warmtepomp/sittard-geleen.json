@@ -1,0 +1,230 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sittard-geleen",
+  "url": "/warmtepomp/sittard-geleen/",
+  "meta_title": "Warmtepompsubsidie gemeente Sittard-Geleen (2026)",
+  "meta_description": "Subsidie voor warmtepomp in Sittard-Geleen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Sittard-Geleen",
+      "url": "/warmtepomp/sittard-geleen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sittard-Geleen",
+      "url": "/gemeente/sittard-geleen/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sittard-geleen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sittard-geleen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sittard-geleen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sittard-geleen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sittard-geleen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Echt-Susteren",
+        "url": "/warmtepomp/echt-susteren/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/warmtepomp/stein/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/warmtepomp/beekdaelen/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/warmtepomp/beek/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/warmtepomp/brunssum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Sittard-Geleen",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor warmtepomp in Sittard-Geleen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 992,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756532",
+        "titel": "Subsidieregeling verduurzaming Limbrichterveld Noord 2024 - 2027",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U bent eigenaar van een bestaande woning op de adreslijst van de wijk Limbrichterveld Noord.",
+          "Het maximum van € 3.500 per woning geldt voor alle maatregelen samen; u krijgt nooit meer dan uw werkelijke kosten, en eigen arbeid telt niet mee.",
+          "De meeste maatregelen moet een erkend of gecertificeerd bedrijf uitvoeren en aan technische eisen voldoen; voor warmtepompen en zonneboilers moet de woning van vóór 2019 zijn.",
+          "Voor een thuisbatterij moet u zelf in de woning wonen en moeten de kosten minimaal € 5.000 zijn.",
+          "U start binnen 1 maand na de toekenning en rondt het werk binnen 12 maanden af; werk dat vóór 2024 is gestart kan worden afgewezen."
+        ],
+        "startdatum": null,
+        "deadline": "2026-09-30",
+        "subsidieplafond": 2155000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756532/1",
+        "geldig_vanaf": "2026-02-09",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "komen per woning tot een maximum bedrag van € 3.500,- inclusief BTW voor subsidiëring in aanmerking",
+          "deadline": "Aanvragen dienen uiterlijk 30 september 2026 om 17:00 uur te zijn ontvangen.",
+          "subsidieplafond": "Het subsidieplafond voor subsidieverlening in het kader van deze subsidieregeling bedraagt € 2.155.000,-.",
+          "stapelen": "Een opgave van bij anderen aangevraagde en/of verkregen subsidies, vergoedingen of feitelijke verstrekkingen ten behoeve van dezelfde activiteiten en doelen (het verduurzamen), onder vermelding van de stand van zaken daarvan."
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/warmtepomp/beek/",
+        "afstand_km": 8.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/warmtepomp/simpelveld/",
+        "afstand_km": 22.5
+      },
+      {
+        "naam": "Roermond",
+        "url": "/warmtepomp/roermond/",
+        "afstand_km": 25.3
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/warmtepomp/bergeijk/",
+        "afstand_km": 48.2
+      },
+      {
+        "naam": "Venlo",
+        "url": "/warmtepomp/venlo/",
+        "afstand_km": 48.8
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming Limbrichterveld Noord 2024 - 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756532/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

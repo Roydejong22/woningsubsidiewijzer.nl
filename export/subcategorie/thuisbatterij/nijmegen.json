@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nijmegen",
+  "url": "/thuisbatterij/nijmegen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Nijmegen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Nijmegen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Nijmegen",
+      "url": "/thuisbatterij/nijmegen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nijmegen",
+      "url": "/gemeente/nijmegen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nijmegen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijmegen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nijmegen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nijmegen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nijmegen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/thuisbatterij/beuningen/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/thuisbatterij/heumen/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/thuisbatterij/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/thuisbatterij/overbetuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Nijmegen",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Nijmegen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Lijst van energiebesparende en levensloopbestendige maatregelen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR647195/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 29.3
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 42.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 51.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 67.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 101.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Lijst van energiebesparende en levensloopbestendige maatregelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR647195/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zutphen",
+  "url": "/kozijnen-glas/zutphen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Zutphen (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Zutphen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Zutphen",
+      "url": "/kozijnen-glas/zutphen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zutphen",
+      "url": "/gemeente/zutphen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zutphen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zutphen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zutphen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zutphen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zutphen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brummen",
+        "url": "/kozijnen-glas/brummen/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/kozijnen-glas/lochem/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/kozijnen-glas/voorst/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/kozijnen-glas/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Zutphen",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zutphen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 314,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758825",
+        "titel": "Tijdelijke subsidieregeling lokale aanpak isolatie koopwoningen gemeente Zutphen 2024-2028-II",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Zutphen; de woning is slecht geïsoleerd en van vóór 1994.",
+          "De WOZ-waarde op 1 januari 2022 is lager dan € 477.000; duurdere woningen komen beperkt in aanmerking (maximaal 20%), niet voor Volledige-Ontzorging.",
+          "Zelf klussen of eigen isolatiebedrijf: maximaal € 1.000 (uitzondering tot € 2.500 bij de energiearmoederegeling met VvE), aanvragen tot en met 30 november 2028.",
+          "Volledige-Ontzorging door de gemeente: maximaal € 2.500 voor alle maatregelen samen (€ 500 extra bij natuurvriendelijk dak of spouw), aanvragen tot en met 30 juni 2028.",
+          "Vraag aan vóór de werkzaamheden of samen met de vaststelling na uitvoering en betaling; werk van vóór of op 19 december 2023 telt niet."
+        ],
+        "startdatum": null,
+        "deadline": "2028-11-30",
+        "subsidieplafond": 4105400.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758825/1",
+        "geldig_vanaf": "2026-03-19",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "Volledige-Ontzorging: 100% van de werkelijke kosten",
+          "maximum": "Volledige-Ontzorging: 100% van de werkelijke kosten tot een maximum van € 2.500,- (inclusief BTW) per woning.",
+          "deadline": "Subsidie voor Doe-Het-Zelf en Isolatiebedrijf-Naar-Keuze kan worden aangevraagd tot en met 30 november 2028.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt € 4.105.400,-.",
+          "stapelen": "Subsidie mag gestapeld worden met andere subsidieregelingen, zoals de Investeringssubsidie duurzame energie en energiebesparing (ISDE). Een eigenaar-bewoner kan echter nooit meer dan 100% van de kosten gesubsidieerd krijgen."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1322,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR751546",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Zutphen 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening, geen subsidie: minimaal € 2.500 en maximaal € 35.000, rente 2,6% (persoonlijke lening), looptijd max. 10 jaar tot € 15.000 en max. 15 jaar daarboven.",
+          "U bent eigenaar-bewoner of kleine verhuurder (max. 3 woningen) van een grondgebonden woning in Zutphen; minstens één aanvrager is jonger dan 76 jaar.",
+          "De woning heeft in principe energielabel C of lager (D, E, F of G).",
+          "U combineert de investering met minimaal één energiebesparende maatregel en begint pas met de werkzaamheden na toewijzing.",
+          "U toont aan dat er geen knelpunten op het elektriciteitsnet zijn (nodig bij o.a. zonnepanelen, warmtepomp en thuisbatterij)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751546/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 35.000,-"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1327,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741234",
+        "titel": "Tijdelijke subsidieregeling energetische woningverbetering voor eigenaar-bewoners in energiearmoede gemeente Zutphen 2022-2027 II",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Zutphen en staat daar ingeschreven.",
+          "Uw huishouden heeft een inkomen van maximaal 150% van de bijstandsnorm.",
+          "Uw woning is gebouwd vóór 1994.",
+          "Het maximum van € 5.000 geldt in totaal voor alle maatregelen samen, inclusief installatie en btw. Eerder verstrekte subsidie uit deze regeling of de voorloper gaat hier vanaf.",
+          "De maatregelen worden uitgevoerd via de gemeente en uiterlijk 31 december 2027 betaald. De subsidie gaat naar de uitvoerder, niet naar u."
+        ],
+        "startdatum": null,
+        "deadline": "2027-11-30",
+        "subsidieplafond": 1071950.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741234/1",
+        "geldig_vanaf": "2025-06-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Per aanvrager wordt maximaal € 5.000,00 aan kosten",
+          "deadline": "De mogelijkheid om aanvragen in te dienen, stellen we open tot en met 30 november 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is € 1.071.950,00.",
+          "stapelen": "Een aanvrager kan gratis gebruik maken van een door het college aangewezen bureau om ISDE-subsidie aan te vragen voor een isolatiemaatregel."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Tijdelijke subsidieregeling lokale aanpak isolatie koopwoningen gemeente Zutphen 2024-2028-II",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758825/1"
+      },
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Zutphen 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751546/1"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling energetische woningverbetering voor eigenaar-bewoners in energiearmoede gemeente Zutphen 2022-2027 II",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741234/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

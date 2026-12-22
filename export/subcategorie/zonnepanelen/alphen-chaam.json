@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alphen-chaam",
+  "url": "/zonnepanelen/alphen-chaam/",
+  "meta_title": "Zonnepanelensubsidie gemeente Alphen-Chaam (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Alphen-Chaam. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Alphen-Chaam",
+      "url": "/zonnepanelen/alphen-chaam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alphen-Chaam",
+      "url": "/gemeente/alphen-chaam/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-chaam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-chaam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-chaam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-chaam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alphen-chaam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/zonnepanelen/gilze-en-rijen/"
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/zonnepanelen/baarle-nassau/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/zonnepanelen/goirle/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/zonnepanelen/oosterhout/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Alphen-Chaam",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Alphen-Chaam.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 18.9
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 28.3
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 37.5
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 38.0
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 60.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "voorne-aan-zee",
+  "url": "/thuisbatterij/voorne-aan-zee/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Voorne aan Zee (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Voorne aan Zee: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Voorne aan Zee",
+      "url": "/thuisbatterij/voorne-aan-zee/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Voorne aan Zee",
+      "url": "/gemeente/voorne-aan-zee/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voorne-aan-zee/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorne-aan-zee/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorne-aan-zee/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorne-aan-zee/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voorne-aan-zee/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/thuisbatterij/nissewaard/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/thuisbatterij/maassluis/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/thuisbatterij/vlaardingen/"
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/thuisbatterij/goeree-overflakkee/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Voorne aan Zee",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Voorne aan Zee nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 26.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 50.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 76.1
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 92.8
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 109.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

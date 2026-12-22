@@ -1,0 +1,306 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dijk-en-waard",
+  "url": "/isolatie/dijk-en-waard/",
+  "meta_title": "Isolatiesubsidie gemeente Dijk en Waard (2026)",
+  "meta_description": "Subsidie tot € 3.500 voor isolatie via de gemeente Dijk en Waard. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Dijk en Waard",
+      "url": "/isolatie/dijk-en-waard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dijk en Waard",
+      "url": "/gemeente/dijk-en-waard/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dijk-en-waard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dijk-en-waard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dijk-en-waard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dijk-en-waard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alkmaar",
+        "url": "/isolatie/alkmaar/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/isolatie/schagen/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/isolatie/koggenland/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/isolatie/hollands-kroon/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/isolatie/bergen-nh/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Dijk en Waard",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Dijk en Waard heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1094,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR745247",
+        "titel": "Isolatiesubsidie slecht geïsoleerde woningen Dijk en Waard 2025-2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een grondgebonden woning in Dijk en Waard.",
+          "Voor aanvragen vanaf 1 september 2025 is de WOZ-waarde op 1 januari 2024 lager dan € 477.000.",
+          "Uw woning heeft minimaal twee slecht geïsoleerde onderdelen, waarvan u er minstens één aanpakt.",
+          "U vraagt aan na uitvoering, of reserveert vooraf; reserveren moet minimaal negen maanden voor het einde van de regeling.",
+          "U krijgt wat u uitgeeft, tot € 1400 voor de hele woning samen; eigen arbeidsuren tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR745247/3",
+        "geldig_vanaf": "2026-10-22",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "De subsidie bedraagt eenmalig maximaal € 1400,- per woning."
+        },
+        "bedrag_tekst": "maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1096,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764380",
+        "titel": "Subsidieregeling Isolatiemaatregelen laag inkomen Dijk en Waard 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een koopwoning in Dijk en Waard, geen recreatiewoning.",
+          "U heeft in 2025 een toeslag van het Tijdelijk Noodfonds Energie ontvangen.",
+          "U kreeg nog geen subsidie uit de regeling Isolatiemaatregelen laag inkomen Dijk en Waard 2023.",
+          "Een uitvoerende partij van het Regionaal Energieloket begeleidt u; de volgorde is in principe eerst vloer, dan spouwmuur, bodem en glas of dak.",
+          "U krijgt eenmalig maximaal € 3.500 voor de hele regeling (niet per maatregel), nooit meer dan de werkelijke kosten en verrekend met de factuur."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 178000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764380/1",
+        "geldig_vanaf": "2026-07-16",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Per Aanvrager kan op grond van deze regeling maximaal eenmalig subsidie worden verstrekt met een maximale waarde van € 3.500.",
+          "subsidieplafond": "Het subsidieplafond voor de looptijd van deze regeling is vastgesteld op € 178.000.",
+          "stapelen": "Het totaal te ontvangen subsidiebedrag voor een isolatiemaatregel bestaat uit een combinatie van:\nISDE‑subsidie\nEen aanvulling vanuit deze subsidieregeling"
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1098,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR728342",
+        "titel": "Subsidieregeling Doe-Het-Zelf isolatiekaarten Dijk en Waard 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Dijk en Waard.",
+          "De WOZ-waarde op 1 januari 2022 is lager dan € 429.300.",
+          "Uw woning heeft energielabel D, E, F of G, of minimaal twee niet of slecht geïsoleerde bouwdelen.",
+          "U doet het zelf: de tegoedbon (90 dagen geldig) is voor isolatiemateriaal bij aangesloten winkels; een restbedrag wordt niet uitbetaald.",
+          "U kreeg nog geen subsidie uit de Isolatiesubsidie slecht geïsoleerde woningen Dijk en Waard (2023-2026 of 2024-2026)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 350000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR728342/1",
+        "geldig_vanaf": "2024-12-06",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "De isolatiekaart heeft een maximale waarde van € 1400,-.",
+          "subsidieplafond": "Het subsidieplafond voor het verstrekken van isolatiekaarten op grond van deze regeling is voor de looptijd van deze regeling vastgesteld op € 350.000,-."
+        },
+        "bedrag_tekst": "maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Isolatiesubsidie slecht geïsoleerde woningen Dijk en Waard 2025-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR745247/3"
+      },
+      {
+        "titel": "Subsidieregeling Isolatiemaatregelen laag inkomen Dijk en Waard 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764380/1"
+      },
+      {
+        "titel": "Subsidieregeling Doe-Het-Zelf isolatiekaarten Dijk en Waard 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR728342/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

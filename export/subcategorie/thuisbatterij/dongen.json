@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dongen",
+  "url": "/thuisbatterij/dongen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Dongen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Dongen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Dongen",
+      "url": "/thuisbatterij/dongen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dongen",
+      "url": "/gemeente/dongen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dongen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dongen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dongen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dongen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dongen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oosterhout",
+        "url": "/thuisbatterij/oosterhout/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/thuisbatterij/waalwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/thuisbatterij/loon-op-zand/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/thuisbatterij/tilburg/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Dongen",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Dongen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 66.3
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 73.2
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 77.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 87.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 92.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

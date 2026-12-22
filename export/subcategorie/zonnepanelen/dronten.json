@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dronten",
+  "url": "/zonnepanelen/dronten/",
+  "meta_title": "Zonnepanelensubsidie gemeente Dronten (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Dronten. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Dronten",
+      "url": "/zonnepanelen/dronten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dronten",
+      "url": "/gemeente/dronten/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dronten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dronten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dronten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dronten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dronten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lelystad",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/zonnepanelen/zeewolde/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/zonnepanelen/kampen/"
+      },
+      {
+        "naam": "Elburg",
+        "url": "/zonnepanelen/elburg/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/zonnepanelen/oldebroek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Dronten",
+    "provincie": "Flevoland",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Dronten.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 24.0
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 28.3
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 34.4
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 42.5
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 44.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

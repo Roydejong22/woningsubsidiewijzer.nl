@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hattem",
+  "url": "/thuisbatterij/hattem/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Hattem (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Hattem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Hattem",
+      "url": "/thuisbatterij/hattem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hattem",
+      "url": "/gemeente/hattem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hattem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hattem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hattem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hattem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hattem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zwolle",
+        "url": "/thuisbatterij/zwolle/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/thuisbatterij/oldebroek/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/thuisbatterij/heerde/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/thuisbatterij/kampen/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/thuisbatterij/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Hattem",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Hattem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 33.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 39.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 51.1
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 58.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 71.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

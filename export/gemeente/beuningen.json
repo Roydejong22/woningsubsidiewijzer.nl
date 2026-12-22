@@ -1,0 +1,147 @@
+{
+  "paginatype": "gemeente",
+  "slug": "beuningen",
+  "url": "/gemeente/beuningen/",
+  "meta_title": "Subsidie verduurzaming gemeente Beuningen (2026)",
+  "meta_description": "Subsidie van de gemeente Beuningen voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Beuningen",
+      "url": "/gemeente/beuningen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beuningen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beuningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beuningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/beuningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beuningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beuningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wijchen",
+        "url": "/gemeente/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/gemeente/overbetuwe/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/gemeente/nijmegen/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/gemeente/druten/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/gemeente/neder-betuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Beuningen",
+    "cbs_code": "GM0209",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/beuningen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500",
+          "100% van de kosten, maximaal € 4.000",
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beuningen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beuningen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 4.000",
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/beuningen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beuningen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/beuningen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

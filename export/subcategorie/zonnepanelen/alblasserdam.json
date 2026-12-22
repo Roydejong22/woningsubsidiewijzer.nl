@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "alblasserdam",
+  "url": "/zonnepanelen/alblasserdam/",
+  "meta_title": "Zonnepanelensubsidie gemeente Alblasserdam (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Alblasserdam: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Alblasserdam",
+      "url": "/zonnepanelen/alblasserdam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Alblasserdam",
+      "url": "/gemeente/alblasserdam/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alblasserdam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alblasserdam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alblasserdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alblasserdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alblasserdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/zonnepanelen/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/zonnepanelen/papendrecht/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/zonnepanelen/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/zonnepanelen/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Alblasserdam",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Alblasserdam nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 8.3
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 25.8
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 29.7
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 31.9
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 48.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

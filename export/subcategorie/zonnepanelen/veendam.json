@@ -1,0 +1,181 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veendam",
+  "url": "/zonnepanelen/veendam/",
+  "meta_title": "Zonnepanelensubsidie gemeente Veendam (2026)",
+  "meta_description": "Subsidie tot € 8.000 voor zonnepanelen via de gemeente Veendam. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Veendam",
+      "url": "/zonnepanelen/veendam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veendam",
+      "url": "/gemeente/veendam/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veendam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veendam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veendam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veendam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veendam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/zonnepanelen/midden-groningen/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/zonnepanelen/pekela/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Veendam",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Veendam heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 39,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR691591",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen gebiedsgerichte aanpak Regiodeal Oost-Groningen",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 8000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar van een bestaande woning in het gebied Veendam Noordwest.",
+          "Uw inkomen is maximaal de grens van passend toewijzen (voor 2022 € 45.014).",
+          "U vraagt de subsidie aan via de bespaarcoach, op basis van een bespaarplan.",
+          "U dient de aanvraag in voordat de maatregelen worden uitgevoerd, met offerte of factuur.",
+          "Aanvragen ingediend op of na 1 januari 2025 worden niet behandeld."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 225000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR691591/1",
+        "geldig_vanaf": "2023-01-28",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 40% van de daadwerkelijk gemaakte kosten inclusief BTW",
+          "maximum": "tot een maximum van € 8.000,-",
+          "subsidieplafond": "€ 225.000,-"
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 8.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 35,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR716221",
+        "titel": "Subsidieregeling ‘Verduurzaming en isolatie woningen voor particuliere eigenaren gemeente Veendam’",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1750.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in Veendam en woont daar als natuurlijk persoon.",
+          "Isolatie en glas: de woning heeft energielabel D, E, F of G (of geen label en minstens 2 slecht geïsoleerde bouwdelen) en een WOZ-waarde (peiljaar 2023) van maximaal € 429.300.",
+          "Zonnepanelen, warmtepomp en overige energiebesparende maatregelen: alleen voor woningen gebouwd vóór 1992 en bij een gezamenlijk huishoudinkomen van maximaal 120% van het minimumloon.",
+          "U vraagt aan voordat u begint, uiterlijk 4 weken voor uitvoering, met een verduurzamingsplan van een bespaarcoach en een offerte.",
+          "Wie in aanmerking komt voor beide regelingen krijgt eerst de subsidie voor energiebesparing; een eventueel restant valt onder de isolatiesubsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 1476425.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716221/1",
+        "geldig_vanaf": "2024-02-28",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "maximaal € 1.750,- per woning",
+          "deadline": "uiterlijk 30 juni 2026",
+          "subsidieplafond": "€ 1.476.425,-"
+        },
+        "bedrag_tekst": "maximaal € 1.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen gebiedsgerichte aanpak Regiodeal Oost-Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR691591/1"
+      },
+      {
+        "titel": "Subsidieregeling ‘Verduurzaming en isolatie woningen voor particuliere eigenaren gemeente Veendam’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716221/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

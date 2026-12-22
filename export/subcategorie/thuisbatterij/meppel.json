@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "meppel",
+  "url": "/thuisbatterij/meppel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Meppel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Meppel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Meppel",
+      "url": "/thuisbatterij/meppel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Meppel",
+      "url": "/gemeente/meppel/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/meppel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/meppel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meppel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meppel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/meppel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Wolden",
+        "url": "/thuisbatterij/de-wolden/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/thuisbatterij/staphorst/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/thuisbatterij/steenwijkerland/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/thuisbatterij/westerveld/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/thuisbatterij/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Meppel",
+    "provincie": "Drenthe",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Meppel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 30.3
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 56.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 59.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 64.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 77.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

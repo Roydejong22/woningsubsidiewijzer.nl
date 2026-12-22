@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nissewaard",
+  "url": "/thuisbatterij/nissewaard/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Nissewaard (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Nissewaard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Nissewaard",
+      "url": "/thuisbatterij/nissewaard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nissewaard",
+      "url": "/gemeente/nissewaard/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nissewaard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nissewaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nissewaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nissewaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nissewaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/thuisbatterij/hoeksche-waard/"
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/thuisbatterij/voorne-aan-zee/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/thuisbatterij/albrandswaard/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/thuisbatterij/vlaardingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Nissewaard",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Nissewaard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 31.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 50.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 70.2
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 92.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 107.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

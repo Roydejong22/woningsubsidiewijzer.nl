@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "utrechtse-heuvelrug",
+  "url": "/thuisbatterij/utrechtse-heuvelrug/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Utrechtse Heuvelrug (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Utrechtse Heuvelrug: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Utrechtse Heuvelrug",
+      "url": "/thuisbatterij/utrechtse-heuvelrug/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Utrechtse Heuvelrug",
+      "url": "/gemeente/utrechtse-heuvelrug/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/utrechtse-heuvelrug/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/thuisbatterij/woudenberg/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/thuisbatterij/wijk-bij-duurstede/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/thuisbatterij/bunnik/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/thuisbatterij/buren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Utrechtse Heuvelrug",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Utrechtse Heuvelrug nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 29.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 34.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 52.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 59.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 67.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "neder-betuwe",
+  "url": "/thuisbatterij/neder-betuwe/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Neder-Betuwe (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Neder-Betuwe: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Neder-Betuwe",
+      "url": "/thuisbatterij/neder-betuwe/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Neder-Betuwe",
+      "url": "/gemeente/neder-betuwe/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/neder-betuwe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/neder-betuwe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/neder-betuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/neder-betuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/thuisbatterij/buren/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/thuisbatterij/overbetuwe/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/thuisbatterij/druten/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/thuisbatterij/tiel/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/thuisbatterij/wageningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Neder-Betuwe",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Neder-Betuwe nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 40.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 41.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 48.7
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 50.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 85.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

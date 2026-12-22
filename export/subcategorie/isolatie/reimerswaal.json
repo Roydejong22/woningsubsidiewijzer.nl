@@ -1,0 +1,272 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "reimerswaal",
+  "url": "/isolatie/reimerswaal/",
+  "meta_title": "Isolatiesubsidie gemeente Reimerswaal (2026)",
+  "meta_description": "Subsidie tot € 2.050 voor isolatie via de gemeente Reimerswaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Reimerswaal",
+      "url": "/isolatie/reimerswaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Reimerswaal",
+      "url": "/gemeente/reimerswaal/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/reimerswaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/reimerswaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/reimerswaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/reimerswaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/reimerswaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kapelle",
+        "url": "/isolatie/kapelle/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/isolatie/woensdrecht/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/isolatie/bergen-op-zoom/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/isolatie/tholen/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/isolatie/hulst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Reimerswaal",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Reimerswaal heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 644,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737047",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Reimerswaal 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2050.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in Reimerswaal, en de WOZ-waarde (peildatum 1 januari 2022) is niet hoger dan €500.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen zijn niet of slecht geïsoleerd.",
+          "U voert zelf maximaal twee isolatiemaatregelen uit, óf laat een bouwbedrijf er maximaal één uitvoeren. Glas, kozijnpanelen, deuren en spouwmuur kunnen niet als doe-het-zelfklus.",
+          "U vraagt aan binnen 12 maanden na de factuurdatum. Arbeidskosten worden niet vergoed en u moet natuurvriendelijk isoleren.",
+          "Het maximum van €2.050 geldt eenmalig voor alle maatregelen samen; bij biobased isolatiemateriaal komt er een extra bedrag per m² bij."
+        ],
+        "startdatum": "2025-03-01",
+        "deadline": null,
+        "subsidieplafond": 1278585.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737047/1",
+        "geldig_vanaf": "2025-03-25",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend is € 2.050.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 maart 2025.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van € 1.278.585."
+        },
+        "bedrag_tekst": "maximaal € 2.050",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 646,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767818",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Reimerswaal 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2050.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in Reimerswaal, die slecht geïsoleerd is (bijv. label D t/m G), met een WOZ-waarde van maximaal €500.000 (peildatum 1 januari 2022).",
+          "U vraagt aan binnen 12 maanden na de factuurdatum; per adres kan dit maar één keer, ook gerekend met eerdere isolatieregelingen van de gemeente.",
+          "U kiest zelf klussen (maximaal 2 maatregelen) of een bouwbedrijf (maximaal 1); arbeidskosten tellen niet mee en u krijgt nooit meer dan het factuurbedrag.",
+          "€2.050 is het totaal per woning; bodemisolatie maximaal €26,34/m², spouwmuur €18,28/m² plus €300 (minimaal €1.100), met mogelijk een extra bedrag voor biobased materiaal.",
+          "Isoleer natuurvriendelijk; ingeblazen of ingespoten isolatie met factuur vanaf 1 november 2026 moet door een toegelaten bedrijf (zeeuwsisolatieprogramma.nl) zijn uitgevoerd."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 3381050.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767818/1",
+        "geldig_vanaf": "2026-10-15",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend is € 2.050;",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van € 3.381.050"
+        },
+        "bedrag_tekst": "maximaal € 2.050",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Reimerswaal 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737047/1"
+      },
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Reimerswaal 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767818/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

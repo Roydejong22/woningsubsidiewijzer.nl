@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "roosendaal",
+  "url": "/zonnepanelen/roosendaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Roosendaal (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Roosendaal. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Roosendaal",
+      "url": "/zonnepanelen/roosendaal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Roosendaal",
+      "url": "/gemeente/roosendaal/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/roosendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/roosendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/roosendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/roosendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/roosendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/zonnepanelen/bergen-op-zoom/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/zonnepanelen/rucphen/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/zonnepanelen/steenbergen/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/zonnepanelen/halderberge/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/zonnepanelen/woensdrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Roosendaal",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Roosendaal.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 16.9
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 32.7
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 41.1
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 42.8
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 43.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leudal",
+  "url": "/zonnepanelen/leudal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Leudal (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Leudal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Leudal",
+      "url": "/zonnepanelen/leudal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leudal",
+      "url": "/gemeente/leudal/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leudal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leudal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leudal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leudal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Maasgouw",
+        "url": "/zonnepanelen/maasgouw/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/zonnepanelen/nederweert/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/zonnepanelen/peel-en-maas/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/zonnepanelen/weert/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/zonnepanelen/roermond/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Leudal",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Leudal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 34.7
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 38.8
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 46.2
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 47.4
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 65.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

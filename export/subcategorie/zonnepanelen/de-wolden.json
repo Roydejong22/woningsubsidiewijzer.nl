@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-wolden",
+  "url": "/zonnepanelen/de-wolden/",
+  "meta_title": "Zonnepanelensubsidie gemeente De Wolden (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor zonnepanelen via de gemeente De Wolden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "De Wolden",
+      "url": "/zonnepanelen/de-wolden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Wolden",
+      "url": "/gemeente/de-wolden/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/de-wolden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-wolden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/de-wolden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-wolden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/de-wolden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoogeveen",
+        "url": "/zonnepanelen/hoogeveen/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/zonnepanelen/westerveld/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/"
+      },
+      {
+        "naam": "Meppel",
+        "url": "/zonnepanelen/meppel/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/zonnepanelen/staphorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "De Wolden",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente De Wolden heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1663,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR690193",
+        "titel": "Regeling duurzaamheidssubsidie voor starters 2023 - 2026",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent starter: het is de eerste koopwoning van alle hoofdbewoners.",
+          "U woont zelf in de woning (eigendom en hoofdverblijf), in De Wolden, gebouwd vóór 1 januari 2006.",
+          "De woning is gekocht na 31 december 2021 voor maximaal € 305.000 excl. kosten koper.",
+          "Zonnepanelen, warmtepomp en zonneboiler krijgen alleen subsidie samen met isolatie of HR++/triple glas.",
+          "Een deskundig bedrijf voert het werk uit; u vraagt aan na uitvoering met factuur en koopakte. De subsidie is minimaal € 1.000 per woning."
+        ],
+        "startdatum": "2023-01-02",
+        "deadline": null,
+        "subsidieplafond": 20000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR690193/2",
+        "geldig_vanaf": "2025-07-10",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 30% van de subsidiabele kosten",
+          "maximum": "een maximum van € 5.000,- per woning",
+          "startdatum": "Deze regeling treedt in werking op 2 januari 2023.",
+          "subsidieplafond": "€ 20.000,- per kalenderjaar",
+          "stapelen": "De subsidie is stapelbaar met subsidies van rijkswege en provincie gericht op energiebesparing en woningverbetering."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1111,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Regeling duurzaamheidssubsidie voor starters 2023 - 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR690193/2"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

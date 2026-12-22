@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lisse",
+  "url": "/zonnepanelen/lisse/",
+  "meta_title": "Zonnepanelensubsidie gemeente Lisse (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Lisse: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Lisse",
+      "url": "/zonnepanelen/lisse/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lisse",
+      "url": "/gemeente/lisse/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lisse/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lisse/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lisse/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lisse/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lisse/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/zonnepanelen/haarlemmermeer/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/zonnepanelen/noordwijk/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/zonnepanelen/hillegom/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/zonnepanelen/kaag-en-braassem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Lisse",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Lisse nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 27.8
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 34.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 37.0
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 40.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

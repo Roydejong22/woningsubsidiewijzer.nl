@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "rheden",
+  "url": "/gemeente/rheden/",
+  "meta_title": "Subsidie verduurzaming gemeente Rheden (2026)",
+  "meta_description": "Subsidie van de gemeente Rheden voor: kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Rheden",
+      "url": "/gemeente/rheden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rheden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rheden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rheden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rheden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rheden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rheden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brummen",
+        "url": "/gemeente/brummen/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/gemeente/zevenaar/"
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/gemeente/rozendaal/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/gemeente/doesburg/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/gemeente/arnhem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Rheden",
+    "cbs_code": "GM0275",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/rheden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rheden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rheden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 20.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rheden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rheden/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/rheden/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 20.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

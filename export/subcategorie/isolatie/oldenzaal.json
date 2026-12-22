@@ -1,0 +1,363 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oldenzaal",
+  "url": "/isolatie/oldenzaal/",
+  "meta_title": "Isolatiesubsidie gemeente Oldenzaal (2026)",
+  "meta_description": "Subsidie tot € 2.100 voor isolatie via de gemeente Oldenzaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Oldenzaal",
+      "url": "/isolatie/oldenzaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oldenzaal",
+      "url": "/gemeente/oldenzaal/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oldenzaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oldenzaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oldenzaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oldenzaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oldenzaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/isolatie/dinkelland/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/isolatie/losser/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/isolatie/enschede/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/isolatie/hengelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/isolatie/borne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Oldenzaal",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Oldenzaal heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 142,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766962",
+        "titel": "Subsidieregeling verlenging Doe-het-zelf aanpak isolatie gemeente Oldenzaal",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Oldenzaal en bent eigenaar.",
+          "Uw woning is slecht geïsoleerd (energielabel D t/m G, of bouwjaar 1992 of ouder met minstens twee slecht geïsoleerde bouwdelen) en de WOZ-waarde is lager dan € 429.300.",
+          "U isoleert zelf (doe-het-zelf) en ontvangt een kadokaart voor materialen; het maximum is € 1.500 voor gewone isolatiematerialen en € 2.000 voor biobased materiaal.",
+          "U kiest tussen vloer- of bodemisolatie, en tussen dakisolatie of zolder/vliering-vloerisolatie.",
+          "U levert foto's van de bouwdelen aan van vóór en ná de isolatie; aanvragen worden behandeld op volgorde van binnenkomst zolang het budget strekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 364154.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766962/1",
+        "geldig_vanaf": "2026-09-29",
+        "geldig_tot": "2027-04-01",
+        "citaten": {
+          "maximum": "maximaal € 1.500 aan subsidie aanvragen voor conventionele isolatiematerialen",
+          "subsidieplafond": "€ 364.154",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 143,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767021",
+        "titel": "Gemeentelijke verlenging subsidieregeling voor isolatie van eigen woningen met energielabel D, E, F of G",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar van een koopwoning in Oldenzaal en dit is uw hoofdverblijf.",
+          "Uw woning heeft energielabel D, E, F of G, of bouwjaar 1974 of eerder zonder label en niet verduurzaamd tot hoger dan D.",
+          "De WOZ-waarde van uw woning is € 336.000 of lager.",
+          "Een bedrijf voert de isolatie uit, na 1 november 2023; doe-het-zelf telt niet.",
+          "U vraagt vooraf aan met een offerte en na uitvoering de vaststelling, uiterlijk 1 mei 2027."
+        ],
+        "startdatum": "2024-01-01",
+        "deadline": "2027-04-01",
+        "subsidieplafond": 176000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767021/1",
+        "geldig_vanaf": "2026-09-29",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Maximale subsidie is € 750 per woning.",
+          "startdatum": "Het aanvragen van de subsidie is mogelijk vanaf 1 januari 2024.",
+          "deadline": "De uiterste aanvraagdatum is 1 april 2027 of eerder",
+          "subsidieplafond": "Het subsidieplafond is € 176.000."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 144,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR703864",
+        "titel": "Subsidieregeling voor isolatie van slecht geïsoleerde woningen in het lagere prijssegment",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2100.0,
+        "voorwaarden": [
+          "U woont zelf in de koopwoning in Oldenzaal (hoofdverblijf) en de woning is gebouwd tussen 1930 en 1978.",
+          "De woning is grondgebonden, dus geen flat of appartement.",
+          "De WOZ-waarde is maximaal € 230.000 (prijspeil 1 januari 2022), of maximaal € 336.000 als u in 2023 recht had op de energietoeslag.",
+          "Er wordt maar één isolatiemaatregel per adres vergoed: vloer- of spouwmuurisolatie, HR++ glas alleen als die niet mogelijk zijn. Dak- en gevelisolatie vallen erbuiten.",
+          "U meldt zich aan via 'Winst uit je woning' en gebruikt hun offerte; kosten boven € 2.100 betaalt u zelf."
+        ],
+        "startdatum": "2024-01-01",
+        "deadline": null,
+        "subsidieplafond": 151425.54,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR703864/1",
+        "geldig_vanaf": "2023-11-22",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de kosten (inclusief BTW)",
+          "maximum": "tot een maximum van € 2.100",
+          "startdatum": "loopt van 1 januari 2024 tot 1 juli 2024",
+          "subsidieplafond": "Het subsidieplafond is € 151.425,54"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.100",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1120,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR679264",
+        "titel": "Uitvoeringsbesluit subsidies Overijssel 2022",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 450.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning. Het adres staat op de provinciale meervleermuislijst, of u toont aan dat er meervleermuizen in de woning zijn.",
+          "U voert alle geadviseerde maatregelen uit, inclusief een verblijf voor meervleermuizen. Alleen isoleren komt niet in aanmerking.",
+          "Vraag vóór uw aanvraag een bezoek van de bouwkundig adviseur van de provincie aan (kan vanaf 1 november 2026).",
+          "De totale subsidie is maximaal € 15.000, waarvan hooguit € 450 voor isolatie. Per kraamkolonie krijgt alleen de eerste aanvrager subsidie.",
+          "Laat het werk buiten 1 april tot 31 juli uitvoeren, binnen 24 maanden na toekenning."
+        ],
+        "startdatum": "2027-05-03",
+        "deadline": "2027-05-28",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR679264/55",
+        "geldig_vanaf": "2026-11-24",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie voor realisatie van het kraamverblijf en na-isolatie van de woning is maximaal 100% van de subsidiabele kosten",
+          "maximum": "Hiervan is maximaal € 450,- voor na-isolatie van de woning.",
+          "startdatum": "De aanvraag kan ingediend worden vanaf 3 mei 2027 9.00 uur en moet uiterlijk 28 mei 2027 vóór 17.00 uur ontvangen zijn.",
+          "deadline": "De aanvraag kan ingediend worden vanaf 3 mei 2027 9.00 uur en moet uiterlijk 28 mei 2027 vóór 17.00 uur ontvangen zijn.",
+          "stapelen": "Voor dezelfde activiteiten of kosten wordt niet meer dan één keer subsidie verleend."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 450",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Energieke Buurt",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR744609/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verlenging Doe-het-zelf aanpak isolatie gemeente Oldenzaal",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766962/1"
+      },
+      {
+        "titel": "Gemeentelijke verlenging subsidieregeling voor isolatie van eigen woningen met energielabel D, E, F of G",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767021/1"
+      },
+      {
+        "titel": "Subsidieregeling voor isolatie van slecht geïsoleerde woningen in het lagere prijssegment",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR703864/1"
+      },
+      {
+        "titel": "Subsidieregeling Energieke Buurt",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR744609/1"
+      },
+      {
+        "titel": "Uitvoeringsbesluit subsidies Overijssel 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR679264/55"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

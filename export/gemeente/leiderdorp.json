@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "leiderdorp",
+  "url": "/gemeente/leiderdorp/",
+  "meta_title": "Subsidie verduurzaming gemeente Leiderdorp (2026)",
+  "meta_description": "Subsidie van de gemeente Leiderdorp voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Leiderdorp",
+      "url": "/gemeente/leiderdorp/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leiderdorp/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiderdorp/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiderdorp/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiderdorp/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiderdorp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leiderdorp/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/gemeente/leiden/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/gemeente/zoeterwoude/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Leiderdorp",
+    "cbs_code": "GM0547",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/leiderdorp/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiderdorp/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiderdorp/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiderdorp/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiderdorp/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/leiderdorp/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 4.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

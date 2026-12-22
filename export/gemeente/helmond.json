@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "helmond",
+  "url": "/gemeente/helmond/",
+  "meta_title": "Subsidie verduurzaming gemeente Helmond (2026)",
+  "meta_description": "Subsidie van de gemeente Helmond voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Helmond",
+      "url": "/gemeente/helmond/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/helmond/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/helmond/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/helmond/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/helmond/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/helmond/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/helmond/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/gemeente/deurne/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/gemeente/geldrop-mierlo/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/gemeente/gemert-bakel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Helmond",
+    "cbs_code": "GM0794",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/helmond/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800",
+          "100% van de kosten, maximaal € 10.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/helmond/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/helmond/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800",
+          "100% van de kosten, maximaal € 10.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/helmond/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/helmond/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/helmond/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

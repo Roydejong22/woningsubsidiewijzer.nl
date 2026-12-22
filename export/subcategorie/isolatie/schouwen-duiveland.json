@@ -1,0 +1,307 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schouwen-duiveland",
+  "url": "/isolatie/schouwen-duiveland/",
+  "meta_title": "Isolatiesubsidie gemeente Schouwen-Duiveland (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor isolatie via de gemeente Schouwen-Duiveland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Schouwen-Duiveland",
+      "url": "/isolatie/schouwen-duiveland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schouwen-Duiveland",
+      "url": "/gemeente/schouwen-duiveland/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schouwen-duiveland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schouwen-duiveland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schouwen-duiveland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schouwen-duiveland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schouwen-duiveland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/isolatie/goeree-overflakkee/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/isolatie/veere/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/isolatie/noord-beveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/isolatie/goes/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/isolatie/tholen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Schouwen-Duiveland",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schouwen-Duiveland heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 893,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757514",
+        "titel": "Nadere regels subsidie isoleren particuliere woningen in de gemeente Schouwen- Duiveland 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U bezit de woning en woont er zelf (bij renovatie hoeft u nog niet ingeschreven te staan); de woning is van vóór 1975, of nieuwer en slecht geïsoleerd.",
+          "Een erkend isolatiebedrijf voert het werk uit en voldoet aan de minimale oppervlaktes en isolatiewaarden; bij buitendak- en spouwisolatie is ook een certificaat natuurvriendelijk isoleren nodig.",
+          "U kunt vóór het werk aanvragen (met offerte, daarna 12 maanden om uit te voeren) of erna (met factuur van maximaal 24 maanden oud).",
+          "Het maximum van € 3.000 geldt per adres voor isolatie en glas samen; kreeg u eerder maximaal € 1.500 vanwege een hogere WOZ-waarde, dan kunt u nog tot € 1.500 krijgen.",
+          "Monument of biobased isoleren: maximum € 1.000 hoger (niet als u die extra al eerder kreeg); bij een gezamenlijke aanvraag van minimaal 5 woningen in hetzelfde postcodegebied 10% extra."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757514/1",
+        "geldig_vanaf": "2026-02-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "50% van de werkelijke kosten met een maximum van € 3000",
+          "maximum": "50% van de werkelijke kosten met een maximum van € 3000 voor woningeigenaren die nog geen gebruik hebben gemaakt van de gemeentelijke isolatiesubsidie",
+          "stapelen": "De gemeentelijke isolatiesubsidie kan gestapeld worden met andere subsidies zoals de subsidie Doe-Het-Zelvers of de rijkssubsidieregeling Investeringssubsidie duurzame energie en energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 897,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR765357",
+        "titel": "Nadere regels subsidie gratis isolatiemaatregel voor woningeigenaren met Tijdelijk Noodfonds Energie gemeente Schouwen-Duiveland 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning en staat er ingeschreven (uitzondering bij renovatie).",
+          "U heeft gebruikgemaakt van het Tijdelijk Noodfonds Energie (vanaf 2022).",
+          "Uw woning heeft energielabel D of lager, of minstens twee slecht geïsoleerde bouwdelen.",
+          "De laatste WOZ-waarde van uw woning is niet hoger dan € 500.000.",
+          "Het gaat om één isolatiemaatregel (spouw, bodem, vloer, zoldervloer of binnendak) via Duurzaam Bouwloket; kosten boven € 4.000 betaalt u zelf."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR765357/1",
+        "geldig_vanaf": "2026-08-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag is 4.000 euro voor één gratis isolatiemaatregel."
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1650,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757516",
+        "titel": "Nadere regels subsidie Doe-Het-Zelvers voor particuliere woningen gemeente Schouwen-Duiveland 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning en staat er ingeschreven (BRP); eigenaren die door renovatie nog niet ingeschreven staan, komen ook in aanmerking.",
+          "De woning is van vóór 1975, of is van 1975 of later en slecht geïsoleerd (energielabel D t/m G of vergelijkbaar).",
+          "U brengt de isolatie zelf aan; subsidie geldt alleen voor materialen, met factuur en foto's als bewijs, en moet voldoen aan minimale oppervlakte en isolatiewaarden.",
+          "Het maximum van € 2.000 geldt per adres voor alle maatregelen samen; u kunt één keer subsidie krijgen. Wie in 2024 maximaal € 1.000 kreeg, kan nog een keer maximaal € 1.000 aanvragen.",
+          "Aanvragen kan vooraf of achteraf (werk en factuur niet ouder dan 12 maanden); vooraf aangevraagd moet u binnen 12 maanden verantwoorden."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757516/1",
+        "geldig_vanaf": "2026-02-23",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Maximaal € 2.000",
+          "stapelen": "De gemeentelijke subsidie Doe-Het-Zelvers kan gestapeld worden met andere subsidies zoals de gemeentelijke isolatiesubsidie of de rijkssubsidieregeling Investeringssubsidie duurzame energie en energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie isoleren particuliere woningen in de gemeente Schouwen- Duiveland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757514/1"
+      },
+      {
+        "titel": "Nadere regels subsidie gratis isolatiemaatregel voor woningeigenaren met Tijdelijk Noodfonds Energie gemeente Schouwen-Duiveland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR765357/1"
+      },
+      {
+        "titel": "Nadere regels subsidie Doe-Het-Zelvers voor particuliere woningen gemeente Schouwen-Duiveland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757516/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

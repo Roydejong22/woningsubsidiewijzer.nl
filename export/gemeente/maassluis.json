@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "maassluis",
+  "url": "/gemeente/maassluis/",
+  "meta_title": "Subsidie verduurzaming gemeente Maassluis (2026)",
+  "meta_description": "Subsidie van de gemeente Maassluis voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Maassluis",
+      "url": "/gemeente/maassluis/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maassluis/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maassluis/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maassluis/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maassluis/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maassluis/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maassluis/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/gemeente/midden-delfland/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/gemeente/westland/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/gemeente/schiedam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Maassluis",
+    "cbs_code": "GM0556",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/maassluis/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.800"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maassluis/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maassluis/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.800"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maassluis/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maassluis/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/maassluis/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

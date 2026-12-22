@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westerwolde",
+  "url": "/thuisbatterij/westerwolde/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Westerwolde (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Westerwolde: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Westerwolde",
+      "url": "/thuisbatterij/westerwolde/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westerwolde",
+      "url": "/gemeente/westerwolde/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westerwolde/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westerwolde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westerwolde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westerwolde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/thuisbatterij/oldambt/"
+      },
+      {
+        "naam": "Emmen",
+        "url": "/thuisbatterij/emmen/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/thuisbatterij/borger-odoorn/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/thuisbatterij/pekela/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Westerwolde",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Westerwolde nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 56.3
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 80.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 114.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 127.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 129.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

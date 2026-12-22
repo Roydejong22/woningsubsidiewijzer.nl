@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "den-haag",
+  "url": "/thuisbatterij/den-haag/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Den Haag (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Den Haag: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Den Haag",
+      "url": "/thuisbatterij/den-haag/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Den Haag",
+      "url": "/gemeente/den-haag/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/den-haag/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-haag/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-haag/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/den-haag/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/thuisbatterij/westland/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/thuisbatterij/rijswijk/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/thuisbatterij/wassenaar/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/thuisbatterij/pijnacker-nootdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Den Haag",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Den Haag nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 25.7
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 50.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 56.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 68.5
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 85.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

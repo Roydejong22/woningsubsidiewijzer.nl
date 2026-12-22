@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "uitgeest",
+  "url": "/thuisbatterij/uitgeest/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Uitgeest (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Uitgeest: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Uitgeest",
+      "url": "/thuisbatterij/uitgeest/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Uitgeest",
+      "url": "/gemeente/uitgeest/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/uitgeest/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/uitgeest/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/uitgeest/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/uitgeest/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/uitgeest/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Castricum",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/thuisbatterij/zaanstad/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/thuisbatterij/heemskerk/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Beverwijk",
+        "url": "/thuisbatterij/beverwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Uitgeest",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Uitgeest nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 10.1
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 29.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 32.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 41.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 69.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

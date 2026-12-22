@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "moerdijk",
+  "url": "/thuisbatterij/moerdijk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Moerdijk (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Moerdijk. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Moerdijk",
+      "url": "/thuisbatterij/moerdijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Moerdijk",
+      "url": "/gemeente/moerdijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/moerdijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/moerdijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/moerdijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/moerdijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/moerdijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drimmelen",
+        "url": "/thuisbatterij/drimmelen/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/thuisbatterij/halderberge/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/thuisbatterij/steenbergen/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/thuisbatterij/etten-leur/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/thuisbatterij/breda/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Moerdijk",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Moerdijk.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 44.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 68.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 73.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 104.3
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 106.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

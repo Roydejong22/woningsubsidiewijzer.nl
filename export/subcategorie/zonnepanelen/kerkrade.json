@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "kerkrade",
+  "url": "/zonnepanelen/kerkrade/",
+  "meta_title": "Zonnepanelensubsidie gemeente Kerkrade (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Kerkrade: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Kerkrade",
+      "url": "/zonnepanelen/kerkrade/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Kerkrade",
+      "url": "/gemeente/kerkrade/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kerkrade/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kerkrade/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kerkrade/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kerkrade/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kerkrade/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Landgraaf",
+        "url": "/zonnepanelen/landgraaf/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/zonnepanelen/heerlen/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/zonnepanelen/brunssum/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/zonnepanelen/voerendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Kerkrade",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Kerkrade nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 6.6
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 18.2
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 69.7
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 79.6
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 107.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

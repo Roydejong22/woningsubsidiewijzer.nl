@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gooise-meren",
+  "url": "/thuisbatterij/gooise-meren/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Gooise Meren (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Gooise Meren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Gooise Meren",
+      "url": "/thuisbatterij/gooise-meren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gooise Meren",
+      "url": "/gemeente/gooise-meren/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gooise-meren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gooise-meren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gooise-meren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gooise-meren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gooise-meren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/thuisbatterij/amsterdam/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/thuisbatterij/hilversum/"
+      },
+      {
+        "naam": "Huizen",
+        "url": "/thuisbatterij/huizen/"
+      },
+      {
+        "naam": "Diemen",
+        "url": "/thuisbatterij/diemen/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/thuisbatterij/laren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Gooise Meren",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Gooise Meren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 9.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 36.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 40.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 44.5
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 59.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

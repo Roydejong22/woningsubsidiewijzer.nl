@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "amsterdam",
+  "url": "/thuisbatterij/amsterdam/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Amsterdam (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Amsterdam: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Amsterdam",
+      "url": "/thuisbatterij/amsterdam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Amsterdam",
+      "url": "/gemeente/amsterdam/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/amsterdam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/amsterdam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/amsterdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/amsterdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/amsterdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/thuisbatterij/haarlemmermeer/"
+      },
+      {
+        "naam": "Diemen",
+        "url": "/thuisbatterij/diemen/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/thuisbatterij/gooise-meren/"
+      },
+      {
+        "naam": "Ouder-Amstel",
+        "url": "/thuisbatterij/ouder-amstel/"
+      },
+      {
+        "naam": "Waterland",
+        "url": "/thuisbatterij/waterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Amsterdam",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Amsterdam nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 19.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 27.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 30.8
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 47.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 52.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

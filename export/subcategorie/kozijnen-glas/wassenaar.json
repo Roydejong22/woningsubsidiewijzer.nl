@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wassenaar",
+  "url": "/kozijnen-glas/wassenaar/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Wassenaar (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Wassenaar. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Wassenaar",
+      "url": "/kozijnen-glas/wassenaar/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wassenaar",
+      "url": "/gemeente/wassenaar/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wassenaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wassenaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wassenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wassenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wassenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/kozijnen-glas/den-haag/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/kozijnen-glas/katwijk/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/kozijnen-glas/voorschoten/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/kozijnen-glas/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/kozijnen-glas/leiden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Wassenaar",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wassenaar heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 607,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762818",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie van de gemeente Wassenaar 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in een grondgebonden woning in Wassenaar die geen monument is.",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is maximaal € 836.000; voor maximaal 20% van de woningen in de doelgroep geldt deze grens niet.",
+          "De maatregel voldoet aan minimale isolatiewaarden en oppervlaktes en komt op een slecht geïsoleerd bouwdeel; deuren en panelen alleen samen met HR++, triple- of vacuümglas.",
+          "Het maximum van € 1.500 geldt per adres voor alle maatregelen samen; aanvragen gaat via het Regionaal Energieloket, ook voor doe-het-zelf of met een eigen bedrijf (dan achteraf)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 440000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762818/1",
+        "geldig_vanaf": "2026-06-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Voor de doelgroep is per adres een maximale financiële bijdrage voor isolatie vanuit de gemeente mogelijk van € 1.500.",
+          "subsidieplafond": "Voor deze regeling geldt een subsidieplafond van € 440.000 voor isolatiewerkzaamheden.",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten;"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie van de gemeente Wassenaar 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762818/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

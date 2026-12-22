@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "west-betuwe",
+  "url": "/gemeente/west-betuwe/",
+  "meta_title": "Subsidie verduurzaming gemeente West Betuwe (2026)",
+  "meta_description": "Subsidie van de gemeente West Betuwe voor: monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "West Betuwe",
+      "url": "/gemeente/west-betuwe/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/west-betuwe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/west-betuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/west-betuwe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/west-betuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/west-betuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/gemeente/zaltbommel/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/gemeente/vijfheerenlanden/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/gemeente/buren/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/gemeente/maasdriel/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/gemeente/culemborg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "West Betuwe",
+    "cbs_code": "GM1960",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/west-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/west-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/west-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/west-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/west-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/west-betuwe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 3.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

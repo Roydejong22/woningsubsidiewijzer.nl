@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schiedam",
+  "url": "/zonnepanelen/schiedam/",
+  "meta_title": "Zonnepanelensubsidie gemeente Schiedam (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Schiedam: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Schiedam",
+      "url": "/zonnepanelen/schiedam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schiedam",
+      "url": "/gemeente/schiedam/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schiedam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schiedam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schiedam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schiedam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schiedam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/zonnepanelen/vlaardingen/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/zonnepanelen/midden-delfland/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/zonnepanelen/delft/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/zonnepanelen/albrandswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Schiedam",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Schiedam nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 5.6
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 22.7
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 28.8
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 42.7
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 42.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

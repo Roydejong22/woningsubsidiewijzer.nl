@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "castricum",
+  "url": "/zonnepanelen/castricum/",
+  "meta_title": "Zonnepanelensubsidie gemeente Castricum (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Castricum: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Castricum",
+      "url": "/zonnepanelen/castricum/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Castricum",
+      "url": "/gemeente/castricum/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/castricum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/castricum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/castricum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/castricum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Uitgeest",
+        "url": "/zonnepanelen/uitgeest/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/zonnepanelen/alkmaar/"
+      },
+      {
+        "naam": "Heiloo",
+        "url": "/zonnepanelen/heiloo/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/zonnepanelen/heemskerk/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/zonnepanelen/bergen-nh/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Castricum",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Castricum nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 12.1
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 13.2
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 25.7
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 43.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 45.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

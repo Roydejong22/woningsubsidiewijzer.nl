@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "goes",
+  "url": "/gemeente/goes/",
+  "meta_title": "Subsidie verduurzaming gemeente Goes (2026)",
+  "meta_description": "Subsidie van de gemeente Goes voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Goes",
+      "url": "/gemeente/goes/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/goes/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goes/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/goes/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/goes/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goes/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/goes/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/gemeente/middelburg/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/gemeente/noord-beveland/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/gemeente/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Goes",
+    "cbs_code": "GM0664",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/goes/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.700"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goes/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/goes/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.700"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/goes/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goes/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/goes/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "olst-wijhe",
+  "url": "/zonnepanelen/olst-wijhe/",
+  "meta_title": "Zonnepanelensubsidie gemeente Olst-Wijhe (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Olst-Wijhe. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Olst-Wijhe",
+      "url": "/zonnepanelen/olst-wijhe/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Olst-Wijhe",
+      "url": "/gemeente/olst-wijhe/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/olst-wijhe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/olst-wijhe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/olst-wijhe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/olst-wijhe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/olst-wijhe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Raalte",
+        "url": "/zonnepanelen/raalte/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/zonnepanelen/heerde/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/zonnepanelen/voorst/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/zonnepanelen/epe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Olst-Wijhe",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Olst-Wijhe.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 12.3
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 17.1
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 20.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 26.2
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 27.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

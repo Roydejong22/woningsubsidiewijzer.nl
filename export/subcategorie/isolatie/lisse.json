@@ -1,0 +1,311 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lisse",
+  "url": "/isolatie/lisse/",
+  "meta_title": "Isolatiesubsidie gemeente Lisse (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Lisse. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Lisse",
+      "url": "/isolatie/lisse/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lisse",
+      "url": "/gemeente/lisse/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lisse/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lisse/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lisse/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lisse/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lisse/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/isolatie/haarlemmermeer/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/isolatie/teylingen/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/isolatie/noordwijk/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/isolatie/hillegom/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/isolatie/kaag-en-braassem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Lisse",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Lisse heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 566,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR734409",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Lisse 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Lisse (of uw VvE heeft minstens één koopwoning), en de WOZ-waarde op 1 januari 2022 was lager dan €477.000.",
+          "Uw woning is slecht geïsoleerd (zoals energielabel D t/m G of twee slecht geïsoleerde bouwdelen) en de maatregel voldoet aan de minimale isolatiewaarde en oppervlakte.",
+          "Het maximum van €1.500 geldt per woning voor alle maatregelen samen, en u kunt per woning één keer subsidie aanvragen.",
+          "Via de inkoopactie vraagt u vóór de werkzaamheden aan; declareert u achteraf, dan moet een erkend isolatiebedrijf het werk hebben gedaan (op of na 1 januari 2023).",
+          "Voor de doe-het-zelfkadokaart gold een aanvraagtermijn tot 31 oktober 2025, die met één jaar verlengd kon worden. Een VvE vraagt vóór de werkzaamheden een voorlopige toekenning aan."
+        ],
+        "startdatum": null,
+        "deadline": "2028-10-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR734409/3",
+        "geldig_vanaf": "2025-06-24",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "maximaal €1.500 inclusief BTW per woning bedraagt, maar nooit meer dan 100% van de factuur",
+          "deadline": "Aanvragen middels de routes zoals bedoeld in artikel 8 lid 1 onder a, b en c kunnen tot 31 oktober 2028 worden ingediend."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1462,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755278",
+        "titel": "Subsidieregeling Energiearmoede Lisse 2026-2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Lisse en bent eigenaar; u staat er ingeschreven.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is lager dan € 429.300.",
+          "De woning is slecht geïsoleerd (energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen).",
+          "De maximale € 1.500 geldt in totaal per woning voor alle isolatiemaatregelen (ook glas), en u kunt maar één keer subsidie aanvragen.",
+          "Via een collectieve inkoopactie vraagt u vooraf aan; via de declaratieroute achteraf, voor werk uitgevoerd op of na 1 januari 2023."
+        ],
+        "startdatum": null,
+        "deadline": "2027-10-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755278/1",
+        "geldig_vanaf": "2026-01-15",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "maximaal € 1.500, - inclusief BTW per woning bedraagt, maar nooit meer dan 100% van de factuur",
+          "deadline": "Aanvragen kunnen tot 31 oktober 2027 worden ingediend.",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 568,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR640226",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Lisse 2020",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van een bestaande woning in Lisse en staat op dat adres ingeschreven.",
+          "U heeft een vouchercode van de gemeente nodig en kunt maar één keer per woning aanvragen.",
+          "U vraagt aan na aankoop, met betaalbewijs; de maatregel moet op de lijst staan en aan de eisen daarvan voldoen.",
+          "De € 70 geldt voor alle maatregelen samen; u moet minimaal € 35 aanvragen.",
+          "U brengt de maatregelen uiterlijk 6 maanden na de subsidieverlening aan."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 127558.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR640226/1",
+        "geldig_vanaf": "2020-05-13",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De aangeschafte maatregel(-en) en of diensten kunnen voor 100% gesubsidieerd worden per bestaande woning",
+          "maximum": "De maximale totale subsidie bedraagt 70 euro inclusief BTW per bestaande woning.",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "geldt een subsidieplafond van € 127.558,-"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Lisse 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR734409/3"
+      },
+      {
+        "titel": "Subsidieregeling Energiearmoede Lisse 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755278/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Lisse 2020",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR640226/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,320 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zaltbommel",
+  "url": "/isolatie/zaltbommel/",
+  "meta_title": "Isolatiesubsidie gemeente Zaltbommel (2026)",
+  "meta_description": "Subsidie tot € 1.330 voor isolatie via de gemeente Zaltbommel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Zaltbommel",
+      "url": "/isolatie/zaltbommel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zaltbommel",
+      "url": "/gemeente/zaltbommel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zaltbommel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zaltbommel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zaltbommel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zaltbommel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zaltbommel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/isolatie/west-betuwe/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/isolatie/altena/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/isolatie/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/isolatie/heusden/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/isolatie/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Zaltbommel",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zaltbommel heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 296,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR765032",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zaltbommel 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1330.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Zaltbommel met energielabel C t/m G, of met minstens twee slecht geïsoleerde bouwdelen.",
+          "Vul eerst het Woningdossier in en vraag dan telefonisch aan; na reservering levert u binnen 6 maanden het bewijs aan (eenmaal te verlengen).",
+          "Het maximum van € 1.330 geldt per woning voor alle maatregelen samen; arbeidskosten tellen alleen bij uitvoering door een bouwbedrijf.",
+          "Bij energietoeslag, schuldhulp of schuldsanering kunt u tot € 4.000 krijgen als uitgevoerde maatregelen en hulp, niet als geld.",
+          "Woningen met een WOZ-waarde (2022) boven € 477.000 kunnen maximaal 20% van de gesubsidieerde woningen vormen."
+        ],
+        "startdatum": null,
+        "deadline": "2028-06-30",
+        "subsidieplafond": 1004840.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR765032/1",
+        "geldig_vanaf": "2026-07-29",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "tot maximaal € 1.330, - subsidie per woning",
+          "deadline": "Aanvragen voor subsidie die na 30 juni 2028 worden ingediend worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond tot en met 31 december 2028 bedraagt €1.004.840"
+        },
+        "bedrag_tekst": "maximaal € 1.330",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 301,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR302310",
+        "titel": "Subsidieverordening isolatie eigen woningen 2013-2014",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Zaltbommel, en de woning is vóór 1 januari 1980 opgeleverd.",
+          "U krijgt een derde van de kosten, samen maximaal € 500 per woning; vraagt u met minimaal zes woningeigenaren tegelijk aan (Burenbonus), dan maximaal € 750.",
+          "Vloer-, dak- en gevelisolatie hebben een Rd-waarde van minimaal 2,5; bij glas vervangt u bestaand glas door HR++ glas.",
+          "Doet u het werk zelf, dan tellen alleen de materiaalkosten.",
+          "U voert het werk uit binnen 16 weken na toekenning en vraagt binnen 4 weken daarna de vaststelling aan, met facturen en betaalbewijzen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR302310/1",
+        "geldig_vanaf": "2013-08-14",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot maximaal € 500,00\nper woning",
+          "stapelen": "Het eerder ontvangen subsidiebedrag wordt in mindering gebracht op de hoogte\nvan de subsidie."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 298,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755658",
+        "titel": "Subsidieregeling lokale aanpak isolatie Zaltbommel 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1555.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Zaltbommel met energielabel D t/m G, of met label C of geen label en minstens twee slecht geïsoleerde bouwdelen.",
+          "Het maximum van € 1.555 geldt per woning voor alle maatregelen samen, één keer. Bij energietoeslag of schuldhulp is het maximaal € 4.000 in natura, inclusief begeleidingskosten.",
+          "Vul eerst het Woningdossier in en vraag daarna telefonisch aan, uiterlijk 30 juni 2026. Werk vanaf 1 januari 2023 kan meetellen.",
+          "Laat u een bouwbedrijf het werk doen, dan tellen materiaal en arbeid mee. Anders alleen materiaal en bezorging.",
+          "Woningen met een WOZ-waarde (2022) boven € 477.000 vormen hoogstens 20% van de toekenningen."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 666984.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755658/1",
+        "geldig_vanaf": "2026-01-22",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "Een aanvraag voor deze categorie kan gedaan worden tot maximaal € 1.555, - subsidie per woning",
+          "deadline": "Aanvragen voor subsidie die na 30 juni 2026 worden ingediend worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond tot en met december 2026 bedraagt € 666.984,-"
+        },
+        "bedrag_tekst": "maximaal € 1.555",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening isolatie eigen woningen 2014",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR333706/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zaltbommel 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR765032/1"
+      },
+      {
+        "titel": "Subsidieverordening isolatie eigen woningen 2013-2014",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR302310/1"
+      },
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Zaltbommel 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755658/1"
+      },
+      {
+        "titel": "Subsidieverordening isolatie eigen woningen 2014",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR333706/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

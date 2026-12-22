@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hillegom",
+  "url": "/gemeente/hillegom/",
+  "meta_title": "Subsidie verduurzaming gemeente Hillegom (2026)",
+  "meta_description": "Subsidie van de gemeente Hillegom voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Hillegom",
+      "url": "/gemeente/hillegom/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hillegom/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hillegom/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hillegom/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hillegom/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hillegom/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hillegom/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/gemeente/haarlemmermeer/"
+      },
+      {
+        "naam": "Bloemendaal",
+        "url": "/gemeente/bloemendaal/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/gemeente/noordwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/gemeente/lisse/"
+      },
+      {
+        "naam": "Heemstede",
+        "url": "/gemeente/heemstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hillegom",
+    "cbs_code": "GM0534",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hillegom/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hillegom/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hillegom/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hillegom/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hillegom/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hillegom/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

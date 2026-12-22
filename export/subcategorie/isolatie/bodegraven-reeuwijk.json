@@ -1,0 +1,268 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bodegraven-reeuwijk",
+  "url": "/isolatie/bodegraven-reeuwijk/",
+  "meta_title": "Isolatiesubsidie gemeente Bodegraven-Reeuwijk (2026)",
+  "meta_description": "Subsidie tot € 1.250 voor isolatie via de gemeente Bodegraven-Reeuwijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Bodegraven-Reeuwijk",
+      "url": "/isolatie/bodegraven-reeuwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bodegraven-Reeuwijk",
+      "url": "/gemeente/bodegraven-reeuwijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bodegraven-reeuwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/isolatie/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/isolatie/woerden/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/isolatie/oudewater/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/isolatie/gouda/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/isolatie/waddinxveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Bodegraven-Reeuwijk",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bodegraven-Reeuwijk heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1016,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741519",
+        "titel": "Nadere regel van het college van burgemeester en wethouders van de gemeente Bodegraven-Reeuwijk houdende regels voor het verstrekken van subsidie ter stimulering van isolatiemaatregelen bij slecht geïsoleerde koopwoningen (Nadere regel isolatie van koopwoningen)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning (geen VvE) met energielabel D, E, F of G, of met twee slecht geïsoleerde bouwdelen.",
+          "Uw WOZ-waarde is maximaal € 505.000 (peildatum 1 januari 2022). Is uw inkomen hoogstens 120% van het sociaal minimum of kreeg u energietoeslag 2022, dan kunt u tot € 3.750 krijgen.",
+          "Het maximum geldt eenmalig per woning voor alle maatregelen samen. Het kan lager uitvallen als deze subsidie en ISDE samen hoger zijn dan de kosten.",
+          "Doet u het zelf of via een erkend bedrijf (SKG IKOB of Insula), vraag dan aan na uitvoering, binnen 12 maanden. Bij de gemeentelijke inkoopactie wordt de subsidie in de offerte verrekend.",
+          "De maatregelen moeten voldoen aan de ISDE-eisen. Spouwmuurisolatie en dakisolatie buitenzijde vragen ecologisch onderzoek en mag u niet zelf uitvoeren."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1453317.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741519/3",
+        "geldig_vanaf": "2026-10-14",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt voor doelgroep 1 maximaal € 3.750,- inclusief BTW en voor doelgroep 2 maximaal € 1.250,- inclusief BTW.",
+          "subsidieplafond": "Het subsidieplafond voor deze verordening bedraagt € 1.453.317,00-.",
+          "stapelen": "De subsidie kan lager worden toegekend wanneer de verwachte toekenning van de ISDE-subsidie en de subsidie als benoemt in deze verordening optellen tot een hoger bedrag dan de werkelijke kosten van de maatregel."
+        },
+        "bedrag_tekst": "maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1018,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741518",
+        "titel": "Verordening van de raad van de gemeente Bodegraven-Reeuwijk houdende regels voor het verstrekken van subsidie ter stimulering van isolatiemaatregelen bij slecht geïsoleerde koopwoningen (Subsidieverordening isolatie van koopwoningen 2025)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont in Bodegraven-Reeuwijk in uw eigen grondgebonden koopwoning, die niet bij een VvE hoort.",
+          "Uw woning is slecht geïsoleerd en de WOZ-waarde ligt onder een grens uit de Nadere regels.",
+          "Isoleren van een nieuwe aanbouw, verdieping, dakkapel of het betrekken van de garage telt niet mee.",
+          "Doet u het zelf, dan krijgt u alleen materiaalkosten inclusief btw vergoed.",
+          "De hoogte en de aanvraagtermijn staan in de Nadere regels; aanvragen gaan op volgorde van binnenkomst tot het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741518/1",
+        "geldig_vanaf": "2025-07-03",
+        "geldig_tot": null,
+        "citaten": {
+          "stapelen": "De subsidie, als bedoeld in deze verordening, is stapelbaar met de ISDE-subsidie.\nDe subsidie kan niet worden gebruikt in combinatie met andere subsidies, anders dan benoemt in lid 3."
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regel van het college van burgemeester en wethouders van de gemeente Bodegraven-Reeuwijk houdende regels voor het verstrekken van subsidie ter stimulering van isolatiemaatregelen bij slecht geïsoleerde koopwoningen (Nadere regel isolatie van koopwoningen)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741519/3"
+      },
+      {
+        "titel": "Verordening van de raad van de gemeente Bodegraven-Reeuwijk houdende regels voor het verstrekken van subsidie ter stimulering van isolatiemaatregelen bij slecht geïsoleerde koopwoningen (Subsidieverordening isolatie van koopwoningen 2025)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741518/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beek",
+  "url": "/thuisbatterij/beek/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Beek (2026)",
+  "meta_description": "Subsidie voor thuisbatterij via de gemeente Beek. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Beek",
+      "url": "/thuisbatterij/beek/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beek",
+      "url": "/gemeente/beek/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beek/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beek/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meerssen",
+        "url": "/thuisbatterij/meerssen/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/thuisbatterij/sittard-geleen/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/thuisbatterij/stein/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Beek",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Beek heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1596,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR639726",
+        "titel": "Verordening Stimuleringslening Duurzaam Beek 2020",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 30000.0,
+        "voorwaarden": [
+          "Dit is een lening (rente 1,5% per jaar), geen subsidie; de lening is minimaal € 2.500 en maximaal € 30.000.",
+          "U vraagt de lening aan vóór de werkzaamheden beginnen, met een offerte van een gecertificeerd bedrijf.",
+          "De woning staat in Beek en is bestemd voor permanente bewoning.",
+          "U bent meerderjarig en minstens één aanvrager is jonger dan 76 jaar; huurders hebben een verhuurdersverklaring nodig.",
+          "Looptijd is 10 jaar (€ 2.500 tot € 7.500) of 15 jaar (€ 7.501 tot € 30.000); SVn doet een financiële toets."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR639726/2",
+        "geldig_vanaf": "2026-09-18",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "niet meer dan € 30.000",
+          "stapelen": "Voor de lening komen in aanmerking de geoffreerde kosten (conform artikel 7) minus de toegekende subsidie."
+        },
+        "bedrag_tekst": "lening tot € 30.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Stimuleringslening Duurzaam Beek 2020",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR639726/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

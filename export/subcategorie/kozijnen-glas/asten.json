@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "asten",
+  "url": "/kozijnen-glas/asten/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Asten (2026)",
+  "meta_description": "Subsidie tot € 1.800 voor kozijnen en glas via de gemeente Asten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Asten",
+      "url": "/kozijnen-glas/asten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Asten",
+      "url": "/gemeente/asten/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/asten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/asten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/asten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/asten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/asten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/kozijnen-glas/deurne/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/kozijnen-glas/someren/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/kozijnen-glas/nederweert/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/kozijnen-glas/peel-en-maas/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/kozijnen-glas/helmond/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Asten",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Asten heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 670,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR725227",
+        "titel": "Nadere regels subsidie Lokale Aanpak Isolatie gemeente Asten 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U woont (of gaat direct na de verbouwing wonen) in uw eigen grondgebonden woning in Asten; appartementen tellen niet mee.",
+          "Uw woning is van 1991 of ouder, had op 1 januari 2022 een WOZ-waarde onder € 477.000 en heeft energielabel D t/m G of minstens twee slecht geïsoleerde onderdelen.",
+          "U kunt eenmalig per adres aanvragen, tot 1 januari 2027; het maximum van € 1.800 geldt voor alle maatregelen samen.",
+          "Na uitvoering vraagt u binnen 8 weken de vaststelling aan met factuur en betaalbewijs (voor werk uit 2023 t/m 2025 was de uiterste datum 1 maart 2026).",
+          "Doet u het zelf, dan telt alleen materiaal van de ISDE-meldcodelijst, gekocht bij Kluswijs Asten-Heusden of Hubo XL Asten, en geen spouwmuurisolatie."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1492200.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR725227/2",
+        "geldig_vanaf": "2025-10-04",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de uitvoeringskosten",
+          "maximum": "met een maximum van tot € 1.800,00 per woning",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.492.200,00.",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijke ISDE-regeling."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie Lokale Aanpak Isolatie gemeente Asten 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR725227/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

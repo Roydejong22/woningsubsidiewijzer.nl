@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "voerendaal",
+  "url": "/kozijnen-glas/voerendaal/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Voerendaal (2026)",
+  "meta_description": "Subsidie tot € 2.300 voor kozijnen en glas via de gemeente Voerendaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Voerendaal",
+      "url": "/kozijnen-glas/voerendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Voerendaal",
+      "url": "/gemeente/voerendaal/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voerendaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voerendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voerendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voerendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Beekdaelen",
+        "url": "/kozijnen-glas/beekdaelen/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/kozijnen-glas/gulpen-wittem/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/kozijnen-glas/heerlen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/kozijnen-glas/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/kozijnen-glas/simpelveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Voerendaal",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Voerendaal heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 832,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758520",
+        "titel": "Subsidieverordening Lokale Aanpak Isolatie gemeente Voerendaal 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 2300.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Voerendaal (geen appartement). De woning is slecht geïsoleerd, gebouwd vóór 1992 en had op 1 januari 2022 een WOZ-waarde onder € 370.000.",
+          "U krijgt 70% van de kosten: maximaal € 1.300 voor de eerste maatregel en € 1.000 voor de tweede. Samen is dat hoogstens € 2.300 voor isolatie en glas, voor maximaal twee maatregelen.",
+          "Ontving u van de gemeente de energietoeslag 2023? Dan is het 100% tot maximaal € 10.000, maar u kunt alleen tot en met 31 augustus 2027 aanvragen.",
+          "U heeft vooraf een energiebespaarplan van WoonWijzerWinkel Limburg nodig en vraagt aan voordat het werk is uitgevoerd.",
+          "Een bouwbedrijf voert het werk uit; zelf doen telt niet. U levert bij de aanvraag een ondertekende offerte en de opdracht aan het bedrijf in."
+        ],
+        "startdatum": null,
+        "deadline": "2028-08-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758520/1",
+        "geldig_vanaf": "2026-03-13",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "70% van de daadwerkelijke kosten voor één isolatiemaatregel",
+          "maximum": "niet meer dan € 2.300 kan bedragen",
+          "deadline": "tot en met 31 augustus 2028 voor doelgroep A",
+          "stapelen": "De toegekende subsidie mag er niet toe leiden dat meer dan 100% van de investering in de isolatiemaatregel(en) en een eventuele ventilatiemaatregel wordt gesubsidieerd door een stapeling met andere gemeentelijke, provinciale en landelijke subsidies."
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 2.300",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 7,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Lokale Aanpak Isolatie gemeente Voerendaal 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758520/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "oss",
+  "url": "/gemeente/oss/",
+  "meta_title": "Subsidie verduurzaming gemeente Oss (2026)",
+  "meta_description": "Subsidie van de gemeente Oss voor: monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Oss",
+      "url": "/gemeente/oss/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oss/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oss/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oss/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oss/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oss/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oss/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Maas en Waal",
+        "url": "/gemeente/west-maas-en-waal/"
+      },
+      {
+        "naam": "Maashorst",
+        "url": "/gemeente/maashorst/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/gemeente/s-hertogenbosch/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/gemeente/wijchen/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/gemeente/maasdriel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Oss",
+    "cbs_code": "GM0828",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/oss/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oss/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oss/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oss/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oss/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/oss/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

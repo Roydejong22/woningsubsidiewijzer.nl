@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "roermond",
+  "url": "/zonnepanelen/roermond/",
+  "meta_title": "Zonnepanelensubsidie gemeente Roermond (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Roermond: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Roermond",
+      "url": "/zonnepanelen/roermond/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Roermond",
+      "url": "/gemeente/roermond/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/roermond/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/roermond/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/roermond/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/roermond/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/roermond/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roerdalen",
+        "url": "/zonnepanelen/roerdalen/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/zonnepanelen/leudal/"
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/zonnepanelen/maasgouw/"
+      },
+      {
+        "naam": "Beesel",
+        "url": "/zonnepanelen/beesel/"
+      },
+      {
+        "naam": "Echt-Susteren",
+        "url": "/zonnepanelen/echt-susteren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Roermond",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Roermond nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 33.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 41.5
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 48.4
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 57.2
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 71.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "scherpenzeel",
+  "url": "/thuisbatterij/scherpenzeel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Scherpenzeel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Scherpenzeel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Scherpenzeel",
+      "url": "/thuisbatterij/scherpenzeel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Scherpenzeel",
+      "url": "/gemeente/scherpenzeel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/scherpenzeel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/scherpenzeel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/scherpenzeel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/scherpenzeel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/scherpenzeel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/thuisbatterij/woudenberg/"
+      },
+      {
+        "naam": "Renswoude",
+        "url": "/thuisbatterij/renswoude/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/thuisbatterij/barneveld/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/thuisbatterij/leusden/"
+      },
+      {
+        "naam": "Veenendaal",
+        "url": "/thuisbatterij/veenendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Scherpenzeel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Scherpenzeel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 24.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 32.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 45.0
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 50.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 72.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

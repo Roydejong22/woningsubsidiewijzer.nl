@@ -1,0 +1,285 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "pekela",
+  "url": "/warmtepomp/pekela/",
+  "meta_title": "Warmtepompsubsidie gemeente Pekela (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor warmtepomp via de gemeente Pekela. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Pekela",
+      "url": "/warmtepomp/pekela/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Pekela",
+      "url": "/gemeente/pekela/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/pekela/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/pekela/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/pekela/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/pekela/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/pekela/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/warmtepomp/stadskanaal/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/warmtepomp/veendam/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/warmtepomp/westerwolde/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/warmtepomp/oldambt/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/warmtepomp/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Pekela",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Pekela heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1546,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757215",
+        "titel": "Verordening subsidies aardgasbesparing in de gemeente Pekela",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 5000.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in de gemeente Pekela en een natuurlijk persoon.",
+          "De woning moet zijn aangemeld voor het project 'Pekela geeft gas!'.",
+          "De maatregel moet in aanmerking komen voor de ISDE-subsidie.",
+          "Bij de aanvraag voegt u de factuur van de installateur en de ISDE-beschikking van RVO.",
+          "Het bedrag van maximaal € 5.000 geldt per adres; aanvragen worden behandeld op volgorde van binnenkomst."
+        ],
+        "startdatum": "2026-03-01",
+        "deadline": "2035-12-31",
+        "subsidieplafond": 1250000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757215/1",
+        "geldig_vanaf": "2026-02-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "voor de aanschaf van een (hybride) warmtepomp (en waarvoor een ISDE-subsidie kan worden verkregen), € 5000,-",
+          "maximum": "Per adres is er maximaal recht op € 5.000,- subsidie",
+          "startdatum": "De subsidieaanvraag kan worden ingediend vanaf 1 maart 2026 tot en met 31 december 2035.",
+          "deadline": "De subsidieaanvraag kan worden ingediend vanaf 1 maart 2026 tot en met 31 december 2035.",
+          "subsidieplafond": "Het maximaal voor subsidie beschikbare bedrag bedraagt € 1.250.000,-",
+          "stapelen": "De hoogtes van de subsidies vanuit het project “Pekela geeft gas!” zijn gekoppeld aan de hoogtes van de ISDE-subsidies vanuit het Rijk."
+        },
+        "bedrag_tekst": "€ 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1547,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR684074",
+        "titel": "Verordening subsidies aardgasbesparing in Boven Pekela en Doorsneebuurt in de gemeente Pekela",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "Uw woning staat in Boven Pekela of Doorsneebuurt (projectgebied) en is aangemeld voor 'Pekela geeft gas!'.",
+          "U bent eigenaar van de woning (natuurlijk persoon) op het moment van aanvraag.",
+          "De maatregel moet in aanmerking komen voor ISDE-subsidie; de hoogte is gekoppeld aan de ISDE-subsidie.",
+          "Voor een (hybride) warmtepomp is het maximum € 2.500; voor een volledig elektrische warmtepomp € 5.000.",
+          "Per adres is maximaal € 5.000 beschikbaar; aanvragen met facturen van de installateur, op volgorde van binnenkomst."
+        ],
+        "startdatum": "2022-11-01",
+        "deadline": "2026-12-31",
+        "subsidieplafond": 1250000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR684074/1",
+        "geldig_vanaf": "2022-11-16",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het maximum te verstrekken bedrag is € 5.000,-",
+          "startdatum": "vanaf 1 november 2022 tot en met 31 december 2026",
+          "deadline": "vanaf 1 november 2022 tot en met 31 december 2026",
+          "subsidieplafond": "Het maximaal voor subsidie beschikbare bedrag bedraagt € 1.250.000,-",
+          "stapelen": "De hoogtes van de subsidies vanuit het project “Pekela geeft gas!” zijn gekoppeld aan de hoogtes van de ISDE-subsidies vanuit het Rijk."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 694,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR715878",
+        "titel": "Subsidieregeling energiebesparing en isolatie woningen van eigenaar-bewoners gemeente Pekela",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1750.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in de gemeente Pekela. U vraagt minstens 4 weken vóór de start aan, en vóór aanschaf of installatie.",
+          "Zonnepanelen, warmtepomp en andere maatregelen uit bijlage 1: inkomen maximaal 125% van het minimumloon (of een schuldregeling), woning van vóór 1994. Aanvragen kon tot en met 31 december 2024.",
+          "Isolatie en isolatieglas (bijlage 2): WOZ-waarde in peiljaar 2023 maximaal € 249.000. Aanvragen kon tot en met 30 juni 2026.",
+          "Voor die isolatiesubsidie heeft de woning energielabel D, E, F of G, of zonder label minstens 2 slecht geïsoleerde bouwdelen.",
+          "De maximaal € 1.750 geldt per woning per onderdeel, niet per maatregel. Wie de inkomensregeling gebruikte, kan ook de isolatiesubsidie gebruiken."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 650000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR715878/1",
+        "geldig_vanaf": "2024-01-21",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "De subsidie als bedoeld in artikel 3, eerste lid, aanhef en onderdeel a bedraagt maximaal € 1.750 per woning.",
+          "deadline": "Een aanvraag kan uiterlijk 30 juni 2026 worden ingediend voor een subsidie als bedoeld in artikel 3, eerste lid, aanhef en onderdeel b.",
+          "subsidieplafond": "Het budget voor de subsidie als bedoeld in artikel 3, eerste lid, aanhef en onderdeel b bedraagt € 650.000 voor de periode 1 januari 2023 tot en met 31 december 2026."
+        },
+        "bedrag_tekst": "maximaal € 1.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening subsidies aardgasbesparing in de gemeente Pekela",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757215/1"
+      },
+      {
+        "titel": "Verordening subsidies aardgasbesparing in Boven Pekela en Doorsneebuurt in de gemeente Pekela",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR684074/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparing en isolatie woningen van eigenaar-bewoners gemeente Pekela",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR715878/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

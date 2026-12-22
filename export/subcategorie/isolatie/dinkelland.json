@@ -1,0 +1,395 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dinkelland",
+  "url": "/isolatie/dinkelland/",
+  "meta_title": "Isolatiesubsidie gemeente Dinkelland (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Dinkelland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Dinkelland",
+      "url": "/isolatie/dinkelland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dinkelland",
+      "url": "/gemeente/dinkelland/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dinkelland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dinkelland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dinkelland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dinkelland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tubbergen",
+        "url": "/isolatie/tubbergen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/isolatie/losser/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/isolatie/oldenzaal/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/isolatie/hengelo/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/isolatie/enschede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Dinkelland",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Dinkelland heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 968,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762272",
+        "titel": "Subsidieregeling isolatie eigen woningen (lagere prijssegment) gemeente Dinkelland (aangepast)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar van een koopwoning in Dinkelland die uw hoofdverblijf is of dat direct na de renovatie wordt. De WOZ-waarde ligt onder €477.000 (peildatum 2024).",
+          "Uw woning is slecht geïsoleerd: energielabel D tot en met G, of een vergelijkbare staat (zoals bouwjaar 1992 of ouder) met minstens twee slecht geïsoleerde bouwdelen.",
+          "Een bouwbedrijf voert het werk uit. U gebruikt geen andere gemeentelijke isolatiesubsidie voor dezelfde woning.",
+          "U vraagt minimaal vier weken vóór de start aan met een offerte, of binnen 26 weken na uitvoering met factuur, betaalbewijs en foto's.",
+          "Per m2: gevel €20,25, spouw €5,25, dak €16,25, zoldervloer €4, vloer €5,50, bodem €3, HR++ glas €25, triple glas €111, panelen €10 of €45, deuren €25 of €111. Er gelden minimale en maximale oppervlaktes; voor biobased isolatie is er een bonus."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2028-10-01",
+        "subsidieplafond": 157000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762272/1",
+        "geldig_vanaf": "2026-06-02",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag bedraagt € 750,- per woning.",
+          "startdatum": "Deze regeling treedt in werking vanaf 1-1-2026",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 1 oktober 2028 of totdat het subsidieplafond is bereikt.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 157.000",
+          "stapelen": "de aanvrager gebruik maakt van een andere gemeentelijke isolatiesubsidieregeling voor dezelfde woning;"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 970,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768115",
+        "titel": "Subsidieregeling Doe-het-zelf aanpak isolatie gemeente Dinkelland 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen, slecht geïsoleerde grondgebonden woning in Dinkelland (bijvoorbeeld energielabel D t/m G), met een WOZ-waarde onder €429.300 (peildatum 2022).",
+          "U brengt de isolatie zelf aan op een slecht geïsoleerd deel: voorzetwand, vloer, bodem, dak (binnenkant) of zolder/vliering.",
+          "U krijgt een kadokaart voor isolatiemateriaal; vraag die online aan met de unieke woningcode uit de brief van de gemeente.",
+          "Het maximum is €1500, of €2000 bij natuurlijk (biobased) isolatiemateriaal.",
+          "U levert foto's aan van vóór en na het isoleren. U kiest tussen vloer- óf bodemisolatie en tussen dak- óf zolder/vlieringisolatie."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 176891.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768115/1",
+        "geldig_vanaf": "2026-10-23",
+        "geldig_tot": "2027-06-30",
+        "citaten": {
+          "maximum": "Eigenaar-bewoners kunnen voor maximaal €1500 aan subsidie aanvragen voor normale isolatiematerialen",
+          "subsidieplafond": "Het subsidieplafond wordt vastgesteld op: € 176.891",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten;"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 971,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762271",
+        "titel": "Gemeentelijke subsidieregeling isolatie eigen woningen gemeente Dinkelland (aangepast)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bezit de woning en woont er zelf (of direct na de renovatie); nieuwbouw, uitbouw en bijgebouwen tellen niet mee.",
+          "Een bouwbedrijf voert het werk uit, vanaf 1-1-2026; u vraagt vooraf aan (minimaal 4 weken, met offerte) of binnen 26 weken na uitvoering.",
+          "Isolatie per m2: gevel € 20,25, spouw € 5,25, dak € 16,25, zolder/vliering € 4, vloer € 5,50, bodem € 3; bij biobased materiaal is een extra bonus mogelijk.",
+          "Glas per m2: HR++ € 25, triple € 111 (met nieuwe isolerende kozijnen); panelen € 10 of € 45 en deuren € 25 of € 111, alleen samen met HR++ of triple glas.",
+          "Er gelden minimale en maximale oppervlaktes en isolatiewaarden; maximaal € 750 per woning in totaal."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2028-10-01",
+        "subsidieplafond": 66500.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762271/1",
+        "geldig_vanaf": "2026-06-02",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag bedraagt € 750,- per woning.",
+          "startdatum": "Deze regeling treedt in werking vanaf 1-1-2026",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 1 oktober 2028 of totdat het subsidieplafond is bereikt.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 66.500",
+          "stapelen": "de aanvrager gebruik maakt van een andere gemeentelijke isolatiesubsidieregeling voor dezelfde woning;"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1723,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR636655",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Dinkelland houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 10000.0,
+        "voorwaarden": [
+          "Dit is geen subsidie maar een teruggave van een deel van de leges (kosten) van uw omgevingsvergunning.",
+          "U heeft voor de maatregel een omgevingsvergunning nodig; vergunningsvrije maatregelen komen niet in aanmerking.",
+          "De teruggave volgt pas na gereedmelding en controle door de gemeente; u vraagt deze aan binnen zes weken na realisatie.",
+          "Voor een warmtepomp geldt de teruggave alleen voor een buitenunit met maximaal 40 dB geluid.",
+          "Alleen voor vergunningaanvragen die zijn ingediend van 1 januari 2020 tot en met 31 december 2020."
+        ],
+        "startdatum": "2020-01-01",
+        "deadline": "2020-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR636655/1",
+        "geldig_vanaf": "2020-02-04",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "50 %",
+          "maximum": "€ 10.000,--",
+          "startdatum": "in de periode vanaf 1 januari 2020 tot en met 31 december 2020 worden ingediend",
+          "deadline": "in de periode vanaf 1 januari 2020 tot en met 31 december 2020 worden ingediend"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 10.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1120,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR679264",
+        "titel": "Uitvoeringsbesluit subsidies Overijssel 2022",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 450.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning. Het adres staat op de provinciale meervleermuislijst, of u toont aan dat er meervleermuizen in de woning zijn.",
+          "U voert alle geadviseerde maatregelen uit, inclusief een verblijf voor meervleermuizen. Alleen isoleren komt niet in aanmerking.",
+          "Vraag vóór uw aanvraag een bezoek van de bouwkundig adviseur van de provincie aan (kan vanaf 1 november 2026).",
+          "De totale subsidie is maximaal € 15.000, waarvan hooguit € 450 voor isolatie. Per kraamkolonie krijgt alleen de eerste aanvrager subsidie.",
+          "Laat het werk buiten 1 april tot 31 juli uitvoeren, binnen 24 maanden na toekenning."
+        ],
+        "startdatum": "2027-05-03",
+        "deadline": "2027-05-28",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR679264/55",
+        "geldig_vanaf": "2026-11-24",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie voor realisatie van het kraamverblijf en na-isolatie van de woning is maximaal 100% van de subsidiabele kosten",
+          "maximum": "Hiervan is maximaal € 450,- voor na-isolatie van de woning.",
+          "startdatum": "De aanvraag kan ingediend worden vanaf 3 mei 2027 9.00 uur en moet uiterlijk 28 mei 2027 vóór 17.00 uur ontvangen zijn.",
+          "deadline": "De aanvraag kan ingediend worden vanaf 3 mei 2027 9.00 uur en moet uiterlijk 28 mei 2027 vóór 17.00 uur ontvangen zijn.",
+          "stapelen": "Voor dezelfde activiteiten of kosten wordt niet meer dan één keer subsidie verleend."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 450",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie eigen woningen (lagere prijssegment) gemeente Dinkelland (aangepast)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762272/1"
+      },
+      {
+        "titel": "Subsidieregeling Doe-het-zelf aanpak isolatie gemeente Dinkelland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768115/1"
+      },
+      {
+        "titel": "Gemeentelijke subsidieregeling isolatie eigen woningen gemeente Dinkelland (aangepast)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762271/1"
+      },
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Dinkelland houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR636655/1"
+      },
+      {
+        "titel": "Uitvoeringsbesluit subsidies Overijssel 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR679264/55"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

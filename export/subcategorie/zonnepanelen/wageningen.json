@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wageningen",
+  "url": "/zonnepanelen/wageningen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Wageningen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Wageningen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Wageningen",
+      "url": "/zonnepanelen/wageningen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wageningen",
+      "url": "/gemeente/wageningen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wageningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wageningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wageningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wageningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wageningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ede",
+        "url": "/zonnepanelen/ede/"
+      },
+      {
+        "naam": "Rhenen",
+        "url": "/zonnepanelen/rhenen/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/zonnepanelen/renkum/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/zonnepanelen/overbetuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Wageningen",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Wageningen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 8.3
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 11.5
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 16.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 17.6
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 19.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

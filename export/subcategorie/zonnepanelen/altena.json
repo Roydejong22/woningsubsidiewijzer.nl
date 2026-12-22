@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "altena",
+  "url": "/zonnepanelen/altena/",
+  "meta_title": "Zonnepanelensubsidie gemeente Altena (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Altena: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Altena",
+      "url": "/zonnepanelen/altena/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Altena",
+      "url": "/gemeente/altena/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/altena/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/altena/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/altena/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/altena/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/altena/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drimmelen",
+        "url": "/zonnepanelen/drimmelen/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/zonnepanelen/dordrecht/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/zonnepanelen/zaltbommel/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/zonnepanelen/waalwijk/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/zonnepanelen/geertruidenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Altena",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Altena nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 14.0
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 29.5
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 43.0
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 47.2
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 47.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

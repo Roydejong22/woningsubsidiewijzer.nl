@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "midden-delfland",
+  "url": "/gemeente/midden-delfland/",
+  "meta_title": "Subsidie verduurzaming gemeente Midden-Delfland (2026)",
+  "meta_description": "Subsidie van de gemeente Midden-Delfland voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Midden-Delfland",
+      "url": "/gemeente/midden-delfland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/midden-delfland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/midden-delfland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/midden-delfland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/midden-delfland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/midden-delfland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/midden-delfland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Westland",
+        "url": "/gemeente/westland/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/gemeente/delft/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/gemeente/maassluis/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/gemeente/schiedam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Midden-Delfland",
+    "cbs_code": "GM1842",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/midden-delfland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 1.000, maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/midden-delfland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/midden-delfland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 1.000, maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/midden-delfland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/midden-delfland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/midden-delfland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 2.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

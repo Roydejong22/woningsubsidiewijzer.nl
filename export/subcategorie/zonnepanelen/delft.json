@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "delft",
+  "url": "/zonnepanelen/delft/",
+  "meta_title": "Zonnepanelensubsidie gemeente Delft (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Delft: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Delft",
+      "url": "/zonnepanelen/delft/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Delft",
+      "url": "/gemeente/delft/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/delft/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/delft/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/delft/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/delft/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/delft/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Delfland",
+        "url": "/zonnepanelen/midden-delfland/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/zonnepanelen/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/zonnepanelen/rijswijk/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Delft",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Delft nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 8.9
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 16.6
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 33.8
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 47.1
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 50.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

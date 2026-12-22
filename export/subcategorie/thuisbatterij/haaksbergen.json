@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "haaksbergen",
+  "url": "/thuisbatterij/haaksbergen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Haaksbergen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Haaksbergen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Haaksbergen",
+      "url": "/thuisbatterij/haaksbergen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Haaksbergen",
+      "url": "/gemeente/haaksbergen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/haaksbergen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/haaksbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/haaksbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/haaksbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/haaksbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berkelland",
+        "url": "/thuisbatterij/berkelland/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/thuisbatterij/enschede/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/thuisbatterij/hof-van-twente/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/thuisbatterij/hengelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/thuisbatterij/borne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Haaksbergen",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Haaksbergen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 35.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 44.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 75.8
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 97.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 114.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,187 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "valkenburg-aan-de-geul",
+  "url": "/warmtepomp/valkenburg-aan-de-geul/",
+  "meta_title": "Warmtepompsubsidie gemeente Valkenburg aan de Geul (2026)",
+  "meta_description": "Subsidie voor warmtepomp in Valkenburg aan de Geul: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Valkenburg aan de Geul",
+      "url": "/warmtepomp/valkenburg-aan-de-geul/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Valkenburg aan de Geul",
+      "url": "/gemeente/valkenburg-aan-de-geul/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/valkenburg-aan-de-geul/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/warmtepomp/eijsden-margraten/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/warmtepomp/beekdaelen/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/warmtepomp/voerendaal/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/warmtepomp/meerssen/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/warmtepomp/gulpen-wittem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Valkenburg aan de Geul",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor warmtepomp in Valkenburg aan de Geul nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/warmtepomp/beek/",
+        "afstand_km": 7.9
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/warmtepomp/simpelveld/",
+        "afstand_km": 12.0
+      },
+      {
+        "naam": "Roermond",
+        "url": "/warmtepomp/roermond/",
+        "afstand_km": 40.1
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/warmtepomp/bergeijk/",
+        "afstand_km": 60.4
+      },
+      {
+        "naam": "Venlo",
+        "url": "/warmtepomp/venlo/",
+        "afstand_km": 63.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

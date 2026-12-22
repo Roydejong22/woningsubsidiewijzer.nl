@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "epe",
+  "url": "/gemeente/epe/",
+  "meta_title": "Subsidie verduurzaming gemeente Epe (2026)",
+  "meta_description": "Subsidie van de gemeente Epe voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Epe",
+      "url": "/gemeente/epe/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/epe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/epe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/epe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/epe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/epe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/epe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Apeldoorn",
+        "url": "/gemeente/apeldoorn/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/gemeente/nunspeet/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/gemeente/heerde/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/gemeente/voorst/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/gemeente/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Epe",
+    "cbs_code": "GM0232",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/epe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/epe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/epe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/epe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/epe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/epe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 7.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

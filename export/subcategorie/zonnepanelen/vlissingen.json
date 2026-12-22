@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vlissingen",
+  "url": "/zonnepanelen/vlissingen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Vlissingen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Vlissingen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Vlissingen",
+      "url": "/zonnepanelen/vlissingen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vlissingen",
+      "url": "/gemeente/vlissingen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vlissingen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/vlissingen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/vlissingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vlissingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vlissingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/"
+      },
+      {
+        "naam": "Sluis",
+        "url": "/zonnepanelen/sluis/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/zonnepanelen/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Vlissingen",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Vlissingen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/",
+        "afstand_km": 5.0
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/zonnepanelen/terneuzen/",
+        "afstand_km": 24.9
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 31.9
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 34.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

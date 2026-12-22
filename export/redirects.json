@@ -1,0 +1,3677 @@
+[
+  {
+    "van": "/gemeente/aalburg/",
+    "naar": "/gemeente/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/aalburg/",
+    "naar": "/isolatie/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/aalburg/",
+    "naar": "/zonnepanelen/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/aalburg/",
+    "naar": "/kozijnen-glas/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/aalburg/",
+    "naar": "/thuisbatterij/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/aalburg/",
+    "naar": "/warmtepomp/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/aalburg/",
+    "naar": "/monument/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/werkendam/",
+    "naar": "/gemeente/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/werkendam/",
+    "naar": "/isolatie/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/werkendam/",
+    "naar": "/zonnepanelen/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/werkendam/",
+    "naar": "/kozijnen-glas/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/werkendam/",
+    "naar": "/thuisbatterij/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/werkendam/",
+    "naar": "/warmtepomp/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/werkendam/",
+    "naar": "/monument/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/woudrichem/",
+    "naar": "/gemeente/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/woudrichem/",
+    "naar": "/isolatie/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/woudrichem/",
+    "naar": "/zonnepanelen/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/woudrichem/",
+    "naar": "/kozijnen-glas/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/woudrichem/",
+    "naar": "/thuisbatterij/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/woudrichem/",
+    "naar": "/warmtepomp/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/woudrichem/",
+    "naar": "/monument/altena/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/weesp/",
+    "naar": "/gemeente/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/weesp/",
+    "naar": "/isolatie/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/weesp/",
+    "naar": "/zonnepanelen/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/weesp/",
+    "naar": "/kozijnen-glas/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/weesp/",
+    "naar": "/thuisbatterij/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/weesp/",
+    "naar": "/warmtepomp/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/weesp/",
+    "naar": "/monument/amsterdam/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/beek-l/",
+    "naar": "/gemeente/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/beek-l/",
+    "naar": "/isolatie/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/beek-l/",
+    "naar": "/zonnepanelen/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/beek-l/",
+    "naar": "/kozijnen-glas/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/beek-l/",
+    "naar": "/thuisbatterij/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/beek-l/",
+    "naar": "/warmtepomp/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/beek-l/",
+    "naar": "/monument/beek/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/onderbanken/",
+    "naar": "/gemeente/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/onderbanken/",
+    "naar": "/isolatie/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/onderbanken/",
+    "naar": "/zonnepanelen/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/onderbanken/",
+    "naar": "/kozijnen-glas/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/onderbanken/",
+    "naar": "/thuisbatterij/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/onderbanken/",
+    "naar": "/warmtepomp/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/onderbanken/",
+    "naar": "/monument/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/nuth/",
+    "naar": "/gemeente/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/nuth/",
+    "naar": "/isolatie/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/nuth/",
+    "naar": "/zonnepanelen/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/nuth/",
+    "naar": "/kozijnen-glas/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/nuth/",
+    "naar": "/thuisbatterij/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/nuth/",
+    "naar": "/warmtepomp/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/nuth/",
+    "naar": "/monument/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/schinnen/",
+    "naar": "/gemeente/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/schinnen/",
+    "naar": "/isolatie/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/schinnen/",
+    "naar": "/zonnepanelen/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/schinnen/",
+    "naar": "/kozijnen-glas/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/schinnen/",
+    "naar": "/thuisbatterij/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/schinnen/",
+    "naar": "/warmtepomp/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/schinnen/",
+    "naar": "/monument/beekdaelen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/bergen-l/",
+    "naar": "/gemeente/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/bergen-l/",
+    "naar": "/isolatie/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/bergen-l/",
+    "naar": "/zonnepanelen/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/bergen-l/",
+    "naar": "/kozijnen-glas/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/bergen-l/",
+    "naar": "/thuisbatterij/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/bergen-l/",
+    "naar": "/warmtepomp/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/bergen-l/",
+    "naar": "/monument/bergen-li/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/s-gravenhage/",
+    "naar": "/gemeente/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/s-gravenhage/",
+    "naar": "/isolatie/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/s-gravenhage/",
+    "naar": "/zonnepanelen/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/s-gravenhage/",
+    "naar": "/kozijnen-glas/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/s-gravenhage/",
+    "naar": "/thuisbatterij/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/s-gravenhage/",
+    "naar": "/warmtepomp/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/s-gravenhage/",
+    "naar": "/monument/den-haag/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/heerhugowaard/",
+    "naar": "/gemeente/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/heerhugowaard/",
+    "naar": "/isolatie/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/heerhugowaard/",
+    "naar": "/zonnepanelen/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/heerhugowaard/",
+    "naar": "/kozijnen-glas/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/heerhugowaard/",
+    "naar": "/thuisbatterij/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/heerhugowaard/",
+    "naar": "/warmtepomp/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/heerhugowaard/",
+    "naar": "/monument/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/langedijk/",
+    "naar": "/gemeente/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/langedijk/",
+    "naar": "/isolatie/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/langedijk/",
+    "naar": "/zonnepanelen/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/langedijk/",
+    "naar": "/kozijnen-glas/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/langedijk/",
+    "naar": "/thuisbatterij/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/langedijk/",
+    "naar": "/warmtepomp/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/langedijk/",
+    "naar": "/monument/dijk-en-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/appingedam/",
+    "naar": "/gemeente/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/appingedam/",
+    "naar": "/isolatie/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/appingedam/",
+    "naar": "/zonnepanelen/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/appingedam/",
+    "naar": "/kozijnen-glas/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/appingedam/",
+    "naar": "/thuisbatterij/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/appingedam/",
+    "naar": "/warmtepomp/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/appingedam/",
+    "naar": "/monument/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/delfzijl/",
+    "naar": "/gemeente/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/delfzijl/",
+    "naar": "/isolatie/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/delfzijl/",
+    "naar": "/zonnepanelen/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/delfzijl/",
+    "naar": "/kozijnen-glas/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/delfzijl/",
+    "naar": "/thuisbatterij/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/delfzijl/",
+    "naar": "/warmtepomp/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/delfzijl/",
+    "naar": "/monument/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/loppersum/",
+    "naar": "/gemeente/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/loppersum/",
+    "naar": "/isolatie/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/loppersum/",
+    "naar": "/zonnepanelen/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/loppersum/",
+    "naar": "/kozijnen-glas/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/loppersum/",
+    "naar": "/thuisbatterij/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/loppersum/",
+    "naar": "/warmtepomp/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/loppersum/",
+    "naar": "/monument/eemsdelta/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/ten-boer/",
+    "naar": "/gemeente/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/ten-boer/",
+    "naar": "/isolatie/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/ten-boer/",
+    "naar": "/zonnepanelen/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/ten-boer/",
+    "naar": "/kozijnen-glas/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/ten-boer/",
+    "naar": "/thuisbatterij/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/ten-boer/",
+    "naar": "/warmtepomp/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/ten-boer/",
+    "naar": "/monument/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/haren/",
+    "naar": "/gemeente/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/haren/",
+    "naar": "/isolatie/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/haren/",
+    "naar": "/zonnepanelen/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/haren/",
+    "naar": "/kozijnen-glas/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/haren/",
+    "naar": "/thuisbatterij/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/haren/",
+    "naar": "/warmtepomp/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/haren/",
+    "naar": "/monument/groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/gemeente/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/isolatie/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/zonnepanelen/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/kozijnen-glas/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/thuisbatterij/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/warmtepomp/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/haarlemmerliede-en-spaarnwoude/",
+    "naar": "/monument/haarlemmermeer/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/hengelo-o/",
+    "naar": "/gemeente/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/hengelo-o/",
+    "naar": "/isolatie/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/hengelo-o/",
+    "naar": "/zonnepanelen/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/hengelo-o/",
+    "naar": "/kozijnen-glas/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/hengelo-o/",
+    "naar": "/thuisbatterij/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/hengelo-o/",
+    "naar": "/warmtepomp/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/hengelo-o/",
+    "naar": "/monument/hengelo/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/bedum/",
+    "naar": "/gemeente/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/bedum/",
+    "naar": "/isolatie/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/bedum/",
+    "naar": "/zonnepanelen/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/bedum/",
+    "naar": "/kozijnen-glas/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/bedum/",
+    "naar": "/thuisbatterij/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/bedum/",
+    "naar": "/warmtepomp/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/bedum/",
+    "naar": "/monument/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/winsum/",
+    "naar": "/gemeente/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/isolatie/winsum/",
+    "naar": "/isolatie/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/zonnepanelen/winsum/",
+    "naar": "/zonnepanelen/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/kozijnen-glas/winsum/",
+    "naar": "/kozijnen-glas/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/thuisbatterij/winsum/",
+    "naar": "/thuisbatterij/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/warmtepomp/winsum/",
+    "naar": "/warmtepomp/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/monument/winsum/",
+    "naar": "/monument/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": true
+  },
+  {
+    "van": "/gemeente/eemsmond/",
+    "naar": "/gemeente/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/eemsmond/",
+    "naar": "/isolatie/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/eemsmond/",
+    "naar": "/zonnepanelen/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/eemsmond/",
+    "naar": "/kozijnen-glas/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/eemsmond/",
+    "naar": "/thuisbatterij/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/eemsmond/",
+    "naar": "/warmtepomp/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/eemsmond/",
+    "naar": "/monument/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/de-marne/",
+    "naar": "/gemeente/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/de-marne/",
+    "naar": "/isolatie/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/de-marne/",
+    "naar": "/zonnepanelen/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/de-marne/",
+    "naar": "/kozijnen-glas/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/de-marne/",
+    "naar": "/thuisbatterij/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/de-marne/",
+    "naar": "/warmtepomp/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/de-marne/",
+    "naar": "/monument/het-hogeland/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/oud-beijerland/",
+    "naar": "/gemeente/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/oud-beijerland/",
+    "naar": "/isolatie/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/oud-beijerland/",
+    "naar": "/zonnepanelen/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/oud-beijerland/",
+    "naar": "/kozijnen-glas/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/oud-beijerland/",
+    "naar": "/thuisbatterij/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/oud-beijerland/",
+    "naar": "/warmtepomp/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/oud-beijerland/",
+    "naar": "/monument/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/binnenmaas/",
+    "naar": "/gemeente/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/binnenmaas/",
+    "naar": "/isolatie/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/binnenmaas/",
+    "naar": "/zonnepanelen/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/binnenmaas/",
+    "naar": "/kozijnen-glas/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/binnenmaas/",
+    "naar": "/thuisbatterij/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/binnenmaas/",
+    "naar": "/warmtepomp/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/binnenmaas/",
+    "naar": "/monument/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/korendijk/",
+    "naar": "/gemeente/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/korendijk/",
+    "naar": "/isolatie/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/korendijk/",
+    "naar": "/zonnepanelen/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/korendijk/",
+    "naar": "/kozijnen-glas/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/korendijk/",
+    "naar": "/thuisbatterij/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/korendijk/",
+    "naar": "/warmtepomp/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/korendijk/",
+    "naar": "/monument/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/cromstrijen/",
+    "naar": "/gemeente/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/cromstrijen/",
+    "naar": "/isolatie/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/cromstrijen/",
+    "naar": "/zonnepanelen/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/cromstrijen/",
+    "naar": "/kozijnen-glas/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/cromstrijen/",
+    "naar": "/thuisbatterij/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/cromstrijen/",
+    "naar": "/warmtepomp/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/cromstrijen/",
+    "naar": "/monument/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/strijen/",
+    "naar": "/gemeente/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/strijen/",
+    "naar": "/isolatie/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/strijen/",
+    "naar": "/zonnepanelen/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/strijen/",
+    "naar": "/kozijnen-glas/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/strijen/",
+    "naar": "/thuisbatterij/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/strijen/",
+    "naar": "/warmtepomp/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/strijen/",
+    "naar": "/monument/hoeksche-waard/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/boxmeer/",
+    "naar": "/gemeente/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/boxmeer/",
+    "naar": "/isolatie/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/boxmeer/",
+    "naar": "/zonnepanelen/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/boxmeer/",
+    "naar": "/kozijnen-glas/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/boxmeer/",
+    "naar": "/thuisbatterij/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/boxmeer/",
+    "naar": "/warmtepomp/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/boxmeer/",
+    "naar": "/monument/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/grave/",
+    "naar": "/gemeente/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/grave/",
+    "naar": "/isolatie/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/grave/",
+    "naar": "/zonnepanelen/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/grave/",
+    "naar": "/kozijnen-glas/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/grave/",
+    "naar": "/thuisbatterij/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/grave/",
+    "naar": "/warmtepomp/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/grave/",
+    "naar": "/monument/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/mill-en-sint-hubert/",
+    "naar": "/gemeente/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/mill-en-sint-hubert/",
+    "naar": "/isolatie/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/mill-en-sint-hubert/",
+    "naar": "/zonnepanelen/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/mill-en-sint-hubert/",
+    "naar": "/kozijnen-glas/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/mill-en-sint-hubert/",
+    "naar": "/thuisbatterij/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/mill-en-sint-hubert/",
+    "naar": "/warmtepomp/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/mill-en-sint-hubert/",
+    "naar": "/monument/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/cuijk/",
+    "naar": "/gemeente/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/cuijk/",
+    "naar": "/isolatie/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/cuijk/",
+    "naar": "/zonnepanelen/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/cuijk/",
+    "naar": "/kozijnen-glas/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/cuijk/",
+    "naar": "/thuisbatterij/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/cuijk/",
+    "naar": "/warmtepomp/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/cuijk/",
+    "naar": "/monument/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/sint-anthonis/",
+    "naar": "/gemeente/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/sint-anthonis/",
+    "naar": "/isolatie/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/sint-anthonis/",
+    "naar": "/zonnepanelen/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/sint-anthonis/",
+    "naar": "/kozijnen-glas/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/sint-anthonis/",
+    "naar": "/thuisbatterij/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/sint-anthonis/",
+    "naar": "/warmtepomp/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/sint-anthonis/",
+    "naar": "/monument/land-van-cuijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/laren-nh/",
+    "naar": "/gemeente/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/laren-nh/",
+    "naar": "/isolatie/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/laren-nh/",
+    "naar": "/zonnepanelen/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/laren-nh/",
+    "naar": "/kozijnen-glas/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/laren-nh/",
+    "naar": "/thuisbatterij/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/laren-nh/",
+    "naar": "/warmtepomp/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/laren-nh/",
+    "naar": "/monument/laren/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/leeuwarderadeel/",
+    "naar": "/gemeente/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/leeuwarderadeel/",
+    "naar": "/isolatie/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/leeuwarderadeel/",
+    "naar": "/zonnepanelen/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/leeuwarderadeel/",
+    "naar": "/kozijnen-glas/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/leeuwarderadeel/",
+    "naar": "/thuisbatterij/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/leeuwarderadeel/",
+    "naar": "/warmtepomp/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/leeuwarderadeel/",
+    "naar": "/monument/leeuwarden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/uden/",
+    "naar": "/gemeente/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/uden/",
+    "naar": "/isolatie/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/uden/",
+    "naar": "/zonnepanelen/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/uden/",
+    "naar": "/kozijnen-glas/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/uden/",
+    "naar": "/thuisbatterij/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/uden/",
+    "naar": "/warmtepomp/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/uden/",
+    "naar": "/monument/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/landerd/",
+    "naar": "/gemeente/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/landerd/",
+    "naar": "/isolatie/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/landerd/",
+    "naar": "/zonnepanelen/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/landerd/",
+    "naar": "/kozijnen-glas/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/landerd/",
+    "naar": "/thuisbatterij/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/landerd/",
+    "naar": "/warmtepomp/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/landerd/",
+    "naar": "/monument/maashorst/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/schijndel/",
+    "naar": "/gemeente/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/schijndel/",
+    "naar": "/isolatie/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/schijndel/",
+    "naar": "/zonnepanelen/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/schijndel/",
+    "naar": "/kozijnen-glas/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/schijndel/",
+    "naar": "/thuisbatterij/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/schijndel/",
+    "naar": "/warmtepomp/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/schijndel/",
+    "naar": "/monument/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/sint-oedenrode/",
+    "naar": "/gemeente/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/sint-oedenrode/",
+    "naar": "/isolatie/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/sint-oedenrode/",
+    "naar": "/zonnepanelen/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/sint-oedenrode/",
+    "naar": "/kozijnen-glas/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/sint-oedenrode/",
+    "naar": "/thuisbatterij/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/sint-oedenrode/",
+    "naar": "/warmtepomp/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/sint-oedenrode/",
+    "naar": "/monument/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/veghel/",
+    "naar": "/gemeente/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/veghel/",
+    "naar": "/isolatie/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/veghel/",
+    "naar": "/zonnepanelen/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/veghel/",
+    "naar": "/kozijnen-glas/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/veghel/",
+    "naar": "/thuisbatterij/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/veghel/",
+    "naar": "/warmtepomp/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/veghel/",
+    "naar": "/monument/meierijstad/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2016",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/middelburg-z/",
+    "naar": "/gemeente/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/middelburg-z/",
+    "naar": "/isolatie/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/middelburg-z/",
+    "naar": "/zonnepanelen/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/middelburg-z/",
+    "naar": "/kozijnen-glas/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/middelburg-z/",
+    "naar": "/thuisbatterij/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/middelburg-z/",
+    "naar": "/warmtepomp/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/middelburg-z/",
+    "naar": "/monument/middelburg/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/hoogezand-sappemeer/",
+    "naar": "/gemeente/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/hoogezand-sappemeer/",
+    "naar": "/isolatie/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/hoogezand-sappemeer/",
+    "naar": "/zonnepanelen/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/hoogezand-sappemeer/",
+    "naar": "/kozijnen-glas/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/hoogezand-sappemeer/",
+    "naar": "/thuisbatterij/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/hoogezand-sappemeer/",
+    "naar": "/warmtepomp/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/hoogezand-sappemeer/",
+    "naar": "/monument/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/slochteren/",
+    "naar": "/gemeente/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/slochteren/",
+    "naar": "/isolatie/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/slochteren/",
+    "naar": "/zonnepanelen/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/slochteren/",
+    "naar": "/kozijnen-glas/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/slochteren/",
+    "naar": "/thuisbatterij/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/slochteren/",
+    "naar": "/warmtepomp/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/slochteren/",
+    "naar": "/monument/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/menterwolde/",
+    "naar": "/gemeente/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/menterwolde/",
+    "naar": "/isolatie/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/menterwolde/",
+    "naar": "/zonnepanelen/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/menterwolde/",
+    "naar": "/kozijnen-glas/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/menterwolde/",
+    "naar": "/thuisbatterij/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/menterwolde/",
+    "naar": "/warmtepomp/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/menterwolde/",
+    "naar": "/monument/midden-groningen/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/giessenlanden/",
+    "naar": "/gemeente/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/giessenlanden/",
+    "naar": "/isolatie/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/giessenlanden/",
+    "naar": "/zonnepanelen/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/giessenlanden/",
+    "naar": "/kozijnen-glas/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/giessenlanden/",
+    "naar": "/thuisbatterij/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/giessenlanden/",
+    "naar": "/warmtepomp/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/giessenlanden/",
+    "naar": "/monument/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/molenwaard/",
+    "naar": "/gemeente/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/molenwaard/",
+    "naar": "/isolatie/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/molenwaard/",
+    "naar": "/zonnepanelen/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/molenwaard/",
+    "naar": "/kozijnen-glas/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/molenwaard/",
+    "naar": "/thuisbatterij/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/molenwaard/",
+    "naar": "/warmtepomp/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/molenwaard/",
+    "naar": "/monument/molenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/dongeradeel/",
+    "naar": "/gemeente/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/dongeradeel/",
+    "naar": "/isolatie/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/dongeradeel/",
+    "naar": "/zonnepanelen/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/dongeradeel/",
+    "naar": "/kozijnen-glas/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/dongeradeel/",
+    "naar": "/thuisbatterij/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/dongeradeel/",
+    "naar": "/warmtepomp/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/dongeradeel/",
+    "naar": "/monument/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/kollumerland-en-nieuwkruisland/",
+    "naar": "/gemeente/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/kollumerland-en-nieuwkruisland/",
+    "naar": "/isolatie/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/kollumerland-en-nieuwkruisland/",
+    "naar": "/zonnepanelen/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/kollumerland-en-nieuwkruisland/",
+    "naar": "/kozijnen-glas/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/kollumerland-en-nieuwkruisland/",
+    "naar": "/thuisbatterij/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/kollumerland-en-nieuwkruisland/",
+    "naar": "/warmtepomp/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/kollumerland-en-nieuwkruisland/",
+    "naar": "/monument/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/ferwerderadiel/",
+    "naar": "/gemeente/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/ferwerderadiel/",
+    "naar": "/isolatie/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/ferwerderadiel/",
+    "naar": "/zonnepanelen/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/ferwerderadiel/",
+    "naar": "/kozijnen-glas/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/ferwerderadiel/",
+    "naar": "/thuisbatterij/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/ferwerderadiel/",
+    "naar": "/warmtepomp/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/ferwerderadiel/",
+    "naar": "/monument/noardeast-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/noordwijkerhout/",
+    "naar": "/gemeente/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/noordwijkerhout/",
+    "naar": "/isolatie/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/noordwijkerhout/",
+    "naar": "/zonnepanelen/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/noordwijkerhout/",
+    "naar": "/kozijnen-glas/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/noordwijkerhout/",
+    "naar": "/thuisbatterij/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/noordwijkerhout/",
+    "naar": "/warmtepomp/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/noordwijkerhout/",
+    "naar": "/monument/noordwijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/beemster/",
+    "naar": "/gemeente/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/beemster/",
+    "naar": "/isolatie/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/beemster/",
+    "naar": "/zonnepanelen/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/beemster/",
+    "naar": "/kozijnen-glas/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/beemster/",
+    "naar": "/thuisbatterij/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/beemster/",
+    "naar": "/warmtepomp/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/beemster/",
+    "naar": "/monument/purmerend/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2021",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/rijswijk-zh/",
+    "naar": "/gemeente/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/rijswijk-zh/",
+    "naar": "/isolatie/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/rijswijk-zh/",
+    "naar": "/zonnepanelen/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/rijswijk-zh/",
+    "naar": "/kozijnen-glas/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/rijswijk-zh/",
+    "naar": "/thuisbatterij/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/rijswijk-zh/",
+    "naar": "/warmtepomp/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/rijswijk-zh/",
+    "naar": "/monument/rijswijk/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/den-bosch/",
+    "naar": "/gemeente/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/den-bosch/",
+    "naar": "/isolatie/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/den-bosch/",
+    "naar": "/zonnepanelen/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/den-bosch/",
+    "naar": "/kozijnen-glas/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/den-bosch/",
+    "naar": "/thuisbatterij/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/den-bosch/",
+    "naar": "/warmtepomp/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/den-bosch/",
+    "naar": "/monument/s-hertogenbosch/",
+    "status": 301,
+    "reden": "andere naam",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/stein-l/",
+    "naar": "/gemeente/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/stein-l/",
+    "naar": "/isolatie/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/stein-l/",
+    "naar": "/zonnepanelen/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/stein-l/",
+    "naar": "/kozijnen-glas/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/stein-l/",
+    "naar": "/thuisbatterij/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/stein-l/",
+    "naar": "/warmtepomp/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/stein-l/",
+    "naar": "/monument/stein/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2025",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/littenseradiel/",
+    "naar": "/gemeente/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/isolatie/littenseradiel/",
+    "naar": "/isolatie/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/zonnepanelen/littenseradiel/",
+    "naar": "/zonnepanelen/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/kozijnen-glas/littenseradiel/",
+    "naar": "/kozijnen-glas/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/thuisbatterij/littenseradiel/",
+    "naar": "/thuisbatterij/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/warmtepomp/littenseradiel/",
+    "naar": "/warmtepomp/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/monument/littenseradiel/",
+    "naar": "/monument/sudwest-fryslan/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": true
+  },
+  {
+    "van": "/gemeente/leerdam/",
+    "naar": "/gemeente/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/leerdam/",
+    "naar": "/isolatie/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/leerdam/",
+    "naar": "/zonnepanelen/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/leerdam/",
+    "naar": "/kozijnen-glas/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/leerdam/",
+    "naar": "/thuisbatterij/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/leerdam/",
+    "naar": "/warmtepomp/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/leerdam/",
+    "naar": "/monument/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/vianen/",
+    "naar": "/gemeente/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/vianen/",
+    "naar": "/isolatie/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/vianen/",
+    "naar": "/zonnepanelen/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/vianen/",
+    "naar": "/kozijnen-glas/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/vianen/",
+    "naar": "/thuisbatterij/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/vianen/",
+    "naar": "/warmtepomp/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/vianen/",
+    "naar": "/monument/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/zederik/",
+    "naar": "/gemeente/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/zederik/",
+    "naar": "/isolatie/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/zederik/",
+    "naar": "/zonnepanelen/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/zederik/",
+    "naar": "/kozijnen-glas/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/zederik/",
+    "naar": "/thuisbatterij/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/zederik/",
+    "naar": "/warmtepomp/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/zederik/",
+    "naar": "/monument/vijfheerenlanden/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/brielle/",
+    "naar": "/gemeente/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/brielle/",
+    "naar": "/isolatie/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/brielle/",
+    "naar": "/zonnepanelen/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/brielle/",
+    "naar": "/kozijnen-glas/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/brielle/",
+    "naar": "/thuisbatterij/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/brielle/",
+    "naar": "/warmtepomp/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/brielle/",
+    "naar": "/monument/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/hellevoetsluis/",
+    "naar": "/gemeente/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/hellevoetsluis/",
+    "naar": "/isolatie/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/hellevoetsluis/",
+    "naar": "/zonnepanelen/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/hellevoetsluis/",
+    "naar": "/kozijnen-glas/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/hellevoetsluis/",
+    "naar": "/thuisbatterij/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/hellevoetsluis/",
+    "naar": "/warmtepomp/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/hellevoetsluis/",
+    "naar": "/monument/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/westvoorne/",
+    "naar": "/gemeente/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/westvoorne/",
+    "naar": "/isolatie/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/westvoorne/",
+    "naar": "/zonnepanelen/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/westvoorne/",
+    "naar": "/kozijnen-glas/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/westvoorne/",
+    "naar": "/thuisbatterij/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/westvoorne/",
+    "naar": "/warmtepomp/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/westvoorne/",
+    "naar": "/monument/voorne-aan-zee/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2022",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/haaren/",
+    "naar": "/gemeente/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/isolatie/haaren/",
+    "naar": "/isolatie/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/zonnepanelen/haaren/",
+    "naar": "/zonnepanelen/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/kozijnen-glas/haaren/",
+    "naar": "/kozijnen-glas/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/thuisbatterij/haaren/",
+    "naar": "/thuisbatterij/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/warmtepomp/haaren/",
+    "naar": "/warmtepomp/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/monument/haaren/",
+    "naar": "/monument/vught/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2020",
+    "gesplitst": true
+  },
+  {
+    "van": "/gemeente/het-bildt/",
+    "naar": "/gemeente/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/het-bildt/",
+    "naar": "/isolatie/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/het-bildt/",
+    "naar": "/zonnepanelen/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/het-bildt/",
+    "naar": "/kozijnen-glas/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/het-bildt/",
+    "naar": "/thuisbatterij/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/het-bildt/",
+    "naar": "/warmtepomp/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/het-bildt/",
+    "naar": "/monument/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/franekeradeel/",
+    "naar": "/gemeente/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/franekeradeel/",
+    "naar": "/isolatie/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/franekeradeel/",
+    "naar": "/zonnepanelen/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/franekeradeel/",
+    "naar": "/kozijnen-glas/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/franekeradeel/",
+    "naar": "/thuisbatterij/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/franekeradeel/",
+    "naar": "/warmtepomp/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/franekeradeel/",
+    "naar": "/monument/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/menameradiel/",
+    "naar": "/gemeente/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/menameradiel/",
+    "naar": "/isolatie/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/menameradiel/",
+    "naar": "/zonnepanelen/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/menameradiel/",
+    "naar": "/kozijnen-glas/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/menameradiel/",
+    "naar": "/thuisbatterij/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/menameradiel/",
+    "naar": "/warmtepomp/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/menameradiel/",
+    "naar": "/monument/waadhoeke/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/geldermalsen/",
+    "naar": "/gemeente/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/geldermalsen/",
+    "naar": "/isolatie/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/geldermalsen/",
+    "naar": "/zonnepanelen/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/geldermalsen/",
+    "naar": "/kozijnen-glas/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/geldermalsen/",
+    "naar": "/thuisbatterij/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/geldermalsen/",
+    "naar": "/warmtepomp/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/geldermalsen/",
+    "naar": "/monument/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/neerijnen/",
+    "naar": "/gemeente/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/neerijnen/",
+    "naar": "/isolatie/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/neerijnen/",
+    "naar": "/zonnepanelen/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/neerijnen/",
+    "naar": "/kozijnen-glas/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/neerijnen/",
+    "naar": "/thuisbatterij/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/neerijnen/",
+    "naar": "/warmtepomp/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/neerijnen/",
+    "naar": "/monument/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/lingewaal/",
+    "naar": "/gemeente/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/lingewaal/",
+    "naar": "/isolatie/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/lingewaal/",
+    "naar": "/zonnepanelen/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/lingewaal/",
+    "naar": "/kozijnen-glas/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/lingewaal/",
+    "naar": "/thuisbatterij/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/lingewaal/",
+    "naar": "/warmtepomp/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/lingewaal/",
+    "naar": "/monument/west-betuwe/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/grootegast/",
+    "naar": "/gemeente/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/grootegast/",
+    "naar": "/isolatie/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/grootegast/",
+    "naar": "/zonnepanelen/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/grootegast/",
+    "naar": "/kozijnen-glas/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/grootegast/",
+    "naar": "/thuisbatterij/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/grootegast/",
+    "naar": "/warmtepomp/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/grootegast/",
+    "naar": "/monument/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/leek/",
+    "naar": "/gemeente/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/leek/",
+    "naar": "/isolatie/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/leek/",
+    "naar": "/zonnepanelen/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/leek/",
+    "naar": "/kozijnen-glas/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/leek/",
+    "naar": "/thuisbatterij/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/leek/",
+    "naar": "/warmtepomp/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/leek/",
+    "naar": "/monument/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/marum/",
+    "naar": "/gemeente/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/marum/",
+    "naar": "/isolatie/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/marum/",
+    "naar": "/zonnepanelen/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/marum/",
+    "naar": "/kozijnen-glas/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/marum/",
+    "naar": "/thuisbatterij/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/marum/",
+    "naar": "/warmtepomp/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/marum/",
+    "naar": "/monument/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/zuidhorn/",
+    "naar": "/gemeente/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/zuidhorn/",
+    "naar": "/isolatie/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/zuidhorn/",
+    "naar": "/zonnepanelen/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/zuidhorn/",
+    "naar": "/kozijnen-glas/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/zuidhorn/",
+    "naar": "/thuisbatterij/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/zuidhorn/",
+    "naar": "/warmtepomp/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/zuidhorn/",
+    "naar": "/monument/westerkwartier/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2018",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/bellingwedde/",
+    "naar": "/gemeente/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/bellingwedde/",
+    "naar": "/isolatie/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/bellingwedde/",
+    "naar": "/zonnepanelen/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/bellingwedde/",
+    "naar": "/kozijnen-glas/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/bellingwedde/",
+    "naar": "/thuisbatterij/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/bellingwedde/",
+    "naar": "/warmtepomp/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/bellingwedde/",
+    "naar": "/monument/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/vlagtwedde/",
+    "naar": "/gemeente/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/vlagtwedde/",
+    "naar": "/isolatie/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/vlagtwedde/",
+    "naar": "/zonnepanelen/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/vlagtwedde/",
+    "naar": "/kozijnen-glas/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/vlagtwedde/",
+    "naar": "/thuisbatterij/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/vlagtwedde/",
+    "naar": "/warmtepomp/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/vlagtwedde/",
+    "naar": "/monument/westerwolde/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/gemeente/rijnwaarden/",
+    "naar": "/gemeente/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/isolatie/rijnwaarden/",
+    "naar": "/isolatie/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/zonnepanelen/rijnwaarden/",
+    "naar": "/zonnepanelen/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/kozijnen-glas/rijnwaarden/",
+    "naar": "/kozijnen-glas/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/thuisbatterij/rijnwaarden/",
+    "naar": "/thuisbatterij/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/warmtepomp/rijnwaarden/",
+    "naar": "/warmtepomp/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  },
+  {
+    "van": "/monument/rijnwaarden/",
+    "naar": "/monument/zevenaar/",
+    "status": 301,
+    "reden": "herindeling of naamswijziging na 2017",
+    "gesplitst": false
+  }
+]

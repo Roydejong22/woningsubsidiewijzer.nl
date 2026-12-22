@@ -1,0 +1,315 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leudal",
+  "url": "/isolatie/leudal/",
+  "meta_title": "Isolatiesubsidie gemeente Leudal (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Leudal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Leudal",
+      "url": "/isolatie/leudal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leudal",
+      "url": "/gemeente/leudal/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leudal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leudal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leudal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leudal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Maasgouw",
+        "url": "/isolatie/maasgouw/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/isolatie/nederweert/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/isolatie/peel-en-maas/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/isolatie/weert/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/isolatie/roermond/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Leudal",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leudal heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 865,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR745509",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Leudal",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Leudal (geen VvE), met een WOZ-waarde van maximaal € 429.300 op 1 januari 2022.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of vergelijkbaar met minstens twee slecht geïsoleerde bouwdelen.",
+          "Het maximum is € 1.000 per woning voor alle maatregelen samen; bij een inkomen onder 150% van de bijstandsnorm is dit maximaal € 3.000.",
+          "Uitgevoerde werkzaamheden komen alleen in aanmerking via zelf een bouwbedrijf regelen: uitgevoerd vanaf 1 januari 2025 en aangevraagd binnen 24 maanden.",
+          "Ventilatie (balansventilatie met warmteterugwinning) wordt alleen vergoed samen met minstens één isolatiemaatregel."
+        ],
+        "startdatum": "2025-11-01",
+        "deadline": null,
+        "subsidieplafond": 1213957.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR745509/1",
+        "geldig_vanaf": "2025-11-01",
+        "geldig_tot": "2028-06-30",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de subsidiabele kosten, tot maximaal €1.000,- inclusief btw per woning.",
+          "maximum": "tot maximaal €1.000,- inclusief btw per woning",
+          "startdatum": "Een aanvraag voor subsidie op grond van deze regeling kan vanaf 1 november 2025 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor de uitvoering van deze regeling bedraagt € 1.213.957,--",
+          "stapelen": "De subsidie is te stapelen/combineren met andere subsidieregelingen zoals de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 867,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742182",
+        "titel": "Subsidieregeling Leudal Helpt isoleren Doe Het Zelf",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden koopwoning in Leudal (geen appartement), met een WOZ-waarde (2022) onder € 477.000.",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee niet of slecht geïsoleerde bouwdelen.",
+          "U voert het werk zelf uit. Alleen nieuwe materialen worden vergoed, geen arbeidsuren, en u vraagt minimaal € 250 aan.",
+          "U vraagt aan vóór het werk of uiterlijk acht weken erna. Vraagt u vooraf aan, dan voert u het werk binnen acht weken na toekenning uit (eenmaal vier weken te verlengen).",
+          "Het maximum van € 1.500 geldt per woning voor alle maatregelen samen. U kunt tot € 500 extra krijgen bij biobased isolatie en tot € 1.000 extra bij een inkomen onder 150% van de bijstandsnorm."
+        ],
+        "startdatum": "2025-09-01",
+        "deadline": null,
+        "subsidieplafond": 226000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742182/2",
+        "geldig_vanaf": "2026-09-17",
+        "geldig_tot": "2028-08-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de subsidiabele kosten",
+          "maximum": "tot maximaal € 1.500,- inclusief btw per woning voor materialen",
+          "startdatum": "Deze regeling treedt in werking met ingang van 1 september 2025.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt € 226.000,-.",
+          "stapelen": "Deze subsidieregeling mag gestapeld worden met andere subsidieregeling(en)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 6,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Leudal",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR745509/1"
+      },
+      {
+        "titel": "Subsidieregeling Leudal Helpt isoleren Doe Het Zelf",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742182/2"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

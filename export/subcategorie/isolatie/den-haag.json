@@ -1,0 +1,445 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "den-haag",
+  "url": "/isolatie/den-haag/",
+  "meta_title": "Isolatiesubsidie gemeente Den Haag (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor isolatie via de gemeente Den Haag. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Den Haag",
+      "url": "/isolatie/den-haag/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Den Haag",
+      "url": "/gemeente/den-haag/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-haag/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/den-haag/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-haag/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/den-haag/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/isolatie/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/isolatie/westland/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/isolatie/rijswijk/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/isolatie/wassenaar/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/isolatie/pijnacker-nootdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Den Haag",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Den Haag heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 527,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723198",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemengde Vereniging van Eigenaars Den Haag 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "VvE",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 2300.0,
+        "voorwaarden": [
+          "Alleen uw gemengde VvE (met een woningcorporatie) kan aanvragen, in Laak, Transvaal, Rustenburg-Oostbroek, Schilderswijk, Mariahoeve of Valkenboskwartier.",
+          "Minstens 80% van de appartementen is slecht geïsoleerd en minstens 80% heeft een WOZ-waarde onder het Haagse gemiddelde; minstens 50% heeft een woonfunctie.",
+          "Uw appartement is slecht geïsoleerd (label D t/m G of minstens twee slechte bouwdelen) en de WOZ-waarde is lager dan het Haagse gemiddelde.",
+          "U woont er zelf of een andere particulier woont er; bij verhuur gaat de huur niet omhoog en voldoet u aan de Wet goed verhuurderschap.",
+          "Met een geldige Ooievaarspas is het maximum € 5.800 per appartement; het maximum geldt voor isolatie en glas samen."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 2367000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723198/2",
+        "geldig_vanaf": "2025-01-01",
+        "geldig_tot": "2030-07-30",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 70% van de kosten voor het aanbrengen van isolatie",
+          "maximum": "€ 2.300,00 per appartement indien de particuliere eigenaar niet over een geldige Ooievaarspas beschikt",
+          "deadline": "wordt een aanvraag om subsidie uiterlijk 31 december 2027 ingediend",
+          "subsidieplafond": "geldt voor de periode tot en met 31 december 2027 een subsidieplafond van € 2.367.000,00"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 2.300",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 529,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741605",
+        "titel": "Subsidieregeling doe-het-zelf vouchers woningisolatie Den Haag 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar en staat op het adres ingeschreven. Uw woning in Den Haag is van vóór 1992 en heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "U isoleert zelf dak, vloer, bodem, zoldervloer of gevel. Gebruik materiaal van de gemeentelijke productenlijst met een Rd-waarde van minimaal 3,5.",
+          "Vraag aan vóórdat u kosten maakt en aan het werk begint, met foto's van de te isoleren delen.",
+          "Besteed de voucher binnen 90 dagen (eenmalig een maand te verlengen) bij een aangesloten bouwmarkt. Meld binnen vijf maanden na toekenning met foto's dat het werk klaar is.",
+          "U krijgt niets voor een bouwdeel waarvoor de gemeente na 2024 al isolatiesubsidie gaf, ook niet via uw VvE. Er zijn aparte budgetten voor woningen tot en boven € 491.000 WOZ-waarde (peildatum 2024)."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 1000000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741605/1",
+        "geldig_vanaf": "2025-07-04",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "Een subsidie bedraagt maximaal € 750,- per aanvrager",
+          "deadline": "wordt een aanvraag om subsidie uiterlijk 31 december 2028 ingediend",
+          "subsidieplafond": "een subsidieplafond van € 1.000.000,-",
+          "stapelen": "De subsidie heeft uitsluitend betrekking op de redelijkerwijs gemaakte kosten die resteren na aftrek van bijdragen van derden"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 530,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR730646",
+        "titel": "Subsidieregeling aanvullende ondersteuning woningisolatie Den Haag 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U krijgt dit alleen als andere regelingen u onvoldoende ondersteunen; bij de aanvraag hoort een ondertekend akkoord van de gemeente.",
+          "U woont zelf in de woning in Den Haag; VvE's, wooncoöperaties en woonverenigingen kunnen ook aanvragen.",
+          "Een gecertificeerd bedrijf voert het werk uit; een factuur mag bij de aanvraag niet ouder zijn dan twee jaar.",
+          "De isolatie of het glas voldoet aan minimale isolatiewaarden; bij isolatie gaat het in principe om een heel bouwdeel.",
+          "Glasisolatie moet worden gecombineerd met ventilatiewerkzaamheden."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 50000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR730646/1",
+        "geldig_vanaf": "2024-12-20",
+        "geldig_tot": "2027-07-30",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 50% van de werkelijke kosten",
+          "maximum": "met een maximum van € 500,00 per woning",
+          "deadline": "wordt een aanvraag om subsidie uiterlijk 31 december 2026 ingediend",
+          "subsidieplafond": "geldt voor de periode tot en met 31 december 2026 een subsidieplafond van € 50.000,00"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 532,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR716528",
+        "titel": "Subsidieregeling verduurzamen gemeentelijke monumenten Den Haag 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "Uw woning is (deel van) een gemeentelijk monument in Den Haag; u woont er zelf of een particulier gebruikt of huurt deze.",
+          "Vraag aan vóór de werkzaamheden, of als dat redelijkerwijs niet kan uiterlijk 4 weken erna; begin pas met een onherroepelijke omgevingsvergunning of een verklaring dat die niet nodig is.",
+          "Maximaal 50% van de kosten; per m²: dak en binnengevel €30, vloer €20, kruipruimtebodem €10, glas €100 (U 1,2–2,0) of €200 (U lager dan 1,2); kierdichting €285 per raam of deur.",
+          "Met biobased isolatiemateriaal dat aan de eisen voldoet zijn de bedragen en maxima 25% hoger; voor VvE's geldt een maximum van €50.000.",
+          "Het maximum van €20.000 geldt per monument; op is op, aanvragen worden op volgorde van binnenkomst behandeld."
+        ],
+        "startdatum": "2025-06-15",
+        "deadline": "2026-12-31",
+        "subsidieplafond": 293000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716528/2",
+        "geldig_vanaf": "2025-06-15",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Een subsidie bedraagt maximaal € 20.000,- per gemeentelijk monument of € 50.000,- per VvE.",
+          "startdatum": "wordt een aanvraag om subsidie ingediend tussen 15 juni 2025 en 31 december 2026",
+          "deadline": "wordt een aanvraag om subsidie ingediend tussen 15 juni 2025 en 31 december 2026",
+          "subsidieplafond": "een subsidieplafond van € 293.000,00 per jaar"
+        },
+        "bedrag_tekst": "maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 535,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758905",
+        "titel": "Subsidieregeling woningisolatie stadsrenovatiewijken Den Haag 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 90.0,
+        "maximum": 2300.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (of gaat dat direct na de renovatie doen); VvE's, woonverenigingen en wooncoöperaties kunnen ook aanvragen.",
+          "Uw woning is van vóór 1992 en heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2024) is lager dan het gemiddelde dat de regeling noemt voor onder meer Schilderswijk, Transvaal, Laakkwartier en Zuidwest; controleer of uw wijk meedoet.",
+          "Eerst spreekt u de technisch adviseur van de gemeente; daarna pas beginnen de werkzaamheden, uitgevoerd door een bouwbedrijf.",
+          "Het maximum van € 2.300 geldt per woning voor isolatie en glas samen; bij energiearmoede (Ooievaarspas of energietoeslag) is dat € 5.800. Voor VvE's kunnen extra bedragen gelden."
+        ],
+        "startdatum": "2026-03-10",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 11200000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758905/1",
+        "geldig_vanaf": "2026-03-19",
+        "geldig_tot": "2030-12-30",
+        "citaten": {
+          "bedrag": "Het te ontvangen subsidiebedrag bedraagt maximaal 90% van de werkelijk gemaakte kosten",
+          "maximum": "€ 2.300,- voor een eigenaar-bewoner die niet te maken heeft met energiearmoede",
+          "startdatum": "aanvangt op 10 maart 2026",
+          "deadline": "wordt een aanvraag om subsidie uiterlijk 31 december 2027 ingediend",
+          "subsidieplafond": "een subsidieplafond van € 11.200.000,-",
+          "stapelen": "na aftrek van landelijke subsidies en exclusief eventuele extra subsidiebedragen voor bewoners die te maken hebben met energiearmoede"
+        },
+        "bedrag_tekst": "90% van de kosten, maximaal € 2.300",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 537,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758903",
+        "titel": "Subsidieregeling woningisolatie overige wijken Den Haag 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 90.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (of direct na de renovatie), buiten de uitgesloten buurten en adressen. VvE's en woonverenigingen kunnen ook aanvragen.",
+          "Uw woning is van vóór 1992 en heeft energielabel D t/m G of minstens twee slecht geïsoleerde delen. De WOZ-waarde (1 januari 2024) is lager dan het Haagse gemiddelde.",
+          "Een bouwbedrijf voert het werk uit. U stuurt een offerte mee die niet ouder is dan 3 maanden.",
+          "Het maximum van € 1.000 geldt per woning voor isolatie en glas samen. Met Ooievaarspas of ontvangen energietoeslag is het € 4.500; voor VvE's gelden extra bedragen.",
+          "U krijgt geen subsidie als u sinds 2024 al subsidie kreeg voor soortgelijk werk."
+        ],
+        "startdatum": "2026-03-03",
+        "deadline": "2026-12-31",
+        "subsidieplafond": 1200000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758903/1",
+        "geldig_vanaf": "2026-03-19",
+        "geldig_tot": "2029-12-30",
+        "citaten": {
+          "bedrag": "Het te ontvangen subsidiebedrag bedraagt maximaal 90% van de werkelijk gemaakte kosten",
+          "maximum": "€ 1.000,- voor een eigenaar-bewoner die niet te maken heeft met energiearmoede",
+          "startdatum": "dat aanvangt op 3 maart 2026 en eindigt op 31 december 2026",
+          "deadline": "wordt een aanvraag om subsidie uiterlijk 31 december 2026 ingediend",
+          "subsidieplafond": "een subsidieplafond van € 1.200.000,-",
+          "stapelen": "Het te ontvangen subsidiebedrag bedraagt maximaal 90% van de werkelijk gemaakte kosten zoals bedoeld in artikel 1:6, eerste en tweede lid, na aftrek van landelijke subsidies"
+        },
+        "bedrag_tekst": "90% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemengde Vereniging van Eigenaars Den Haag 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723198/2"
+      },
+      {
+        "titel": "Subsidieregeling doe-het-zelf vouchers woningisolatie Den Haag 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741605/1"
+      },
+      {
+        "titel": "Subsidieregeling aanvullende ondersteuning woningisolatie Den Haag 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR730646/1"
+      },
+      {
+        "titel": "Subsidieregeling verduurzamen gemeentelijke monumenten Den Haag 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716528/2"
+      },
+      {
+        "titel": "Subsidieregeling woningisolatie stadsrenovatiewijken Den Haag 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758905/1"
+      },
+      {
+        "titel": "Subsidieregeling woningisolatie overige wijken Den Haag 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758903/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

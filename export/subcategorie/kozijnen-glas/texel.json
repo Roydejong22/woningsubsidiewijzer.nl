@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "texel",
+  "url": "/kozijnen-glas/texel/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Texel (2026)",
+  "meta_description": "Subsidie tot € 2.700 voor kozijnen en glas via de gemeente Texel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Texel",
+      "url": "/kozijnen-glas/texel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Texel",
+      "url": "/gemeente/texel/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/texel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/texel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/texel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/texel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/texel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Helder",
+        "url": "/kozijnen-glas/den-helder/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/kozijnen-glas/vlieland/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/kozijnen-glas/hollands-kroon/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/kozijnen-glas/schagen/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/kozijnen-glas/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Texel",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Texel heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1412,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746072",
+        "titel": "Subsidieregeling Texel isoleert!",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2700.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning op Texel (of gaat er direct na renovatie wonen).",
+          "De woning is slecht geïsoleerd: energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is maximaal € 600.000. Tot € 477.000 is het maximum € 2700 per woning, daarboven (€ 477.001 tot € 600.000) € 1500 per woning.",
+          "De maatregel is op of na 1 januari 2025 uitgevoerd en voldoet aan de ISDE-isolatie-eisen.",
+          "U vraagt aan via het digitale platform van de intermediair; de subsidie wordt na uitvoering vastgesteld."
+        ],
+        "startdatum": null,
+        "deadline": "2028-07-01",
+        "subsidieplafond": 3262500.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746072/1",
+        "geldig_vanaf": "2025-11-03",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 100% van de subsidiabele kosten, tot maximaal € 2700,-",
+          "maximum": "tot maximaal € 2700,- inclusief btw per woning",
+          "deadline": "tot en met 1-07-2028",
+          "subsidieplafond": "€ 3.262.500,-",
+          "stapelen": "De subsidie is te stapelen/combineren met andere subsidieregelingen zoals de landelijk beschikbare Investeringssubsidie duurzame energie en energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Texel isoleert!",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746072/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

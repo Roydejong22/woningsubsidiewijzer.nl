@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lopik",
+  "url": "/zonnepanelen/lopik/",
+  "meta_title": "Zonnepanelensubsidie gemeente Lopik (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Lopik: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Lopik",
+      "url": "/zonnepanelen/lopik/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lopik",
+      "url": "/gemeente/lopik/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lopik/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lopik/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lopik/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lopik/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lopik/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      },
+      {
+        "naam": "IJsselstein",
+        "url": "/zonnepanelen/ijsselstein/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/zonnepanelen/oudewater/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/zonnepanelen/krimpenerwaard/"
+      },
+      {
+        "naam": "Montfoort",
+        "url": "/zonnepanelen/montfoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Lopik",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Lopik nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 20.9
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 24.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 28.4
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 30.6
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 32.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

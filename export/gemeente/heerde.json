@@ -1,0 +1,147 @@
+{
+  "paginatype": "gemeente",
+  "slug": "heerde",
+  "url": "/gemeente/heerde/",
+  "meta_title": "Subsidie verduurzaming gemeente Heerde (2026)",
+  "meta_description": "Subsidie van de gemeente Heerde voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Heerde",
+      "url": "/gemeente/heerde/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heerde/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heerde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heerde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heerde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heerde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heerde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/gemeente/olst-wijhe/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/gemeente/epe/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/gemeente/oldebroek/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/gemeente/hattem/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/gemeente/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Heerde",
+    "cbs_code": "GM0246",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/heerde/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heerde/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heerde/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heerde/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heerde/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/heerde/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 10.000",
+          "maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

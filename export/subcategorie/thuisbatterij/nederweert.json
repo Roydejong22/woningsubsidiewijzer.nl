@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nederweert",
+  "url": "/thuisbatterij/nederweert/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Nederweert (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Nederweert: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Nederweert",
+      "url": "/thuisbatterij/nederweert/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nederweert",
+      "url": "/gemeente/nederweert/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nederweert/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nederweert/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nederweert/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nederweert/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nederweert/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leudal",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/thuisbatterij/weert/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/thuisbatterij/someren/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/thuisbatterij/peel-en-maas/"
+      },
+      {
+        "naam": "Asten",
+        "url": "/thuisbatterij/asten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Nederweert",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Nederweert nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 40.5
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 53.9
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 84.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 98.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 110.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

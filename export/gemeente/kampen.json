@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "kampen",
+  "url": "/gemeente/kampen/",
+  "meta_title": "Subsidie verduurzaming gemeente Kampen (2026)",
+  "meta_description": "Subsidie van de gemeente Kampen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Kampen",
+      "url": "/gemeente/kampen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kampen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kampen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kampen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kampen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kampen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kampen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oldebroek",
+        "url": "/gemeente/oldebroek/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/gemeente/zwartewaterland/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/gemeente/zwolle/"
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/gemeente/noordoostpolder/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/gemeente/hattem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Kampen",
+    "cbs_code": "GM0166",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/kampen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.200"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kampen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kampen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.200"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kampen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kampen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/kampen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

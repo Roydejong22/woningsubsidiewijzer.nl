@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "doetinchem",
+  "url": "/thuisbatterij/doetinchem/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Doetinchem (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Doetinchem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Doetinchem",
+      "url": "/thuisbatterij/doetinchem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Doetinchem",
+      "url": "/gemeente/doetinchem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doetinchem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doetinchem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doetinchem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doetinchem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/thuisbatterij/bronckhorst/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/thuisbatterij/montferland/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Doetinchem",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Doetinchem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 11.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 19.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 55.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 87.5
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 113.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

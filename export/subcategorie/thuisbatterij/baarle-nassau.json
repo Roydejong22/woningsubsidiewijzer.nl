@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "baarle-nassau",
+  "url": "/thuisbatterij/baarle-nassau/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Baarle-Nassau (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Baarle-Nassau. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Baarle-Nassau",
+      "url": "/thuisbatterij/baarle-nassau/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Baarle-Nassau",
+      "url": "/gemeente/baarle-nassau/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/baarle-nassau/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/baarle-nassau/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/baarle-nassau/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/baarle-nassau/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/baarle-nassau/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/thuisbatterij/alphen-chaam/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/thuisbatterij/goirle/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/thuisbatterij/zundert/"
+      },
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/thuisbatterij/hilvarenbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Baarle-Nassau",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Baarle-Nassau.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 74.2
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 85.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 88.6
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 96.6
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 102.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

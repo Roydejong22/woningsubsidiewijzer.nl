@@ -1,0 +1,272 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "goes",
+  "url": "/isolatie/goes/",
+  "meta_title": "Isolatiesubsidie gemeente Goes (2026)",
+  "meta_description": "Subsidie tot € 1.700 voor isolatie via de gemeente Goes. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Goes",
+      "url": "/isolatie/goes/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Goes",
+      "url": "/gemeente/goes/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goes/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/goes/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/goes/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goes/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/goes/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Borsele",
+        "url": "/isolatie/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/isolatie/kapelle/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/isolatie/middelburg/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/isolatie/noord-beveland/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/isolatie/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Goes",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Goes heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1505,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767936",
+        "titel": "Beleidsregels Zeeuws Isolatieprogramma gemeente Goes (derde herziening)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1700.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) in Goes en de woning is slecht geïsoleerd (energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde (peildatum 1 januari 2022) is niet hoger dan €500.000.",
+          "Het maximum van €1.700 geldt eenmalig per woning in totaal; bodemisolatie €26,34 per m², spouwmuurisolatie €18,28 per m² (+ €300 eDNA, minimaal €1.100), biobased materiaal geeft een toeslag per m².",
+          "U vraagt aan binnen 12 maanden na de factuurdatum; subsidie is voor maximaal één maatregel door een bouwbedrijf of maximaal twee doe-het-zelf maatregelen.",
+          "Ingeblazen of ingespoten isolatie met factuurdatum vanaf 1 november 2026 moet door een toegelaten bedrijf (zie zeeuwsisolatieprogramma.nl) zijn uitgevoerd."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 3363900.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767936/1",
+        "geldig_vanaf": "2026-10-16",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "€ 1.700,-",
+          "startdatum": "treedt in werking op 1 oktober 2026",
+          "subsidieplafond": "€ 3.363.900,-"
+        },
+        "bedrag_tekst": "maximaal € 1.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 629,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR728539",
+        "titel": "Beleidsregels subsidie isoleren particuliere woningen (NIP22/Energiearmoede) in de gemeente Goes",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2750.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Goes en heeft op dat adres energietoeslag over 2023 ontvangen.",
+          "Uw woning is grondgebonden, van vóór 1990, heeft energielabel E, F of G en is geen monument, VvE- of coöperatiebezit.",
+          "U vraagt aan via het Duurzaam Bouwloket, vóórdat de isolatie wordt uitgevoerd.",
+          "Een gespecialiseerd isolatiebedrijf via het Duurzaam Bouwloket voert dak-, zolder-, vloer-, bodem- of spouwmuurisolatie natuurvriendelijk uit.",
+          "De subsidie gaat via het Duurzaam Bouwloket naar het isolatiebedrijf; u tekent hiervoor een akte van cessie."
+        ],
+        "startdatum": null,
+        "deadline": "2025-03-01",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR728539/1",
+        "geldig_vanaf": "2024-12-11",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag dat eenmalig op grond van deze beleidsregels kan worden verstrekt per woning is maximaal € 2.750.",
+          "deadline": "Een subsidieaanvraag kan uiterlijk tot en met 1 maart 2025 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor deze beleidsregels bedraagt € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 2.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Beleidsregels Zeeuws Isolatieprogramma gemeente Goes (derde herziening)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767936/1"
+      },
+      {
+        "titel": "Beleidsregels subsidie isoleren particuliere woningen (NIP22/Energiearmoede) in de gemeente Goes",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR728539/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

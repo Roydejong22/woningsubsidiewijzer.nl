@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leiderdorp",
+  "url": "/thuisbatterij/leiderdorp/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Leiderdorp (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Leiderdorp: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Leiderdorp",
+      "url": "/thuisbatterij/leiderdorp/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leiderdorp",
+      "url": "/gemeente/leiderdorp/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leiderdorp/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiderdorp/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiderdorp/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiderdorp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leiderdorp/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/thuisbatterij/kaag-en-braassem/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/thuisbatterij/leiden/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/thuisbatterij/zoeterwoude/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/thuisbatterij/teylingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Leiderdorp",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Leiderdorp nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 13.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 37.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 52.6
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 68.4
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 71.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

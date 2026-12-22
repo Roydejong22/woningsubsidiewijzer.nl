@@ -1,0 +1,180 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "almere",
+  "url": "/zonnepanelen/almere/",
+  "meta_title": "Zonnepanelensubsidie gemeente Almere (2026)",
+  "meta_description": "Subsidie tot € 15.000 voor zonnepanelen via de gemeente Almere. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Almere",
+      "url": "/zonnepanelen/almere/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Almere",
+      "url": "/gemeente/almere/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/almere/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/almere/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/almere/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/almere/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/almere/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zeewolde",
+        "url": "/zonnepanelen/zeewolde/"
+      },
+      {
+        "naam": "Lelystad",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Huizen",
+        "url": "/zonnepanelen/huizen/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/zonnepanelen/blaricum/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/zonnepanelen/gooise-meren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Almere",
+    "provincie": "Flevoland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Almere heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 23,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR295186",
+        "titel": "Nadere regels subsidie zonnepanelen Almere Poort 2013-2015",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "Uw woning staat in Almere Poort en u bent particulier eigenaar.",
+          "De zonnepanelen hebben samen minimaal 600 Wp.",
+          "U vraagt subsidie aan voordat u de zonnepanelen aanschaft (eerste betaling).",
+          "Een erkend SEI- of Sterkin-installateur legt de panelen aan.",
+          "De panelen blijven minimaal vijf jaar na vaststelling zitten."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 100000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR295186/1",
+        "geldig_vanaf": "2013-05-07",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 30% van de totale kosten",
+          "maximum": "De maximale hoogte van de subsidie voor een particulier eigenaar bedraagt € 5000,-.",
+          "subsidieplafond": "€ 100.000,- voor particuliere woningeigenaren",
+          "stapelen": "Subsidie wordt niet verleend in geval er eerder subsidie is verstrekt voor dezelfde zonnepanelen voor de betreffende woning, het object of de locatie op grond van een andere of eerdere gemeentelijke of landelijke subsidieregeling."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1133,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR715592",
+        "titel": "Subsidieregeling asbestvrije woningdaken in Almere",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "U bent particulier eigenaar van een woning in Almere met een asbestdak.",
+          "Het asbestdak wordt volledig vervangen, samen met dakisolatie (minimaal Rd 3,5 of Rc 8) en het bijbehorende asbestschuurdak.",
+          "Zonnepanelen en versteviging van de dakconstructie vallen alleen onder de subsidie in combinatie met het vervangen van het dak en de dakisolatie.",
+          "U vraagt aan voordat u verplichtingen aangaat; alleen voorbereidingskosten mogen eerder gemaakt zijn.",
+          "Bij een laag inkomen (maximaal 125% van de bijstandsnorm) is de subsidie 80% van de kosten, met een maximum van € 24.000."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR715592/1",
+        "geldig_vanaf": "2024-03-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "50% van de subsidiabele kosten",
+          "maximum": "bedraagt maximaal € 15.000"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie zonnepanelen Almere Poort 2013-2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR295186/1"
+      },
+      {
+        "titel": "Subsidieregeling asbestvrije woningdaken in Almere",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR715592/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

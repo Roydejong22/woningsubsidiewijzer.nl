@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "altena",
+  "url": "/thuisbatterij/altena/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Altena (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Altena: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Altena",
+      "url": "/thuisbatterij/altena/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Altena",
+      "url": "/gemeente/altena/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/altena/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/altena/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/altena/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/altena/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drimmelen",
+        "url": "/thuisbatterij/drimmelen/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/thuisbatterij/dordrecht/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/thuisbatterij/zaltbommel/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/thuisbatterij/waalwijk/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/thuisbatterij/geertruidenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Altena",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Altena nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 52.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 64.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 72.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 76.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 87.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

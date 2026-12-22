@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hoorn",
+  "url": "/thuisbatterij/hoorn/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Hoorn (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Hoorn: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Hoorn",
+      "url": "/thuisbatterij/hoorn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hoorn",
+      "url": "/gemeente/hoorn/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hoorn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hoorn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hoorn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hoorn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hoorn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drechterland",
+        "url": "/thuisbatterij/drechterland/"
+      },
+      {
+        "naam": "Medemblik",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      },
+      {
+        "naam": "Stede Broec",
+        "url": "/thuisbatterij/stede-broec/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Hoorn",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Hoorn nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 19.0
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 26.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 47.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 57.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 58.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

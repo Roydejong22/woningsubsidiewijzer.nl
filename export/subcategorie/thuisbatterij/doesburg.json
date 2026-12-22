@@ -1,0 +1,140 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "doesburg",
+  "url": "/thuisbatterij/doesburg/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Doesburg (2026)",
+  "meta_description": "Subsidie voor thuisbatterij via de gemeente Doesburg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Doesburg",
+      "url": "/thuisbatterij/doesburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Doesburg",
+      "url": "/gemeente/doesburg/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doesburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doesburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doesburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doesburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doesburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/thuisbatterij/bronckhorst/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/thuisbatterij/rheden/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/thuisbatterij/brummen/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/thuisbatterij/doetinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Doesburg",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Doesburg heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1242,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749101",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Doesburg 2025",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening, geen subsidie: de gewone Toekomstbestendig Wonen Lening is €2.500 tot €35.000 met 2,6% rente (looptijd max. 10 jaar tot €15.000, max. 15 jaar daarboven). Het maximum van €35.000 geldt voor alle maatregelen samen.",
+          "U bent eigenaar-bewoner of kleine verhuurder (max. drie woningen) van een grondgebonden woning in Doesburg; bij de gewone lening is minstens één aanvrager jonger dan 76.",
+          "De woning heeft in de regel energielabel C of lager (D, E, F of G); uitzonderingen zijn mogelijk.",
+          "U combineert de lening met minimaal één energiebesparende maatregel.",
+          "U vraagt aan vóór de werkzaamheden beginnen; de gemeente verwijst u door naar SVn, die een eigen financiële toets doet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749101/1",
+        "geldig_vanaf": "2025-12-10",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Doesburg 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749101/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

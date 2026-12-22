@@ -1,0 +1,272 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sint-michielsgestel",
+  "url": "/isolatie/sint-michielsgestel/",
+  "meta_title": "Isolatiesubsidie gemeente Sint-Michielsgestel (2026)",
+  "meta_description": "Subsidie tot € 6.000 voor isolatie via de gemeente Sint-Michielsgestel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Sint-Michielsgestel",
+      "url": "/isolatie/sint-michielsgestel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sint-Michielsgestel",
+      "url": "/gemeente/sint-michielsgestel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sint-michielsgestel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sint-michielsgestel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sint-michielsgestel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sint-michielsgestel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sint-michielsgestel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/isolatie/s-hertogenbosch/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/isolatie/meierijstad/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/isolatie/boxtel/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/isolatie/vught/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/isolatie/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Sint-Michielsgestel",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Sint-Michielsgestel heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 748,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742418",
+        "titel": "Subsidieregeling Lokale Aanpak Spouwmuurisolatie Sint-Michielsgestel",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 6000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden, slecht geïsoleerde koopwoning in Sint-Michielsgestel (geen appartement of VvE).",
+          "U heeft de gemeentelijke energietoeslag (2022 en/of 2023) ontvangen. De WOZ-waarde (peildatum 1-1-2023) bepaalt in welke groep u valt, met als grens € 442.000.",
+          "Onder € 442.000: spouwmuur- en bodem-/vloerisolatie. Daarboven: spouwmuurisolatie, of bodem-/vloerisolatie als de spouw niet kan. Dakisolatie alleen als alternatief.",
+          "Het aanbestede isolatiebedrijf voert het werk uit. U vraagt vooraf aan, met overeenkomst, kostenopgave en verklaring van dat bedrijf.",
+          "Het maximum van € 6.000 geldt per isolatiemaatregel. De ISDE-subsidie wordt hierop in mindering gebracht."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 115680.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742418/2",
+        "geldig_vanaf": "2026-04-16",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "bedrag": "maximaal 100% van de kosten",
+          "maximum": "met een maximum van € 6.000,- (inclusief BTW)",
+          "deadline": "Aanvragen kunnen ingediend worden tot en met 31 december 2026.",
+          "subsidieplafond": "De hoogte van het door de Raad vastgestelde subsidieplafond is € 115.680,- in 2026.",
+          "stapelen": "De ISDE-subsidie wordt op dit bedrag in mindering gebracht"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 6.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 749,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762087",
+        "titel": "Subsidieregeling Samen Isoleren Sint-Michielsgestel",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar, de woning in Sint-Michielsgestel is uw hoofdverblijf en u hoort niet bij een VvE.",
+          "U vraagt samen aan met een groep van 3 tot 10 woningeigenaren die één isolatiebedrijf kiest; één persoon dient de aanvraag in.",
+          "U krijgt 15% van de factuur (incl. btw) bij 3 t/m 5 deelnemers en 20% bij 6 t/m 10 deelnemers.",
+          "De maatregelen moeten in aanmerking komen voor de ISDE en het bedrijf werkt volgens Natuurvriendelijk isoleren.",
+          "U vraagt aan met een offerte; na de beschikking is het werk binnen 20 weken klaar en u verzoekt daarna binnen 2 weken om vaststelling."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 83000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762087/1",
+        "geldig_vanaf": "2026-05-29",
+        "geldig_tot": "2027-09-29",
+        "citaten": {
+          "maximum": "per adres maximaal € 4.000,– (incl. btw) aan subsidie wordt verstrekt",
+          "deadline": "Aanvragen kunnen worden ingediend tot en met 30 september 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt €83.000,-"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Spouwmuurisolatie Sint-Michielsgestel",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742418/2"
+      },
+      {
+        "titel": "Subsidieregeling Samen Isoleren Sint-Michielsgestel",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762087/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

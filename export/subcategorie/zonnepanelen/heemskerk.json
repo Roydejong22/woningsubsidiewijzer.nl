@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heemskerk",
+  "url": "/zonnepanelen/heemskerk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Heemskerk (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Heemskerk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Heemskerk",
+      "url": "/zonnepanelen/heemskerk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heemskerk",
+      "url": "/gemeente/heemskerk/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heemskerk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heemskerk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heemskerk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heemskerk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heemskerk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Beverwijk",
+        "url": "/zonnepanelen/beverwijk/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/zonnepanelen/castricum/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/zonnepanelen/uitgeest/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/"
+      },
+      {
+        "naam": "Velsen",
+        "url": "/zonnepanelen/velsen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Heemskerk",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Heemskerk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 10.1
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 14.1
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 31.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 43.5
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 43.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

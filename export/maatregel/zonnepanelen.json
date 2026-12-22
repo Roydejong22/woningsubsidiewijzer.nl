@@ -1,0 +1,496 @@
+{
+  "paginatype": "maatregel",
+  "slug": "zonnepanelen",
+  "url": "/zonnepanelen/",
+  "meta_title": "Zonnepanelensubsidie per gemeente (2026)",
+  "meta_description": "Subsidie voor zonnepanelen: wij vonden 51 gemeenten met een eigen regeling. Zoek uw gemeente en bekijk de voorwaarden.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": "/gemeente/",
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "per_provincie": [
+      {
+        "provincie": "Drenthe",
+        "url": "/provincie/drenthe/",
+        "gemeenten": [
+          {
+            "naam": "Aa en Hunze",
+            "url": "/zonnepanelen/aa-en-hunze/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Borger-Odoorn",
+            "url": "/zonnepanelen/borger-odoorn/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Coevorden",
+            "url": "/zonnepanelen/coevorden/",
+            "bedragen": [
+              "maximaal € 4.000",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "De Wolden",
+            "url": "/zonnepanelen/de-wolden/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Flevoland",
+        "url": "/provincie/flevoland/",
+        "gemeenten": [
+          {
+            "naam": "Almere",
+            "url": "/zonnepanelen/almere/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 5.000",
+              "50% van de kosten, maximaal € 15.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Leeuwarden",
+            "url": "/zonnepanelen/leeuwarden/",
+            "bedragen": [
+              "lening tot € 7.500"
+            ]
+          },
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/zonnepanelen/ooststellingwerf/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Schiermonnikoog",
+            "url": "/zonnepanelen/schiermonnikoog/",
+            "bedragen": [
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Tytsjerksteradiel",
+            "url": "/zonnepanelen/tytsjerksteradiel/",
+            "bedragen": []
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Arnhem",
+            "url": "/zonnepanelen/arnhem/",
+            "bedragen": [
+              "€ 150",
+              "lening tot € 25.000"
+            ]
+          },
+          {
+            "naam": "Bronckhorst",
+            "url": "/zonnepanelen/bronckhorst/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Doesburg",
+            "url": "/zonnepanelen/doesburg/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Doetinchem",
+            "url": "/zonnepanelen/doetinchem/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Druten",
+            "url": "/zonnepanelen/druten/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/zonnepanelen/ermelo/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Neder-Betuwe",
+            "url": "/zonnepanelen/neder-betuwe/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Nijmegen",
+            "url": "/zonnepanelen/nijmegen/",
+            "bedragen": [
+              "lening",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Oude IJsselstreek",
+            "url": "/zonnepanelen/oude-ijsselstreek/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Rozendaal",
+            "url": "/zonnepanelen/rozendaal/",
+            "bedragen": [
+              "33% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Wijchen",
+            "url": "/zonnepanelen/wijchen/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/zonnepanelen/zutphen/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Groningen",
+        "url": "/provincie/groningen/",
+        "gemeenten": [
+          {
+            "naam": "Oldambt",
+            "url": "/zonnepanelen/oldambt/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 17.000",
+              "40% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Stadskanaal",
+            "url": "/zonnepanelen/stadskanaal/",
+            "bedragen": [
+              "maximaal € 3.500",
+              "40% van de kosten, maximaal € 8.000"
+            ]
+          },
+          {
+            "naam": "Veendam",
+            "url": "/zonnepanelen/veendam/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 8.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Beek",
+            "url": "/zonnepanelen/beek/",
+            "bedragen": [
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Simpelveld",
+            "url": "/zonnepanelen/simpelveld/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Brabant",
+        "url": "/provincie/noord-brabant/",
+        "gemeenten": [
+          {
+            "naam": "Bergeijk",
+            "url": "/zonnepanelen/bergeijk/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Bladel",
+            "url": "/zonnepanelen/bladel/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Etten-Leur",
+            "url": "/zonnepanelen/etten-leur/",
+            "bedragen": [
+              "€ 200"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Schagen",
+            "url": "/zonnepanelen/schagen/",
+            "bedragen": [
+              "maximaal € 500",
+              "lening tot € 25.000",
+              "20% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Wijdemeren",
+            "url": "/zonnepanelen/wijdemeren/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Wormerland",
+            "url": "/zonnepanelen/wormerland/",
+            "bedragen": [
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Zaanstad",
+            "url": "/zonnepanelen/zaanstad/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 7.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Overijssel",
+        "url": "/provincie/overijssel/",
+        "gemeenten": [
+          {
+            "naam": "Deventer",
+            "url": "/zonnepanelen/deventer/",
+            "bedragen": [
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Hardenberg",
+            "url": "/zonnepanelen/hardenberg/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Rijssen-Holten",
+            "url": "/zonnepanelen/rijssen-holten/",
+            "bedragen": [
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Twenterand",
+            "url": "/zonnepanelen/twenterand/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Wierden",
+            "url": "/zonnepanelen/wierden/",
+            "bedragen": [
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Zwolle",
+            "url": "/zonnepanelen/zwolle/",
+            "bedragen": [
+              "€ 1.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Utrecht",
+        "url": "/provincie/utrecht/",
+        "gemeenten": [
+          {
+            "naam": "Amersfoort",
+            "url": "/zonnepanelen/amersfoort/",
+            "bedragen": [
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Soest",
+            "url": "/zonnepanelen/soest/",
+            "bedragen": [
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Woudenberg",
+            "url": "/zonnepanelen/woudenberg/",
+            "bedragen": [
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Zeist",
+            "url": "/zonnepanelen/zeist/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 2.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Borsele",
+            "url": "/zonnepanelen/borsele/",
+            "bedragen": [
+              "maximaal € 1.400",
+              "maximaal € 2.800"
+            ]
+          },
+          {
+            "naam": "Hulst",
+            "url": "/zonnepanelen/hulst/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Middelburg",
+            "url": "/zonnepanelen/middelburg/",
+            "bedragen": [
+              "€ 90"
+            ]
+          },
+          {
+            "naam": "Schouwen-Duiveland",
+            "url": "/zonnepanelen/schouwen-duiveland/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Terneuzen",
+            "url": "/zonnepanelen/terneuzen/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Rotterdam",
+            "url": "/zonnepanelen/rotterdam/",
+            "bedragen": [
+              "maximaal € 49.900"
+            ]
+          },
+          {
+            "naam": "Sliedrecht",
+            "url": "/zonnepanelen/sliedrecht/",
+            "bedragen": [
+              "lening tot € 15.000"
+            ]
+          },
+          {
+            "naam": "Zoeterwoude",
+            "url": "/zonnepanelen/zoeterwoude/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          }
+        ]
+      }
+    ],
+    "aantal_gemeenten": 51,
+    "gemeenten_nagelopen": 187,
+    "gemeenten_totaal": 342,
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren."
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

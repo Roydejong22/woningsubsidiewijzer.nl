@@ -1,0 +1,272 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bladel",
+  "url": "/isolatie/bladel/",
+  "meta_title": "Isolatiesubsidie gemeente Bladel (2026)",
+  "meta_description": "Subsidie tot € 750 voor isolatie via de gemeente Bladel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Bladel",
+      "url": "/isolatie/bladel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bladel",
+      "url": "/gemeente/bladel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bladel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bladel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bladel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bladel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bladel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eersel",
+        "url": "/isolatie/eersel/"
+      },
+      {
+        "naam": "Reusel-De Mierden",
+        "url": "/isolatie/reusel-de-mierden/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/isolatie/oirschot/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/isolatie/bergeijk/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/isolatie/veldhoven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Bladel",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bladel heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 941,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760470",
+        "titel": "Nadere regels subsidie duurzame energie en energiebesparing voor particulieren 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 20.0,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent meerderjarig, voor minstens 50% eigenaar van een bewoonde woning in Bladel, met een bouwvergunning van vóór 1 januari 2019.",
+          "Een gespecialiseerd bedrijf voert het werk uit en u investeert minimaal € 1.000 in de maatregel.",
+          "U vraagt aan ná uitvoering en betaling, uiterlijk 12 maanden na de uitvoering, met factuur en betaalbewijs.",
+          "Per woning krijgt u maximaal € 2.500 per kalenderjaar; vloer-, gevel- en dakisolatie en glas tellen elk als aparte maatregel.",
+          "Isolatie en glas moeten aan technische eisen voldoen en in woonruimten zitten, niet in schuur, garage of nieuwe aanbouw."
+        ],
+        "startdatum": "2026-07-01",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760470/1",
+        "geldig_vanaf": "2026-07-01",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "20% van het factuurbedrag met een maximum van € 750,00 per energiebesparende maatregel",
+          "maximum": "met een maximum van € 750,00 per energiebesparende maatregel",
+          "startdatum": "Deze Nadere regels treden in werking op 1 juli 2026."
+        },
+        "bedrag_tekst": "20% van de kosten, maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1709,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR644332",
+        "titel": "Subsidieverordening reductie energieverbruik particuliere woningen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U moet eigenaar zijn van een bestaande woning in de gemeente Bladel en een voucher van de gemeente hebben ontvangen.",
+          "U vraagt de subsidie aan met de voucher nadat u de maatregelen zelf hebt gekocht en betaald, bij een winkel in Nederland.",
+          "De subsidie is maximaal € 70 per woning; de minimale aanvraag is € 35 inclusief BTW.",
+          "De maatregelen moeten op de maatregelenlijst staan en binnen een half jaar na aankoop worden uitgevoerd.",
+          "Het maximum van € 70 geldt voor alle maatregelen samen en elke voucher is eenmalig te gebruiken."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 164957.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR644332/1",
+        "geldig_vanaf": "2020-10-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De Energiebesparende maatregelen kunnen voor 100% gesubsidieerd worden",
+          "maximum": "De Subsidie bedraagt maximaal € 70,00 inclusief BTW per Bestaande woning.",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "subsidieplafond van €164.957,-"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie duurzame energie en energiebesparing voor particulieren 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760470/1"
+      },
+      {
+        "titel": "Subsidieverordening reductie energieverbruik particuliere woningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR644332/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

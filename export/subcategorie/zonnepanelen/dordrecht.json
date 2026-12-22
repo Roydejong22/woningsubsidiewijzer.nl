@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dordrecht",
+  "url": "/zonnepanelen/dordrecht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Dordrecht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Dordrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Dordrecht",
+      "url": "/zonnepanelen/dordrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dordrecht",
+      "url": "/gemeente/dordrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dordrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dordrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dordrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dordrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dordrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Altena",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/zonnepanelen/hoeksche-waard/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/zonnepanelen/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/zonnepanelen/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Dordrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Dordrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 7.0
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 23.1
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 32.2
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 39.4
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 51.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "tholen",
+  "url": "/gemeente/tholen/",
+  "meta_title": "Subsidie verduurzaming gemeente Tholen (2026)",
+  "meta_description": "Subsidie van de gemeente Tholen voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Tholen",
+      "url": "/gemeente/tholen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tholen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tholen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tholen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tholen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tholen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tholen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Steenbergen",
+        "url": "/gemeente/steenbergen/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/gemeente/bergen-op-zoom/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/gemeente/reimerswaal/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/"
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/gemeente/goeree-overflakkee/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Tholen",
+    "cbs_code": "GM0716",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/tholen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tholen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tholen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tholen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tholen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/tholen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 3.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

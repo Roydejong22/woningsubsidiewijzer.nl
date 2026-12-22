@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "breda",
+  "url": "/thuisbatterij/breda/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Breda (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Breda: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Breda",
+      "url": "/thuisbatterij/breda/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Breda",
+      "url": "/gemeente/breda/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/breda/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/breda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/breda/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/breda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/thuisbatterij/alphen-chaam/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/thuisbatterij/etten-leur/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/thuisbatterij/oosterhout/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/thuisbatterij/zundert/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/thuisbatterij/drimmelen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Breda",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Breda nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 60.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 74.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 78.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 100.0
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 103.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

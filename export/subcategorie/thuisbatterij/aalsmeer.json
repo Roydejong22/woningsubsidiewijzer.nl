@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "aalsmeer",
+  "url": "/thuisbatterij/aalsmeer/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Aalsmeer (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Aalsmeer: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Aalsmeer",
+      "url": "/thuisbatterij/aalsmeer/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Aalsmeer",
+      "url": "/gemeente/aalsmeer/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/aalsmeer/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/aalsmeer/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aalsmeer/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aalsmeer/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aalsmeer/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/thuisbatterij/haarlemmermeer/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/thuisbatterij/uithoorn/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/thuisbatterij/kaag-en-braassem/"
+      },
+      {
+        "naam": "Amstelveen",
+        "url": "/thuisbatterij/amstelveen/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/thuisbatterij/nieuwkoop/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Aalsmeer",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Aalsmeer nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 18.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 22.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 38.4
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 58.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 62.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

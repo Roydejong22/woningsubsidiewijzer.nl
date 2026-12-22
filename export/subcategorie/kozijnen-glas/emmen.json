@@ -1,0 +1,290 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "emmen",
+  "url": "/kozijnen-glas/emmen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Emmen (2026)",
+  "meta_description": "Subsidie tot € 10.500 voor kozijnen en glas via de gemeente Emmen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Emmen",
+      "url": "/kozijnen-glas/emmen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Emmen",
+      "url": "/gemeente/emmen/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/emmen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/emmen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/emmen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/emmen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/emmen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Coevorden",
+        "url": "/kozijnen-glas/coevorden/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/kozijnen-glas/borger-odoorn/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/kozijnen-glas/stadskanaal/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/kozijnen-glas/hoogeveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Emmen",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Emmen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 96,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR718117",
+        "titel": "Subsidieregeling energiebesparende isolatiemaatregelen gemeente Emmen 2023",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de koopwoning in gemeente Emmen en bent er eigenaar van.",
+          "Uw geregistreerde inkomen (samen) in het jaar vóór de aanvraag is lager dan € 42.000.",
+          "Vraag de subsidie aan vóór de uitvoering, met een door u en het bouwbedrijf ondertekende offerte.",
+          "Een bouwbedrijf voert de isolatie uit; UF-schuim wordt niet vergoed.",
+          "De € 2.500 is het maximum per woning voor alle maatregelen samen; uitbetaling gaat op volgorde van ontvangst zolang het budget strekt."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 1720000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR718117/4",
+        "geldig_vanaf": "2026-12-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten",
+          "maximum": "een maximum van € 2.500,- per woning",
+          "deadline": "tot en met 31 december 2027",
+          "subsidieplafond": "€ 1.720.000",
+          "stapelen": "de toe te kennen subsidie samen met andere subsidies die de aanvrager heeft ontvangen of nog zal ontvangen het maximum van 100% van de subsidiabele kosten van de betreffende activiteit overstijgt"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1175,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR697871",
+        "titel": "Subsidieregeling Volkshuisvestingfonds woningeigenaren ‘Emmen - Naoorlogse wijken en dorpen’",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 10500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar; de woning ligt in postcodegebied 7812, 7823, 7824 of 7844.",
+          "De woning heeft bouwjaar 1993 of ouder en een WOZ-waarde tot en met € 250.000 (peildatum 1 januari 2021).",
+          "U betaalt zelf een eigen bijdrage van 25% van de kosten inclusief btw; het maximum van € 10.500 geldt per adres voor alle maatregelen samen.",
+          "De woning gaat er minstens 3 energielabelstappen op vooruit of komt op minimaal label B; een startlabel en doellabelberekening zijn nodig.",
+          "Vraag aan voordat u begint; een aannemer ingeschreven bij de Kamer van Koophandel voert de werkzaamheden uit."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 18900000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR697871/3",
+        "geldig_vanaf": "2026-07-14",
+        "geldig_tot": "2031-06-30",
+        "citaten": {
+          "maximum": "bedraagt de subsidie maximaal € 10.500,-",
+          "subsidieplafond": "€ 18.900.000,-"
+        },
+        "bedrag_tekst": "maximaal € 10.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 94,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737130",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Emmen 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in de gemeente Emmen en bent er eigenaar van.",
+          "De woning is een grondgebonden koopwoning met energielabel lager dan C of met twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde van de woning is lager dan de geldende NHG-grens.",
+          "U vraagt subsidie aan voordat de maatregel wordt uitgevoerd, en de isolatie moet de minimale isolatiewaarden uit bijlage 1 halen.",
+          "Spouwmuurisolatie moet door een bedrijf met het keurmerk natuurvriendelijk isoleren worden uitgevoerd. Isolerende deuren of panelen krijgen alleen subsidie samen met HR++, triple of vacuümglas. U kunt de regeling één keer per woning gebruiken."
+        ],
+        "startdatum": null,
+        "deadline": "2026-11-01",
+        "subsidieplafond": 3488749.4,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737130/3",
+        "geldig_vanaf": "2026-07-14",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "maximaal € 1.500,- (inclusief BTW)",
+          "deadline": "tot 1 november 2026 of tot wanneer het subsidieplafond bereikt is",
+          "subsidieplafond": "€ 3.488.749,40"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Verordening Duurzaamheidslening en Stimuleringslening (Particuliere Woning Verbetering) gemeente Emmen 2013",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR323198/1"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparende isolatiemaatregelen gemeente Emmen 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR718117/4"
+      },
+      {
+        "titel": "Subsidieregeling Volkshuisvestingfonds woningeigenaren ‘Emmen - Naoorlogse wijken en dorpen’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR697871/3"
+      },
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Emmen 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737130/3"
+      },
+      {
+        "titel": "Verordening Duurzaamheidslening en Stimuleringslening (Particuliere Woning Verbetering) gemeente Emmen 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR323198/1"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

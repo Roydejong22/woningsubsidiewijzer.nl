@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gemert-bakel",
+  "url": "/thuisbatterij/gemert-bakel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Gemert-Bakel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Gemert-Bakel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Gemert-Bakel",
+      "url": "/thuisbatterij/gemert-bakel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gemert-Bakel",
+      "url": "/gemeente/gemert-bakel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gemert-bakel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gemert-bakel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gemert-bakel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gemert-bakel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gemert-bakel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/thuisbatterij/deurne/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/thuisbatterij/laarbeek/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/thuisbatterij/boekel/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/thuisbatterij/land-van-cuijk/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/thuisbatterij/venray/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Gemert-Bakel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Gemert-Bakel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 59.7
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 68.0
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 74.0
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 80.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 83.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

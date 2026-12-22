@@ -1,0 +1,228 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dijk-en-waard",
+  "url": "/kozijnen-glas/dijk-en-waard/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Dijk en Waard (2026)",
+  "meta_description": "Subsidie tot € 3.500 voor kozijnen en glas via de gemeente Dijk en Waard. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Dijk en Waard",
+      "url": "/kozijnen-glas/dijk-en-waard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dijk en Waard",
+      "url": "/gemeente/dijk-en-waard/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dijk-en-waard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dijk-en-waard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dijk-en-waard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dijk-en-waard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alkmaar",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/kozijnen-glas/schagen/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/kozijnen-glas/koggenland/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/kozijnen-glas/hollands-kroon/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/kozijnen-glas/bergen-nh/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Dijk en Waard",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Dijk en Waard heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1095,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR745247",
+        "titel": "Isolatiesubsidie slecht geïsoleerde woningen Dijk en Waard 2025-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een grondgebonden woning in Dijk en Waard.",
+          "Voor aanvragen vanaf 1 september 2025 is de WOZ-waarde op 1 januari 2024 lager dan € 477.000.",
+          "Uw woning heeft minimaal twee slecht geïsoleerde onderdelen, waarvan u er minstens één aanpakt.",
+          "U vraagt aan na uitvoering, of reserveert vooraf; reserveren moet minimaal negen maanden voor het einde van de regeling.",
+          "U krijgt wat u uitgeeft, tot € 1400 voor de hele woning samen; eigen arbeidsuren tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR745247/3",
+        "geldig_vanaf": "2026-10-22",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "De subsidie bedraagt eenmalig maximaal € 1400,- per woning."
+        },
+        "bedrag_tekst": "maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1097,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764380",
+        "titel": "Subsidieregeling Isolatiemaatregelen laag inkomen Dijk en Waard 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een koopwoning in Dijk en Waard, geen recreatiewoning.",
+          "U heeft in 2025 een toeslag van het Tijdelijk Noodfonds Energie ontvangen.",
+          "U kreeg nog geen subsidie uit de regeling Isolatiemaatregelen laag inkomen Dijk en Waard 2023.",
+          "Een uitvoerende partij van het Regionaal Energieloket begeleidt u; de volgorde is in principe eerst vloer, dan spouwmuur, bodem en glas of dak.",
+          "U krijgt eenmalig maximaal € 3.500 voor de hele regeling (niet per maatregel), nooit meer dan de werkelijke kosten en verrekend met de factuur."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 178000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764380/1",
+        "geldig_vanaf": "2026-07-16",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Per Aanvrager kan op grond van deze regeling maximaal eenmalig subsidie worden verstrekt met een maximale waarde van € 3.500.",
+          "subsidieplafond": "Het subsidieplafond voor de looptijd van deze regeling is vastgesteld op € 178.000.",
+          "stapelen": "Het totaal te ontvangen subsidiebedrag voor een isolatiemaatregel bestaat uit een combinatie van:\nISDE‑subsidie\nEen aanvulling vanuit deze subsidieregeling"
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Isolatiesubsidie slecht geïsoleerde woningen Dijk en Waard 2025-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR745247/3"
+      },
+      {
+        "titel": "Subsidieregeling Isolatiemaatregelen laag inkomen Dijk en Waard 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764380/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

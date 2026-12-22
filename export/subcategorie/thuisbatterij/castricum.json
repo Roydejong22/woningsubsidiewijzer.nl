@@ -1,0 +1,168 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "castricum",
+  "url": "/thuisbatterij/castricum/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Castricum (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Castricum: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Castricum",
+      "url": "/thuisbatterij/castricum/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Castricum",
+      "url": "/gemeente/castricum/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/castricum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/castricum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/castricum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/castricum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/castricum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Uitgeest",
+        "url": "/thuisbatterij/uitgeest/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Heiloo",
+        "url": "/thuisbatterij/heiloo/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/thuisbatterij/heemskerk/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/thuisbatterij/bergen-nh/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Castricum",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Castricum nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 413,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR673813",
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Castricum 2022",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U krijgt 25% van de kosten: maximaal € 1.000 bij één maatregel en € 2.000 bij twee of meer.",
+          "Sluit u ook het gas af (via de netbeheerder) en neemt u minstens twee voorzieningen, dan is het 50% tot maximaal € 2.500.",
+          "U bent eigenaar en bewoner van een bestaande woning in Castricum en laat het werk door een bedrijf doen (behalve een groen dak).",
+          "U vraagt aan na het werk, met facturen en betaalbewijzen; het werk is uitgevoerd van 1-1-2022 t/m 31-12-2023.",
+          "De subsidie moet minstens € 150 zijn; in een monument is akkoord van bureau Erfgoed nodig voor monumentenglas of achterzetramen."
+        ],
+        "startdatum": null,
+        "deadline": "2023-12-31",
+        "subsidieplafond": 150000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR673813/2",
+        "geldig_vanaf": "2022-12-31",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "één voorziening waar subsidie voor is aangevraagd, met een maximum subsidiebedrag van € 1.000,-",
+          "deadline": "Aanvragen die ná 31-12-2023 worden ingediend, worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond is voor de looptijd van de regeling vastgesteld op € 150.000,-."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 9.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 25.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 34.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 45.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 73.4
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Castricum 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR673813/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

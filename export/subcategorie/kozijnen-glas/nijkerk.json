@@ -1,0 +1,235 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nijkerk",
+  "url": "/kozijnen-glas/nijkerk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Nijkerk (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Nijkerk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Nijkerk",
+      "url": "/kozijnen-glas/nijkerk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nijkerk",
+      "url": "/gemeente/nijkerk/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nijkerk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijkerk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nijkerk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nijkerk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nijkerk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Barneveld",
+        "url": "/kozijnen-glas/barneveld/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/kozijnen-glas/putten/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/kozijnen-glas/amersfoort/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/kozijnen-glas/bunschoten/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/kozijnen-glas/leusden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Nijkerk",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Nijkerk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 244,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735151",
+        "titel": "Subsidieregeling Lokale isolatieaanpak voor woningen gemeente Nijkerk 2025-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in een grondgebonden woning in Nijkerk; bij appartementen vraagt de VvE aan (uiterlijk in 2027).",
+          "Uw WOZ-waarde (peildatum 1-1-2024) is niet hoger dan het Nijkerkse gemiddelde uit de landelijke regeling.",
+          "Uw woning heeft minstens twee niet of slecht geïsoleerde onderdelen, en u isoleert zo'n onderdeel.",
+          "Reken op in totaal maximaal € 1.800 per woning; bij o.a. energietoeslag, schuldhulp of bijzondere bijstand maximaal € 5.000.",
+          "Werk van vóór 1 januari 2025 telt niet; er gelden eisen voor isolatiewaarde en minimale oppervlakte."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 2050000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735151/3",
+        "geldig_vanaf": "2026-07-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "subsidie voor glas en kozijnpanelen (met isolatiewaarde van U ≤ 1,2 W/m2K,) bedraagt 100% van het factuurbedrag tot maximaal € 1.800 inclusief BTW.",
+          "maximum": "subsidie voor glas en kozijnpanelen (met isolatiewaarde van U ≤ 1,2 W/m2K,) bedraagt 100% van het factuurbedrag tot maximaal € 1.800 inclusief BTW.",
+          "deadline": "Een aanvraag kan worden ingediend tot en met 31 december 2028.",
+          "subsidieplafond": "Het subsidieplafond van deze regeling bedraagt € 2.050.000.",
+          "stapelen": "De subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 247,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741547",
+        "titel": "Subsidieregeling instandhouding gemeentelijke monumenten",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "monumenteigenaar",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 20.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent particulier eigenaar (of zakelijk gerechtigde) van een gemeentelijk monument in Nijkerk; rijksmonumenten worden niet genoemd.",
+          "Vraag de subsidie aan vóórdat u begint. Een eventueel nodige omgevingsvergunning moet u dan al hebben.",
+          "Het maximum van € 5.000 geldt voor onderhoud en na-isolatie samen, niet per maatregel. U kunt per jaar één aanvraag doen, voor één adres.",
+          "Een VvE kan € 5.000 per aangesloten adres krijgen, met in totaal hooguit € 20.000.",
+          "Voor onderzoek (zoals verduurzamingsonderzoek) is de subsidie hooguit 50% van de kosten, tot maximaal € 750."
+        ],
+        "startdatum": "2025-09-01",
+        "deadline": null,
+        "subsidieplafond": 50000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741547/3",
+        "geldig_vanaf": "2026-12-18",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Subsidie in de kosten van in stand houden van cultuurhistorische waarden en na-isolatie bedraagt ten hoogste 20% van het totaal van de door het college subsidiabel geachte kosten",
+          "maximum": "tot een maximumsubsidie van € 5.000,--",
+          "startdatum": "treedt met ingang van 1 september 2025 in werking",
+          "subsidieplafond": "Het college stelt het subsidieplafond vast op € 50.000,- per kalenderjaar."
+        },
+        "bedrag_tekst": "20% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale isolatieaanpak voor woningen gemeente Nijkerk 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735151/3"
+      },
+      {
+        "titel": "Subsidieregeling instandhouding gemeentelijke monumenten",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741547/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

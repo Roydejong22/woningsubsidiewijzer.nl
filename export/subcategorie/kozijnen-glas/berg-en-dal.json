@@ -1,0 +1,187 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "berg-en-dal",
+  "url": "/kozijnen-glas/berg-en-dal/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Berg en Dal (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas in Berg en Dal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Berg en Dal",
+      "url": "/kozijnen-glas/berg-en-dal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Berg en Dal",
+      "url": "/gemeente/berg-en-dal/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/berg-en-dal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/berg-en-dal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berg-en-dal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/berg-en-dal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lingewaard",
+        "url": "/kozijnen-glas/lingewaard/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/kozijnen-glas/nijmegen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/kozijnen-glas/mook-en-middelaar/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/kozijnen-glas/heumen/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/kozijnen-glas/gennep/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Berg en Dal",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor kozijnen en glas in Berg en Dal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening woningisolatie 2013 gemeente Groesbeek",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR277622/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Nijmegen",
+        "url": "/kozijnen-glas/nijmegen/",
+        "afstand_km": 8.1
+      },
+      {
+        "naam": "Heumen",
+        "url": "/kozijnen-glas/heumen/",
+        "afstand_km": 10.2
+      },
+      {
+        "naam": "Gennep",
+        "url": "/kozijnen-glas/gennep/",
+        "afstand_km": 13.7
+      },
+      {
+        "naam": "Duiven",
+        "url": "/kozijnen-glas/duiven/",
+        "afstand_km": 14.9
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/kozijnen-glas/zevenaar/",
+        "afstand_km": 14.9
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening woningisolatie 2013 gemeente Groesbeek",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR277622/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

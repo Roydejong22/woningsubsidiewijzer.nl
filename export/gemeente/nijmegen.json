@@ -1,0 +1,164 @@
+{
+  "paginatype": "gemeente",
+  "slug": "nijmegen",
+  "url": "/gemeente/nijmegen/",
+  "meta_title": "Subsidie verduurzaming gemeente Nijmegen (2026)",
+  "meta_description": "Subsidie van de gemeente Nijmegen voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Nijmegen",
+      "url": "/gemeente/nijmegen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nijmegen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijmegen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nijmegen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nijmegen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nijmegen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nijmegen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/gemeente/berg-en-dal/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/gemeente/beuningen/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/gemeente/heumen/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/gemeente/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/gemeente/overbetuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Nijmegen",
+    "cbs_code": "GM0268",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/nijmegen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "45% van de kosten, maximaal € 24.000",
+          "maximaal € 1.000",
+          "maximaal € 3.000",
+          "lening",
+          "maximaal € 500",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijmegen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nijmegen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "45% van de kosten, maximaal € 24.000",
+          "maximaal € 1.000",
+          "maximaal € 3.000",
+          "lening",
+          "maximaal € 500",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nijmegen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nijmegen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/nijmegen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "45% van de kosten, maximaal € 24.000",
+          "lening",
+          "maximaal € 500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

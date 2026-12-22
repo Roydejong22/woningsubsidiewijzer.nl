@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "duiven",
+  "url": "/zonnepanelen/duiven/",
+  "meta_title": "Zonnepanelensubsidie gemeente Duiven (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Duiven: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Duiven",
+      "url": "/zonnepanelen/duiven/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Duiven",
+      "url": "/gemeente/duiven/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/duiven/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/duiven/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/duiven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/duiven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/duiven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zevenaar",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/zonnepanelen/westervoort/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/zonnepanelen/lingewaard/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/zonnepanelen/rheden/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Duiven",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Duiven nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 10.5
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 11.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 11.9
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 17.3
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 18.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

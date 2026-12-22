@@ -1,0 +1,240 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nissewaard",
+  "url": "/monument/nissewaard/",
+  "meta_title": "Monumentensubsidie gemeente Nissewaard (2026)",
+  "meta_description": "Subsidie tot € 1.757,60 voor monument via de gemeente Nissewaard. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Nissewaard",
+      "url": "/monument/nissewaard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nissewaard",
+      "url": "/gemeente/nissewaard/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nissewaard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nissewaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nissewaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nissewaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nissewaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/monument/hoeksche-waard/"
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/monument/voorne-aan-zee/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/monument/rotterdam/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/monument/albrandswaard/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/monument/vlaardingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Nissewaard",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Nissewaard heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1041,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR716661",
+        "titel": "Subsidieregeling gemeentelijke monumenten Nissewaard 2024",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1757.6,
+        "voorwaarden": [
+          "U bent eigenaar of beperkt gerechtigde van een gemeentelijk monument, en een gespecialiseerd bedrijf voert het werk of onderzoek uit.",
+          "Vraag minimaal 8 weken vóór de start aan. Begint u voordat op de aanvraag is beslist, dan kan de gemeente de subsidie weigeren.",
+          "Onderhoud en restauratie: vergoedingen per soort werk (vaste maxima per m² of meter, soms 25% of 50% van de kosten), samen hooguit 50% van de aanneemsom inclusief btw.",
+          "Komt de berekende subsidie voor onderhoud of restauratie onder € 234,40 uit, dan krijgt u niets. Voor bouwhistorisch onderzoek geldt apart: 50% van de kosten exclusief btw, hooguit € 2.930,00.",
+          "De subsidie kan worden geweigerd als voor hetzelfde monument in de 2 jaar vóór uw aanvraag al subsidie uit deze regeling is verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 11716.9,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716661/1",
+        "geldig_vanaf": "2024-03-12",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "meer bedraagt dan € 1.757,60, dan wordt niet meer subsidie verstrekt dan € 1.757,60.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 11.716,90 per kalenderjaar."
+        },
+        "bedrag_tekst": "maximaal € 1.757,60",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling gemeentelijke monumenten Nissewaard 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716661/1"
+      },
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

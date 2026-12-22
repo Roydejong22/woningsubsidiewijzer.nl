@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westland",
+  "url": "/thuisbatterij/westland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Westland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Westland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Westland",
+      "url": "/thuisbatterij/westland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westland",
+      "url": "/gemeente/westland/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Delfland",
+        "url": "/thuisbatterij/midden-delfland/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/thuisbatterij/den-haag/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/thuisbatterij/maassluis/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/thuisbatterij/rijswijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Westland",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Westland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 35.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 40.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 64.7
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 78.2
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 94.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

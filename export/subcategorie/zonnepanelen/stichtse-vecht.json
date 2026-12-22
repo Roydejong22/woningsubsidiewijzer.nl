@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stichtse-vecht",
+  "url": "/zonnepanelen/stichtse-vecht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Stichtse Vecht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Stichtse Vecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Stichtse Vecht",
+      "url": "/zonnepanelen/stichtse-vecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stichtse Vecht",
+      "url": "/gemeente/stichtse-vecht/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stichtse-vecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stichtse-vecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/stichtse-vecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stichtse-vecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stichtse-vecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/"
+      },
+      {
+        "naam": "De Ronde Venen",
+        "url": "/zonnepanelen/de-ronde-venen/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/zonnepanelen/utrecht/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/zonnepanelen/woerden/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/zonnepanelen/de-bilt/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Stichtse Vecht",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Stichtse Vecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 7.4
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 18.6
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 19.5
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 25.5
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 26.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

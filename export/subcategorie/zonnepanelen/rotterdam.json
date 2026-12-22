@@ -1,0 +1,151 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rotterdam",
+  "url": "/zonnepanelen/rotterdam/",
+  "meta_title": "Zonnepanelensubsidie gemeente Rotterdam (2026)",
+  "meta_description": "Subsidie tot € 49.900 voor zonnepanelen via de gemeente Rotterdam. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Rotterdam",
+      "url": "/zonnepanelen/rotterdam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rotterdam",
+      "url": "/gemeente/rotterdam/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rotterdam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rotterdam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rotterdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rotterdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/zonnepanelen/voorne-aan-zee/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/zonnepanelen/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/zonnepanelen/schiedam/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/zonnepanelen/lansingerland/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/zonnepanelen/zuidplas/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Rotterdam",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rotterdam heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 591,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR738195",
+        "titel": "Subsidieregeling duurzaam geproduceerde zonnepanelen",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 49900.0,
+        "voorwaarden": [
+          "U krijgt € 50 tot € 100 per duurzaam geproduceerd paneel, afhankelijk van het merk of de duurzaamheidscriteria; installatiekosten tellen niet mee.",
+          "De panelen staan op de lijst in de regeling, of zijn gelijkwaardig: lage CO2-uitstoot bij productie, zonder PFAS en zonder antimoon.",
+          "De panelen liggen op een woning of pand in de gemeente Rotterdam en zijn geplaatst door een InstallQ-erkende installateur.",
+          "Als particulier vraagt u aan na plaatsing, uiterlijk twaalf weken na afronding, met factuur, betaalbewijs en foto's.",
+          "De regeling vervalt op 1 januari 2027 en het werk moet tijdens de looptijd zijn gedaan; op is op, op volgorde van complete aanvragen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 250000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR738195/2",
+        "geldig_vanaf": "2026-09-24",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "De subsidie bedraagt ten hoogste €49.900 per aanvrager.",
+          "subsidieplafond": "een subsidieplafond van € 250.000"
+        },
+        "bedrag_tekst": "maximaal € 49.900",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling basiskwaliteit particuliere woningvoorraad Rotterdam 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741742/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling duurzaam geproduceerde zonnepanelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR738195/2"
+      },
+      {
+        "titel": "Subsidieregeling basiskwaliteit particuliere woningvoorraad Rotterdam 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741742/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

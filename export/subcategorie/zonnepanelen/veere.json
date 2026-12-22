@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veere",
+  "url": "/zonnepanelen/veere/",
+  "meta_title": "Zonnepanelensubsidie gemeente Veere (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Veere: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Veere",
+      "url": "/zonnepanelen/veere/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veere",
+      "url": "/gemeente/veere/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veere/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veere/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veere/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veere/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/zonnepanelen/vlissingen/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/zonnepanelen/noord-beveland/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/zonnepanelen/goes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Veere",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Veere nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/",
+        "afstand_km": 7.5
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 29.0
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/zonnepanelen/terneuzen/",
+        "afstand_km": 34.3
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 42.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

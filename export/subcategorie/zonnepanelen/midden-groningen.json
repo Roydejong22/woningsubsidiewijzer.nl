@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "midden-groningen",
+  "url": "/zonnepanelen/midden-groningen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Midden-Groningen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Midden-Groningen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Midden-Groningen",
+      "url": "/zonnepanelen/midden-groningen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Midden-Groningen",
+      "url": "/gemeente/midden-groningen/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/midden-groningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/midden-groningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/midden-groningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/midden-groningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/midden-groningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Groningen",
+        "url": "/zonnepanelen/groningen/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/zonnepanelen/eemsdelta/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/zonnepanelen/tynaarlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Midden-Groningen",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Midden-Groningen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/",
+        "afstand_km": 12.8
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/",
+        "afstand_km": 16.6
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/",
+        "afstand_km": 25.4
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/",
+        "afstand_km": 32.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

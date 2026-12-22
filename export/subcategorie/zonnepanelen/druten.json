@@ -1,0 +1,140 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "druten",
+  "url": "/zonnepanelen/druten/",
+  "meta_title": "Zonnepanelensubsidie gemeente Druten (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de gemeente Druten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Druten",
+      "url": "/zonnepanelen/druten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Druten",
+      "url": "/gemeente/druten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/druten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/druten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/druten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/druten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/druten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Maas en Waal",
+        "url": "/zonnepanelen/west-maas-en-waal/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/zonnepanelen/beuningen/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/zonnepanelen/wageningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Druten",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Druten heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1257,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR747034",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Druten 2025",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Het is een lening (geen subsidie): minimaal € 2.500 en maximaal € 35.000, rente 2,6% bij de gewone lening.",
+          "U bent eigenaar-bewoner (of kleine verhuurder) van een grondgebonden woning in Druten; bij de gewone lening is minstens één aanvrager jonger dan 76.",
+          "De woning heeft in de regel energielabel C of lager (D, E, F of G).",
+          "U combineert de investering met minimaal één energiemaatregel.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen; toekenning hangt af van het beschikbare budget en een financiële toets door SVn."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR747034/1",
+        "geldig_vanaf": "2025-11-20",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Druten 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR747034/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

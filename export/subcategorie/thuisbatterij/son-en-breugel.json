@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "son-en-breugel",
+  "url": "/thuisbatterij/son-en-breugel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Son en Breugel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Son en Breugel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Son en Breugel",
+      "url": "/thuisbatterij/son-en-breugel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Son en Breugel",
+      "url": "/gemeente/son-en-breugel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/son-en-breugel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/son-en-breugel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/son-en-breugel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/son-en-breugel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/son-en-breugel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/thuisbatterij/meierijstad/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Best",
+        "url": "/thuisbatterij/best/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/thuisbatterij/laarbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Son en Breugel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Son en Breugel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 69.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 72.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 83.6
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 84.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 86.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

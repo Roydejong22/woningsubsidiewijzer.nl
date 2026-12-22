@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maastricht",
+  "url": "/zonnepanelen/maastricht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Maastricht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Maastricht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Maastricht",
+      "url": "/zonnepanelen/maastricht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maastricht",
+      "url": "/gemeente/maastricht/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maastricht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maastricht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maastricht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maastricht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maastricht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/zonnepanelen/eijsden-margraten/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/zonnepanelen/meerssen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/zonnepanelen/stein/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Maastricht",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Maastricht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 11.6
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 20.4
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 56.8
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 66.2
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 107.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

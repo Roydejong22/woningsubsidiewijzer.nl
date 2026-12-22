@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "harlingen",
+  "url": "/zonnepanelen/harlingen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Harlingen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Harlingen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Harlingen",
+      "url": "/zonnepanelen/harlingen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Harlingen",
+      "url": "/gemeente/harlingen/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/harlingen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/harlingen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/harlingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/harlingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/harlingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waadhoeke",
+        "url": "/zonnepanelen/waadhoeke/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/zonnepanelen/sudwest-fryslan/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Terschelling",
+        "url": "/zonnepanelen/terschelling/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/zonnepanelen/vlieland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Harlingen",
+    "provincie": "Fryslân",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Harlingen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 23.1
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 34.3
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 59.7
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 62.5
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 64.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

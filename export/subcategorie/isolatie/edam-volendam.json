@@ -1,0 +1,273 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "edam-volendam",
+  "url": "/isolatie/edam-volendam/",
+  "meta_title": "Isolatiesubsidie gemeente Edam-Volendam (2026)",
+  "meta_description": "Subsidie tot € 2.050 voor isolatie via de gemeente Edam-Volendam. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Edam-Volendam",
+      "url": "/isolatie/edam-volendam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Edam-Volendam",
+      "url": "/gemeente/edam-volendam/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/edam-volendam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/edam-volendam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/edam-volendam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/edam-volendam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/edam-volendam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Purmerend",
+        "url": "/isolatie/purmerend/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/isolatie/koggenland/"
+      },
+      {
+        "naam": "Waterland",
+        "url": "/isolatie/waterland/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/isolatie/wormerland/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/isolatie/landsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Edam-Volendam",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Edam-Volendam heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 420,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768670",
+        "titel": "Subsidieregeling van het college van burgemeester en wethouders van de gemeente Edam-Volendam regelende het verlenen van subsidie ter bevordering van verduurzaming van slecht geïsoleerde woningen onder een WOZ-waarde van € 477.000 in de gemeente Edam-Volendam (Subsidieregeling isolatie woningen tweede tranche Edam-Volendam)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 2050.0,
+        "voorwaarden": [
+          "U bent eigenaar, woont zelf in de woning (niet binnen een VvE) en de WOZ-waarde op 1 januari 2024 is lager dan € 477.000.",
+          "Uw woning is slecht geïsoleerd: u toont minimaal twee slechte bouwdelen aan, bijvoorbeeld met energielabel D of slechter.",
+          "Door een bouwbedrijf: 85% tot € 1.550 bij één maatregel, 70% tot € 2.050 bij twee of meer. Het maximum geldt voor de hele woning.",
+          "Zelf doen: 100%, tot € 1.550 (één maatregel) of € 2.050 (twee of meer). Glas en spouwmuur vallen niet onder zelf doen; dakisolatie van buitenaf krijgt geen subsidie.",
+          "U vraagt subsidie aan vóórdat u met de werkzaamheden begint."
+        ],
+        "startdatum": null,
+        "deadline": "2028-01-01",
+        "subsidieplafond": 2200000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768670/1",
+        "geldig_vanaf": "2026-11-04",
+        "geldig_tot": "2029-02-28",
+        "citaten": {
+          "maximum": "met een maximum van € 2.050, - inclusief BTW per woning",
+          "deadline": "tot en met 1 januari 2028",
+          "subsidieplafond": "bedraagt € 2.200.000, -",
+          "stapelen": "Naast deze subsidie is het voor een eigenaar van een woning mogelijk om beroep op landelijke subsidiemiddelen te doen, als hij de activiteit door een bouwbedrijf laat uitvoeren."
+        },
+        "bedrag_tekst": "maximaal € 2.050",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 422,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768669",
+        "titel": "Subsidieregeling van het college van burgemeester en wethouders van de gemeente Edam-Volendam regelende het verlenen van subsidie ter bevordering van verduurzaming van slecht geïsoleerde woningen vanaf een WOZ-waarde van € 477.000 in de gemeente Edam-Volendam (Subsidieregeling isolatie woningen boven WOZ waarde Edam-Volendam)",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U bent meerderjarig, eigenaar van de woning in Edam-Volendam en woont er zelf (of gaat er direct na de renovatie wonen).",
+          "De WOZ-waarde van uw woning is € 477.000 of hoger (peildatum 1 januari 2024).",
+          "Uw woning is slecht geïsoleerd: energielabel D of slechter, of een rapport toont minstens twee slecht geïsoleerde bouwdelen.",
+          "U vraagt aan nadat het werk klaar is; het moet zijn uitgevoerd van 1 januari 2023 tot en met 31 augustus 2028, door een bouwbedrijf of (deels) zelf.",
+          "De € 500 is het totaal per woning, eenmalig, voor alle maatregelen samen; er gelden minimale oppervlaktes en isolatiewaarden."
+        ],
+        "startdatum": null,
+        "deadline": "2028-09-14",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768669/1",
+        "geldig_vanaf": "2026-11-04",
+        "geldig_tot": "2029-02-28",
+        "citaten": {
+          "bedrag": "voor ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "met een maximum van € 500, - inclusief BTW per woning",
+          "deadline": "tot en met 14 september 2028",
+          "subsidieplafond": "De hoogte van het voor deze subsidieregeling beschikbare bedrag is € 300.000, -.",
+          "stapelen": "als de aanvrager voor een activiteit als bedoeld in artikel 3 al vanuit een andere gemeentelijke regeling hiervoor subsidie heeft ontvangen, tenzij in de andere regeling benoemd wordt dat die regeling gestapeld mag worden"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling van het college van burgemeester en wethouders van de gemeente Edam-Volendam regelende het verlenen van subsidie ter bevordering van verduurzaming van slecht geïsoleerde woningen onder een WOZ-waarde van € 477.000 in de gemeente Edam-Volendam (Subsidieregeling isolatie woningen tweede tranche Edam-Volendam)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768670/1"
+      },
+      {
+        "titel": "Subsidieregeling van het college van burgemeester en wethouders van de gemeente Edam-Volendam regelende het verlenen van subsidie ter bevordering van verduurzaming van slecht geïsoleerde woningen vanaf een WOZ-waarde van € 477.000 in de gemeente Edam-Volendam (Subsidieregeling isolatie woningen boven WOZ waarde Edam-Volendam)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768669/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

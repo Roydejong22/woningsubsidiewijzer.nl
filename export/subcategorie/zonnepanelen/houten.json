@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "houten",
+  "url": "/zonnepanelen/houten/",
+  "meta_title": "Zonnepanelensubsidie gemeente Houten (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Houten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Houten",
+      "url": "/zonnepanelen/houten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Houten",
+      "url": "/gemeente/houten/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/houten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/houten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/houten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/houten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/houten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bunnik",
+        "url": "/zonnepanelen/bunnik/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/zonnepanelen/nieuwegein/"
+      },
+      {
+        "naam": "Culemborg",
+        "url": "/zonnepanelen/culemborg/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/zonnepanelen/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Houten",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Houten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 12.0
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 18.7
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 18.9
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 23.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 25.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

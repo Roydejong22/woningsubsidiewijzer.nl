@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sint-michielsgestel",
+  "url": "/thuisbatterij/sint-michielsgestel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Sint-Michielsgestel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Sint-Michielsgestel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Sint-Michielsgestel",
+      "url": "/thuisbatterij/sint-michielsgestel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sint-Michielsgestel",
+      "url": "/gemeente/sint-michielsgestel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sint-michielsgestel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sint-michielsgestel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sint-michielsgestel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sint-michielsgestel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sint-michielsgestel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/thuisbatterij/meierijstad/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/thuisbatterij/boxtel/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/thuisbatterij/vught/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/thuisbatterij/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Sint-Michielsgestel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Sint-Michielsgestel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 66.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 66.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 72.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 79.5
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 86.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "brummen",
+  "url": "/gemeente/brummen/",
+  "meta_title": "Subsidie verduurzaming gemeente Brummen (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Brummen: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Brummen",
+      "url": "/gemeente/brummen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/brummen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/brummen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/brummen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/brummen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/brummen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/brummen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zutphen",
+        "url": "/gemeente/zutphen/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/gemeente/rheden/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/gemeente/apeldoorn/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/gemeente/voorst/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/gemeente/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Brummen",
+    "cbs_code": "GM0213",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/brummen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/brummen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/brummen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/brummen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/brummen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/brummen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

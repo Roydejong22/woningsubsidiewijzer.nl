@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zevenaar",
+  "url": "/monument/zevenaar/",
+  "meta_title": "Monumentensubsidie gemeente Zevenaar (2026)",
+  "meta_description": "Subsidie tot € 3.000 voor monument via de gemeente Zevenaar. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Zevenaar",
+      "url": "/monument/zevenaar/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zevenaar",
+      "url": "/gemeente/zevenaar/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zevenaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zevenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Duiven",
+        "url": "/monument/duiven/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/monument/montferland/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/monument/rheden/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/monument/lingewaard/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/monument/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Zevenaar",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zevenaar heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 312,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR613429",
+        "titel": "Subsidieverordening Monumenten Zevenaar 2018",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U bent (of wordt aantoonbaar binnenkort) eigenaar van een gemeentelijk monument in Zevenaar.",
+          "Vraag eerst aan: u mag pas beginnen nadat de subsidie is verleend.",
+          "U krijgt hooguit eens per drie kalenderjaren subsidie voor hetzelfde monument.",
+          "Onderhoudskosten moeten hoger zijn dan € 500; doet u het werk zelf, dan tellen alleen materiaalkosten boven € 400.",
+          "Een uitvoerend bedrijf moet ingeschreven staan bij de Kamer van Koophandel."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR613429/1",
+        "geldig_vanaf": "2018-10-27",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie in de kosten van restauratie of onderhoud van een monument bedraagt 25% van het totaal van de door het college subsidiabel geachte kosten",
+          "maximum": "tot een bedrag van maximaal € 3.000,-- per aanvraag"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 307,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR661210",
+        "titel": "Subsidieregeling energiescans en energiebesparende maatregelen voor monumentale woningen gemeente Zevenaar",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 200.0,
+        "voorwaarden": [
+          "U bent eigenaar van een monumentale woning in Zevenaar en staat zelf op dat adres ingeschreven.",
+          "U vraagt aan na aankoop en betaling en stuurt het betaalbewijs mee.",
+          "Het maximum van € 200 geldt voor de energiescan en alle maatregelen samen; u vraagt minimaal € 70 aan.",
+          "Per monumentale woning kunt u maar één keer subsidie krijgen.",
+          "De maatregelen moeten op de lijst in bijlage 1 staan; voor sommige gelden minimale isolatiewaarden."
+        ],
+        "startdatum": null,
+        "deadline": "2021-12-31",
+        "subsidieplafond": 17000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR661210/1",
+        "geldig_vanaf": "2021-08-05",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt maximaal € 200 inclusief BTW per bestaande monumentale woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2021",
+          "subsidieplafond": "geldt een subsidieplafond van €17.000"
+        },
+        "bedrag_tekst": "maximaal € 200",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Monumenten Zevenaar 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR613429/1"
+      },
+      {
+        "titel": "Subsidieregeling energiescans en energiebesparende maatregelen voor monumentale woningen gemeente Zevenaar",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR661210/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

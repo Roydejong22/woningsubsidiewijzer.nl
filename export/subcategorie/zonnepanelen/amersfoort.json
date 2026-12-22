@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "amersfoort",
+  "url": "/zonnepanelen/amersfoort/",
+  "meta_title": "Zonnepanelensubsidie gemeente Amersfoort (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de gemeente Amersfoort. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Amersfoort",
+      "url": "/zonnepanelen/amersfoort/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Amersfoort",
+      "url": "/gemeente/amersfoort/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/amersfoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/amersfoort/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/amersfoort/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/amersfoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leusden",
+        "url": "/zonnepanelen/leusden/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/zonnepanelen/nijkerk/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/zonnepanelen/bunschoten/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/zonnepanelen/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Amersfoort",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Amersfoort heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1333,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764504",
+        "titel": "Verordening Duurzaam Wonen Lening Amersfoort 2026",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 30000.0,
+        "voorwaarden": [
+          "Het is een lening, geen gift: persoonlijke lening 2,0% rente, hypothecaire lening 1,7% rente. Bij verzilverlening bepaalt SVn de rente.",
+          "Persoonlijke lening: €2.500 tot €30.000 (tot €50.000 bij aardgasvrij maken); hypothecaire lening en verzilverlening: €2.500 tot €50.000.",
+          "U bent eigenaar-bewoner of kleine verhuurder (maximaal 3 woningen) in Amersfoort. Huurders kunnen een persoonlijke lening aanvragen met toestemming van de verhuurder.",
+          "Bij een persoonlijke lening is de aanvrager jonger dan 76 jaar. Voor een verzilverlening geldt een minimumleeftijd van 10 jaar voor de AOW-leeftijd.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen. SVn toetst daarna uw financiën en kan de lening afwijzen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764504/1",
+        "geldig_vanaf": "2026-07-24",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "maximaal € 30.000",
+          "stapelen": "kan nooit meer bedragen dan de werkelijke kosten verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten."
+        },
+        "bedrag_tekst": "lening tot € 30.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Duurzaam Wonen Lening Amersfoort 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764504/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

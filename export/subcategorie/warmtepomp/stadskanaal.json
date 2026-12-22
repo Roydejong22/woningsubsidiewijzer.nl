@@ -1,0 +1,201 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stadskanaal",
+  "url": "/warmtepomp/stadskanaal/",
+  "meta_title": "Warmtepompsubsidie gemeente Stadskanaal (2026)",
+  "meta_description": "Subsidie tot € 3.500 voor warmtepomp via de gemeente Stadskanaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Stadskanaal",
+      "url": "/warmtepomp/stadskanaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stadskanaal",
+      "url": "/gemeente/stadskanaal/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stadskanaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stadskanaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stadskanaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Westerwolde",
+        "url": "/warmtepomp/westerwolde/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/warmtepomp/pekela/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/warmtepomp/borger-odoorn/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/warmtepomp/aa-en-hunze/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/warmtepomp/veendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Stadskanaal",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Stadskanaal heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 29,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749504",
+        "titel": "Subsidieregeling energiebesparende maatregelen huishoudens met lage inkomens gemeente Stadskanaal 2026-2027",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U woont in Stadskanaal en bent eigenaar-bewoner van een koopwoning uit 1995 of ouder.",
+          "Uw inkomen is niet hoger dan 140% van de bijstandsnorm.",
+          "U vraagt aan vóórdat de maatregel wordt uitgevoerd en voegt een offerte toe.",
+          "U kunt maar één keer subsidie aanvragen voor uw woning, het maximum is €3.500 per woning.",
+          "De maatregel mag niet vóór 1 januari 2026 al zijn gerealiseerd en moet binnen 12 maanden na verlening klaar zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 600000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749504/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "maximaal €3.500,00",
+          "deadline": "Aanvragen ingediend na 31 december 2027 worden niet in behandeling genomen.",
+          "subsidieplafond": "€ 600.000,00"
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen huishoudens met lage inkomens gemeente Stadskanaal 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749504/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

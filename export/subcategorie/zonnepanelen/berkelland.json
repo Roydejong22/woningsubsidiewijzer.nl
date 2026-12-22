@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "berkelland",
+  "url": "/zonnepanelen/berkelland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Berkelland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Berkelland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Berkelland",
+      "url": "/zonnepanelen/berkelland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Berkelland",
+      "url": "/gemeente/berkelland/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/berkelland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/berkelland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/berkelland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berkelland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/berkelland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oost Gelre",
+        "url": "/zonnepanelen/oost-gelre/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/zonnepanelen/lochem/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/zonnepanelen/hof-van-twente/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/zonnepanelen/haaksbergen/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Berkelland",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Berkelland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling toekomstbestendige woningen Neede Noord Oost 2023-2031",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR687862/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 19.4
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 23.4
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/",
+        "afstand_km": 24.2
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 25.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling toekomstbestendige woningen Neede Noord Oost 2023-2031",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR687862/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

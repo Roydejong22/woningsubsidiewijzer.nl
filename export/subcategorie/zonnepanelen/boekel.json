@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "boekel",
+  "url": "/zonnepanelen/boekel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Boekel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Boekel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Boekel",
+      "url": "/zonnepanelen/boekel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Boekel",
+      "url": "/gemeente/boekel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/boekel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/boekel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/boekel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/boekel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/boekel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Maashorst",
+        "url": "/zonnepanelen/maashorst/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/zonnepanelen/gemert-bakel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/zonnepanelen/meierijstad/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/zonnepanelen/land-van-cuijk/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/zonnepanelen/laarbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Boekel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Boekel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 23.4
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 27.6
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 30.4
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 35.2
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 41.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

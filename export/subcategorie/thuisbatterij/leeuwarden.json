@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leeuwarden",
+  "url": "/thuisbatterij/leeuwarden/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Leeuwarden (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Leeuwarden. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Leeuwarden",
+      "url": "/thuisbatterij/leeuwarden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leeuwarden",
+      "url": "/gemeente/leeuwarden/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leeuwarden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leeuwarden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leeuwarden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waadhoeke",
+        "url": "/thuisbatterij/waadhoeke/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/thuisbatterij/sudwest-fryslan/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/thuisbatterij/smallingerland/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/thuisbatterij/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Leeuwarden",
+    "provincie": "Fryslân",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Leeuwarden.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 11.5
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 38.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 82.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 92.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 98.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

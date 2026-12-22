@@ -1,0 +1,189 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "groningen",
+  "url": "/isolatie/groningen/",
+  "meta_title": "Isolatiesubsidie gemeente Groningen (2026)",
+  "meta_description": "Subsidie voor isolatie in Groningen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Groningen",
+      "url": "/isolatie/groningen/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Groningen",
+      "url": "/gemeente/groningen/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/groningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/groningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/groningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/groningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/groningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/isolatie/midden-groningen/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/isolatie/tynaarlo/"
+      },
+      {
+        "naam": "Het Hogeland",
+        "url": "/isolatie/het-hogeland/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/isolatie/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/isolatie/westerkwartier/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Groningen",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor isolatie in Groningen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 1116,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR719968",
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 120000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een pand in Overschild (postcode 9625) dat de gemeente als karakteristiek heeft aangewezen.",
+          "De NCG moet positief adviseren over het versterkingsadvies en de projectuitwerking, en instemmen met uw projectplan.",
+          "Werk waarvoor een omgevingsvergunning nodig is, moet vergund zijn; een architect of erfgoeddeskundige leidt de werkzaamheden.",
+          "U kunt aanvragen tot 1 januari 2031, zolang er budget is; volgorde van volledige aanvragen telt.",
+          "U start binnen zes maanden na de subsidieverlening en rondt het werk binnen twee jaar na de start af (verlenging is mogelijk)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1695700.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3",
+        "geldig_vanaf": "2026-06-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt maximaal 70% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 120.000",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.695.700, -",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, al een andere subsidie is verstrekt door het Rijk of de provincie Groningen voor de instandhouding van het karakteristiek pand;"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 120.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Nadere regels subsidies gemeente Groningen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR123111/117"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/isolatie/midden-groningen/",
+        "afstand_km": 12.7
+      },
+      {
+        "naam": "Het Hogeland",
+        "url": "/isolatie/het-hogeland/",
+        "afstand_km": 18.8
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/isolatie/eemsdelta/",
+        "afstand_km": 19.1
+      },
+      {
+        "naam": "Veendam",
+        "url": "/isolatie/veendam/",
+        "afstand_km": 22.6
+      },
+      {
+        "naam": "Assen",
+        "url": "/isolatie/assen/",
+        "afstand_km": 24.6
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidies gemeente Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR123111/117"
+      },
+      {
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

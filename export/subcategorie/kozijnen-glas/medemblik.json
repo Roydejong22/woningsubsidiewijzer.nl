@@ -1,0 +1,203 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "medemblik",
+  "url": "/kozijnen-glas/medemblik/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Medemblik (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor kozijnen en glas via de gemeente Medemblik. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Medemblik",
+      "url": "/kozijnen-glas/medemblik/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Medemblik",
+      "url": "/gemeente/medemblik/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/medemblik/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/medemblik/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/medemblik/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/medemblik/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Opmeer",
+        "url": "/kozijnen-glas/opmeer/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/kozijnen-glas/hollands-kroon/"
+      },
+      {
+        "naam": "Drechterland",
+        "url": "/kozijnen-glas/drechterland/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/kozijnen-glas/hoorn/"
+      },
+      {
+        "naam": "Stede Broec",
+        "url": "/kozijnen-glas/stede-broec/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Medemblik",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Medemblik heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 463,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR765731",
+        "titel": "Nadere regels subsidieregeling isolatie monumentale en karakteristieke panden gemeente Medemblik",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U bent eigenaar (of erfpachter/opstalhouder) van een monumentaal of karakteristiek pand in de gemeente Medemblik.",
+          "Vraag aan vóór u begint; een eventueel nodige vergunning moet u vóór de start hebben.",
+          "Een bouw- of installatiebedrijf voert de isolatie uit en u voldoet aan de isolatie-eisen voor monumenten (uitzondering mogelijk bij behoud van erfgoed).",
+          "Uw offerte is minimaal €500. Maximaal één subsidie per pand per jaar; het maximum van €2.500 geldt voor alle maatregelen samen.",
+          "Ventilatie wordt alleen vergoed samen met isolatie; uitbreidingen zoals een aanbouw of nieuwe dakkapel tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR765731/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2030-12-30",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 30% van de totale kosten tot een maximum van €2.500.-.",
+          "maximum": "De subsidie bedraagt 30% van de totale kosten tot een maximum van €2.500.-.",
+          "stapelen": "Bij een offertebedrag van minimaal €5.000,- is de subsidie stapelbaar met de Subsidie Lokale Aanpak Isolatie Medemblik (onderdeel van het Nationaal Isolatieprogramma)."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening behoud van de stolp Medemblik 2012, regelende het verlenen van subsidies voor restauratiewerkzaamheden ten behoeve van het behoud van stolpen in de gemeente Medemblik",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR124930/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidieregeling isolatie monumentale en karakteristieke panden gemeente Medemblik",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR765731/1"
+      },
+      {
+        "titel": "Subsidieverordening behoud van de stolp Medemblik 2012, regelende het verlenen van subsidies voor restauratiewerkzaamheden ten behoeve van het behoud van stolpen in de gemeente Medemblik",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR124930/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

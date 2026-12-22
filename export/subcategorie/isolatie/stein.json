@@ -1,0 +1,312 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stein",
+  "url": "/isolatie/stein/",
+  "meta_title": "Isolatiesubsidie gemeente Stein (2026)",
+  "meta_description": "Subsidie tot € 15.000 voor isolatie via de gemeente Stein. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Stein",
+      "url": "/isolatie/stein/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stein",
+      "url": "/gemeente/stein/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/stein/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stein/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/stein/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stein/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stein/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/isolatie/sittard-geleen/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/isolatie/meerssen/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/isolatie/beek/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/isolatie/beekdaelen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/isolatie/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Stein",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Stein heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 825,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736349",
+        "titel": "Subsidieverordening ‘Lokale Aanpak Isolatie gemeente Stein 2025’",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1700.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een slecht geïsoleerde woning in de gemeente Stein.",
+          "U krijgt tot 100% van de kosten, maximaal €1.700; bent u energietoeslaggerechtigd, dan maximaal €3.000 (budget voor hooguit 279 woningen).",
+          "Minimaal 80% van de toekenningen gaat naar woningen onder de maximale WOZ-waarde uit de landelijke regeling.",
+          "Maatregelen die vóór 1 maart 2025 zijn uitgevoerd tellen niet; per woning is er één keer subsidie.",
+          "Na toekenning voert u de isolatie binnen 6 maanden uit (verlenging kan op verzoek)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736349/1",
+        "geldig_vanaf": "2025-03-07",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "voor Eigenaar-bewoners die niet energietoeslag gerechtigd zijn: maximaal 100% van de daadwerkelijk gemaakte kosten tot maximaal €1.700 inclusief BTW.",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 1.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1621,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR701434",
+        "titel": "Subsidieregeling Volkshuisvestingsfonds (VHF-subsidie) woningeigenaren in Nieuwdorp Gemeente Stein 2023-2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "Uw woning is een eengezinswoning in een aangewezen straat in Nieuwdorp (Stein): Crostolostraat, Damiatestraat, Woeringenstraat, Peldenstraat of Diepenbeekstraat, binnen de genoemde huisnummers.",
+          "Uw woning heeft energielabel C, D, E, F of G. Label E-G moet minimaal 3 stappen vooruit, label C-D moet label B worden.",
+          "U hebt een woonplan met uitvoeringsadvies van DIEP, een proefberekening van de ISDE-bijdrage en een getekende offerte.",
+          "U dient de aanvraag minimaal één maand voor de start van de werkzaamheden in.",
+          "De subsidie is een vergoeding van gemaakte kosten, maximaal € 15.000 per adres. Samen met ISDE mag het bedrag niet hoger zijn dan de gemaakte kosten."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 1095000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR701434/1",
+        "geldig_vanaf": "2023-10-06",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "met een maximum van € 15.000 per adres",
+          "deadline": "Een aanvraag kan worden ingediend tot 31 december 2026.",
+          "subsidieplafond": "bedraagt € 1.095.000",
+          "stapelen": "Deze regeling is uitsluitend te combineren met een ISDE subsidieaanvraag voor de onder artikel 5 genoemde maatregelen."
+        },
+        "bedrag_tekst": "maximaal € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 6,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening ‘Lokale Aanpak Isolatie gemeente Stein 2025’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736349/1"
+      },
+      {
+        "titel": "Subsidieregeling Volkshuisvestingsfonds (VHF-subsidie) woningeigenaren in Nieuwdorp Gemeente Stein 2023-2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR701434/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

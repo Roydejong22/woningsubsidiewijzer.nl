@@ -1,0 +1,251 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hulst",
+  "url": "/kozijnen-glas/hulst/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Hulst (2026)",
+  "meta_description": "Subsidie tot € 3.700 voor kozijnen en glas via de gemeente Hulst. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Hulst",
+      "url": "/kozijnen-glas/hulst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hulst",
+      "url": "/gemeente/hulst/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hulst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hulst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hulst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hulst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hulst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Terneuzen",
+        "url": "/kozijnen-glas/terneuzen/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/kozijnen-glas/reimerswaal/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/kozijnen-glas/kapelle/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/kozijnen-glas/woensdrecht/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/kozijnen-glas/borsele/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Hulst",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hulst heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 632,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756992",
+        "titel": "Subsidieregeling energiebesparende maatregelen 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3700.0,
+        "voorwaarden": [
+          "Zonnepanelen, isolatie en glas zijn alleen voor eigenaren die zelf in de woning in Hulst wonen. Huurders kunnen energiecoaching en kleinere hulp krijgen.",
+          "De regeling is bedoeld voor huishoudens met een inkomen tot ongeveer 150% van het sociaal minimum en weinig vermogen. Een medewerker schat dit in, zonder inkomenstoets.",
+          "Het maximum van € 3.700 is samen voor alle grote maatregelen: € 1.850 voor zonnepanelen of isolatie/glas, plus € 1.850 voor isolatie/glas volgens het Zeeuws Isolatie Programma.",
+          "U vraagt aan met een offerte, die na akkoord op het bestedingsvoorstel wordt aangevuld. Na het werk levert u facturen, foto's of controlegegevens aan.",
+          "U krijgt niet meer dan de factuurkosten. Eerdere subsidie of hulp voor de woning kan uw aanvraag (deels) uitsluiten."
+        ],
+        "startdatum": "2026-02-01",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 1000000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756992/1",
+        "geldig_vanaf": "2026-02-14",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Het totaal te ontvangen subsidie per huishouden bedraagt maximaal € 3.700,- voor de uitvoering van energiebesparende maatregelen zoals opgenomen in bijlage 5 en 6.",
+          "startdatum": "Een aanvraag voor subsidie dient te zijn ontvangen tussen 1 februari 2026 en 31 december 2027.",
+          "deadline": "Een aanvraag voor subsidie dient te zijn ontvangen tussen 1 februari 2026 en 31 december 2027.",
+          "subsidieplafond": "Het totale subsidieplafond voor deze subsidieregeling bedraagt € 1.000.000,-.",
+          "stapelen": "De subsidie is stapelbaar, en aanvullend op het Investeringssubsidie duurzame energie en energiebesparing (ISDE) en Zeeuws Isolatieprogramma (ZIP) maar het totale subsidiebedrag mag niet meer zijn dan het factuurbedrag, de totale kosten van de maatregel."
+        },
+        "bedrag_tekst": "maximaal € 3.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 636,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR721815",
+        "titel": "Beleidsregels subsidie isoleren particuliere woningen in de gemeente Hulst",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1850.0,
+        "voorwaarden": [
+          "U bent (mede-)eigenaar, woont permanent in de woning in de gemeente Hulst en staat daar ingeschreven (bij renovatie kunt u om een uitzondering vragen).",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee bouwdelen zijn niet of slecht geïsoleerd.",
+          "De laatste WOZ-waarde van uw woning is niet hoger dan de grens voor Nationale Hypotheek Garantie (NHG).",
+          "Vraag de subsidie aan vóór u gaat isoleren; zelf doen of door een bedrijf laten uitvoeren mag.",
+          "Het maximum geldt eenmalig per woning voor alle maatregelen samen; vraag binnen 2 maanden na het werk de uitbetaling aan, met facturen en betaalbewijs."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 889000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR721815/1",
+        "geldig_vanaf": "2024-07-05",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "is in alle gevallen maximaal € 1850,-",
+          "subsidieplafond": "Het subsidieplafond voor de eerste tranche van deze subsidieregeling is het totaalbedrag van € 889.000,-"
+        },
+        "bedrag_tekst": "maximaal € 1.850",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Hulst 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR738537/2"
+      },
+      {
+        "titel": "Verordening ‘Langer Duurzaam Thuis Zeeland gemeente Hulst’",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR769872/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756992/1"
+      },
+      {
+        "titel": "Beleidsregels subsidie isoleren particuliere woningen in de gemeente Hulst",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR721815/1"
+      },
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Hulst 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR738537/2"
+      },
+      {
+        "titel": "Verordening ‘Langer Duurzaam Thuis Zeeland gemeente Hulst’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR769872/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

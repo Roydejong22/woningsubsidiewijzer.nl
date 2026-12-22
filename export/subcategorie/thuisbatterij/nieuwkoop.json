@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nieuwkoop",
+  "url": "/thuisbatterij/nieuwkoop/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Nieuwkoop (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Nieuwkoop: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Nieuwkoop",
+      "url": "/thuisbatterij/nieuwkoop/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nieuwkoop",
+      "url": "/gemeente/nieuwkoop/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nieuwkoop/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nieuwkoop/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nieuwkoop/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nieuwkoop/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nieuwkoop/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/thuisbatterij/woerden/"
+      },
+      {
+        "naam": "De Ronde Venen",
+        "url": "/thuisbatterij/de-ronde-venen/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/thuisbatterij/kaag-en-braassem/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/thuisbatterij/uithoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Nieuwkoop",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Nieuwkoop nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 21.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 23.0
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 48.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 62.1
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 68.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

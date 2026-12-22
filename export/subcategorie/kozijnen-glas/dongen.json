@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dongen",
+  "url": "/kozijnen-glas/dongen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Dongen (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Dongen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Dongen",
+      "url": "/kozijnen-glas/dongen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dongen",
+      "url": "/gemeente/dongen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dongen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dongen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dongen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dongen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dongen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oosterhout",
+        "url": "/kozijnen-glas/oosterhout/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/kozijnen-glas/waalwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/kozijnen-glas/loon-op-zand/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/kozijnen-glas/tilburg/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/kozijnen-glas/gilze-en-rijen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Dongen",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Dongen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 696,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR725291",
+        "titel": "Subsidieregeling lokale isolatieaanpak 2023-2026 Dongen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in een grondgebonden woning in Dongen (geen flat, appartement of VvE).",
+          "Uw woning heeft energielabel D t/m G of twee slecht geïsoleerde bouwdelen, en de WOZ-waarde is maximaal €477.000 (peildatum 1-1-2024).",
+          "Een erkend isolatiebedrijf voert het werk uit (spouwmuurisolatie met keurmerk 'natuurvriendelijk isoleren'); zelf doen telt niet.",
+          "U vraagt aan na uitvoering, met factuur, betaalbewijs en foto's; per adres eenmalig, samen maximaal €1.500 en niet meer dan de kosten.",
+          "Er gelden minimale oppervlaktes, bijvoorbeeld 20 m² vloer of dak, 10 m² gevel of spouw en 3 m² glas (vanaf 2025)."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 606000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR725291/4",
+        "geldig_vanaf": "2025-11-17",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De hoogte van de subsidie bedraagt maximaal € 1.500,- per woning",
+          "deadline": "De uiterste aanvraagdatum is 31 december 2026 of eerder, te weten op de dag dat het subsidieplafond is bereikt.",
+          "subsidieplafond": "Het subsidieplafond van deze regeling is vastgesteld op €606.000,-.",
+          "stapelen": "Deze subsidie kan worden aangevraagd in combinatie met de door het rijk vastgestelde Investeringssubsidie duurzame energie en energiebesparing (ISDE-subsidie)."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale isolatieaanpak 2023-2026 Dongen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR725291/4"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

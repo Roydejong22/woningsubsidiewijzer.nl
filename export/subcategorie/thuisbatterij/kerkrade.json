@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "kerkrade",
+  "url": "/thuisbatterij/kerkrade/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Kerkrade (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Kerkrade: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Kerkrade",
+      "url": "/thuisbatterij/kerkrade/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Kerkrade",
+      "url": "/gemeente/kerkrade/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kerkrade/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kerkrade/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kerkrade/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kerkrade/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kerkrade/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Landgraaf",
+        "url": "/thuisbatterij/landgraaf/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/thuisbatterij/heerlen/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/thuisbatterij/brunssum/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Kerkrade",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Kerkrade nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 6.6
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 18.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 127.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 141.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 159.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

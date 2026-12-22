@@ -1,0 +1,1314 @@
+{
+  "paginatype": "maatregel",
+  "slug": "monument",
+  "url": "/monument/",
+  "meta_title": "Monumentensubsidie per gemeente (2026)",
+  "meta_description": "Subsidie voor monument: wij vonden 168 gemeenten met een eigen regeling. Zoek uw gemeente en bekijk de voorwaarden.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": "/gemeente/",
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "per_provincie": [
+      {
+        "provincie": "Drenthe",
+        "url": "/provincie/drenthe/",
+        "gemeenten": [
+          {
+            "naam": "Emmen",
+            "url": "/monument/emmen/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 4.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Flevoland",
+        "url": "/provincie/flevoland/",
+        "gemeenten": [
+          {
+            "naam": "Noordoostpolder",
+            "url": "/monument/noordoostpolder/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Urk",
+            "url": "/monument/urk/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 1.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Ameland",
+            "url": "/monument/ameland/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "De Fryske Marren",
+            "url": "/monument/de-fryske-marren/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Leeuwarden",
+            "url": "/monument/leeuwarden/",
+            "bedragen": [
+              "maximaal € 2.500",
+              "lening"
+            ]
+          },
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/monument/ooststellingwerf/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Opsterland",
+            "url": "/monument/opsterland/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Smallingerland",
+            "url": "/monument/smallingerland/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 6.810"
+            ]
+          },
+          {
+            "naam": "Weststellingwerf",
+            "url": "/monument/weststellingwerf/",
+            "bedragen": [
+              "25% van de kosten"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Aalten",
+            "url": "/monument/aalten/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Apeldoorn",
+            "url": "/monument/apeldoorn/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Beuningen",
+            "url": "/monument/beuningen/",
+            "bedragen": []
+          },
+          {
+            "naam": "Bronckhorst",
+            "url": "/monument/bronckhorst/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Culemborg",
+            "url": "/monument/culemborg/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Doesburg",
+            "url": "/monument/doesburg/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Doetinchem",
+            "url": "/monument/doetinchem/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 12.000"
+            ]
+          },
+          {
+            "naam": "Druten",
+            "url": "/monument/druten/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 8.690"
+            ]
+          },
+          {
+            "naam": "Ede",
+            "url": "/monument/ede/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Epe",
+            "url": "/monument/epe/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/monument/ermelo/",
+            "bedragen": [
+              "30% van de kosten"
+            ]
+          },
+          {
+            "naam": "Harderwijk",
+            "url": "/monument/harderwijk/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 6.800"
+            ]
+          },
+          {
+            "naam": "Hattem",
+            "url": "/monument/hattem/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 4.537,80",
+              "25% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Heerde",
+            "url": "/monument/heerde/",
+            "bedragen": [
+              "maximaal € 10.000",
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Lingewaard",
+            "url": "/monument/lingewaard/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Montferland",
+            "url": "/monument/montferland/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Nijkerk",
+            "url": "/monument/nijkerk/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Nijmegen",
+            "url": "/monument/nijmegen/",
+            "bedragen": [
+              "45% van de kosten, maximaal € 24.000",
+              "lening",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Oldebroek",
+            "url": "/monument/oldebroek/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Oude IJsselstreek",
+            "url": "/monument/oude-ijsselstreek/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Overbetuwe",
+            "url": "/monument/overbetuwe/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Putten",
+            "url": "/monument/putten/",
+            "bedragen": []
+          },
+          {
+            "naam": "Rheden",
+            "url": "/monument/rheden/",
+            "bedragen": [
+              "maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Rozendaal",
+            "url": "/monument/rozendaal/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Tiel",
+            "url": "/monument/tiel/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Voorst",
+            "url": "/monument/voorst/",
+            "bedragen": [
+              "maximaal € 8.000"
+            ]
+          },
+          {
+            "naam": "West Betuwe",
+            "url": "/monument/west-betuwe/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Wijchen",
+            "url": "/monument/wijchen/",
+            "bedragen": [
+              "maximaal € 25.000"
+            ]
+          },
+          {
+            "naam": "Zevenaar",
+            "url": "/monument/zevenaar/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/monument/zutphen/",
+            "bedragen": [
+              "lening tot € 35.000",
+              "lening"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Groningen",
+        "url": "/provincie/groningen/",
+        "gemeenten": [
+          {
+            "naam": "Midden-Groningen",
+            "url": "/monument/midden-groningen/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 12.000"
+            ]
+          },
+          {
+            "naam": "Veendam",
+            "url": "/monument/veendam/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 40.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Gennep",
+            "url": "/monument/gennep/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Gulpen-Wittem",
+            "url": "/monument/gulpen-wittem/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Heerlen",
+            "url": "/monument/heerlen/",
+            "bedragen": []
+          },
+          {
+            "naam": "Horst aan de Maas",
+            "url": "/monument/horst-aan-de-maas/",
+            "bedragen": []
+          },
+          {
+            "naam": "Leudal",
+            "url": "/monument/leudal/",
+            "bedragen": [
+              "40% van de kosten"
+            ]
+          },
+          {
+            "naam": "Meerssen",
+            "url": "/monument/meerssen/",
+            "bedragen": [
+              "100% van de kosten"
+            ]
+          },
+          {
+            "naam": "Mook en Middelaar",
+            "url": "/monument/mook-en-middelaar/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Nederweert",
+            "url": "/monument/nederweert/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 4.500"
+            ]
+          },
+          {
+            "naam": "Peel en Maas",
+            "url": "/monument/peel-en-maas/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Sittard-Geleen",
+            "url": "/monument/sittard-geleen/",
+            "bedragen": [
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Stein",
+            "url": "/monument/stein/",
+            "bedragen": [
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Valkenburg aan de Geul",
+            "url": "/monument/valkenburg-aan-de-geul/",
+            "bedragen": []
+          },
+          {
+            "naam": "Venlo",
+            "url": "/monument/venlo/",
+            "bedragen": [
+              "40% van de kosten"
+            ]
+          },
+          {
+            "naam": "Venray",
+            "url": "/monument/venray/",
+            "bedragen": [
+              "30% van de kosten"
+            ]
+          },
+          {
+            "naam": "Weert",
+            "url": "/monument/weert/",
+            "bedragen": [
+              "maximaal € 3.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Brabant",
+        "url": "/provincie/noord-brabant/",
+        "gemeenten": [
+          {
+            "naam": "Altena",
+            "url": "/monument/altena/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Asten",
+            "url": "/monument/asten/",
+            "bedragen": [
+              "maximaal € 3.587,50"
+            ]
+          },
+          {
+            "naam": "Baarle-Nassau",
+            "url": "/monument/baarle-nassau/",
+            "bedragen": [
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Bergeijk",
+            "url": "/monument/bergeijk/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Bernheze",
+            "url": "/monument/bernheze/",
+            "bedragen": [
+              "maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Boekel",
+            "url": "/monument/boekel/",
+            "bedragen": [
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Boxtel",
+            "url": "/monument/boxtel/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 3.500"
+            ]
+          },
+          {
+            "naam": "Cranendonck",
+            "url": "/monument/cranendonck/",
+            "bedragen": [
+              "maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Drimmelen",
+            "url": "/monument/drimmelen/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 6.807"
+            ]
+          },
+          {
+            "naam": "Eindhoven",
+            "url": "/monument/eindhoven/",
+            "bedragen": [
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Etten-Leur",
+            "url": "/monument/etten-leur/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Geertruidenberg",
+            "url": "/monument/geertruidenberg/",
+            "bedragen": [
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Goirle",
+            "url": "/monument/goirle/",
+            "bedragen": [
+              "40% van de kosten"
+            ]
+          },
+          {
+            "naam": "Heeze-Leende",
+            "url": "/monument/heeze-leende/",
+            "bedragen": [
+              "35% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Helmond",
+            "url": "/monument/helmond/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Laarbeek",
+            "url": "/monument/laarbeek/",
+            "bedragen": [
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Land van Cuijk",
+            "url": "/monument/land-van-cuijk/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Maashorst",
+            "url": "/monument/maashorst/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Nuenen, Gerwen en Nederwetten",
+            "url": "/monument/nuenen-gerwen-en-nederwetten/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Oirschot",
+            "url": "/monument/oirschot/",
+            "bedragen": [
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Oss",
+            "url": "/monument/oss/",
+            "bedragen": [
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Roosendaal",
+            "url": "/monument/roosendaal/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Son en Breugel",
+            "url": "/monument/son-en-breugel/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Tilburg",
+            "url": "/monument/tilburg/",
+            "bedragen": [
+              "maximaal € 30.000"
+            ]
+          },
+          {
+            "naam": "Valkenswaard",
+            "url": "/monument/valkenswaard/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Veldhoven",
+            "url": "/monument/veldhoven/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Waalwijk",
+            "url": "/monument/waalwijk/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Woensdrecht",
+            "url": "/monument/woensdrecht/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Zundert",
+            "url": "/monument/zundert/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 10.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Aalsmeer",
+            "url": "/monument/aalsmeer/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 10.000",
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Alkmaar",
+            "url": "/monument/alkmaar/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Amstelveen",
+            "url": "/monument/amstelveen/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Beverwijk",
+            "url": "/monument/beverwijk/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Blaricum",
+            "url": "/monument/blaricum/",
+            "bedragen": [
+              "€ 500, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Bloemendaal",
+            "url": "/monument/bloemendaal/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Castricum",
+            "url": "/monument/castricum/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Den Helder",
+            "url": "/monument/den-helder/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Drechterland",
+            "url": "/monument/drechterland/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 6.500"
+            ]
+          },
+          {
+            "naam": "Edam-Volendam",
+            "url": "/monument/edam-volendam/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Enkhuizen",
+            "url": "/monument/enkhuizen/",
+            "bedragen": [
+              "maximaal € 3.500"
+            ]
+          },
+          {
+            "naam": "Haarlemmermeer",
+            "url": "/monument/haarlemmermeer/",
+            "bedragen": [
+              "50% van de kosten",
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Heemskerk",
+            "url": "/monument/heemskerk/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Heemstede",
+            "url": "/monument/heemstede/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Hilversum",
+            "url": "/monument/hilversum/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "30% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Huizen",
+            "url": "/monument/huizen/",
+            "bedragen": [
+              "maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Medemblik",
+            "url": "/monument/medemblik/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 2.500",
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Purmerend",
+            "url": "/monument/purmerend/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000",
+              "€ 5.000"
+            ]
+          },
+          {
+            "naam": "Schagen",
+            "url": "/monument/schagen/",
+            "bedragen": [
+              "lening tot € 25.000"
+            ]
+          },
+          {
+            "naam": "Texel",
+            "url": "/monument/texel/",
+            "bedragen": [
+              "60% van de kosten"
+            ]
+          },
+          {
+            "naam": "Uithoorn",
+            "url": "/monument/uithoorn/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Velsen",
+            "url": "/monument/velsen/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Waterland",
+            "url": "/monument/waterland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Zaanstad",
+            "url": "/monument/zaanstad/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 6.600"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Overijssel",
+        "url": "/provincie/overijssel/",
+        "gemeenten": [
+          {
+            "naam": "Borne",
+            "url": "/monument/borne/",
+            "bedragen": []
+          },
+          {
+            "naam": "Dalfsen",
+            "url": "/monument/dalfsen/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 4.500"
+            ]
+          },
+          {
+            "naam": "Deventer",
+            "url": "/monument/deventer/",
+            "bedragen": [
+              "lening tot € 150.000",
+              "30% van de kosten, maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Dinkelland",
+            "url": "/monument/dinkelland/",
+            "bedragen": []
+          },
+          {
+            "naam": "Haaksbergen",
+            "url": "/monument/haaksbergen/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Hellendoorn",
+            "url": "/monument/hellendoorn/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Hengelo",
+            "url": "/monument/hengelo/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 1.000",
+              "25% van de kosten, maximaal € 1.100",
+              "25% van de kosten, maximaal € 1.100",
+              "25% van de kosten, maximaal € 1.200"
+            ]
+          },
+          {
+            "naam": "Hof van Twente",
+            "url": "/monument/hof-van-twente/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Raalte",
+            "url": "/monument/raalte/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Rijssen-Holten",
+            "url": "/monument/rijssen-holten/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Wierden",
+            "url": "/monument/wierden/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Zwartewaterland",
+            "url": "/monument/zwartewaterland/",
+            "bedragen": [
+              "€ 1.250",
+              "40% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Zwolle",
+            "url": "/monument/zwolle/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 6.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Utrecht",
+        "url": "/provincie/utrecht/",
+        "gemeenten": [
+          {
+            "naam": "Amersfoort",
+            "url": "/monument/amersfoort/",
+            "bedragen": [
+              "maximaal € 6.000",
+              "100% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Bunschoten",
+            "url": "/monument/bunschoten/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 12.000"
+            ]
+          },
+          {
+            "naam": "De Ronde Venen",
+            "url": "/monument/de-ronde-venen/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 2.500",
+              "25% van de kosten, maximaal € 6.500"
+            ]
+          },
+          {
+            "naam": "Leusden",
+            "url": "/monument/leusden/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Lopik",
+            "url": "/monument/lopik/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Montfoort",
+            "url": "/monument/montfoort/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Oudewater",
+            "url": "/monument/oudewater/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 10.200"
+            ]
+          },
+          {
+            "naam": "Renswoude",
+            "url": "/monument/renswoude/",
+            "bedragen": [
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Rhenen",
+            "url": "/monument/rhenen/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 2.500",
+              "25% van de kosten, maximaal € 2.500",
+              "25% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Stichtse Vecht",
+            "url": "/monument/stichtse-vecht/",
+            "bedragen": [
+              "38% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Utrecht",
+            "url": "/monument/utrecht/",
+            "bedragen": [
+              "lening tot € 300.000"
+            ]
+          },
+          {
+            "naam": "Utrechtse Heuvelrug",
+            "url": "/monument/utrechtse-heuvelrug/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Woerden",
+            "url": "/monument/woerden/",
+            "bedragen": [
+              "maximaal € 10.200",
+              "30% van de kosten, maximaal € 10.200"
+            ]
+          },
+          {
+            "naam": "Zeist",
+            "url": "/monument/zeist/",
+            "bedragen": [
+              "maximaal € 15.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Goes",
+            "url": "/monument/goes/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Kapelle",
+            "url": "/monument/kapelle/",
+            "bedragen": []
+          },
+          {
+            "naam": "Terneuzen",
+            "url": "/monument/terneuzen/",
+            "bedragen": [
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Tholen",
+            "url": "/monument/tholen/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 3.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Alphen aan den Rijn",
+            "url": "/monument/alphen-aan-den-rijn/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Den Haag",
+            "url": "/monument/den-haag/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Dordrecht",
+            "url": "/monument/dordrecht/",
+            "bedragen": []
+          },
+          {
+            "naam": "Goeree-Overflakkee",
+            "url": "/monument/goeree-overflakkee/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Gorinchem",
+            "url": "/monument/gorinchem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Hardinxveld-Giessendam",
+            "url": "/monument/hardinxveld-giessendam/",
+            "bedragen": []
+          },
+          {
+            "naam": "Hillegom",
+            "url": "/monument/hillegom/",
+            "bedragen": [
+              "100% van de kosten"
+            ]
+          },
+          {
+            "naam": "Hoeksche Waard",
+            "url": "/monument/hoeksche-waard/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Katwijk",
+            "url": "/monument/katwijk/",
+            "bedragen": [
+              "maximaal € 5.000",
+              "lening tot € 100.000"
+            ]
+          },
+          {
+            "naam": "Krimpenerwaard",
+            "url": "/monument/krimpenerwaard/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Lansingerland",
+            "url": "/monument/lansingerland/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Leiden",
+            "url": "/monument/leiden/",
+            "bedragen": [
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Leiderdorp",
+            "url": "/monument/leiderdorp/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Leidschendam-Voorburg",
+            "url": "/monument/leidschendam-voorburg/",
+            "bedragen": [
+              "€ 137 per m2, maximaal € 5.000",
+              "maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Lisse",
+            "url": "/monument/lisse/",
+            "bedragen": []
+          },
+          {
+            "naam": "Midden-Delfland",
+            "url": "/monument/midden-delfland/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Nieuwkoop",
+            "url": "/monument/nieuwkoop/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Nissewaard",
+            "url": "/monument/nissewaard/",
+            "bedragen": [
+              "maximaal € 1.757,60"
+            ]
+          },
+          {
+            "naam": "Noordwijk",
+            "url": "/monument/noordwijk/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Pijnacker-Nootdorp",
+            "url": "/monument/pijnacker-nootdorp/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Ridderkerk",
+            "url": "/monument/ridderkerk/",
+            "bedragen": [
+              "50% van de kosten"
+            ]
+          },
+          {
+            "naam": "Rotterdam",
+            "url": "/monument/rotterdam/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 20.000",
+              "lening tot € 400.000"
+            ]
+          },
+          {
+            "naam": "Schiedam",
+            "url": "/monument/schiedam/",
+            "bedragen": [
+              "lening tot € 100.000"
+            ]
+          },
+          {
+            "naam": "Voorschoten",
+            "url": "/monument/voorschoten/",
+            "bedragen": []
+          },
+          {
+            "naam": "Westland",
+            "url": "/monument/westland/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Zoetermeer",
+            "url": "/monument/zoetermeer/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Zoeterwoude",
+            "url": "/monument/zoeterwoude/",
+            "bedragen": [
+              "50% van de kosten"
+            ]
+          }
+        ]
+      }
+    ],
+    "aantal_gemeenten": 168,
+    "gemeenten_nagelopen": 151,
+    "gemeenten_totaal": 342,
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+    },
+    "geen_landelijke_regeling": null
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,277 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rheden",
+  "url": "/isolatie/rheden/",
+  "meta_title": "Isolatiesubsidie gemeente Rheden (2026)",
+  "meta_description": "Subsidie voor isolatie in Rheden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Rheden",
+      "url": "/isolatie/rheden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rheden",
+      "url": "/gemeente/rheden/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rheden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rheden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rheden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rheden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rheden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brummen",
+        "url": "/isolatie/brummen/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/isolatie/zevenaar/"
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/isolatie/rozendaal/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/isolatie/doesburg/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/isolatie/arnhem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Rheden",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor isolatie in Rheden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 268,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR700458",
+        "titel": "Subsidieregeling Isolatiemaatregelen woningen Energiearmoede Rheden",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in de gemeente Rheden en heeft na een voorselectie een aanbod van de gemeente gekregen.",
+          "Uw (gezamenlijk) inkomen is hoogstens 130% van de bijstandsnorm.",
+          "De WOZ-waarde van uw woning is hoogstens € 350.000.",
+          "U vraagt aan en laat uitvoeren via 'Winst uit je woning', door een extern bedrijf, binnen drie maanden na toekenning.",
+          "Het gaat om vloer-, bodem- of spouwmuurisolatie, HR++ of tripleglas; het maximum van € 2.500 geldt per woning voor alles samen."
+        ],
+        "startdatum": null,
+        "deadline": "2024-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR700458/1",
+        "geldig_vanaf": "2023-09-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De aangeschafte maatregel(en) en of diensten kunnen voor 100% gesubsidieerd worden per woning.",
+          "maximum": "bedraagt maximaal € 2.500,00 inclusief BTW per Bestaande woning.",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2024 of tot het moment dat het beschikbare subsidieplafond is bereikt.",
+          "subsidieplafond": "Voor de toekenning van subsidies geldt een subsidieplafond van € 300.000,00."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Rheden",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716213/2"
+      },
+      {
+        "titel": "Nadere regels subsidieregeling reductie energieverbruik woningen gemeente Rheden",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR663364/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Rozendaal",
+        "url": "/isolatie/rozendaal/",
+        "afstand_km": 5.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/isolatie/doesburg/",
+        "afstand_km": 6.8
+      },
+      {
+        "naam": "Duiven",
+        "url": "/isolatie/duiven/",
+        "afstand_km": 10.0
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/isolatie/westervoort/",
+        "afstand_km": 10.1
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/isolatie/arnhem/",
+        "afstand_km": 11.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Isolatiemaatregelen woningen Energiearmoede Rheden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR700458/1"
+      },
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Rheden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716213/2"
+      },
+      {
+        "titel": "Nadere regels subsidieregeling reductie energieverbruik woningen gemeente Rheden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR663364/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

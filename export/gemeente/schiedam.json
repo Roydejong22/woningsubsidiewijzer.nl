@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "schiedam",
+  "url": "/gemeente/schiedam/",
+  "meta_title": "Subsidie verduurzaming gemeente Schiedam (2026)",
+  "meta_description": "Subsidie van de gemeente Schiedam voor: isolatie, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Schiedam",
+      "url": "/gemeente/schiedam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schiedam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schiedam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schiedam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schiedam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schiedam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schiedam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/gemeente/midden-delfland/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/gemeente/delft/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/gemeente/albrandswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Schiedam",
+    "cbs_code": "GM0606",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/schiedam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schiedam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schiedam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schiedam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schiedam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/schiedam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 100.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

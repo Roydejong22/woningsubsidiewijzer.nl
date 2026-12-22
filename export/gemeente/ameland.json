@@ -1,0 +1,181 @@
+{
+  "paginatype": "gemeente",
+  "slug": "ameland",
+  "url": "/gemeente/ameland/",
+  "meta_title": "Subsidie verduurzaming gemeente Ameland (2026)",
+  "meta_description": "Subsidie van de gemeente Ameland voor: isolatie, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    {
+      "naam": "Ameland",
+      "url": "/gemeente/ameland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ameland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ameland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ameland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ameland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ameland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ameland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/gemeente/noardeast-fryslan/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/gemeente/dantumadiel/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/gemeente/waadhoeke/"
+      },
+      {
+        "naam": "Terschelling",
+        "url": "/gemeente/terschelling/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/gemeente/tytsjerksteradiel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Ameland",
+    "cbs_code": "GM0060",
+    "provincie": "Fryslân",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/ameland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.100",
+          "100% van de kosten, maximaal € 20.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ameland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ameland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ameland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ameland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "€ 250"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/ameland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 15.000"
+        ]
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

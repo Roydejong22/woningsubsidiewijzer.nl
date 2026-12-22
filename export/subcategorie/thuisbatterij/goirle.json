@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "goirle",
+  "url": "/thuisbatterij/goirle/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Goirle (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Goirle. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Goirle",
+      "url": "/thuisbatterij/goirle/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Goirle",
+      "url": "/gemeente/goirle/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/goirle/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goirle/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/goirle/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goirle/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/goirle/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/thuisbatterij/hilvarenbeek/"
+      },
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/thuisbatterij/alphen-chaam/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/thuisbatterij/tilburg/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/thuisbatterij/baarle-nassau/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Goirle",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Goirle.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 79.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 80.8
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 84.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 92.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 95.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

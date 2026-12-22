@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heusden",
+  "url": "/thuisbatterij/heusden/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heusden (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Heusden. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heusden",
+      "url": "/thuisbatterij/heusden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heusden",
+      "url": "/gemeente/heusden/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heusden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heusden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heusden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heusden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heusden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/thuisbatterij/vught/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/thuisbatterij/waalwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/thuisbatterij/loon-op-zand/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/thuisbatterij/zaltbommel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heusden",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Heusden.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 59.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 74.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 76.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 78.9
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 87.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

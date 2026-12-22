@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "mook-en-middelaar",
+  "url": "/thuisbatterij/mook-en-middelaar/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Mook en Middelaar (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Mook en Middelaar: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Mook en Middelaar",
+      "url": "/thuisbatterij/mook-en-middelaar/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Mook en Middelaar",
+      "url": "/gemeente/mook-en-middelaar/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/mook-en-middelaar/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/mook-en-middelaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/mook-en-middelaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/mook-en-middelaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/mook-en-middelaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/thuisbatterij/land-van-cuijk/"
+      },
+      {
+        "naam": "Berg en Dal",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/thuisbatterij/heumen/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/thuisbatterij/gennep/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/thuisbatterij/nijmegen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Mook en Middelaar",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Mook en Middelaar nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 34.7
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 49.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 62.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 77.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 91.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

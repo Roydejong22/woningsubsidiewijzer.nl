@@ -1,0 +1,151 @@
+{
+  "paginatype": "gemeente",
+  "slug": "rotterdam",
+  "url": "/gemeente/rotterdam/",
+  "meta_title": "Subsidie verduurzaming gemeente Rotterdam (2026)",
+  "meta_description": "Subsidie van de gemeente Rotterdam voor: isolatie, zonnepanelen, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Rotterdam",
+      "url": "/gemeente/rotterdam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rotterdam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rotterdam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rotterdam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rotterdam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rotterdam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/gemeente/voorne-aan-zee/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/gemeente/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/gemeente/schiedam/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/gemeente/lansingerland/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/gemeente/zuidplas/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Rotterdam",
+    "cbs_code": "GM0599",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/rotterdam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 750",
+          "lening"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rotterdam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 49.900"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rotterdam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rotterdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rotterdam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/rotterdam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 20.000",
+          "lening tot € 400.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

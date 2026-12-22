@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "woerden",
+  "url": "/zonnepanelen/woerden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Woerden (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Woerden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Woerden",
+      "url": "/zonnepanelen/woerden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Woerden",
+      "url": "/gemeente/woerden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/woerden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/woerden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/woerden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/woerden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/woerden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nieuwkoop",
+        "url": "/zonnepanelen/nieuwkoop/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Montfoort",
+        "url": "/zonnepanelen/montfoort/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/zonnepanelen/utrecht/"
+      },
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/zonnepanelen/stichtse-vecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Woerden",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Woerden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 18.4
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 24.4
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 26.4
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 27.8
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 31.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

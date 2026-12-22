@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "westland",
+  "url": "/gemeente/westland/",
+  "meta_title": "Subsidie verduurzaming gemeente Westland (2026)",
+  "meta_description": "Subsidie van de gemeente Westland voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Westland",
+      "url": "/gemeente/westland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Delfland",
+        "url": "/gemeente/midden-delfland/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/gemeente/den-haag/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/gemeente/maassluis/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/gemeente/rijswijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Westland",
+    "cbs_code": "GM1783",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/westland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/westland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

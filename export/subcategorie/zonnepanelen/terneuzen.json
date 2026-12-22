@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "terneuzen",
+  "url": "/zonnepanelen/terneuzen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Terneuzen (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor zonnepanelen via de gemeente Terneuzen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Terneuzen",
+      "url": "/zonnepanelen/terneuzen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Terneuzen",
+      "url": "/gemeente/terneuzen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/terneuzen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/terneuzen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terneuzen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terneuzen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terneuzen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sluis",
+        "url": "/zonnepanelen/sluis/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/zonnepanelen/kapelle/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/zonnepanelen/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Terneuzen",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Terneuzen heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1516,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743342",
+        "titel": "Subsidieregeling Energievouchers Terneuzen",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in de gemeente Terneuzen en bent eigenaar.",
+          "Uw woning heeft energielabel E, F of G, of een Energieadviesplan/ZIP-rapport toont aan dat de woning slecht geïsoleerd is.",
+          "De WOZ-waarde (peildatum 1-1-2022) is niet hoger dan de NHG-grens.",
+          "Een erkend bouwbedrijf voert de maatregelen uit (geen doe-het-zelf).",
+          "U vraagt de subsidie aan voordat de maatregelen worden uitgevoerd. Voor isolatie van vloer, bodem of binnenkant dak is maximaal € 1.350,00 beschikbaar; voor isolatie van buitenkant dak en muren maximaal € 2.000,00."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 508065.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743342/1",
+        "geldig_vanaf": "2025-08-08",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Hiervoor is een Energievoucher van maximaal € 2.000,00 beschikbaar",
+          "subsidieplafond": "€ 508.065,00",
+          "stapelen": "De onder a en b genoemde Energievouchers zijn stapelbaar met alle andere subsidies, leningen en financiële regelingen van het Rijk, van de provincie Zeeland en van de gemeente Terneuzen"
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Energievouchers Terneuzen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743342/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

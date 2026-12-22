@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "halderberge",
+  "url": "/gemeente/halderberge/",
+  "meta_title": "Subsidie verduurzaming gemeente Halderberge (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Halderberge: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Halderberge",
+      "url": "/gemeente/halderberge/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/halderberge/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/halderberge/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/halderberge/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/halderberge/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/halderberge/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/halderberge/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Moerdijk",
+        "url": "/gemeente/moerdijk/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/gemeente/rucphen/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/gemeente/etten-leur/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/gemeente/steenbergen/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Halderberge",
+    "cbs_code": "GM1655",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/halderberge/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/halderberge/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/halderberge/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/halderberge/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/halderberge/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/halderberge/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

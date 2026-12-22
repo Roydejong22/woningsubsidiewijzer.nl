@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nederweert",
+  "url": "/zonnepanelen/nederweert/",
+  "meta_title": "Zonnepanelensubsidie gemeente Nederweert (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Nederweert: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Nederweert",
+      "url": "/zonnepanelen/nederweert/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nederweert",
+      "url": "/gemeente/nederweert/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nederweert/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nederweert/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nederweert/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nederweert/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nederweert/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leudal",
+        "url": "/zonnepanelen/leudal/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/zonnepanelen/weert/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/zonnepanelen/someren/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/zonnepanelen/peel-en-maas/"
+      },
+      {
+        "naam": "Asten",
+        "url": "/zonnepanelen/asten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Nederweert",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Nederweert nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 30.3
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 38.2
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 40.5
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 53.9
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 58.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

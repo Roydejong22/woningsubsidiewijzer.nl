@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beesel",
+  "url": "/zonnepanelen/beesel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Beesel (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Beesel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Beesel",
+      "url": "/zonnepanelen/beesel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beesel",
+      "url": "/gemeente/beesel/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beesel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beesel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/beesel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beesel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beesel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Peel en Maas",
+        "url": "/zonnepanelen/peel-en-maas/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/zonnepanelen/roermond/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/zonnepanelen/venlo/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/zonnepanelen/leudal/"
+      },
+      {
+        "naam": "Roerdalen",
+        "url": "/zonnepanelen/roerdalen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Beesel",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Beesel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 41.8
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 49.3
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 51.1
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 59.0
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 65.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

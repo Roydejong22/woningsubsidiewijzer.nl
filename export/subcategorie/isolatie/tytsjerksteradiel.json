@@ -1,0 +1,352 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tytsjerksteradiel",
+  "url": "/isolatie/tytsjerksteradiel/",
+  "meta_title": "Isolatiesubsidie gemeente Tytsjerksteradiel (2026)",
+  "meta_description": "Subsidie tot € 2.110 voor isolatie via de gemeente Tytsjerksteradiel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Tytsjerksteradiel",
+      "url": "/isolatie/tytsjerksteradiel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tytsjerksteradiel",
+      "url": "/gemeente/tytsjerksteradiel/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tytsjerksteradiel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/isolatie/achtkarspelen/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/isolatie/smallingerland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/isolatie/dantumadiel/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/isolatie/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Tytsjerksteradiel",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tytsjerksteradiel heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 665,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756362",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Tytsjerksteradiel 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2110.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning, woont er zelf en staat daar ingeschreven; de WOZ-waarde was op 1 januari 2022 niet hoger dan € 477.000.",
+          "Uw woning heeft energielabel D, E, F of G (of is vergelijkbaar), of minstens twee slecht geïsoleerde bouwdelen.",
+          "U kunt één keer per woning subsidie krijgen; het maximum geldt voor alle maatregelen samen. Zelf doen mag, en ventilatie telt alleen samen met isolatie.",
+          "Werk dat vóór 1 juni 2024 is uitgevoerd telt niet. Is het werk al gedaan, dan stuurt u de facturen mee (bij zelf doen: aankoopbewijzen en gedateerde foto's).",
+          "Vraagt u vooraf aan, dan voert u het werk binnen 12 maanden na verlening uit (eenmaal te verlengen), uiterlijk 31 december 2028."
+        ],
+        "startdatum": "2024-06-01",
+        "deadline": "2028-08-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756362/1",
+        "geldig_vanaf": "2026-02-05",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 2.110 per aanvraag",
+          "startdatum": "in de periode van 1 juni 2024 tot en met 31 augustus 2028",
+          "deadline": "in de periode van 1 juni 2024 tot en met 31 augustus 2028",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.110",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1527,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742152",
+        "titel": "Deelverordening subsidie aardgasvrij Garyp 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw woning staat in Garyp (postcode 9263), is gebouwd vóór 1 november 2018 en is op het aardgas aangesloten.",
+          "Eerst moet een Woningscan zijn uitgevoerd; pas daarna kunt u aanvragen, en nog niet getroffen maatregelen worden alleen vergoed als ze na de scan zijn gedaan.",
+          "Aardgasvrij maken: 60% van de kosten (na aftrek van ISDE-subsidie), maximaal € 8.300; een warmtebron is verplicht. Thuisbatterij telt alleen hier mee, tot € 1.000 aan kosten.",
+          "Aardgasarm maken (hybride warmtepomp verplicht): 50% van de kosten (na aftrek van ISDE-subsidie), maximaal € 4.000; zonnepanelen tellen mee tot € 1.500 aan kosten (aardgasvrij: € 3.000). Samen nooit meer dan € 8.300.",
+          "Werkzaamheden en melding van gereedkomen moeten vóór 1 januari 2029 klaar zijn; u bent eigenaar van de woning en dient de aanvraag op papier in bij it Enerzjyhûs."
+        ],
+        "startdatum": "2025-01-01",
+        "deadline": null,
+        "subsidieplafond": 2200000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742152/1",
+        "geldig_vanaf": "2025-07-15",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "startdatum": "Deze verordening treedt met terugwerkende kracht in werking op 1 januari 2025",
+          "subsidieplafond": "Het subsidieplafond voor de periode van 1 januari 2025 tot en met 31 december 2028 is € 2.200.000,--.",
+          "stapelen": "Hierop wordt -voordat de subsidie wordt berekend- het te verkrijgen ISDE subsidie bedrag op basis van de apparaten- en meldcodelijst voor de ISDE zoals die geldt op het moment van installatie in mindering gebracht."
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [
+      {
+        "id": 667,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR714669",
+        "titel": "Subsidieregeling energiebesparende producten gemeente Tytsjerksteradiel",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 125.0,
+        "voorwaarden": [
+          "Uw huishouden komt in aanmerking voor de energietoeslag (regeling voor lage inkomens).",
+          "U woont in de gemeente Tytsjerksteradiel en gebruikt het product in uw eigen woning.",
+          "Het maximum van € 125 geldt per huishouden voor alle producten samen, en u krijgt de subsidie maar één keer.",
+          "U krijgt een voucher, of geld terug als u het product na de start van de regeling en vóór uw aanvraag hebt gekocht.",
+          "Alleen producten uit de lijst bij de regeling tellen mee, zoals isolatiemateriaal, tochtstrips en isolerende buitendeuren."
+        ],
+        "startdatum": "2024-02-15",
+        "deadline": "2024-06-15",
+        "subsidieplafond": 175000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR714669/1",
+        "geldig_vanaf": "2024-02-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal € 125,- per huishouden.",
+          "startdatum": "Een subsidieaanvraag kan worden ingediend van 15 februari 2024 tot en met 15 juni 2024.",
+          "deadline": "Een subsidieaanvraag kan worden ingediend van 15 februari 2024 tot en met 15 juni 2024.",
+          "subsidieplafond": "Het subsidieplafond voor de in het eerste lid bedoelde aanvraagperiode bedraagt € 175.000,-."
+        },
+        "bedrag_tekst": "maximaal € 125",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Tytsjerksteradiel 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756362/1"
+      },
+      {
+        "titel": "Deelverordening subsidie aardgasvrij Garyp 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742152/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende producten gemeente Tytsjerksteradiel",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR714669/1"
+      },
+      {
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

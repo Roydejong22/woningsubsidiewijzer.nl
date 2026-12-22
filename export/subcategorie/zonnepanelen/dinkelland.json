@@ -1,0 +1,168 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dinkelland",
+  "url": "/zonnepanelen/dinkelland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Dinkelland (2026)",
+  "meta_description": "Gemeentesubsidie nu niet open en geen ISDE voor zonnepanelen in Dinkelland. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Dinkelland",
+      "url": "/zonnepanelen/dinkelland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dinkelland",
+      "url": "/gemeente/dinkelland/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dinkelland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dinkelland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dinkelland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dinkelland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dinkelland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tubbergen",
+        "url": "/zonnepanelen/tubbergen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/zonnepanelen/losser/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/zonnepanelen/oldenzaal/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/zonnepanelen/hengelo/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/zonnepanelen/enschede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Dinkelland",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "De gemeentelijke regeling voor zonnepanelen in Dinkelland is nu niet open voor aanvragen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1724,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR636655",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Dinkelland houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 10000.0,
+        "voorwaarden": [
+          "Dit is geen subsidie maar een teruggave van een deel van de leges (kosten) van uw omgevingsvergunning.",
+          "U heeft voor de maatregel een omgevingsvergunning nodig; vergunningsvrije maatregelen komen niet in aanmerking.",
+          "De teruggave volgt pas na gereedmelding en controle door de gemeente; u vraagt deze aan binnen zes weken na realisatie.",
+          "Voor een warmtepomp geldt de teruggave alleen voor een buitenunit met maximaal 40 dB geluid.",
+          "Alleen voor vergunningaanvragen die zijn ingediend van 1 januari 2020 tot en met 31 december 2020."
+        ],
+        "startdatum": "2020-01-01",
+        "deadline": "2020-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR636655/1",
+        "geldig_vanaf": "2020-02-04",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100 %",
+          "maximum": "€ 10.000,--",
+          "startdatum": "in de periode vanaf 1 januari 2020 tot en met 31 december 2020 worden ingediend",
+          "deadline": "in de periode vanaf 1 januari 2020 tot en met 31 december 2020 worden ingediend"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 10.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 23.1
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 24.3
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 33.1
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 34.0
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 42.6
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Dinkelland houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR636655/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

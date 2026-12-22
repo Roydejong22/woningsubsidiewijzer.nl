@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "zaltbommel",
+  "url": "/gemeente/zaltbommel/",
+  "meta_title": "Subsidie verduurzaming gemeente Zaltbommel (2026)",
+  "meta_description": "Subsidie van de gemeente Zaltbommel voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Zaltbommel",
+      "url": "/gemeente/zaltbommel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zaltbommel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zaltbommel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zaltbommel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zaltbommel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zaltbommel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zaltbommel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/gemeente/west-betuwe/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/gemeente/altena/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/gemeente/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/gemeente/heusden/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/gemeente/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Zaltbommel",
+    "cbs_code": "GM0297",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/zaltbommel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.330",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zaltbommel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zaltbommel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.330",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zaltbommel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zaltbommel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/zaltbommel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

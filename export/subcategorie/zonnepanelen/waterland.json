@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waterland",
+  "url": "/zonnepanelen/waterland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Waterland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Waterland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Waterland",
+      "url": "/zonnepanelen/waterland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waterland",
+      "url": "/gemeente/waterland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waterland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waterland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/zonnepanelen/amsterdam/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/zonnepanelen/landsmeer/"
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/zonnepanelen/purmerend/"
+      },
+      {
+        "naam": "Edam-Volendam",
+        "url": "/zonnepanelen/edam-volendam/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/zonnepanelen/oostzaan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Waterland",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Waterland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 16.5
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 18.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 25.6
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 38.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

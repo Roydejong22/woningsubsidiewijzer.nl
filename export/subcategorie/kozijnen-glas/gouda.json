@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gouda",
+  "url": "/kozijnen-glas/gouda/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Gouda (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Gouda. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Gouda",
+      "url": "/kozijnen-glas/gouda/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gouda",
+      "url": "/gemeente/gouda/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gouda/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gouda/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gouda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gouda/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gouda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/kozijnen-glas/krimpenerwaard/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/kozijnen-glas/waddinxveen/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/kozijnen-glas/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/kozijnen-glas/zuidplas/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/kozijnen-glas/oudewater/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Gouda",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Gouda heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1448,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756433",
+        "titel": "Subsidieregeling Energiezuinig Wonen 2024-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Gouda (geen VvE) en bent daar eigenaar van.",
+          "De woning heeft energielabel D, E, F of G, of geen label of A/B/C met minimaal twee slecht geïsoleerde bouwdelen.",
+          "Uw woning heeft een WOZ-waarde onder € 477.000 (peildatum 1 januari 2022), of u heeft energietoeslag ontvangen (dan geldt een hoger maximum van € 3.000).",
+          "Doet u de isolatie zelf, dan is het maximum € 1.500 en geldt dit alleen voor vloer-, dak- en binnengevelisolatie, uitgevoerd na 1 juli 2024.",
+          "Subsidie is eenmalig per woning; u vraagt aan vóór de uitvoering en u heeft 6 maanden om de maatregel uit te voeren en de aanvraag te completeren."
+        ],
+        "startdatum": "2026-02-02",
+        "deadline": null,
+        "subsidieplafond": 3159605.62,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756433/1",
+        "geldig_vanaf": "2026-02-06",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "voor doelgroep 2 maximaal € 1.500 inclusief BTW",
+          "startdatum": "Deze regeling treedt in werking op 2 februari 2026",
+          "subsidieplafond": "€ 3.159.605,62"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Energiezuinig Wonen 2024-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756433/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

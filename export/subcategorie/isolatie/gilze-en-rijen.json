@@ -1,0 +1,235 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gilze-en-rijen",
+  "url": "/isolatie/gilze-en-rijen/",
+  "meta_title": "Isolatiesubsidie gemeente Gilze en Rijen (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Gilze en Rijen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Gilze en Rijen",
+      "url": "/isolatie/gilze-en-rijen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gilze en Rijen",
+      "url": "/gemeente/gilze-en-rijen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gilze-en-rijen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gilze-en-rijen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gilze-en-rijen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gilze-en-rijen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/isolatie/alphen-chaam/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/isolatie/tilburg/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/isolatie/oosterhout/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/isolatie/breda/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/isolatie/dongen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Gilze en Rijen",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Gilze en Rijen heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 712,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762422",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie 2026-2028, gemeente Gilze en Rijen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Gilze en Rijen, gebouwd vóór 1993, met een WOZ-waarde onder € 477.000 (peildatum 1 januari 2022).",
+          "Minstens twee bouwdelen zijn niet of slecht geïsoleerd; uw isolatie haalt de ISDE-eisen en bevat geen PUR- of UF-schuim.",
+          "Het maximum van € 1.500 geldt per woning; bij een inkomen tot 140% van de bijstandsnorm kunt u tot € 1.500 extra krijgen, en voor biobased materiaal € 500 extra.",
+          "Doet u het zelf, dan telt alleen materiaal voor dak (binnenzijde), zolder, vloer, bodem of voorzetwand (geen glas), en niet samen met werk door een bedrijf.",
+          "U vraagt aan via Duurzaam Bouwloket; spouwmuurisolatie moet door een bedrijf met certificaat Natuurvrij Maken, en monumenten hebben de benodigde vergunning nodig."
+        ],
+        "startdatum": null,
+        "deadline": "2028-06-30",
+        "subsidieplafond": 890279.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762422/1",
+        "geldig_vanaf": "2026-06-06",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 100% van de kosten",
+          "maximum": "met een maximum van € 1.500 per woning",
+          "deadline": "Een aanvraag op grond van deze regeling kan worden ingediend tot en met 30 juni 2028.",
+          "subsidieplafond": "bedraagt het subsidieplafond € 890.279",
+          "stapelen": "Als de aanvrager ook een rijksbijdrage ontvangt, zoals ISDE, mag het totaal van de gemeentelijke subsidie en de rijksbijdrage niet hoger zijn dan de totale kosten van de uitgevoerde maatregelen."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie 2026-2028, gemeente Gilze en Rijen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762422/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

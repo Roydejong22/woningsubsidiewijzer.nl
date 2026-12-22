@@ -1,0 +1,272 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "doetinchem",
+  "url": "/kozijnen-glas/doetinchem/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Doetinchem (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor kozijnen en glas via de gemeente Doetinchem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Doetinchem",
+      "url": "/kozijnen-glas/doetinchem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Doetinchem",
+      "url": "/gemeente/doetinchem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doetinchem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doetinchem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doetinchem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/kozijnen-glas/montferland/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/kozijnen-glas/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Doetinchem",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Doetinchem heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 204,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR745517",
+        "titel": "Subsidieregeling Woningisolatie De Happert-Leerinkstraat, De IJkenberg en De Bezelhorst",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 77.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning (hoek-, tussen- of twee-onder-een-kapwoning) in De Happert-Leerinkstraat, De IJkenberg of De Bezelhorst in Doetinchem.",
+          "Vrijstaande woningen, appartementen en recreatiewoningen komen niet in aanmerking.",
+          "Het maximum verschilt per maatregel en woningtype (bijvoorbeeld dakisolatie schuin dak € 5.464,42 tot € 6.000,15, spouwmuur-/gevelisolatie € 1.178,60 tot € 2.625,08, HR++/triple glas in bestaande kozijnen € 3.964,38 tot € 4.821,59); in totaal maximaal € 8.000,00 per woning.",
+          "Het isolatiemateriaal moet op de ISDE-maatregelenlijst staan; per adres kunt u per soort maatregel één keer subsidie aanvragen.",
+          "Aanvragen via het portaal van Energieloket Achterhoek, met offerte of kostenindicatie; maatregelen mogen uitgevoerd zijn vanaf 1 juli 2024 en moeten uiterlijk 30 juni 2034 klaar zijn."
+        ],
+        "startdatum": "2025-01-01",
+        "deadline": "2034-04-30",
+        "subsidieplafond": 2697906.63,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR745517/1",
+        "geldig_vanaf": "2025-11-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 77 % van het factuurbedrag inclusief BTW",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend met ingang van 1 januari 2025.",
+          "deadline": "De uiterste startdatum of subsidiereservering voor een aanvraag is 30 april 2034.",
+          "subsidieplafond": "€ 2.697.906,63",
+          "stapelen": "Voor dezelfde energiebesparende maatregel(en) kan niet van meerdere gemeentelijke subsidieregelingen gebruikt gemaakt worden."
+        },
+        "bedrag_tekst": "77% van de kosten",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 207,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758159",
+        "titel": "Subsidieregeling “Isolatiesubsidie laag inkomen”",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Doetinchem, die vóór 2000 is gebouwd en een woonbestemming heeft.",
+          "Uw gezamenlijk inkomen (met fiscale partner) is niet meer dan € 46.500,-.",
+          "De maatregel is na 1 juli 2025 en vóór 31 december 2027 uitgevoerd, met materiaal van de ISDE-meldcodelijst.",
+          "Het maximum van € 2.500,- geldt per woning, niet per maatregel; per maatregel kunt u maar één keer subsidie aanvragen.",
+          "U vraagt digitaal aan via Energieloket Achterhoek, met inkomensbewijs en offerte, en na uitvoering met factuur en foto's."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 500000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758159/1",
+        "geldig_vanaf": "2026-03-07",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "maximaal € 2.500,- inclusief btw",
+          "deadline": "Een aanvrager kan tot en met 30 september 2027 een aanvraag doen.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieregeling is € 500.000,-."
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1255,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR407463",
+        "titel": "Subsidieverordening Achterhoek Bespaart 2016",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U woont zelf in de koopwoning in de gemeente Doetinchem en de woning is een bestaande woning met woonbestemming.",
+          "De subsidie is maximaal een derde van de gemaakte en betaalde kosten; voor het maximum van € 500,- moet u minimaal € 1.500,- investeren.",
+          "Subsidie voor dak-, vloer-, gevel- of spouwmuurisolatie (Rd-waarde minimaal 2,5, bij spouwmuur geen eis) of HR++-glas ter vervanging van bestaand glas.",
+          "Burenbonus: met minimaal zes eigenaar-bewoners uit Doetinchem samen aanvragen, dan maximaal € 750,- per woning.",
+          "Uitvoering van 1 mei 2016 tot en met 31 december 2016; kosten van vóór 1 mei 2016 tellen niet mee en eigen uren bij doe-het-zelf zijn niet declarabel."
+        ],
+        "startdatum": null,
+        "deadline": "2016-12-01",
+        "subsidieplafond": 50000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR407463/1",
+        "geldig_vanaf": "2016-06-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 500,-",
+          "deadline": "Het aanvraagformulier moet uiterlijk 1 december 2016 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 50.000,-."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Woningisolatie De Happert-Leerinkstraat, De IJkenberg en De Bezelhorst",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR745517/1"
+      },
+      {
+        "titel": "Subsidieregeling “Isolatiesubsidie laag inkomen”",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758159/1"
+      },
+      {
+        "titel": "Subsidieverordening Achterhoek Bespaart 2016",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR407463/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

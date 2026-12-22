@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "huizen",
+  "url": "/zonnepanelen/huizen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Huizen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Huizen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Huizen",
+      "url": "/zonnepanelen/huizen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Huizen",
+      "url": "/gemeente/huizen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/huizen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/huizen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/huizen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/huizen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/huizen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gooise Meren",
+        "url": "/zonnepanelen/gooise-meren/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/zonnepanelen/blaricum/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/zonnepanelen/hilversum/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/zonnepanelen/laren/"
+      },
+      {
+        "naam": "Eemnes",
+        "url": "/zonnepanelen/eemnes/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Huizen",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Huizen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 8.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 12.4
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 16.8
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 21.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

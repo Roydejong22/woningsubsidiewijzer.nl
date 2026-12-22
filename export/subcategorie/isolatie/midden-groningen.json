@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "midden-groningen",
+  "url": "/isolatie/midden-groningen/",
+  "meta_title": "Isolatiesubsidie gemeente Midden-Groningen (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor isolatie via de gemeente Midden-Groningen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Midden-Groningen",
+      "url": "/isolatie/midden-groningen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Midden-Groningen",
+      "url": "/gemeente/midden-groningen/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/midden-groningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/midden-groningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/midden-groningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/midden-groningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/midden-groningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Groningen",
+        "url": "/isolatie/groningen/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/isolatie/oldambt/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/isolatie/veendam/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/isolatie/eemsdelta/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/isolatie/tynaarlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Midden-Groningen",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Midden-Groningen heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1058,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723092",
+        "titel": "Nadere regels subsidie verduurzamende maatregelen Hoogezand gemeente Midden-Groningen 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "U woont in uw eigen grondgebonden woning, gebouwd vóór 1992, met een WOZ-waarde in 2021 van hooguit € 170.000, en uw adres staat in bijlage 1 (delen van Hoogezand).",
+          "U krijgt 50% tot € 20.000; met een inkomen tot en met 140% van het sociaal minimum is dat 100% tot € 40.000.",
+          "Daarnaast is er maximaal € 7.500 extra, onder meer voor achterstallig onderhoud; hiervoor moet u ook de isolatie- of energielabelmaatregelen laten uitvoeren (uitzondering bij een eerdere subsidie).",
+          "Vraag aan vóór u begint, uiterlijk 8 weken van tevoren, met een energieadvies van een door de gemeente aangewezen bureau.",
+          "Een gecertificeerde aannemer voert het werk uit; ISDE en maatregel 29 moet u ook aanvragen en die bedragen zijn onderdeel van deze subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2031-01-01",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723092/1",
+        "geldig_vanaf": "2024-07-24",
+        "geldig_tot": "2031-12-30",
+        "citaten": {
+          "maximum": "tot een maximum van € 20.000",
+          "deadline": "Een aanvraag kan tot uiterlijk 1 januari 2031 worden ingediend.",
+          "stapelen": "Als de aanvrager reeds gebruik heeft gemaakt van ISDE, wordt dat bedrag in mindering gebracht op de maximale subsidie."
+        },
+        "bedrag_tekst": "maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1116,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR719968",
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 120000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een pand in Overschild (postcode 9625) dat de gemeente als karakteristiek heeft aangewezen.",
+          "De NCG moet positief adviseren over het versterkingsadvies en de projectuitwerking, en instemmen met uw projectplan.",
+          "Werk waarvoor een omgevingsvergunning nodig is, moet vergund zijn; een architect of erfgoeddeskundige leidt de werkzaamheden.",
+          "U kunt aanvragen tot 1 januari 2031, zolang er budget is; volgorde van volledige aanvragen telt.",
+          "U start binnen zes maanden na de subsidieverlening en rondt het werk binnen twee jaar na de start af (verlenging is mogelijk)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1695700.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3",
+        "geldig_vanaf": "2026-06-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt maximaal 70% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 120.000",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.695.700, -",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, al een andere subsidie is verstrekt door het Rijk of de provincie Groningen voor de instandhouding van het karakteristiek pand;"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 120.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie verduurzamende maatregelen Hoogezand gemeente Midden-Groningen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723092/1"
+      },
+      {
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

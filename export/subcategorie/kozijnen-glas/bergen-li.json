@@ -1,0 +1,282 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bergen-li",
+  "url": "/kozijnen-glas/bergen-li/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Bergen (LI) (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Bergen (LI). Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Bergen (LI)",
+      "url": "/kozijnen-glas/bergen-li/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bergen (LI)",
+      "url": "/gemeente/bergen-li/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-li/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergen-li/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergen-li/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-li/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergen-li/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/kozijnen-glas/land-van-cuijk/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/kozijnen-glas/venray/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/kozijnen-glas/gennep/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/kozijnen-glas/venlo/"
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/kozijnen-glas/horst-aan-de-maas/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Bergen (LI)",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bergen (LI) heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 797,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR724014",
+        "titel": "Subsidieregeling woningisolatie VerduurSAMEN2030 versie 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar van een woning of appartement in Bergen (L) en woont er zelf, of gaat er direct na de renovatie wonen.",
+          "Per maatregel krijgt u € 200 (label A, B, C), € 300 (label D) of € 500 (label E, F, G); ook het aantal nog te isoleren bouwdelen kan het tarief bepalen.",
+          "Extra per maatregel is er maximaal € 250 voor biobased isolatiemateriaal; voor natuurvrij maken van de woning is er maximaal € 500.",
+          "Een bedrijf voert het werk uit en u voldoet aan de voorwaarden van de landelijke ISDE-subsidie, zoals de minimale isolatiewaarden.",
+          "U kunt voor dezelfde woning maar één keer subsidie aanvragen, zolang er budget is."
+        ],
+        "startdatum": "2023-01-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 75000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724014/2",
+        "geldig_vanaf": "2025-01-29",
+        "geldig_tot": "2029-12-30",
+        "citaten": {
+          "startdatum": "aanvragen ingediend tussen 1 januari 2023 en 31 december 2029",
+          "deadline": "aanvragen ingediend tussen 1 januari 2023 en 31 december 2029",
+          "subsidieplafond": "Het plafond voor deze regeling bedraagt € 75.000,- voor de isolatiemaatregelen",
+          "stapelen": "Deze regeling geldt als een extra vergoeding boven op de landelijke ISDE-subsidie."
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1604,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR640251",
+        "titel": "Subsidieregeling Impuls VerduurSAMEN2030",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in gemeente Bergen (L).",
+          "Het bedrag per m2 verschilt per maatregel (bijv. gevel €38, spouwmuur €8, dak €30, HR++ glas €53, triple glas €150) en gelden minimale en maximale oppervlaktes.",
+          "U heeft een woningscan door een expert nodig en een offerte of factuur met oppervlakte.",
+          "Komt u in aanmerking voor ISDE, dan wordt de ISDE-subsidie van het bedrag afgetrokken.",
+          "Werkzaamheden moeten uiterlijk 31 december 2021 klaar zijn; de regeling geldt tot het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 120000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR640251/4",
+        "geldig_vanaf": "2021-05-20",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt ongeveer 30% van de subsidiabele kosten tot een maximum van € 5.000,--",
+          "subsidieplafond": "verhoogt het College het subsidieplafond naar €120.000,--",
+          "stapelen": "Wanneer men wel in aanmerking komt voor de ISDE bedraagt de subsidie het bedrag berekend volgens lid 1 verminderd met de toegekende subsidie vanuit de ISDE."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 7,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling woningisolatie monumenten VerduurSAMEN2030 versie 2024",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724017/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling woningisolatie VerduurSAMEN2030 versie 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724014/2"
+      },
+      {
+        "titel": "Subsidieregeling Impuls VerduurSAMEN2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR640251/4"
+      },
+      {
+        "titel": "Subsidieregeling woningisolatie monumenten VerduurSAMEN2030 versie 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724017/2"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

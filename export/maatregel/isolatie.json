@@ -1,0 +1,2339 @@
+{
+  "paginatype": "maatregel",
+  "slug": "isolatie",
+  "url": "/isolatie/",
+  "meta_title": "Isolatiesubsidie per gemeente (2026)",
+  "meta_description": "Subsidie voor isolatie: wij vonden 288 gemeenten met een eigen regeling. Zoek uw gemeente en bekijk de voorwaarden.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": "/gemeente/",
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "per_provincie": [
+      {
+        "provincie": "Drenthe",
+        "url": "/provincie/drenthe/",
+        "gemeenten": [
+          {
+            "naam": "Aa en Hunze",
+            "url": "/isolatie/aa-en-hunze/",
+            "bedragen": [
+              "maximaal € 4.000",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "Assen",
+            "url": "/isolatie/assen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.981",
+              "100% van de kosten, maximaal € 1.981",
+              "maximaal € 7.500",
+              "100% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Borger-Odoorn",
+            "url": "/isolatie/borger-odoorn/",
+            "bedragen": [
+              "maximaal € 2.500",
+              "maximaal € 4.000",
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "Coevorden",
+            "url": "/isolatie/coevorden/",
+            "bedragen": [
+              "maximaal € 4.000",
+              "100% van de kosten, maximaal € 2.500",
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 10.500",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "De Wolden",
+            "url": "/isolatie/de-wolden/",
+            "bedragen": [
+              "maximaal € 2.160",
+              "100% van de kosten, maximaal € 2.500",
+              "€ 1.790",
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Emmen",
+            "url": "/isolatie/emmen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 10.500"
+            ]
+          },
+          {
+            "naam": "Hoogeveen",
+            "url": "/isolatie/hoogeveen/",
+            "bedragen": [
+              "maximaal € 2.160",
+              "€ 2.160"
+            ]
+          },
+          {
+            "naam": "Meppel",
+            "url": "/isolatie/meppel/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Flevoland",
+        "url": "/provincie/flevoland/",
+        "gemeenten": [
+          {
+            "naam": "Almere",
+            "url": "/isolatie/almere/",
+            "bedragen": [
+              "maximaal € 3.000",
+              "maximaal € 1.500",
+              "80% van de kosten, maximaal € 20.000",
+              "50% van de kosten, maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Lelystad",
+            "url": "/isolatie/lelystad/",
+            "bedragen": [
+              "80% van de kosten, maximaal € 2.000",
+              "100% van de kosten, maximaal € 1.000",
+              "50% van de kosten, maximaal € 15.000",
+              "maximaal € 36.000"
+            ]
+          },
+          {
+            "naam": "Noordoostpolder",
+            "url": "/isolatie/noordoostpolder/",
+            "bedragen": [
+              "maximaal € 1.850",
+              "20% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Urk",
+            "url": "/isolatie/urk/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Zeewolde",
+            "url": "/isolatie/zeewolde/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.925",
+              "100% van de kosten, maximaal € 1.925"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Achtkarspelen",
+            "url": "/isolatie/achtkarspelen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.110",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Ameland",
+            "url": "/isolatie/ameland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.100",
+              "100% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Dantumadiel",
+            "url": "/isolatie/dantumadiel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500",
+              "maximaal € 2.500",
+              "80% van de kosten, maximaal € 25.000"
+            ]
+          },
+          {
+            "naam": "De Fryske Marren",
+            "url": "/isolatie/de-fryske-marren/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.160"
+            ]
+          },
+          {
+            "naam": "Harlingen",
+            "url": "/isolatie/harlingen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.207,50"
+            ]
+          },
+          {
+            "naam": "Heerenveen",
+            "url": "/isolatie/heerenveen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.050"
+            ]
+          },
+          {
+            "naam": "Leeuwarden",
+            "url": "/isolatie/leeuwarden/",
+            "bedragen": [
+              "maximaal € 2.150",
+              "maximaal € 2.500",
+              "lening tot € 7.500"
+            ]
+          },
+          {
+            "naam": "Noardeast-Fryslân",
+            "url": "/isolatie/noardeast-fryslan/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.800",
+              "maximaal € 50.000"
+            ]
+          },
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/isolatie/ooststellingwerf/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.177",
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Opsterland",
+            "url": "/isolatie/opsterland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.177",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Schiermonnikoog",
+            "url": "/isolatie/schiermonnikoog/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Smallingerland",
+            "url": "/isolatie/smallingerland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Súdwest-Fryslân",
+            "url": "/isolatie/sudwest-fryslan/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Terschelling",
+            "url": "/isolatie/terschelling/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.100",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Tytsjerksteradiel",
+            "url": "/isolatie/tytsjerksteradiel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.110"
+            ]
+          },
+          {
+            "naam": "Vlieland",
+            "url": "/isolatie/vlieland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Waadhoeke",
+            "url": "/isolatie/waadhoeke/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Weststellingwerf",
+            "url": "/isolatie/weststellingwerf/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.184"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Aalten",
+            "url": "/isolatie/aalten/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Arnhem",
+            "url": "/isolatie/arnhem/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 10.000",
+              "€ 1.700",
+              "100% van de kosten, maximaal € 2.300",
+              "lening tot € 25.000"
+            ]
+          },
+          {
+            "naam": "Barneveld",
+            "url": "/isolatie/barneveld/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Berg en Dal",
+            "url": "/isolatie/berg-en-dal/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Berkelland",
+            "url": "/isolatie/berkelland/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Beuningen",
+            "url": "/isolatie/beuningen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "100% van de kosten, maximaal € 4.000",
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bronckhorst",
+            "url": "/isolatie/bronckhorst/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "40% van de kosten, maximaal € 11.212",
+              "70% van de kosten"
+            ]
+          },
+          {
+            "naam": "Buren",
+            "url": "/isolatie/buren/",
+            "bedragen": [
+              "maximaal € 1.330"
+            ]
+          },
+          {
+            "naam": "Culemborg",
+            "url": "/isolatie/culemborg/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Doesburg",
+            "url": "/isolatie/doesburg/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "maximaal € 5.000",
+              "lening tot € 35.000",
+              "30% van de kosten, maximaal € 4.500",
+              "30% van de kosten, maximaal € 4.500"
+            ]
+          },
+          {
+            "naam": "Doetinchem",
+            "url": "/isolatie/doetinchem/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "77% van de kosten",
+              "maximaal € 2.500",
+              "70% van de kosten"
+            ]
+          },
+          {
+            "naam": "Druten",
+            "url": "/isolatie/druten/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "100% van de kosten, maximaal € 4.000",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Duiven",
+            "url": "/isolatie/duiven/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Ede",
+            "url": "/isolatie/ede/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Epe",
+            "url": "/isolatie/epe/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/isolatie/ermelo/",
+            "bedragen": [
+              "maximaal € 1.800",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Harderwijk",
+            "url": "/isolatie/harderwijk/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Hattem",
+            "url": "/isolatie/hattem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.150"
+            ]
+          },
+          {
+            "naam": "Heerde",
+            "url": "/isolatie/heerde/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Heumen",
+            "url": "/isolatie/heumen/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Lochem",
+            "url": "/isolatie/lochem/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 1.000",
+              "20% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Montferland",
+            "url": "/isolatie/montferland/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Neder-Betuwe",
+            "url": "/isolatie/neder-betuwe/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Nijkerk",
+            "url": "/isolatie/nijkerk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800",
+              "20% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Nijmegen",
+            "url": "/isolatie/nijmegen/",
+            "bedragen": [
+              "45% van de kosten, maximaal € 24.000",
+              "maximaal € 1.000",
+              "maximaal € 3.000",
+              "lening",
+              "maximaal € 500",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Nunspeet",
+            "url": "/isolatie/nunspeet/",
+            "bedragen": [
+              "maximaal € 1.790"
+            ]
+          },
+          {
+            "naam": "Oldebroek",
+            "url": "/isolatie/oldebroek/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Oost Gelre",
+            "url": "/isolatie/oost-gelre/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Oude IJsselstreek",
+            "url": "/isolatie/oude-ijsselstreek/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000",
+              "30% van de kosten, maximaal € 600",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Overbetuwe",
+            "url": "/isolatie/overbetuwe/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Putten",
+            "url": "/isolatie/putten/",
+            "bedragen": [
+              "maximaal € 20.000",
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Renkum",
+            "url": "/isolatie/renkum/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Rozendaal",
+            "url": "/isolatie/rozendaal/",
+            "bedragen": [
+              "maximaal € 1.250",
+              "33% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Scherpenzeel",
+            "url": "/isolatie/scherpenzeel/",
+            "bedragen": [
+              "maximaal € 1.950"
+            ]
+          },
+          {
+            "naam": "Voorst",
+            "url": "/isolatie/voorst/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "€ 250"
+            ]
+          },
+          {
+            "naam": "Wageningen",
+            "url": "/isolatie/wageningen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Westervoort",
+            "url": "/isolatie/westervoort/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Wijchen",
+            "url": "/isolatie/wijchen/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "100% van de kosten, maximaal € 4.000",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Winterswijk",
+            "url": "/isolatie/winterswijk/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Zaltbommel",
+            "url": "/isolatie/zaltbommel/",
+            "bedragen": [
+              "maximaal € 1.330",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Zevenaar",
+            "url": "/isolatie/zevenaar/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/isolatie/zutphen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500",
+              "lening tot € 35.000",
+              "maximaal € 5.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Groningen",
+        "url": "/provincie/groningen/",
+        "gemeenten": [
+          {
+            "naam": "Eemsdelta",
+            "url": "/isolatie/eemsdelta/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 14.500"
+            ]
+          },
+          {
+            "naam": "Het Hogeland",
+            "url": "/isolatie/het-hogeland/",
+            "bedragen": [
+              "maximaal € 2.700"
+            ]
+          },
+          {
+            "naam": "Midden-Groningen",
+            "url": "/isolatie/midden-groningen/",
+            "bedragen": [
+              "maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Oldambt",
+            "url": "/isolatie/oldambt/",
+            "bedragen": [
+              "maximaal € 5.000",
+              "100% van de kosten, maximaal € 17.000",
+              "40% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Stadskanaal",
+            "url": "/isolatie/stadskanaal/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 3.500",
+              "40% van de kosten, maximaal € 8.000"
+            ]
+          },
+          {
+            "naam": "Veendam",
+            "url": "/isolatie/veendam/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 8.000",
+              "maximaal € 2.225",
+              "50% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Westerwolde",
+            "url": "/isolatie/westerwolde/",
+            "bedragen": [
+              "maximaal € 5.000",
+              "maximaal € 3.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Beek",
+            "url": "/isolatie/beek/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "lening tot € 30.000",
+              "100% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Beekdaelen",
+            "url": "/isolatie/beekdaelen/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300",
+              "100% van de kosten, maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Beesel",
+            "url": "/isolatie/beesel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750",
+              "maximaal € 6.000",
+              "maximaal € 2.250"
+            ]
+          },
+          {
+            "naam": "Bergen (LI)",
+            "url": "/isolatie/bergen-li/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Brunssum",
+            "url": "/isolatie/brunssum/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300",
+              "100% van de kosten, maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Echt-Susteren",
+            "url": "/isolatie/echt-susteren/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Gennep",
+            "url": "/isolatie/gennep/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Gulpen-Wittem",
+            "url": "/isolatie/gulpen-wittem/",
+            "bedragen": [
+              "maximaal € 2.240",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Heerlen",
+            "url": "/isolatie/heerlen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "100% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Horst aan de Maas",
+            "url": "/isolatie/horst-aan-de-maas/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Kerkrade",
+            "url": "/isolatie/kerkrade/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300",
+              "100% van de kosten, maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Leudal",
+            "url": "/isolatie/leudal/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000",
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Maasgouw",
+            "url": "/isolatie/maasgouw/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Maastricht",
+            "url": "/isolatie/maastricht/",
+            "bedragen": [
+              "90% van de kosten, maximaal € 1.500",
+              "maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Peel en Maas",
+            "url": "/isolatie/peel-en-maas/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "100% van de kosten, maximaal € 4.200"
+            ]
+          },
+          {
+            "naam": "Roerdalen",
+            "url": "/isolatie/roerdalen/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Roermond",
+            "url": "/isolatie/roermond/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Simpelveld",
+            "url": "/isolatie/simpelveld/",
+            "bedragen": [
+              "maximaal € 1.300",
+              "70% van de kosten, maximaal € 2.300",
+              "100% van de kosten, maximaal € 1.300",
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Sittard-Geleen",
+            "url": "/isolatie/sittard-geleen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Stein",
+            "url": "/isolatie/stein/",
+            "bedragen": [
+              "maximaal € 1.700",
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Valkenburg aan de Geul",
+            "url": "/isolatie/valkenburg-aan-de-geul/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Venlo",
+            "url": "/isolatie/venlo/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000",
+              "maximaal € 2.400"
+            ]
+          },
+          {
+            "naam": "Venray",
+            "url": "/isolatie/venray/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Voerendaal",
+            "url": "/isolatie/voerendaal/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300",
+              "100% van de kosten, maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Weert",
+            "url": "/isolatie/weert/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Brabant",
+        "url": "/provincie/noord-brabant/",
+        "gemeenten": [
+          {
+            "naam": "Alphen-Chaam",
+            "url": "/isolatie/alphen-chaam/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Altena",
+            "url": "/isolatie/altena/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Asten",
+            "url": "/isolatie/asten/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Baarle-Nassau",
+            "url": "/isolatie/baarle-nassau/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bergeijk",
+            "url": "/isolatie/bergeijk/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Bergen op Zoom",
+            "url": "/isolatie/bergen-op-zoom/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Bernheze",
+            "url": "/isolatie/bernheze/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Bladel",
+            "url": "/isolatie/bladel/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Boekel",
+            "url": "/isolatie/boekel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Boxtel",
+            "url": "/isolatie/boxtel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 6.000",
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Breda",
+            "url": "/isolatie/breda/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 8.500"
+            ]
+          },
+          {
+            "naam": "Cranendonck",
+            "url": "/isolatie/cranendonck/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Dongen",
+            "url": "/isolatie/dongen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Drimmelen",
+            "url": "/isolatie/drimmelen/",
+            "bedragen": [
+              "maximaal € 1.150"
+            ]
+          },
+          {
+            "naam": "Eersel",
+            "url": "/isolatie/eersel/",
+            "bedragen": [
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Eindhoven",
+            "url": "/isolatie/eindhoven/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Etten-Leur",
+            "url": "/isolatie/etten-leur/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Geertruidenberg",
+            "url": "/isolatie/geertruidenberg/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Geldrop-Mierlo",
+            "url": "/isolatie/geldrop-mierlo/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Gemert-Bakel",
+            "url": "/isolatie/gemert-bakel/",
+            "bedragen": [
+              "maximaal € 2.200",
+              "maximaal € 2.200",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Gilze en Rijen",
+            "url": "/isolatie/gilze-en-rijen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Goirle",
+            "url": "/isolatie/goirle/",
+            "bedragen": [
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Heeze-Leende",
+            "url": "/isolatie/heeze-leende/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Helmond",
+            "url": "/isolatie/helmond/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800",
+              "100% van de kosten, maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Heusden",
+            "url": "/isolatie/heusden/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 2.000",
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Hilvarenbeek",
+            "url": "/isolatie/hilvarenbeek/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.650",
+              "100% van de kosten, maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Laarbeek",
+            "url": "/isolatie/laarbeek/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Land van Cuijk",
+            "url": "/isolatie/land-van-cuijk/",
+            "bedragen": [
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Loon op Zand",
+            "url": "/isolatie/loon-op-zand/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Maashorst",
+            "url": "/isolatie/maashorst/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Moerdijk",
+            "url": "/isolatie/moerdijk/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Nuenen, Gerwen en Nederwetten",
+            "url": "/isolatie/nuenen-gerwen-en-nederwetten/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Oirschot",
+            "url": "/isolatie/oirschot/",
+            "bedragen": [
+              "maximaal € 2.250"
+            ]
+          },
+          {
+            "naam": "Oisterwijk",
+            "url": "/isolatie/oisterwijk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.200"
+            ]
+          },
+          {
+            "naam": "Oosterhout",
+            "url": "/isolatie/oosterhout/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Reusel-De Mierden",
+            "url": "/isolatie/reusel-de-mierden/",
+            "bedragen": [
+              "maximaal € 1.460",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Roosendaal",
+            "url": "/isolatie/roosendaal/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Sint-Michielsgestel",
+            "url": "/isolatie/sint-michielsgestel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 6.000",
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Someren",
+            "url": "/isolatie/someren/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Son en Breugel",
+            "url": "/isolatie/son-en-breugel/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Tilburg",
+            "url": "/isolatie/tilburg/",
+            "bedragen": [
+              "maximaal € 2.250",
+              "100% van de kosten, maximaal € 20.000"
+            ]
+          },
+          {
+            "naam": "Valkenswaard",
+            "url": "/isolatie/valkenswaard/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Veldhoven",
+            "url": "/isolatie/veldhoven/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Vught",
+            "url": "/isolatie/vught/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Waalre",
+            "url": "/isolatie/waalre/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Waalwijk",
+            "url": "/isolatie/waalwijk/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Aalsmeer",
+            "url": "/isolatie/aalsmeer/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Alkmaar",
+            "url": "/isolatie/alkmaar/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.350",
+              "100% van de kosten, maximaal € 1.350",
+              "100% van de kosten, maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Amstelveen",
+            "url": "/isolatie/amstelveen/",
+            "bedragen": [
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Bergen (NH)",
+            "url": "/isolatie/bergen-nh/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Beverwijk",
+            "url": "/isolatie/beverwijk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Blaricum",
+            "url": "/isolatie/blaricum/",
+            "bedragen": [
+              "€ 1.000, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Bloemendaal",
+            "url": "/isolatie/bloemendaal/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Castricum",
+            "url": "/isolatie/castricum/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Den Helder",
+            "url": "/isolatie/den-helder/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.250"
+            ]
+          },
+          {
+            "naam": "Diemen",
+            "url": "/isolatie/diemen/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Dijk en Waard",
+            "url": "/isolatie/dijk-en-waard/",
+            "bedragen": [
+              "maximaal € 1.400",
+              "maximaal € 3.500",
+              "maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Edam-Volendam",
+            "url": "/isolatie/edam-volendam/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "100% van de kosten, maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Gooise Meren",
+            "url": "/isolatie/gooise-meren/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Haarlem",
+            "url": "/isolatie/haarlem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000",
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Haarlemmermeer",
+            "url": "/isolatie/haarlemmermeer/",
+            "bedragen": [
+              "75% van de kosten, maximaal € 1.325"
+            ]
+          },
+          {
+            "naam": "Heemskerk",
+            "url": "/isolatie/heemskerk/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Heemstede",
+            "url": "/isolatie/heemstede/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Heiloo",
+            "url": "/isolatie/heiloo/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Hilversum",
+            "url": "/isolatie/hilversum/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "100% van de kosten, maximaal € 7.000"
+            ]
+          },
+          {
+            "naam": "Hollands Kroon",
+            "url": "/isolatie/hollands-kroon/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Huizen",
+            "url": "/isolatie/huizen/",
+            "bedragen": [
+              "maximaal € 1.650",
+              "maximaal € 1.000",
+              "maximaal € 1.000",
+              "100% van de kosten, maximaal € 1.650"
+            ]
+          },
+          {
+            "naam": "Landsmeer",
+            "url": "/isolatie/landsmeer/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Medemblik",
+            "url": "/isolatie/medemblik/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 2.500",
+              "100% van de kosten, maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Oostzaan",
+            "url": "/isolatie/oostzaan/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Ouder-Amstel",
+            "url": "/isolatie/ouder-amstel/",
+            "bedragen": [
+              "maximaal € 1.000",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Purmerend",
+            "url": "/isolatie/purmerend/",
+            "bedragen": [
+              "maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Schagen",
+            "url": "/isolatie/schagen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 3.000",
+              "maximaal € 500",
+              "lening tot € 25.000",
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Texel",
+            "url": "/isolatie/texel/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.700"
+            ]
+          },
+          {
+            "naam": "Uitgeest",
+            "url": "/isolatie/uitgeest/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Uithoorn",
+            "url": "/isolatie/uithoorn/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Velsen",
+            "url": "/isolatie/velsen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.110"
+            ]
+          },
+          {
+            "naam": "Waterland",
+            "url": "/isolatie/waterland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Wijdemeren",
+            "url": "/isolatie/wijdemeren/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Wormerland",
+            "url": "/isolatie/wormerland/",
+            "bedragen": [
+              "maximaal € 1.800",
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Zaanstad",
+            "url": "/isolatie/zaanstad/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 7.500",
+              "50% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Zandvoort",
+            "url": "/isolatie/zandvoort/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 4.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Overijssel",
+        "url": "/provincie/overijssel/",
+        "gemeenten": [
+          {
+            "naam": "Almelo",
+            "url": "/isolatie/almelo/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Borne",
+            "url": "/isolatie/borne/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Dalfsen",
+            "url": "/isolatie/dalfsen/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Deventer",
+            "url": "/isolatie/deventer/",
+            "bedragen": [
+              "maximaal € 1.300",
+              "maximaal € 4.500"
+            ]
+          },
+          {
+            "naam": "Dinkelland",
+            "url": "/isolatie/dinkelland/",
+            "bedragen": [
+              "maximaal € 750",
+              "maximaal € 1.500",
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Enschede",
+            "url": "/isolatie/enschede/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750",
+              "90% van de kosten, maximaal € 36.000",
+              "90% van de kosten, maximaal € 45.000"
+            ]
+          },
+          {
+            "naam": "Haaksbergen",
+            "url": "/isolatie/haaksbergen/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Hardenberg",
+            "url": "/isolatie/hardenberg/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800",
+              "100% van de kosten, maximaal € 1.800",
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Hellendoorn",
+            "url": "/isolatie/hellendoorn/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Hengelo",
+            "url": "/isolatie/hengelo/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Hof van Twente",
+            "url": "/isolatie/hof-van-twente/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Kampen",
+            "url": "/isolatie/kampen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.200"
+            ]
+          },
+          {
+            "naam": "Losser",
+            "url": "/isolatie/losser/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Oldenzaal",
+            "url": "/isolatie/oldenzaal/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 750",
+              "100% van de kosten, maximaal € 2.100"
+            ]
+          },
+          {
+            "naam": "Olst-Wijhe",
+            "url": "/isolatie/olst-wijhe/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Ommen",
+            "url": "/isolatie/ommen/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Raalte",
+            "url": "/isolatie/raalte/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Rijssen-Holten",
+            "url": "/isolatie/rijssen-holten/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Staphorst",
+            "url": "/isolatie/staphorst/",
+            "bedragen": [
+              "€ 1.812",
+              "maximaal € 4.000",
+              "maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Steenwijkerland",
+            "url": "/isolatie/steenwijkerland/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Tubbergen",
+            "url": "/isolatie/tubbergen/",
+            "bedragen": [
+              "maximaal € 750",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Twenterand",
+            "url": "/isolatie/twenterand/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 7.500",
+              "maximaal € 3.000"
+            ]
+          },
+          {
+            "naam": "Wierden",
+            "url": "/isolatie/wierden/",
+            "bedragen": [
+              "maximaal € 2.160",
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Zwartewaterland",
+            "url": "/isolatie/zwartewaterland/",
+            "bedragen": [
+              "€ 1.250",
+              "100% van de kosten, maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Zwolle",
+            "url": "/isolatie/zwolle/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Utrecht",
+        "url": "/provincie/utrecht/",
+        "gemeenten": [
+          {
+            "naam": "Amersfoort",
+            "url": "/isolatie/amersfoort/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000",
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Baarn",
+            "url": "/isolatie/baarn/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bunnik",
+            "url": "/isolatie/bunnik/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Bunschoten",
+            "url": "/isolatie/bunschoten/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "De Bilt",
+            "url": "/isolatie/de-bilt/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "De Ronde Venen",
+            "url": "/isolatie/de-ronde-venen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Houten",
+            "url": "/isolatie/houten/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "IJsselstein",
+            "url": "/isolatie/ijsselstein/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Leusden",
+            "url": "/isolatie/leusden/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Lopik",
+            "url": "/isolatie/lopik/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Montfoort",
+            "url": "/isolatie/montfoort/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Oudewater",
+            "url": "/isolatie/oudewater/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Renswoude",
+            "url": "/isolatie/renswoude/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Rhenen",
+            "url": "/isolatie/rhenen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Soest",
+            "url": "/isolatie/soest/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Stichtse Vecht",
+            "url": "/isolatie/stichtse-vecht/",
+            "bedragen": [
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Utrecht",
+            "url": "/isolatie/utrecht/",
+            "bedragen": [
+              "maximaal € 750",
+              "maximaal € 1.500",
+              "maximaal € 1.500",
+              "50% van de kosten, maximaal € 14.500",
+              "maximaal € 8.000",
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Utrechtse Heuvelrug",
+            "url": "/isolatie/utrechtse-heuvelrug/",
+            "bedragen": [
+              "maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Veenendaal",
+            "url": "/isolatie/veenendaal/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.185"
+            ]
+          },
+          {
+            "naam": "Vijfheerenlanden",
+            "url": "/isolatie/vijfheerenlanden/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Wijk bij Duurstede",
+            "url": "/isolatie/wijk-bij-duurstede/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Woerden",
+            "url": "/isolatie/woerden/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Woudenberg",
+            "url": "/isolatie/woudenberg/",
+            "bedragen": [
+              "maximaal € 1.250",
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Zeist",
+            "url": "/isolatie/zeist/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500",
+              "100% van de kosten, maximaal € 1.460",
+              "50% van de kosten, maximaal € 2.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Borsele",
+            "url": "/isolatie/borsele/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Goes",
+            "url": "/isolatie/goes/",
+            "bedragen": [
+              "maximaal € 1.700"
+            ]
+          },
+          {
+            "naam": "Hulst",
+            "url": "/isolatie/hulst/",
+            "bedragen": [
+              "maximaal € 3.700",
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Kapelle",
+            "url": "/isolatie/kapelle/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Middelburg",
+            "url": "/isolatie/middelburg/",
+            "bedragen": [
+              "maximaal € 2.050"
+            ]
+          },
+          {
+            "naam": "Noord-Beveland",
+            "url": "/isolatie/noord-beveland/",
+            "bedragen": [
+              "maximaal € 2.050"
+            ]
+          },
+          {
+            "naam": "Reimerswaal",
+            "url": "/isolatie/reimerswaal/",
+            "bedragen": [
+              "maximaal € 2.050",
+              "maximaal € 2.050"
+            ]
+          },
+          {
+            "naam": "Schouwen-Duiveland",
+            "url": "/isolatie/schouwen-duiveland/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 3.000",
+              "maximaal € 4.000",
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Terneuzen",
+            "url": "/isolatie/terneuzen/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 26.000"
+            ]
+          },
+          {
+            "naam": "Tholen",
+            "url": "/isolatie/tholen/",
+            "bedragen": [
+              "maximaal € 1.850"
+            ]
+          },
+          {
+            "naam": "Veere",
+            "url": "/isolatie/veere/",
+            "bedragen": [
+              "maximaal € 1.850",
+              "maximaal € 1.850",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Vlissingen",
+            "url": "/isolatie/vlissingen/",
+            "bedragen": [
+              "maximaal € 2.050"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Albrandswaard",
+            "url": "/isolatie/albrandswaard/",
+            "bedragen": [
+              "maximaal € 2.500",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Alphen aan den Rijn",
+            "url": "/isolatie/alphen-aan-den-rijn/",
+            "bedragen": [
+              "maximaal € 1.460"
+            ]
+          },
+          {
+            "naam": "Barendrecht",
+            "url": "/isolatie/barendrecht/",
+            "bedragen": [
+              "maximaal € 1.350"
+            ]
+          },
+          {
+            "naam": "Bodegraven-Reeuwijk",
+            "url": "/isolatie/bodegraven-reeuwijk/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Capelle aan den IJssel",
+            "url": "/isolatie/capelle-aan-den-ijssel/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Den Haag",
+            "url": "/isolatie/den-haag/",
+            "bedragen": [
+              "70% van de kosten, maximaal € 2.300",
+              "maximaal € 750",
+              "50% van de kosten, maximaal € 500",
+              "maximaal € 20.000",
+              "90% van de kosten, maximaal € 2.300",
+              "90% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Dordrecht",
+            "url": "/isolatie/dordrecht/",
+            "bedragen": [
+              "maximaal € 15.000",
+              "maximaal € 9.000",
+              "maximaal € 2.000",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Goeree-Overflakkee",
+            "url": "/isolatie/goeree-overflakkee/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "maximaal € 1.600"
+            ]
+          },
+          {
+            "naam": "Gorinchem",
+            "url": "/isolatie/gorinchem/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.750"
+            ]
+          },
+          {
+            "naam": "Gouda",
+            "url": "/isolatie/gouda/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Hillegom",
+            "url": "/isolatie/hillegom/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Hoeksche Waard",
+            "url": "/isolatie/hoeksche-waard/",
+            "bedragen": [
+              "maximaal € 1.800"
+            ]
+          },
+          {
+            "naam": "Kaag en Braassem",
+            "url": "/isolatie/kaag-en-braassem/",
+            "bedragen": [
+              "maximaal € 1.115"
+            ]
+          },
+          {
+            "naam": "Katwijk",
+            "url": "/isolatie/katwijk/",
+            "bedragen": [
+              "maximaal € 1.440",
+              "40% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Krimpen aan den IJssel",
+            "url": "/isolatie/krimpen-aan-den-ijssel/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Leiden",
+            "url": "/isolatie/leiden/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Leiderdorp",
+            "url": "/isolatie/leiderdorp/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Leidschendam-Voorburg",
+            "url": "/isolatie/leidschendam-voorburg/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Lisse",
+            "url": "/isolatie/lisse/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Maassluis",
+            "url": "/isolatie/maassluis/",
+            "bedragen": [
+              "maximaal € 2.800"
+            ]
+          },
+          {
+            "naam": "Midden-Delfland",
+            "url": "/isolatie/midden-delfland/",
+            "bedragen": [
+              "€ 1.000, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Molenlanden",
+            "url": "/isolatie/molenlanden/",
+            "bedragen": [
+              "maximaal € 1.400"
+            ]
+          },
+          {
+            "naam": "Nieuwkoop",
+            "url": "/isolatie/nieuwkoop/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "Nissewaard",
+            "url": "/isolatie/nissewaard/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          },
+          {
+            "naam": "Noordwijk",
+            "url": "/isolatie/noordwijk/",
+            "bedragen": [
+              "maximaal € 1.857,90",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Oegstgeest",
+            "url": "/isolatie/oegstgeest/",
+            "bedragen": [
+              "maximaal € 1.300"
+            ]
+          },
+          {
+            "naam": "Papendrecht",
+            "url": "/isolatie/papendrecht/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Pijnacker-Nootdorp",
+            "url": "/isolatie/pijnacker-nootdorp/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Rijswijk",
+            "url": "/isolatie/rijswijk/",
+            "bedragen": [
+              "60% van de kosten, maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Rotterdam",
+            "url": "/isolatie/rotterdam/",
+            "bedragen": [
+              "maximaal € 2.000",
+              "maximaal € 750",
+              "lening"
+            ]
+          },
+          {
+            "naam": "Schiedam",
+            "url": "/isolatie/schiedam/",
+            "bedragen": [
+              "€ 1.500"
+            ]
+          },
+          {
+            "naam": "Sliedrecht",
+            "url": "/isolatie/sliedrecht/",
+            "bedragen": [
+              "lening tot € 15.000"
+            ]
+          },
+          {
+            "naam": "Teylingen",
+            "url": "/isolatie/teylingen/",
+            "bedragen": [
+              "maximaal € 1.500",
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Vlaardingen",
+            "url": "/isolatie/vlaardingen/",
+            "bedragen": [
+              "100% van de kosten"
+            ]
+          },
+          {
+            "naam": "Waddinxveen",
+            "url": "/isolatie/waddinxveen/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Wassenaar",
+            "url": "/isolatie/wassenaar/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Westland",
+            "url": "/isolatie/westland/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Zoetermeer",
+            "url": "/isolatie/zoetermeer/",
+            "bedragen": [
+              "maximaal € 1.460",
+              "maximaal € 3.000",
+              "75% van de kosten, maximaal € 11.159"
+            ]
+          },
+          {
+            "naam": "Zoeterwoude",
+            "url": "/isolatie/zoeterwoude/",
+            "bedragen": [
+              "maximaal € 1.600",
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Zuidplas",
+            "url": "/isolatie/zuidplas/",
+            "bedragen": [
+              "maximaal € 1.250"
+            ]
+          }
+        ]
+      }
+    ],
+    "aantal_gemeenten": 288,
+    "gemeenten_nagelopen": 161,
+    "gemeenten_totaal": 342,
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+    },
+    "geen_landelijke_regeling": null
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

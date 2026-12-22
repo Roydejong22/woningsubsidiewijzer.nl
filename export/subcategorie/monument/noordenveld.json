@@ -1,0 +1,195 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordenveld",
+  "url": "/monument/noordenveld/",
+  "meta_title": "Monumentensubsidie gemeente Noordenveld (2026)",
+  "meta_description": "Subsidie voor monument in Noordenveld: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Noordenveld",
+      "url": "/monument/noordenveld/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordenveld",
+      "url": "/gemeente/noordenveld/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordenveld/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordenveld/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordenveld/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordenveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordenveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tynaarlo",
+        "url": "/monument/tynaarlo/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/monument/westerkwartier/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/monument/ooststellingwerf/"
+      },
+      {
+        "naam": "Assen",
+        "url": "/monument/assen/"
+      },
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/monument/midden-drenthe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Noordenveld",
+    "provincie": "Drenthe",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor monument in Noordenveld nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 8,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR729407",
+        "titel": "Subsidieregeling restauratie en herbestemming monumenten in Drenthe 2025-2028",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar van een rijks-, provinciaal of gemeentelijk monument in Drenthe en de werkzaamheden zijn nog niet begonnen bij aanvraag (tenzij schriftelijk toestemming).",
+          "De subsidie is 60% van het maximumbedrag; bij uitvoering door een ERM-gecertificeerd bedrijf of een bedrijf uit het Register Kennis & Kunde wordt dit aangevuld tot 100%.",
+          "Maximum voor overige monumenten (zoals particuliere woningen) bij restauratie, al dan niet met verduurzaming: €50.000 (rijksmonument), €30.000 (provinciaal) en €20.000 (gemeentelijk); voor restauratie met herbestemming geldt voor deze groep 0.",
+          "U levert een inspectierapport van Monumentenwacht Drenthe (maximaal 2 jaar oud) en een bouwplan met begroting aan.",
+          "Voor dezelfde monumentnummer krijgt u niet opnieuw subsidie binnen vier kalenderjaren; energieopwekking (zoals zonnepanelen) valt niet onder de subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729407/2",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "deadline": "van 15 oktober tot en met 31 december 2027"
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening stads- en dorpsvernieuwing gemeente Noordenveld",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR99590/1"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/monument/ooststellingwerf/",
+        "afstand_km": 16.4
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/monument/opsterland/",
+        "afstand_km": 22.6
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/monument/smallingerland/",
+        "afstand_km": 27.0
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/monument/midden-groningen/",
+        "afstand_km": 27.0
+      },
+      {
+        "naam": "Veendam",
+        "url": "/monument/veendam/",
+        "afstand_km": 29.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening stads- en dorpsvernieuwing gemeente Noordenveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR99590/1"
+      },
+      {
+        "titel": "Subsidieregeling restauratie en herbestemming monumenten in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729407/2"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

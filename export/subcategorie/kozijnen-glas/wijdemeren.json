@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wijdemeren",
+  "url": "/kozijnen-glas/wijdemeren/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Wijdemeren (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas via de gemeente Wijdemeren. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Wijdemeren",
+      "url": "/kozijnen-glas/wijdemeren/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wijdemeren",
+      "url": "/gemeente/wijdemeren/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wijdemeren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wijdemeren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wijdemeren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wijdemeren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wijdemeren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/kozijnen-glas/stichtse-vecht/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/kozijnen-glas/hilversum/"
+      },
+      {
+        "naam": "Amsterdam",
+        "url": "/kozijnen-glas/amsterdam/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/kozijnen-glas/de-bilt/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/kozijnen-glas/gooise-meren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Wijdemeren",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wijdemeren heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1680,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR662663",
+        "titel": "Verordening Blijverslening Wijdemeren 2021",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 40000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en heeft een zorgvraag waarvoor de woning aangepast moet worden.",
+          "U bent maximaal 58 jaar op het moment van aanvragen (bij twee aanvragers geldt dit voor beiden).",
+          "De lening is minimaal € 2.500 en maximaal € 40.000, en de totale financiering is maximaal 80% van de WOZ-waarde.",
+          "Verduurzamingsmaatregelen (isolatie, glas, warmtepomp, zonnepanelen) kunnen alleen mee in combinatie met minimaal 2 aanpassingsmaatregelen, zoals badkamer, drempels of traplift.",
+          "U vraagt aan voordat de werkzaamheden beginnen; de lening is hypothecair en wordt verstrekt via SVn na een financiële toets."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 300000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR662663/1",
+        "geldig_vanaf": "2021-10-06",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "een maximum van € 40.000,-",
+          "subsidieplafond": "een budget van € 300.000,-",
+          "stapelen": "Het is mogelijk om de Blijverslening te combineren met subsidie."
+        },
+        "bedrag_tekst": "lening tot € 40.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Blijverslening Wijdemeren 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR662663/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

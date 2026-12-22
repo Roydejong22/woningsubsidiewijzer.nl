@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "purmerend",
+  "url": "/thuisbatterij/purmerend/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Purmerend (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Purmerend: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Purmerend",
+      "url": "/thuisbatterij/purmerend/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Purmerend",
+      "url": "/gemeente/purmerend/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/purmerend/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/purmerend/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/purmerend/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/purmerend/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/purmerend/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Edam-Volendam",
+        "url": "/thuisbatterij/edam-volendam/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/thuisbatterij/wormerland/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Waterland",
+        "url": "/thuisbatterij/waterland/"
+      },
+      {
+        "naam": "Koggenland",
+        "url": "/thuisbatterij/koggenland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Purmerend",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Purmerend nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Uitvoeringsbesluit Bijzondere subsidieverordening verduurzaming particuliere woningen c.a. 2017",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724681/2"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 10.8
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 29.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 36.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 43.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 57.7
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Uitvoeringsbesluit Bijzondere subsidieverordening verduurzaming particuliere woningen c.a. 2017",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724681/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

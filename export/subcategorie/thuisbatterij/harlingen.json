@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "harlingen",
+  "url": "/thuisbatterij/harlingen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Harlingen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Harlingen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Harlingen",
+      "url": "/thuisbatterij/harlingen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Harlingen",
+      "url": "/gemeente/harlingen/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/harlingen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/harlingen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/harlingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/harlingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/harlingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waadhoeke",
+        "url": "/thuisbatterij/waadhoeke/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/thuisbatterij/sudwest-fryslan/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/thuisbatterij/leeuwarden/"
+      },
+      {
+        "naam": "Terschelling",
+        "url": "/thuisbatterij/terschelling/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/thuisbatterij/vlieland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Harlingen",
+    "provincie": "Fryslân",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Harlingen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 34.3
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 59.7
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 64.2
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 77.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 99.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

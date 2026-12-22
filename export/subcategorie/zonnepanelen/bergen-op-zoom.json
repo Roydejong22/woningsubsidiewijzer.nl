@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bergen-op-zoom",
+  "url": "/zonnepanelen/bergen-op-zoom/",
+  "meta_title": "Zonnepanelensubsidie gemeente Bergen op Zoom (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Bergen op Zoom. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Bergen op Zoom",
+      "url": "/zonnepanelen/bergen-op-zoom/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bergen op Zoom",
+      "url": "/gemeente/bergen-op-zoom/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-op-zoom/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergen-op-zoom/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergen-op-zoom/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-op-zoom/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergen-op-zoom/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roosendaal",
+        "url": "/zonnepanelen/roosendaal/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/zonnepanelen/woensdrecht/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/zonnepanelen/steenbergen/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/zonnepanelen/tholen/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/zonnepanelen/reimerswaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Bergen op Zoom",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Bergen op Zoom.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 25.3
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 26.1
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 33.7
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 33.8
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/zonnepanelen/terneuzen/",
+        "afstand_km": 39.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maastricht",
+  "url": "/thuisbatterij/maastricht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Maastricht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Maastricht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Maastricht",
+      "url": "/thuisbatterij/maastricht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maastricht",
+      "url": "/gemeente/maastricht/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maastricht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maastricht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maastricht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maastricht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maastricht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/thuisbatterij/eijsden-margraten/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/thuisbatterij/meerssen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/thuisbatterij/stein/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Maastricht",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Maastricht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 11.6
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 20.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 133.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 147.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 156.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

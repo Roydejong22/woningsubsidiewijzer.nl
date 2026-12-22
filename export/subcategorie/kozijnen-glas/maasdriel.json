@@ -1,0 +1,217 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maasdriel",
+  "url": "/kozijnen-glas/maasdriel/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Maasdriel (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas in Maasdriel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Maasdriel",
+      "url": "/kozijnen-glas/maasdriel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maasdriel",
+      "url": "/gemeente/maasdriel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maasdriel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maasdriel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maasdriel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasdriel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maasdriel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/kozijnen-glas/zaltbommel/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/kozijnen-glas/west-betuwe/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/kozijnen-glas/oss/"
+      },
+      {
+        "naam": "West Maas en Waal",
+        "url": "/kozijnen-glas/west-maas-en-waal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Maasdriel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor kozijnen en glas in Maasdriel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 241,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR727545",
+        "titel": "Subsidieregeling lokale aanpak isolatie Maasdriel 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1555.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een slecht geïsoleerde woning in Maasdriel: label D t/m G, of label C of geen label met minstens twee slecht geïsoleerde bouwdelen.",
+          "Het maximum van € 1.555 geldt per woning voor alle maatregelen samen, nooit meer dan uw kosten. Bij energietoeslag of schuldhulp is er tot € 4.000 aan hulp in natura, inclusief begeleiding.",
+          "Vul eerst het Woningdossier in en vraag daarna telefonisch aan. Werk van op of na 1 januari 2023 kan meetellen, met bewijs en foto's van voor, tijdens en na het werk.",
+          "Arbeidskosten tellen alleen bij uitvoering door een bouwbedrijf; anders alleen materiaal en bezorging. De maatregelen moeten aan de ISDE-eisen voldoen.",
+          "Maximaal 20% van de gesubsidieerde woningen mag een hogere WOZ-waarde dan € 429.300 hebben; dan is een wachtlijst of weigering mogelijk."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 710499.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR727545/1",
+        "geldig_vanaf": "2024-11-28",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "tot maximaal € 1.555, - subsidie per woning",
+          "deadline": "Aanvragen voor subsidie die na 30 juni 2026 worden ingediend worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond tot en met december 2026 bedraagt €710.499,-"
+        },
+        "bedrag_tekst": "maximaal € 1.555",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zaltbommel",
+        "url": "/kozijnen-glas/zaltbommel/",
+        "afstand_km": 9.7
+      },
+      {
+        "naam": "Heusden",
+        "url": "/kozijnen-glas/heusden/",
+        "afstand_km": 12.9
+      },
+      {
+        "naam": "Vught",
+        "url": "/kozijnen-glas/vught/",
+        "afstand_km": 14.5
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/kozijnen-glas/bernheze/",
+        "afstand_km": 18.5
+      },
+      {
+        "naam": "Buren",
+        "url": "/kozijnen-glas/buren/",
+        "afstand_km": 19.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Maasdriel 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR727545/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

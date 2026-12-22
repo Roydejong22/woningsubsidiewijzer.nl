@@ -1,0 +1,235 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gorinchem",
+  "url": "/isolatie/gorinchem/",
+  "meta_title": "Isolatiesubsidie gemeente Gorinchem (2026)",
+  "meta_description": "Subsidie tot € 1.750 voor isolatie via de gemeente Gorinchem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Gorinchem",
+      "url": "/isolatie/gorinchem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gorinchem",
+      "url": "/gemeente/gorinchem/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gorinchem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gorinchem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gorinchem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gorinchem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gorinchem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/isolatie/molenlanden/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/isolatie/west-betuwe/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/isolatie/altena/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/isolatie/zaltbommel/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/isolatie/hardinxveld-giessendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Gorinchem",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Gorinchem heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 524,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR751851",
+        "titel": "Subsidieregeling Lokale aanpak isolatie monumenten 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1750.0,
+        "voorwaarden": [
+          "U woont zelf in een gemeentelijk monument of rijksmonument in Gorinchem (of vraagt aan als VvE).",
+          "De WOZ-waarde is maximaal € 429.300 op peildatum 1 januari 2022 (bij een VvE gemiddeld).",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen niet of slecht geïsoleerd.",
+          "De isolatie is uitgevoerd vóór 1 januari 2027, niet vóór 1 januari 2025 gestart en bij aanvragen achteraf niet meer dan 17 maanden geleden uitgevoerd.",
+          "U stuurt onder meer een offerte, een omgevingsvergunning en bewijzen over het bouwbedrijf mee (inschrijving handelsregister, certificaat Natuurvrij Maken)."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2026-12-31",
+        "subsidieplafond": 52500.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751851/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt ten hoogste 100% van de gemaakte kosten van de activiteit",
+          "maximum": "met een maximum van € 1.750 inclusief btw per woning die voldoet aan de eisen",
+          "startdatum": "Een aanvraag wordt schriftelijk ingediend vanaf 01-01-2026 tot en met 31-12-2026.",
+          "deadline": "Een aanvraag wordt schriftelijk ingediend vanaf 01-01-2026 tot en met 31-12-2026.",
+          "subsidieplafond": "Het subsidieplafond van de regeling bedraagt € 52.500."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale aanpak isolatie monumenten 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751851/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

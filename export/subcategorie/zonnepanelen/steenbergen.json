@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "steenbergen",
+  "url": "/zonnepanelen/steenbergen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Steenbergen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Steenbergen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Steenbergen",
+      "url": "/zonnepanelen/steenbergen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Steenbergen",
+      "url": "/gemeente/steenbergen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/steenbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenbergen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/steenbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tholen",
+        "url": "/zonnepanelen/tholen/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/zonnepanelen/roosendaal/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/zonnepanelen/bergen-op-zoom/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/zonnepanelen/halderberge/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/zonnepanelen/moerdijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Steenbergen",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Steenbergen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 22.3
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 31.0
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 35.5
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 36.7
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 39.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

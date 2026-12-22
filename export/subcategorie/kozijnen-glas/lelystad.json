@@ -1,0 +1,277 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lelystad",
+  "url": "/kozijnen-glas/lelystad/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Lelystad (2026)",
+  "meta_description": "Subsidie tot € 36.000 voor kozijnen en glas via de gemeente Lelystad. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Lelystad",
+      "url": "/kozijnen-glas/lelystad/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lelystad",
+      "url": "/gemeente/lelystad/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lelystad/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lelystad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lelystad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lelystad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dronten",
+        "url": "/kozijnen-glas/dronten/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/kozijnen-glas/zeewolde/"
+      },
+      {
+        "naam": "Almere",
+        "url": "/kozijnen-glas/almere/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/kozijnen-glas/enkhuizen/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/kozijnen-glas/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Lelystad",
+    "provincie": "Flevoland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Lelystad heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 839,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763395",
+        "titel": "Subsidieregeling Laat-het-doen-isolatie",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 80.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Lelystad, met een WOZ-waarde onder € 477.000 op 1 januari 2024.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G (of vergelijkbaar), of minstens twee bouwdelen niet of slecht geïsoleerd. U kreeg niet eerder subsidie uit bepaalde andere isolatieregelingen van Lelystad.",
+          "Een bouwbedrijf voert het werk uit (bij isolatie van de buitenschil gecertificeerd voor natuurvriendelijk isoleren). U vraagt aan vóór de uitvoering, met een offerte van maximaal 1 maand oud.",
+          "Uitzondering: voor werk uitgevoerd van 16 oktober 2025 t/m 30 juni 2026 kunt u achteraf aanvragen, van 1 juli 2026 t/m 30 juni 2027.",
+          "Het maximum van € 2.000 is € 2.250 bij uitsluitend biobased materiaal. Bij een VvE geldt het per appartement, en minstens 80% van de woningen moet onder de WOZ-grens vallen."
+        ],
+        "startdatum": "2026-07-01",
+        "deadline": "2028-10-30",
+        "subsidieplafond": 3500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763395/1",
+        "geldig_vanaf": "2026-06-26",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 80% van de kosten die voor subsidie in aanmerking komen",
+          "maximum": "ten hoogste 2000 Euro",
+          "startdatum": "vanaf 1 juli 2026 tot en met 30 oktober 2028",
+          "deadline": "vanaf 1 juli 2026 tot en met 30 oktober 2028",
+          "subsidieplafond": "een subsidieplafond van 3.500.000 Euro",
+          "stapelen": "Een subsidie op grond van deze regeling mag worden gestapeld subsidies op grond van de ISDE en SVVE."
+        },
+        "bedrag_tekst": "80% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1635,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR751921",
+        "titel": "Subsidieregeling ‘Woningverbetering Lelystad-Oost – fase 2’",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 36000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, en de woning ligt in een straat van het projectgebied (Lelystad-Oost).",
+          "Uw toetsingsinkomen is maximaal €75.000, de WOZ-waarde (peildatum 2021) maximaal €300.000 en de woning heeft nu energielabel C, D, E, F of G.",
+          "Het percentage hangt af van uw inkomen: tot €40.000 80% (max. €64.000), tot €50.000 70% (max. €56.000), tot €60.000 60% (max. €48.000), tot €75.000 45% (max. €36.000).",
+          "De woning moet na de werkzaamheden energielabel B halen (of drie labelstappen omhoog); alleen curatief onderhoud wordt niet gesubsidieerd.",
+          "Vraag aan vóór u verplichtingen aangaat; de werkzaamheden moeten worden uitgevoerd door de door de gemeente gecontracteerde partij."
+        ],
+        "startdatum": "2026-01-05",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 24000000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751921/1",
+        "geldig_vanaf": "2026-01-05",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximum van €36.000,-",
+          "startdatum": "Deze subsidieregeling treedt in werking op 5 januari 2026.",
+          "deadline": "uiterlijk 31 december 2029 door het college zijn ontvangen",
+          "subsidieplafond": "een subsidieplafond vastgesteld van €24.000.000,-",
+          "stapelen": "reeds voor subsidie zijn opgegeven of gesubsidieerd zijn op basis van andere subsidieregelingen"
+        },
+        "bedrag_tekst": "maximaal € 36.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1112,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Laat-het-doen-isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763395/1"
+      },
+      {
+        "titel": "Subsidieregeling ‘Woningverbetering Lelystad-Oost – fase 2’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751921/1"
+      },
+      {
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

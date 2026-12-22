@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beuningen",
+  "url": "/thuisbatterij/beuningen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Beuningen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Beuningen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Beuningen",
+      "url": "/thuisbatterij/beuningen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beuningen",
+      "url": "/gemeente/beuningen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beuningen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beuningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beuningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beuningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beuningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wijchen",
+        "url": "/thuisbatterij/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/thuisbatterij/overbetuwe/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/thuisbatterij/nijmegen/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/thuisbatterij/druten/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/thuisbatterij/neder-betuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Beuningen",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Beuningen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 32.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 45.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 47.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 60.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 97.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

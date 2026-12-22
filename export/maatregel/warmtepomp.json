@@ -1,0 +1,538 @@
+{
+  "paginatype": "maatregel",
+  "slug": "warmtepomp",
+  "url": "/warmtepomp/",
+  "meta_title": "Warmtepompsubsidie per gemeente (2026)",
+  "meta_description": "Subsidie voor warmtepomp: wij vonden 57 gemeenten met een eigen regeling. Zoek uw gemeente en bekijk de voorwaarden.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": "/gemeente/",
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "per_provincie": [
+      {
+        "provincie": "Drenthe",
+        "url": "/provincie/drenthe/",
+        "gemeenten": [
+          {
+            "naam": "Aa en Hunze",
+            "url": "/warmtepomp/aa-en-hunze/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Assen",
+            "url": "/warmtepomp/assen/",
+            "bedragen": [
+              "maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Borger-Odoorn",
+            "url": "/warmtepomp/borger-odoorn/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Coevorden",
+            "url": "/warmtepomp/coevorden/",
+            "bedragen": [
+              "maximaal € 4.000",
+              "maximaal € 1.000",
+              "maximaal € 2.500"
+            ]
+          },
+          {
+            "naam": "De Wolden",
+            "url": "/warmtepomp/de-wolden/",
+            "bedragen": [
+              "30% van de kosten, maximaal € 5.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Fryslân",
+        "url": "/provincie/fryslan/",
+        "gemeenten": [
+          {
+            "naam": "Ameland",
+            "url": "/warmtepomp/ameland/",
+            "bedragen": [
+              "€ 250"
+            ]
+          },
+          {
+            "naam": "Heerenveen",
+            "url": "/warmtepomp/heerenveen/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Leeuwarden",
+            "url": "/warmtepomp/leeuwarden/",
+            "bedragen": [
+              "lening tot € 7.500"
+            ]
+          },
+          {
+            "naam": "Noardeast-Fryslân",
+            "url": "/warmtepomp/noardeast-fryslan/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Ooststellingwerf",
+            "url": "/warmtepomp/ooststellingwerf/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Schiermonnikoog",
+            "url": "/warmtepomp/schiermonnikoog/",
+            "bedragen": [
+              "maximaal € 8.125",
+              "lening tot € 50.000"
+            ]
+          },
+          {
+            "naam": "Tytsjerksteradiel",
+            "url": "/warmtepomp/tytsjerksteradiel/",
+            "bedragen": [
+              "maximaal € 8.300"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Gelderland",
+        "url": "/provincie/gelderland/",
+        "gemeenten": [
+          {
+            "naam": "Bronckhorst",
+            "url": "/warmtepomp/bronckhorst/",
+            "bedragen": [
+              "40% van de kosten, maximaal € 11.212",
+              "70% van de kosten"
+            ]
+          },
+          {
+            "naam": "Doesburg",
+            "url": "/warmtepomp/doesburg/",
+            "bedragen": [
+              "lening tot € 35.000",
+              "30% van de kosten, maximaal € 4.500",
+              "30% van de kosten, maximaal € 4.500"
+            ]
+          },
+          {
+            "naam": "Doetinchem",
+            "url": "/warmtepomp/doetinchem/",
+            "bedragen": [
+              "70% van de kosten"
+            ]
+          },
+          {
+            "naam": "Druten",
+            "url": "/warmtepomp/druten/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Ede",
+            "url": "/warmtepomp/ede/",
+            "bedragen": [
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Ermelo",
+            "url": "/warmtepomp/ermelo/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Neder-Betuwe",
+            "url": "/warmtepomp/neder-betuwe/",
+            "bedragen": [
+              "maximaal € 1.500"
+            ]
+          },
+          {
+            "naam": "Nijmegen",
+            "url": "/warmtepomp/nijmegen/",
+            "bedragen": [
+              "lening",
+              "maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Rozendaal",
+            "url": "/warmtepomp/rozendaal/",
+            "bedragen": [
+              "33% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Wijchen",
+            "url": "/warmtepomp/wijchen/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Zutphen",
+            "url": "/warmtepomp/zutphen/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Groningen",
+        "url": "/provincie/groningen/",
+        "gemeenten": [
+          {
+            "naam": "Oldambt",
+            "url": "/warmtepomp/oldambt/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 17.000"
+            ]
+          },
+          {
+            "naam": "Pekela",
+            "url": "/warmtepomp/pekela/",
+            "bedragen": [
+              "€ 5.000",
+              "maximaal € 5.000"
+            ]
+          },
+          {
+            "naam": "Stadskanaal",
+            "url": "/warmtepomp/stadskanaal/",
+            "bedragen": [
+              "maximaal € 3.500"
+            ]
+          },
+          {
+            "naam": "Westerwolde",
+            "url": "/warmtepomp/westerwolde/",
+            "bedragen": [
+              "maximaal € 5.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Limburg",
+        "url": "/provincie/limburg/",
+        "gemeenten": [
+          {
+            "naam": "Beek",
+            "url": "/warmtepomp/beek/",
+            "bedragen": [
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Roermond",
+            "url": "/warmtepomp/roermond/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Simpelveld",
+            "url": "/warmtepomp/simpelveld/",
+            "bedragen": [
+              "lening tot € 35.000"
+            ]
+          },
+          {
+            "naam": "Venlo",
+            "url": "/warmtepomp/venlo/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Brabant",
+        "url": "/provincie/noord-brabant/",
+        "gemeenten": [
+          {
+            "naam": "Bergeijk",
+            "url": "/warmtepomp/bergeijk/",
+            "bedragen": [
+              "25% van de kosten, maximaal € 1.000"
+            ]
+          },
+          {
+            "naam": "Bladel",
+            "url": "/warmtepomp/bladel/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 500"
+            ]
+          },
+          {
+            "naam": "Eersel",
+            "url": "/warmtepomp/eersel/",
+            "bedragen": [
+              "15% van de kosten, maximaal € 750"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Noord-Holland",
+        "url": "/provincie/noord-holland/",
+        "gemeenten": [
+          {
+            "naam": "Alkmaar",
+            "url": "/warmtepomp/alkmaar/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 1.350"
+            ]
+          },
+          {
+            "naam": "Bloemendaal",
+            "url": "/warmtepomp/bloemendaal/",
+            "bedragen": [
+              "€ 250"
+            ]
+          },
+          {
+            "naam": "Haarlem",
+            "url": "/warmtepomp/haarlem/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Hilversum",
+            "url": "/warmtepomp/hilversum/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 7.000",
+              "€ 7.500"
+            ]
+          },
+          {
+            "naam": "Purmerend",
+            "url": "/warmtepomp/purmerend/",
+            "bedragen": [
+              "maximaal € 10.000"
+            ]
+          },
+          {
+            "naam": "Schagen",
+            "url": "/warmtepomp/schagen/",
+            "bedragen": [
+              "lening tot € 25.000",
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Wijdemeren",
+            "url": "/warmtepomp/wijdemeren/",
+            "bedragen": [
+              "lening tot € 40.000"
+            ]
+          },
+          {
+            "naam": "Wormerland",
+            "url": "/warmtepomp/wormerland/",
+            "bedragen": [
+              "€ 70"
+            ]
+          },
+          {
+            "naam": "Zaanstad",
+            "url": "/warmtepomp/zaanstad/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 7.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Overijssel",
+        "url": "/provincie/overijssel/",
+        "gemeenten": [
+          {
+            "naam": "Hardenberg",
+            "url": "/warmtepomp/hardenberg/",
+            "bedragen": [
+              "maximaal € 4.000"
+            ]
+          },
+          {
+            "naam": "Rijssen-Holten",
+            "url": "/warmtepomp/rijssen-holten/",
+            "bedragen": [
+              "maximaal € 6.000"
+            ]
+          },
+          {
+            "naam": "Twenterand",
+            "url": "/warmtepomp/twenterand/",
+            "bedragen": [
+              "100% van de kosten, maximaal € 7.500"
+            ]
+          },
+          {
+            "naam": "Wierden",
+            "url": "/warmtepomp/wierden/",
+            "bedragen": [
+              "maximaal € 15.000"
+            ]
+          },
+          {
+            "naam": "Zwolle",
+            "url": "/warmtepomp/zwolle/",
+            "bedragen": [
+              "€ 1.500"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Utrecht",
+        "url": "/provincie/utrecht/",
+        "gemeenten": [
+          {
+            "naam": "Amersfoort",
+            "url": "/warmtepomp/amersfoort/",
+            "bedragen": [
+              "lening tot € 30.000"
+            ]
+          },
+          {
+            "naam": "Soest",
+            "url": "/warmtepomp/soest/",
+            "bedragen": [
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Woudenberg",
+            "url": "/warmtepomp/woudenberg/",
+            "bedragen": [
+              "€ 65"
+            ]
+          },
+          {
+            "naam": "Zeist",
+            "url": "/warmtepomp/zeist/",
+            "bedragen": [
+              "50% van de kosten, maximaal € 2.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zeeland",
+        "url": "/provincie/zeeland/",
+        "gemeenten": [
+          {
+            "naam": "Schouwen-Duiveland",
+            "url": "/warmtepomp/schouwen-duiveland/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          },
+          {
+            "naam": "Terneuzen",
+            "url": "/warmtepomp/terneuzen/",
+            "bedragen": [
+              "maximaal € 2.000"
+            ]
+          }
+        ]
+      },
+      {
+        "provincie": "Zuid-Holland",
+        "url": "/provincie/zuid-holland/",
+        "gemeenten": [
+          {
+            "naam": "Molenlanden",
+            "url": "/warmtepomp/molenlanden/",
+            "bedragen": [
+              "20% van de kosten, maximaal € 750"
+            ]
+          },
+          {
+            "naam": "Sliedrecht",
+            "url": "/warmtepomp/sliedrecht/",
+            "bedragen": [
+              "lening tot € 15.000"
+            ]
+          },
+          {
+            "naam": "Zoeterwoude",
+            "url": "/warmtepomp/zoeterwoude/",
+            "bedragen": [
+              "maximaal € 1.000"
+            ]
+          }
+        ]
+      }
+    ],
+    "aantal_gemeenten": 57,
+    "gemeenten_nagelopen": 187,
+    "gemeenten_totaal": 342,
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+    },
+    "geen_landelijke_regeling": null
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

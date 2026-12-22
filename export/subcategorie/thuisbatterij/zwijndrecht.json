@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zwijndrecht",
+  "url": "/thuisbatterij/zwijndrecht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zwijndrecht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zwijndrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zwijndrecht",
+      "url": "/thuisbatterij/zwijndrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zwijndrecht",
+      "url": "/gemeente/zwijndrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zwijndrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zwijndrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zwijndrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zwijndrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zwijndrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/thuisbatterij/hoeksche-waard/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/thuisbatterij/dordrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/thuisbatterij/barendrecht/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/thuisbatterij/ridderkerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zwijndrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zwijndrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 50.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 50.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 55.7
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 87.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 89.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

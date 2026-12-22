@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "scherpenzeel",
+  "url": "/zonnepanelen/scherpenzeel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Scherpenzeel (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Scherpenzeel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Scherpenzeel",
+      "url": "/zonnepanelen/scherpenzeel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Scherpenzeel",
+      "url": "/gemeente/scherpenzeel/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/scherpenzeel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/scherpenzeel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/scherpenzeel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/scherpenzeel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/scherpenzeel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/"
+      },
+      {
+        "naam": "Renswoude",
+        "url": "/zonnepanelen/renswoude/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/zonnepanelen/barneveld/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/zonnepanelen/leusden/"
+      },
+      {
+        "naam": "Veenendaal",
+        "url": "/zonnepanelen/veenendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Scherpenzeel",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Scherpenzeel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 5.1
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 12.3
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 16.9
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 20.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

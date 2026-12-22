@@ -1,0 +1,142 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "woudenberg",
+  "url": "/zonnepanelen/woudenberg/",
+  "meta_title": "Zonnepanelensubsidie gemeente Woudenberg (2026)",
+  "meta_description": "Subsidie tot € 65 voor zonnepanelen via de gemeente Woudenberg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Woudenberg",
+      "url": "/zonnepanelen/woudenberg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Woudenberg",
+      "url": "/gemeente/woudenberg/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/woudenberg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/woudenberg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/woudenberg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/woudenberg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/woudenberg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/zonnepanelen/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/zonnepanelen/leusden/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/zonnepanelen/scherpenzeel/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/"
+      },
+      {
+        "naam": "Renswoude",
+        "url": "/zonnepanelen/renswoude/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Woudenberg",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Woudenberg heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1419,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR639883",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Woudenberg houdende regels omtrent energievoucher subsidie (Regeling Energievoucher Subsidie)",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 65.0,
+        "maximum": 65.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Woudenberg, Baarn, Bunschoten, Leusden of Soest.",
+          "De € 65,- is eenmalig per woning, ongeacht het aantal maatregelen.",
+          "U investeert zelf minimaal € 65,- in energiebesparende maatregelen.",
+          "U vraagt aan nadat de maatregel is uitgevoerd, met betaalbewijs; materialen mogen niet voor 1 januari 2020 zijn gekocht.",
+          "De maatregel moet direct uw eigendom zijn (niet gehuurd of geleased); aanvragen worden behandeld op volgorde van binnenkomst zolang het budget strekt."
+        ],
+        "startdatum": "2020-01-01",
+        "deadline": null,
+        "subsidieplafond": 390000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR639883/1",
+        "geldig_vanaf": "2020-05-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Het subsidiebedrag per woning bedraagt eenmalig (maximaal) € 65,-",
+          "maximum": "Het subsidiebedrag per woning bedraagt eenmalig (maximaal) € 65,-",
+          "startdatum": "Per 1 januari 2020 is in de bovenstaande gemeenten subsidie beschikbaar",
+          "subsidieplafond": "Het beschikbare budget van € 390.000,-"
+        },
+        "bedrag_tekst": "€ 65",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Woudenberg houdende regels omtrent energievoucher subsidie (Regeling Energievoucher Subsidie)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR639883/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

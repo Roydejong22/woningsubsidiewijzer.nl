@@ -1,0 +1,273 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nuenen-gerwen-en-nederwetten",
+  "url": "/isolatie/nuenen-gerwen-en-nederwetten/",
+  "meta_title": "Isolatiesubsidie gemeente Nuenen, Gerwen en Nederwetten (2026)",
+  "meta_description": "Subsidie tot € 1.750 voor isolatie via de gemeente Nuenen, Gerwen en Nederwetten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Nuenen, Gerwen en Nederwetten",
+      "url": "/isolatie/nuenen-gerwen-en-nederwetten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nuenen, Gerwen en Nederwetten",
+      "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nuenen-gerwen-en-nederwetten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eindhoven",
+        "url": "/isolatie/eindhoven/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/isolatie/helmond/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/isolatie/son-en-breugel/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/isolatie/laarbeek/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/isolatie/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Nuenen, Gerwen en Nederwetten",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Nuenen, Gerwen en Nederwetten heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 734,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768135",
+        "titel": "Subsidieverordening Lokale Aanpak Isolatie (LAI) gemeente Nuenen 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1750.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Nuenen c.a.; die is van vóór 1990, heeft een WOZ-waarde onder € 556.000 (peildatum 1 januari 2022) en is slecht geïsoleerd (zoals label D t/m G).",
+          "Met een bouwbedrijf krijgt u maximaal 70% van de kosten; doet u het zelf (niet voor glas of spouw), dan 100% van de materiaalkosten. U kiest één van beide.",
+          "Het maximum van € 1.750 geldt per woning (isolatie en glas samen). Er kan € 2.250 bij bij energiearmoede, € 500 bij biobased materiaal en tot € 500 voor natuurvrij maken.",
+          "U vraagt aan na uitvoering (werk na 1 januari 2025); alleen bij energiearmoede mag het ook vooraf. U krijgt één keer subsidie per woning.",
+          "De maatregelen moeten voldoen aan de minimale isolatiewaarden en oppervlakten van de ISDE."
+        ],
+        "startdatum": "2026-11-01",
+        "deadline": "2028-12-31",
+        "subsidieplafond": 1549095.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768135/1",
+        "geldig_vanaf": "2026-10-22",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "bedraagt de subsidie maximaal 70% van de kosten, met een maximum van € 1.750,- per slecht geïsoleerde woning.",
+          "startdatum": "Subsidie kan worden aangevraagd vanaf 1 november 2026.",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2028 of tot het moment dat het beschikbare subsidieplafond is bereikt.",
+          "subsidieplafond": "een totaalbedrag van € 1.549.095,- beschikbaar heeft ten behoeve van het isoleren van woningen",
+          "stapelen": "Indien de aanvrager tevens een rijksbijdrage ontvangt, zoals de ISDE, geldt dat het totaal van gemeentelijke en rijksbijdragen gezamenlijk niet hoger mag zijn dan de totale kosten van de uitgevoerde maatregelen."
+        },
+        "bedrag_tekst": "maximaal € 1.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 736,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR643038",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen 2020",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in de gemeente en staat op dat adres ingeschreven.",
+          "U heeft per brief een vouchercode van de gemeente nodig en koopt pas nadat u die heeft ontvangen.",
+          "U vraagt digitaal (of zonder internet per post) aan na aankoop en betaling, met betaalbewijs; dit kan maar één keer per woning.",
+          "Het maximum van € 70 geldt voor alle maatregelen samen; u vraagt minimaal € 35 aan.",
+          "De maatregel staat op de lijst bij de regeling, voldoet aan de eisen daarvan en is uiterlijk 6 maanden na toekenning aangebracht."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 197211.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR643038/1",
+        "geldig_vanaf": "2020-09-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De subsidie, als bedoeld in deze subsidieregeling, bedraagt maximaal € 70,- inclusief BTW per bestaande woning.",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "geldt een Subsidieplafond van € 197.211,-"
+        },
+        "bedrag_tekst": "maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Lokale Aanpak Isolatie (LAI) gemeente Nuenen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768135/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen 2020",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR643038/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

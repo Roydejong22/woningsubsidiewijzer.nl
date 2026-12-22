@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "opsterland",
+  "url": "/thuisbatterij/opsterland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Opsterland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Opsterland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Opsterland",
+      "url": "/thuisbatterij/opsterland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Opsterland",
+      "url": "/gemeente/opsterland/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/opsterland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/opsterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/opsterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/opsterland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/opsterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerenveen",
+        "url": "/thuisbatterij/heerenveen/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/thuisbatterij/smallingerland/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/thuisbatterij/westerkwartier/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/"
+      },
+      {
+        "naam": "Noordenveld",
+        "url": "/thuisbatterij/noordenveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Opsterland",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Opsterland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 19.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 89.9
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 96.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 101.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

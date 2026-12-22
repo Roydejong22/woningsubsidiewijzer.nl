@@ -1,0 +1,332 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hollands-kroon",
+  "url": "/monument/hollands-kroon/",
+  "meta_title": "Monumentensubsidie gemeente Hollands Kroon (2026)",
+  "meta_description": "Subsidie voor monument in Hollands Kroon: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Hollands Kroon",
+      "url": "/monument/hollands-kroon/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hollands Kroon",
+      "url": "/gemeente/hollands-kroon/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hollands-kroon/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hollands-kroon/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hollands-kroon/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hollands-kroon/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Schagen",
+        "url": "/monument/schagen/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/monument/opmeer/"
+      },
+      {
+        "naam": "Medemblik",
+        "url": "/monument/medemblik/"
+      },
+      {
+        "naam": "Den Helder",
+        "url": "/monument/den-helder/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/monument/dijk-en-waard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Hollands Kroon",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor monument in Hollands Kroon nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 14,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR603235",
+        "titel": "Uitvoeringsregeling subsidie herbestemming, restauratie en verduurzaming monumenten Noord-Holland 2017",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 350000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een rijks-, provinciaal of (onder voorwaarden) gemeentelijk monument in Noord-Holland.",
+          "Het is een lening via het Nationaal Restauratiefonds, die u binnen zes maanden na toekenning moet aanvragen.",
+          "De subsidie moet minimaal € 10.000 bedragen.",
+          "Vraag aan voordat het werk klaar is; voor verduurzaming is een energiescan nodig.",
+          "Rijksmonumenten komen alleen in aanmerking voor herbestemming, als ze niet voor bewoning zijn gebouwd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR603235/4",
+        "geldig_vanaf": "2026-03-13",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt maximaal €350.000,-",
+          "stapelen": "indien reeds uit andere hoofde subsidie wordt verstrekt voor dezelfde subsidiabele kosten, slechts een zodanig bedrag aan subsidie verstrekt dat het totale bedrag aan subsidies niet meer bedraagt dan op grond van artikel 53"
+        },
+        "bedrag_tekst": "lening tot € 350.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 15,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR699326",
+        "titel": "Uitvoeringsregeling subsidie onderhoud provinciale monumenten Noord-Holland 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 18500.0,
+        "voorwaarden": [
+          "Het moet gaan om een provinciaal monument dat in het provinciale erfgoedregister staat.",
+          "U vraagt achteraf subsidie aan voor onderhoud dat al is uitgevoerd en afgerond; de facturen en betaalbewijzen zijn niet ouder dan 24 maanden.",
+          "U levert een inspectierapport mee dat niet ouder is dan 3 jaar en waaruit blijkt dat het onderhoud nodig was.",
+          "Het monument mag niet in slechte staat verkeren en er mag in het jaar voor uw aanvraag geen provinciale subsidie voor zijn verstrekt.",
+          "Subsidies lager dan € 5.000,- worden niet verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699326/2",
+        "geldig_vanaf": "2025-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 50% van de subsidiabele kosten tot maximaal € 18.500,-.",
+          "maximum": "De subsidie bedraagt 50% van de subsidiabele kosten tot maximaal € 18.500,-."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 18.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 16,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR699289",
+        "titel": "Uitvoeringsregeling subsidie restauratie provinciale monumenten Noord-Holland 2023",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 200000.0,
+        "voorwaarden": [
+          "Het gebouw moet ingeschreven staan in het provinciale erfgoedregister van Noord-Holland.",
+          "U bent eigenaar of beheerder van het monument (is dat niet de eigenaar, dan is toestemming van de eigenaar nodig).",
+          "U heeft een inspectierapport (maximaal 3 jaar oud) waaruit blijkt dat de restauratie technisch urgent is.",
+          "U vraagt aan voordat de werkzaamheden zijn uitgevoerd en heeft een onherroepelijke omgevingsvergunning, indien vereist.",
+          "Subsidies lager dan € 5.000 worden niet verstrekt; voor dezelfde activiteit is binnen 10 jaar geen eerdere subsidie verleend."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699289/2",
+        "geldig_vanaf": "2025-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 40% van de subsidiabele kosten tot maximaal € 200.000,-.",
+          "maximum": "De subsidie bedraagt 40% van de subsidiabele kosten tot maximaal € 200.000,-."
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 200.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/monument/schagen/",
+        "afstand_km": 14.5
+      },
+      {
+        "naam": "Medemblik",
+        "url": "/monument/medemblik/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Den Helder",
+        "url": "/monument/den-helder/",
+        "afstand_km": 16.7
+      },
+      {
+        "naam": "Drechterland",
+        "url": "/monument/drechterland/",
+        "afstand_km": 23.5
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/monument/enkhuizen/",
+        "afstand_km": 24.8
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Uitvoeringsregeling subsidie herbestemming, restauratie en verduurzaming monumenten Noord-Holland 2017",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR603235/4"
+      },
+      {
+        "titel": "Uitvoeringsregeling subsidie onderhoud provinciale monumenten Noord-Holland 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699326/2"
+      },
+      {
+        "titel": "Uitvoeringsregeling subsidie restauratie provinciale monumenten Noord-Holland 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699289/2"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

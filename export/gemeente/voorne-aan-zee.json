@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "voorne-aan-zee",
+  "url": "/gemeente/voorne-aan-zee/",
+  "meta_title": "Subsidie verduurzaming gemeente Voorne aan Zee (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Voorne aan Zee: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Voorne aan Zee",
+      "url": "/gemeente/voorne-aan-zee/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voorne-aan-zee/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorne-aan-zee/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorne-aan-zee/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voorne-aan-zee/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorne-aan-zee/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voorne-aan-zee/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/gemeente/nissewaard/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/gemeente/maassluis/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/"
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/gemeente/goeree-overflakkee/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Voorne aan Zee",
+    "cbs_code": "GM1992",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/voorne-aan-zee/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/voorne-aan-zee/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voorne-aan-zee/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voorne-aan-zee/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voorne-aan-zee/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/voorne-aan-zee/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "asten",
+  "url": "/gemeente/asten/",
+  "meta_title": "Subsidie verduurzaming gemeente Asten (2026)",
+  "meta_description": "Subsidie van de gemeente Asten voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Asten",
+      "url": "/gemeente/asten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/asten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/asten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/asten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/asten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/asten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/asten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/gemeente/deurne/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/gemeente/someren/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/gemeente/nederweert/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/gemeente/peel-en-maas/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/gemeente/helmond/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Asten",
+    "cbs_code": "GM0743",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/asten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/asten/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/asten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/asten/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/asten/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/asten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 3.587,50"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

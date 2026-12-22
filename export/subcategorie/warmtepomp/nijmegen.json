@@ -1,0 +1,249 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nijmegen",
+  "url": "/warmtepomp/nijmegen/",
+  "meta_title": "Warmtepompsubsidie gemeente Nijmegen (2026)",
+  "meta_description": "Subsidie tot € 500 voor warmtepomp via de gemeente Nijmegen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Nijmegen",
+      "url": "/warmtepomp/nijmegen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nijmegen",
+      "url": "/gemeente/nijmegen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nijmegen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijmegen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nijmegen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nijmegen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nijmegen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/warmtepomp/berg-en-dal/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/warmtepomp/beuningen/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/warmtepomp/heumen/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/warmtepomp/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/warmtepomp/overbetuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Nijmegen",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Nijmegen heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1277,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR752065",
+        "titel": "Nadere regels toekomstbestendig wonen 2026",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw woning heeft energielabel C of lager (D, E, F, G), of is gebouwd in 1992 of eerder.",
+          "Voor een woning gebouwd na 1992 levert u bij de aanvraag een energielabel aan.",
+          "Voor levensloopbestendige of overige maatregelen voert u ook minimaal één energiebesparende maatregel uit.",
+          "Een deskundig vakbedrijf dat in de KvK is ingeschreven voert de werkzaamheden uit; u declareert met facturen van derden.",
+          "Een warmtepomp moet voor ISDE in aanmerking komen en mag niet in de zes wijken met een toekomstig publiek warmtenet liggen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752065/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {},
+        "bedrag_tekst": "lening",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1292,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR363264",
+        "titel": "Premieregeling Energiebesparende Maatregelen Particulieren en Huurders 2015",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "De subsidie is 1/3 van de kosten, met een maximum van €500 per woning.",
+          "U woont zelf in de bestaande woning in Nijmegen, als eigenaar of als huurder.",
+          "U vraagt aan voordat u begint met de maatregelen; er moet eerst een positief besluit zijn.",
+          "Loonkosten tellen alleen mee als een bedrijf met inschrijving bij de Kamer van Koophandel het werk doet.",
+          "Voor isolatie en glas geldt: u krijgt dit niet als u daarvoor al subsidie kreeg uit de Klimaataanpak Eigen Woningen of eerder uit deze premieregeling."
+        ],
+        "startdatum": "2015-04-01",
+        "deadline": null,
+        "subsidieplafond": 470000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR363264/1",
+        "geldig_vanaf": "2015-04-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximum van €500,- per woning",
+          "startdatum": "Aanvragen tot subsidieverlening kunnen worden ingediend vanaf 1 april 2015.",
+          "subsidieplafond": "€ 470.000 per jaar"
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Lijst van energiebesparende en levensloopbestendige maatregelen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR647195/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels toekomstbestendig wonen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752065/1"
+      },
+      {
+        "titel": "Premieregeling Energiebesparende Maatregelen Particulieren en Huurders 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR363264/1"
+      },
+      {
+        "titel": "Lijst van energiebesparende en levensloopbestendige maatregelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR647195/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

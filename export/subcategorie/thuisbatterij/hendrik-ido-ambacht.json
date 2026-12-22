@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hendrik-ido-ambacht",
+  "url": "/thuisbatterij/hendrik-ido-ambacht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Hendrik-Ido-Ambacht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Hendrik-Ido-Ambacht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/thuisbatterij/hendrik-ido-ambacht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/gemeente/hendrik-ido-ambacht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hendrik-ido-ambacht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ridderkerk",
+        "url": "/thuisbatterij/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/thuisbatterij/zwijndrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/thuisbatterij/alblasserdam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/thuisbatterij/papendrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/thuisbatterij/barendrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Hendrik-Ido-Ambacht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Hendrik-Ido-Ambacht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 48.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 52.6
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 53.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 85.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 86.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

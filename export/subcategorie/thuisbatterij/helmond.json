@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "helmond",
+  "url": "/thuisbatterij/helmond/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Helmond (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Helmond: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Helmond",
+      "url": "/thuisbatterij/helmond/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Helmond",
+      "url": "/gemeente/helmond/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/helmond/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/helmond/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/helmond/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/helmond/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/helmond/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Laarbeek",
+        "url": "/thuisbatterij/laarbeek/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/thuisbatterij/deurne/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/thuisbatterij/gemert-bakel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Helmond",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Helmond nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 61.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 69.2
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 75.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 83.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 90.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

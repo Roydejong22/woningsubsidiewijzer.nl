@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "middelburg",
+  "url": "/thuisbatterij/middelburg/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Middelburg (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Middelburg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Middelburg",
+      "url": "/thuisbatterij/middelburg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Middelburg",
+      "url": "/gemeente/middelburg/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/middelburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/middelburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/middelburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/middelburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/middelburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veere",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/thuisbatterij/vlissingen/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/thuisbatterij/goes/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/thuisbatterij/borsele/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/thuisbatterij/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Middelburg",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Middelburg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 27.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 103.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 127.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 145.8
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 161.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

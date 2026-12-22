@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veenendaal",
+  "url": "/zonnepanelen/veenendaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Veenendaal (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Veenendaal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Veenendaal",
+      "url": "/zonnepanelen/veenendaal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veenendaal",
+      "url": "/gemeente/veenendaal/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veenendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veenendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veenendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veenendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veenendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rhenen",
+        "url": "/zonnepanelen/rhenen/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/zonnepanelen/ede/"
+      },
+      {
+        "naam": "Renswoude",
+        "url": "/zonnepanelen/renswoude/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/zonnepanelen/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/zonnepanelen/scherpenzeel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Veenendaal",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Veenendaal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 10.9
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 17.0
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 20.4
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 22.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

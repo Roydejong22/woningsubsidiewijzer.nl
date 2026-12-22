@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "urk",
+  "url": "/kozijnen-glas/urk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Urk (2026)",
+  "meta_description": "Subsidie tot € 1.850 voor kozijnen en glas via de gemeente Urk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Urk",
+      "url": "/kozijnen-glas/urk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Urk",
+      "url": "/gemeente/urk/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/urk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/urk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/urk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/urk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/urk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noordoostpolder",
+        "url": "/kozijnen-glas/noordoostpolder/"
+      },
+      {
+        "naam": "Dronten",
+        "url": "/kozijnen-glas/dronten/"
+      },
+      {
+        "naam": "Lelystad",
+        "url": "/kozijnen-glas/lelystad/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/kozijnen-glas/kampen/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/kozijnen-glas/enkhuizen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Urk",
+    "provincie": "Flevoland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Urk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 161,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768594",
+        "titel": "Subsidieregeling Isolatieactie Urk 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1850.0,
+        "voorwaarden": [
+          "U woont zelf in de woning, die in Urk ligt en een grondgebonden woning is (geen VvE).",
+          "Uw woning is slecht geïsoleerd en gebouwd vóór 2000.",
+          "De WOZ-waarde (peiljaar 2022) is lager dan €477.000.",
+          "Maximum is €1.850 via Open House of declaratieformulier, en €1.350 via doe-het-zelf; de ISDE-subsidie wordt hiervan afgetrokken.",
+          "Per adres kan één keer subsidie worden aangevraagd; adressen met eerdere acties (2022-2024, Isolatieactie 2025) zijn uitgesloten."
+        ],
+        "startdatum": "2026-03-02",
+        "deadline": null,
+        "subsidieplafond": 1000000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768594/1",
+        "geldig_vanaf": "2026-11-04",
+        "geldig_tot": "2027-03-31",
+        "citaten": {
+          "maximum": "Maximale subsidie voor eigenaar-bewoners via route Open House bedraagt €1.850,-",
+          "startdatum": "Deze subsidieregeling treedt in werking met ingang van 2 maart 2026.",
+          "subsidieplafond": "Het subsidieplafond van de subsidieregeling is vastgesteld op: € 1.000.000.",
+          "stapelen": "Subsidiebedrag geldt met aftrek van de ISDE subsidie die ingezet kan worden door eigenaar-bewoners bij het uitvoeren van isolatiemaatregelen aan de woning."
+        },
+        "bedrag_tekst": "maximaal € 1.850",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1112,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Isolatieactie Urk 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768594/1"
+      },
+      {
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

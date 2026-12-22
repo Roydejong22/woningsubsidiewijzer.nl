@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "teylingen",
+  "url": "/gemeente/teylingen/",
+  "meta_title": "Subsidie verduurzaming gemeente Teylingen (2026)",
+  "meta_description": "Subsidie van de gemeente Teylingen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Teylingen",
+      "url": "/gemeente/teylingen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/teylingen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/teylingen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/teylingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/teylingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/teylingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/"
+      },
+      {
+        "naam": "Oegstgeest",
+        "url": "/gemeente/oegstgeest/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/gemeente/noordwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/gemeente/lisse/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/gemeente/katwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Teylingen",
+    "cbs_code": "GM1525",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/teylingen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/teylingen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/teylingen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/teylingen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/teylingen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/teylingen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

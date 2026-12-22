@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "montfoort",
+  "url": "/thuisbatterij/montfoort/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Montfoort (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Montfoort: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Montfoort",
+      "url": "/thuisbatterij/montfoort/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Montfoort",
+      "url": "/gemeente/montfoort/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/montfoort/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/montfoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/montfoort/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montfoort/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/montfoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oudewater",
+        "url": "/thuisbatterij/oudewater/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/thuisbatterij/woerden/"
+      },
+      {
+        "naam": "IJsselstein",
+        "url": "/thuisbatterij/ijsselstein/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/thuisbatterij/lopik/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/thuisbatterij/utrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Montfoort",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Montfoort nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 22.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 40.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 56.3
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 62.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 82.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

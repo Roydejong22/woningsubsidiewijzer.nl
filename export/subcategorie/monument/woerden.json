@@ -1,0 +1,280 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "woerden",
+  "url": "/monument/woerden/",
+  "meta_title": "Monumentensubsidie gemeente Woerden (2026)",
+  "meta_description": "Subsidie tot € 10.200 voor monument via de gemeente Woerden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Woerden",
+      "url": "/monument/woerden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Woerden",
+      "url": "/gemeente/woerden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/woerden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/woerden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/woerden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/woerden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/woerden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nieuwkoop",
+        "url": "/monument/nieuwkoop/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/monument/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Montfoort",
+        "url": "/monument/montfoort/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/monument/utrecht/"
+      },
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/monument/stichtse-vecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Woerden",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Woerden heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 608,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR77730",
+        "titel": "Subsidieverordening instandhouding gemeentelijke monumenten Woerden 2010",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 10200.0,
+        "voorwaarden": [
+          "Alleen voor eigenaren van een gemeentelijk monument in Woerden (geen rijksmonument). U hebt minimaal € 750 aan subsidiabele kosten.",
+          "Vraag aan vóór u begint en start pas na de voorlopige subsidiebeschikking. Werk dat u zelf doet, telt niet mee.",
+          "Gebouw: 30% van de subsidiabele kosten, bij verhuur 20%. Geen gebouw: 20%, maximaal € 2.000. Met Monumentenwacht-abonnement en inspectierapport 1 procentpunt extra.",
+          "Gebouw met agrarische functie: maximaal € 12.600. Bij volledig funderingsherstel kan de gemeente (aanvullend) 30% geven, maximaal € 15.000.",
+          "Het maximale bedrag kan eens per vijf jaar per monument worden toegekend. Daarna moet u het monument 15 jaar goed onderhouden."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR77730/1",
+        "geldig_vanaf": "2010-05-15",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het maximaal uit te keren subsidiebedrag bedraagt € 10.200 (subsidiabele kosten € 34.000)",
+          "stapelen": "voor de uit te voeren werkzaamheden een andere subsidie is toegekend;"
+        },
+        "bedrag_tekst": "maximaal € 10.200",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 609,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742246",
+        "titel": "Subsidieverordening gemeentelijke monumenten Woerden 2025",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 10200.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gemeentelijk monument in Woerden (geen rijksmonument).",
+          "Vraag aan vóór u begint en start niet voordat de gemeente heeft beslist.",
+          "Alleen noodzakelijk onderhoud en restauratie telt, niet vooral voor wooncomfort; eigen werkuren tellen niet mee.",
+          "De kosten voor een gebouw zijn minimaal € 1.500; voor een monument dat geen gebouw is minimaal € 750, met maximaal € 2.400 subsidie.",
+          "U krijgt geen subsidie als er in de vijf kalenderjaren ervoor al subsidie uit deze regeling voor het monument is verleend."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742246/1",
+        "geldig_vanaf": "2025-07-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "een gemeentelijk monument, gebouw zijnde: 30% van de subsidiabele instandhoudingskosten",
+          "maximum": "Het maximaal uit te keren subsidiebedrag bedraagt € 10.200,- (bij subsidiabele instandhoudingskosten van € 34.000,-)",
+          "stapelen": "voor de uit te voeren instandhoudingswerkzaamheden een andere subsidie is toegekend;"
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 10.200",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Leidraad Subsidiabele instandhoudingskosten en Uitvoeringsvoorwaarden gemeente Woerden 2010",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR466093/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening instandhouding gemeentelijke monumenten Woerden 2010",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR77730/1"
+      },
+      {
+        "titel": "Subsidieverordening gemeentelijke monumenten Woerden 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742246/1"
+      },
+      {
+        "titel": "Leidraad Subsidiabele instandhoudingskosten en Uitvoeringsvoorwaarden gemeente Woerden 2010",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR466093/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

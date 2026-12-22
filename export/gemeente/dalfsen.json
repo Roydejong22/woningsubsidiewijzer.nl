@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "dalfsen",
+  "url": "/gemeente/dalfsen/",
+  "meta_title": "Subsidie verduurzaming gemeente Dalfsen (2026)",
+  "meta_description": "Subsidie van de gemeente Dalfsen voor: isolatie, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Dalfsen",
+      "url": "/gemeente/dalfsen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dalfsen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dalfsen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dalfsen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dalfsen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dalfsen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dalfsen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ommen",
+        "url": "/gemeente/ommen/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/gemeente/raalte/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/gemeente/zwolle/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/gemeente/staphorst/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/gemeente/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Dalfsen",
+    "cbs_code": "GM0148",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/dalfsen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dalfsen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dalfsen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dalfsen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dalfsen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/dalfsen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "30% van de kosten, maximaal € 4.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

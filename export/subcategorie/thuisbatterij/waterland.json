@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waterland",
+  "url": "/thuisbatterij/waterland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Waterland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Waterland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Waterland",
+      "url": "/thuisbatterij/waterland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waterland",
+      "url": "/gemeente/waterland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waterland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waterland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/thuisbatterij/amsterdam/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/thuisbatterij/landsmeer/"
+      },
+      {
+        "naam": "Purmerend",
+        "url": "/thuisbatterij/purmerend/"
+      },
+      {
+        "naam": "Edam-Volendam",
+        "url": "/thuisbatterij/edam-volendam/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/thuisbatterij/oostzaan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Waterland",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Waterland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 22.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 25.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 41.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 41.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 48.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

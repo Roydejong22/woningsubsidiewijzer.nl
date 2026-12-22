@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "het-hogeland",
+  "url": "/zonnepanelen/het-hogeland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Het Hogeland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Het Hogeland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Het Hogeland",
+      "url": "/zonnepanelen/het-hogeland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Het Hogeland",
+      "url": "/gemeente/het-hogeland/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/het-hogeland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/het-hogeland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/het-hogeland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/het-hogeland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/het-hogeland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eemsdelta",
+        "url": "/zonnepanelen/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/zonnepanelen/westerkwartier/"
+      },
+      {
+        "naam": "Groningen",
+        "url": "/zonnepanelen/groningen/"
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/zonnepanelen/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Het Hogeland",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Het Hogeland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 23.8
+      },
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/",
+        "afstand_km": 39.8
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/",
+        "afstand_km": 40.5
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 42.9
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 44.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

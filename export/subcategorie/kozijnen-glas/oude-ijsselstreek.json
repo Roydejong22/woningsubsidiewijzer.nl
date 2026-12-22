@@ -1,0 +1,314 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oude-ijsselstreek",
+  "url": "/kozijnen-glas/oude-ijsselstreek/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Oude IJsselstreek (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Oude IJsselstreek. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Oude IJsselstreek",
+      "url": "/kozijnen-glas/oude-ijsselstreek/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oude IJsselstreek",
+      "url": "/gemeente/oude-ijsselstreek/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oude-ijsselstreek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Aalten",
+        "url": "/kozijnen-glas/aalten/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/kozijnen-glas/montferland/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/kozijnen-glas/doetinchem/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/kozijnen-glas/oost-gelre/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/kozijnen-glas/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Oude IJsselstreek",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Oude IJsselstreek heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 844,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR744801",
+        "titel": "Beleidsregel Isolatie Subsidie Achterhoek (ISA) – Oude IJsselstreek 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Oude IJsselstreek; nieuwbouw en recreatiewoningen tellen niet mee.",
+          "De WOZ-waarde van uw woning is niet hoger dan € 477.000 (peildatum 1 januari 2024).",
+          "Uw woning heeft energielabel D of lager, of minstens 2 bouwdelen zijn niet of slecht geïsoleerd.",
+          "De materialen staan op de ISDE-meldcodelijst. Doet u het werk zelf, dan tellen uw werkuren niet mee.",
+          "De maatregelen zijn na 1 januari 2025 en uiterlijk 31 december 2027 uitgevoerd. Per adres krijgt u maar één keer subsidie."
+        ],
+        "startdatum": "2025-09-02",
+        "deadline": "2027-09-30",
+        "subsidieplafond": 1949404.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR744801/1",
+        "geldig_vanaf": "2025-09-02",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Een subsidie bedraagt maximaal € 2.000.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend vanaf 2-9-2025.",
+          "deadline": "De uiterste aanvraagdatum voor een aanvraag is 30 september 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is vastgesteld op € 1.949.404.",
+          "stapelen": "Voor dezelfde maatregel kan niet van meerdere gemeentelijke subsidieregelingen gebruik worden gemaakt."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 846,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767098",
+        "titel": "“BELEIDSREGEL Isolatie subsidie Laag Inkomen Achterhoek 2026-2027 - september 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Oude IJsselstreek, die het hele jaar bewoond mag worden.",
+          "Uw bruto gezinsinkomen is niet hoger dan € 46.500 per jaar (vanaf 1 januari 2027: € 48.500).",
+          "Voor isolatie is uw woning gebouwd vóór 2000; dit geldt niet voor zonnepanelen.",
+          "Neem eerst contact op met de inwonersadviseur en vraag subsidie aan met een offerte, vóórdat u de aannemer opdracht geeft.",
+          "Een aannemer voert het werk vóór 31 december 2027 uit; het maximum van € 5.000 geldt per woning."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 395000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767098/1",
+        "geldig_vanaf": "2026-09-30",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het subsidiebedrag per woning is maximaal € 5.000,- inclusief BTW.",
+          "deadline": "Een aanvrager kan tot en met 30 september 2027 een subsidieaanvraag doen.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieregeling is € 395.000,-."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1638,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746636",
+        "titel": "BELEIDSREGEL OUDE IJSSELSTREEK ISOLEERT – Algemeen 2023-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 600.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van de woning, die vóór 2010 is gebouwd of opgeleverd en in Oude IJsselstreek staat.",
+          "U kunt voor maximaal één woning subsidie aanvragen, en niet voor recreatiewoningen.",
+          "De maatregel moet aan de isolatiewaarden voldoen, bijvoorbeeld Rd 3,5 voor dak en vloer, en HR++ of HR+++ glas.",
+          "De factuurdatum moet 1 januari 2023 of later zijn. U vraagt aan via het Agem Energieloket met offerte of factuur.",
+          "Per maatregel kunt u één keer subsidie krijgen. Voor dezelfde maatregel kunt u geen subsidie krijgen uit Isoleert Plus of de Achterhoekse isolatiesubsidie."
+        ],
+        "startdatum": "2023-04-01",
+        "deadline": "2027-10-01",
+        "subsidieplafond": 200000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746636/1",
+        "geldig_vanaf": "2023-04-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 30% van de gemaakte en betaalde kosten",
+          "maximum": "tot een maximum van € 600,- in totaal per aanvrager",
+          "startdatum": "Aanvragen kan vanaf 1 april 2023 tot 1 oktober 2027.",
+          "deadline": "Subsidie aanvragen kan tot 1 oktober 2027.",
+          "subsidieplafond": "Voor de periode 15 oktober 2025 tot 31 december 2027 is nog € 200.000 beschikbaar.",
+          "stapelen": "Het stapelen van gemeentelijke subsidies is toegestaan mits het voor een andere maatregel is."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 600",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1640,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746640",
+        "titel": "BELEIDSREGEL OUDE IJSSELSTREEK ISOLEERT – Plus: 2022-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Oude IJsselstreek, u bent eigenaar en de woning is van vóór 2010.",
+          "Groep 1: huishouden met inkomen onder modaal krijgt 70% van de kosten, maximaal €1.500. Groep 2: inkomen maximaal 130% van het minimum krijgt 85%, maximaal €3.000. Groep 3: kopers van Wonion-woningen met inkomen onder modaal krijgen €3.000.",
+          "Voor dezelfde maatregel kunt u niet ook subsidie krijgen uit 'Oude IJsselstreek Isoleert – Algemeen' of de Isolatie Subsidie Achterhoek.",
+          "Isolatie moet aan minimale isolatiewaarden voldoen; glas moet HR++ of HR+++ zijn.",
+          "Aanvragen via het Energieloket Achterhoek met offerte; werkzaamheden vanaf factuurdatum 1 juli 2022, zelf uitvoeren mag bij dak-, vloer- en gevelisolatie (alleen materiaalkosten)."
+        ],
+        "startdatum": "2022-11-01",
+        "deadline": null,
+        "subsidieplafond": 390000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746640/1",
+        "geldig_vanaf": "2025-11-10",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 1.500,-",
+          "startdatum": "van 1 november 2022 tot en met 31 oktober 2027",
+          "subsidieplafond": "Het subsidieplafond bedraagt €390.000,-",
+          "stapelen": "De beide subsidies zijn stapelbaar."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Beleidsregel Isolatie Subsidie Achterhoek (ISA) – Oude IJsselstreek 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR744801/1"
+      },
+      {
+        "titel": "“BELEIDSREGEL Isolatie subsidie Laag Inkomen Achterhoek 2026-2027 - september 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767098/1"
+      },
+      {
+        "titel": "BELEIDSREGEL OUDE IJSSELSTREEK ISOLEERT – Algemeen 2023-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746636/1"
+      },
+      {
+        "titel": "BELEIDSREGEL OUDE IJSSELSTREEK ISOLEERT – Plus: 2022-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746640/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "drimmelen",
+  "url": "/zonnepanelen/drimmelen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Drimmelen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Drimmelen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Drimmelen",
+      "url": "/zonnepanelen/drimmelen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Drimmelen",
+      "url": "/gemeente/drimmelen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/drimmelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/drimmelen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/drimmelen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/drimmelen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/drimmelen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Altena",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/zonnepanelen/moerdijk/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/zonnepanelen/oosterhout/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/zonnepanelen/geertruidenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Drimmelen",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Drimmelen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 14.6
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 15.7
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 40.2
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 49.1
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 49.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

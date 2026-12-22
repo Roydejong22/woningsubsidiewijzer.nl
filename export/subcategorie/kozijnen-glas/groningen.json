@@ -1,0 +1,214 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "groningen",
+  "url": "/kozijnen-glas/groningen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Groningen (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas via de gemeente Groningen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Groningen",
+      "url": "/kozijnen-glas/groningen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Groningen",
+      "url": "/gemeente/groningen/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/groningen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/groningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/groningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/groningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/groningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/kozijnen-glas/midden-groningen/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/kozijnen-glas/tynaarlo/"
+      },
+      {
+        "naam": "Het Hogeland",
+        "url": "/kozijnen-glas/het-hogeland/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/kozijnen-glas/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/kozijnen-glas/westerkwartier/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Groningen",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Groningen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1127,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR712843",
+        "titel": "Verordening Verzilverlening eerlijke energietransitie gemeente Groningen 2023",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 50000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning of gaat er wonen als eigenaar.",
+          "De WOZ-waarde van de woning is maximaal de grens van de Nationale Hypotheek Garantie (NHG).",
+          "U bent minimaal tien jaar voor de AOW-leeftijd; er is geen maximumleeftijd.",
+          "De lening bedraagt minimaal € 10.001,- en wordt via een bouwdepot uitgekeerd.",
+          "Aanvragen die in aanmerking komen voor een lening van het Nationaal Warmtefonds zijn uitgesloten."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR712843/3",
+        "geldig_vanaf": "2026-07-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 50.000,-"
+        },
+        "bedrag_tekst": "lening tot € 50.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1129,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR683554",
+        "titel": "Verordening Verzilverlening Eerlijke Energietransitie gemeente Groningen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 50000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning of gaat er zelf wonen.",
+          "De WOZ-waarde van de woning is maximaal € 305.000.",
+          "U bent minimaal tien jaar voor de AOW-leeftijd; er is geen maximumleeftijd.",
+          "De lening is minimaal € 10.001 en maximaal € 50.000, en nooit meer dan de werkelijke kosten.",
+          "De maatregelen moeten minimaal energielabel B opleveren; aanvragen die in aanmerking komen voor een Nationaal Warmtefonds-lening zijn uitgesloten."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR683554/1",
+        "geldig_vanaf": "2022-11-15",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 50.000"
+        },
+        "bedrag_tekst": "lening tot € 50.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Nadere regels subsidies gemeente Groningen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR123111/117"
+      },
+      {
+        "titel": "Verordening Stimuleringslening eerlijke energietransitie gemeente Groningen 2023",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR712856/3"
+      },
+      {
+        "titel": "Verordening Stimuleringslening Eerlijke Energietransitie gemeente Groningen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR683550/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Verzilverlening eerlijke energietransitie gemeente Groningen 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR712843/3"
+      },
+      {
+        "titel": "Verordening Verzilverlening Eerlijke Energietransitie gemeente Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR683554/1"
+      },
+      {
+        "titel": "Nadere regels subsidies gemeente Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR123111/117"
+      },
+      {
+        "titel": "Verordening Stimuleringslening eerlijke energietransitie gemeente Groningen 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR712856/3"
+      },
+      {
+        "titel": "Verordening Stimuleringslening Eerlijke Energietransitie gemeente Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR683550/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

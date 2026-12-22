@@ -1,0 +1,202 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "steenwijkerland",
+  "url": "/kozijnen-glas/steenwijkerland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Steenwijkerland (2026)",
+  "meta_description": "Subsidie tot € 1.800 voor kozijnen en glas via de gemeente Steenwijkerland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Steenwijkerland",
+      "url": "/kozijnen-glas/steenwijkerland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Steenwijkerland",
+      "url": "/gemeente/steenwijkerland/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/steenwijkerland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/steenwijkerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenwijkerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenwijkerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/steenwijkerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Weststellingwerf",
+        "url": "/kozijnen-glas/weststellingwerf/"
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/kozijnen-glas/noordoostpolder/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/kozijnen-glas/westerveld/"
+      },
+      {
+        "naam": "Meppel",
+        "url": "/kozijnen-glas/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/kozijnen-glas/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Steenwijkerland",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Steenwijkerland heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 925,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR721766",
+        "titel": "Nadere regels isolatiesubsidie gemeente Steenwijkerland",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Steenwijkerland, gebouwd vóór 1992, met in 2022 een WOZ-waarde van hoogstens € 477.000.",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee van deze delen zijn niet of slecht geïsoleerd: vloer/bodem, gevel, dak/zolder, glas.",
+          "Het maximum van € 1.800 geldt per woning, voor isolatie en glas samen. Voor een aparte groep woningen (waarschijnlijk monumenten) geldt maximaal € 3.600.",
+          "U vraagt aan via het Duurzaam Bouwloket en voert de maatregel binnen 6 maanden na toekenning uit. Werk van vóór 1 januari 2023 telt niet.",
+          "Zelf isoleren mag, maar dan krijgt u alleen materiaalkosten vergoed en mag u niet combineren met ISDE."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2426400.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR721766/4",
+        "geldig_vanaf": "2026-05-15",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "bedraagt 100% van de werkelijke kosten tot maximaal € 1.800 per woning",
+          "maximum": "tot maximaal € 1.800 per woning",
+          "subsidieplafond": "Voor deze regeling geldt een subsidieplafond van € 2.426.400.",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE), tenzij aanvrager de isolatiemaatregelen zelf uitvoert."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening Duurzaam Bouwen Steenwijkerland 2011",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR79868/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels isolatiesubsidie gemeente Steenwijkerland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR721766/4"
+      },
+      {
+        "titel": "Subsidieverordening Duurzaam Bouwen Steenwijkerland 2011",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR79868/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

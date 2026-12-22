@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "pekela",
+  "url": "/thuisbatterij/pekela/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Pekela (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Pekela: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Pekela",
+      "url": "/thuisbatterij/pekela/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Pekela",
+      "url": "/gemeente/pekela/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/pekela/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/pekela/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/pekela/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/pekela/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/pekela/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/thuisbatterij/veendam/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/thuisbatterij/westerwolde/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/thuisbatterij/oldambt/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/thuisbatterij/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Pekela",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Pekela nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 47.3
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 69.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 115.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 124.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 129.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

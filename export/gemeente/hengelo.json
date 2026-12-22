@@ -1,0 +1,149 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hengelo",
+  "url": "/gemeente/hengelo/",
+  "meta_title": "Subsidie verduurzaming gemeente Hengelo (2026)",
+  "meta_description": "Subsidie van de gemeente Hengelo voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Hengelo",
+      "url": "/gemeente/hengelo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hengelo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hengelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hengelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hengelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hengelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hengelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Enschede",
+        "url": "/gemeente/enschede/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/gemeente/dinkelland/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/gemeente/borne/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/gemeente/haaksbergen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hengelo",
+    "cbs_code": "GM0164",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hengelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.700"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hengelo/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hengelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.700"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hengelo/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hengelo/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hengelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 1.000",
+          "25% van de kosten, maximaal € 1.100",
+          "25% van de kosten, maximaal € 1.100",
+          "25% van de kosten, maximaal € 1.200"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

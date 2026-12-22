@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oosterhout",
+  "url": "/thuisbatterij/oosterhout/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Oosterhout (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Oosterhout: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Oosterhout",
+      "url": "/thuisbatterij/oosterhout/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oosterhout",
+      "url": "/gemeente/oosterhout/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oosterhout/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oosterhout/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oosterhout/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oosterhout/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oosterhout/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Breda",
+        "url": "/thuisbatterij/breda/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/thuisbatterij/dongen/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/thuisbatterij/drimmelen/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/thuisbatterij/geertruidenberg/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/thuisbatterij/gilze-en-rijen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Oosterhout",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Oosterhout nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 66.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 67.2
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 75.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 91.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 98.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

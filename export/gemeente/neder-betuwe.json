@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "neder-betuwe",
+  "url": "/gemeente/neder-betuwe/",
+  "meta_title": "Subsidie verduurzaming gemeente Neder-Betuwe (2026)",
+  "meta_description": "Subsidie van de gemeente Neder-Betuwe voor: isolatie, zonnepanelen, warmtepomp. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Neder-Betuwe",
+      "url": "/gemeente/neder-betuwe/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/neder-betuwe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/neder-betuwe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/neder-betuwe/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/neder-betuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/neder-betuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/gemeente/buren/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/gemeente/overbetuwe/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/gemeente/druten/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/gemeente/tiel/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/gemeente/wageningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Neder-Betuwe",
+    "cbs_code": "GM1740",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/neder-betuwe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/neder-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/neder-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/neder-betuwe/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/neder-betuwe/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

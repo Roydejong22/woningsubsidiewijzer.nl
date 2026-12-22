@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gemert-bakel",
+  "url": "/zonnepanelen/gemert-bakel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Gemert-Bakel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Gemert-Bakel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Gemert-Bakel",
+      "url": "/zonnepanelen/gemert-bakel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gemert-Bakel",
+      "url": "/gemeente/gemert-bakel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gemert-bakel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gemert-bakel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gemert-bakel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gemert-bakel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gemert-bakel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/zonnepanelen/deurne/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/zonnepanelen/laarbeek/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/zonnepanelen/boekel/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/zonnepanelen/land-van-cuijk/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/zonnepanelen/venray/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Gemert-Bakel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Gemert-Bakel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 30.9
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 33.6
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 38.5
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 38.6
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 40.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

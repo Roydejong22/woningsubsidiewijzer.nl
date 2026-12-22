@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hellendoorn",
+  "url": "/thuisbatterij/hellendoorn/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Hellendoorn (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Hellendoorn. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Hellendoorn",
+      "url": "/thuisbatterij/hellendoorn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hellendoorn",
+      "url": "/gemeente/hellendoorn/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hellendoorn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hellendoorn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hellendoorn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hellendoorn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hellendoorn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Twenterand",
+        "url": "/thuisbatterij/twenterand/"
+      },
+      {
+        "naam": "Wierden",
+        "url": "/thuisbatterij/wierden/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/thuisbatterij/raalte/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/thuisbatterij/rijssen-holten/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/thuisbatterij/ommen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Hellendoorn",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Hellendoorn.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 31.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 45.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 54.5
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 67.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 94.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

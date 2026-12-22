@@ -1,0 +1,201 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westerwolde",
+  "url": "/warmtepomp/westerwolde/",
+  "meta_title": "Warmtepompsubsidie gemeente Westerwolde (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor warmtepomp via de gemeente Westerwolde. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Westerwolde",
+      "url": "/warmtepomp/westerwolde/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westerwolde",
+      "url": "/gemeente/westerwolde/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westerwolde/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westerwolde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westerwolde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westerwolde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/warmtepomp/stadskanaal/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/warmtepomp/oldambt/"
+      },
+      {
+        "naam": "Emmen",
+        "url": "/warmtepomp/emmen/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/warmtepomp/borger-odoorn/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/warmtepomp/pekela/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Westerwolde",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Westerwolde heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1055,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766433",
+        "titel": "Subsidieregeling energiearmoede en verduurzaming particuliere woningen Westerwolde 2026-2027",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Westerwolde en uw inkomen is maximaal 140% van het sociaal minimum (2025: € 40.258 met partner, € 28.805 alleenstaand).",
+          "Isolatie en glas: bouwjaar vóór 2012 en energielabel D t/m G, of minstens twee slecht of niet geïsoleerde bouwdelen. Warmtepomp: bouwjaar vóór 2019, geen lucht-lucht.",
+          "Een vakbedrijf voert het werk uit. Stuur een offerte mee. Maatregelen van vóór 19 december 2023 tellen niet.",
+          "Het maximum van € 5.000 geldt per woning voor alle maatregelen samen. Komt u in aanmerking voor ISDE, dan gaat die eerst.",
+          "Aanvragen die op of na 1 januari 2028 binnenkomen, worden niet behandeld. Toekenning gaat op volgorde van binnenkomst, zolang er budget is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 4200000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766433/1",
+        "geldig_vanaf": "2026-09-12",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "nooit hoger dan het bedrag dat is opgenomen in de subsidieregeling met een maximum van € 5.000,- per woning",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op een maximum van € 4.200.000,-",
+          "stapelen": "Deze subsidie kan aanvullend zijn op andere subsidies, maar het totaal aan de te ontvangen subsidies van de aanvrager kan niet hoger zijn dan 100% van de gemaakte kosten van de genomen subsidiemaatregelen."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiearmoede en verduurzaming particuliere woningen Westerwolde 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766433/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

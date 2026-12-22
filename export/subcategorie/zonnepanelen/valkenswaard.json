@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "valkenswaard",
+  "url": "/zonnepanelen/valkenswaard/",
+  "meta_title": "Zonnepanelensubsidie gemeente Valkenswaard (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Valkenswaard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Valkenswaard",
+      "url": "/zonnepanelen/valkenswaard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Valkenswaard",
+      "url": "/gemeente/valkenswaard/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/valkenswaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/valkenswaard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/valkenswaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/valkenswaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/valkenswaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/"
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/zonnepanelen/heeze-leende/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/zonnepanelen/waalre/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/zonnepanelen/veldhoven/"
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/zonnepanelen/cranendonck/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Valkenswaard",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Valkenswaard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 7.8
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 15.6
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 50.5
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 57.6
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 62.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

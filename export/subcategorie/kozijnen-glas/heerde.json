@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heerde",
+  "url": "/kozijnen-glas/heerde/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Heerde (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Heerde. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Heerde",
+      "url": "/kozijnen-glas/heerde/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heerde",
+      "url": "/gemeente/heerde/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heerde/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heerde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heerde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heerde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heerde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/kozijnen-glas/olst-wijhe/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/kozijnen-glas/epe/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/kozijnen-glas/oldebroek/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/kozijnen-glas/hattem/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/kozijnen-glas/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Heerde",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Heerde heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 231,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR750679",
+        "titel": "Subsidieregeling Lokale aanpak isolatie Heerde 2025-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Heerde, met een WOZ-waarde van maximaal €493.000 (peildatum 1 januari 2024).",
+          "Uw woning heeft energielabel D, E, F of G, of minstens 2 bouwdelen (vloer/bodem, gevel behalve spouwmuur, dak/zolder, ramen) zijn niet of slecht geïsoleerd.",
+          "De maatregelen zijn niet vóór 7 februari 2024 uitgevoerd; aanvragen kan vooraf of achteraf, uiterlijk een jaar na uitvoering.",
+          "Het maximum van €2.000 geldt voor alle maatregelen samen; bij energiearmoede (minimatoeslag aangevraagd of inkomen onder 130% van de bijstandsnorm) is het €6.000.",
+          "U mag een bedrijf inschakelen of zelf isoleren; de isolatie moet voldoen aan minimale isolatiewaarden en, bij uitvoering door een bedrijf, aan minimale oppervlaktes."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR750679/1",
+        "geldig_vanaf": "2025-12-20",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "Aanvrager ontvangt maximaal € 2.000,- subsidie per woning, ongeacht het aantal aangevraagde en te treffen isolatiemaatregelen",
+          "deadline": "Een (digitale) aanvraag moet maximaal een jaar nadat de isolatiemaatregelen uit artikel 3 lid b zijn uitgevoerd, worden ingediend, maar voor uiterlijk 31 december 2028.",
+          "stapelen": "De aangevraagde of verleende subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere verleende subsidies voor dezelfde subsidiabele activiteiten."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale aanpak isolatie Heerde 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR750679/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

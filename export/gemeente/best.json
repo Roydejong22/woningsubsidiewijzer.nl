@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "best",
+  "url": "/gemeente/best/",
+  "meta_title": "Subsidie verduurzaming gemeente Best (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Best: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Best",
+      "url": "/gemeente/best/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/best/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/best/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/best/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/best/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/best/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/best/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oirschot",
+        "url": "/gemeente/oirschot/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/gemeente/son-en-breugel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/gemeente/boxtel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Best",
+    "cbs_code": "GM0753",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/best/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/best/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/best/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/best/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/best/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/best/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

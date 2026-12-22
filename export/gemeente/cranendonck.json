@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "cranendonck",
+  "url": "/gemeente/cranendonck/",
+  "meta_title": "Subsidie verduurzaming gemeente Cranendonck (2026)",
+  "meta_description": "Subsidie van de gemeente Cranendonck voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Cranendonck",
+      "url": "/gemeente/cranendonck/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/cranendonck/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/cranendonck/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/cranendonck/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/cranendonck/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/cranendonck/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/cranendonck/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/gemeente/heeze-leende/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/gemeente/weert/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/gemeente/someren/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/gemeente/nederweert/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/gemeente/valkenswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Cranendonck",
+    "cbs_code": "GM1706",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/cranendonck/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/cranendonck/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/cranendonck/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/cranendonck/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/cranendonck/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/cranendonck/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 7.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

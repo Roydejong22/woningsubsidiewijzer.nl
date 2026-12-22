@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "kaag-en-braassem",
+  "url": "/gemeente/kaag-en-braassem/",
+  "meta_title": "Subsidie verduurzaming gemeente Kaag en Braassem (2026)",
+  "meta_description": "Subsidie van de gemeente Kaag en Braassem voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Kaag en Braassem",
+      "url": "/gemeente/kaag-en-braassem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/kaag-en-braassem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kaag-en-braassem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kaag-en-braassem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kaag-en-braassem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kaag-en-braassem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/kaag-en-braassem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/gemeente/haarlemmermeer/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/gemeente/nieuwkoop/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      },
+      {
+        "naam": "Aalsmeer",
+        "url": "/gemeente/aalsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Kaag en Braassem",
+    "cbs_code": "GM1884",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/kaag-en-braassem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.115"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/kaag-en-braassem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/kaag-en-braassem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.115"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/kaag-en-braassem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/kaag-en-braassem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/kaag-en-braassem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

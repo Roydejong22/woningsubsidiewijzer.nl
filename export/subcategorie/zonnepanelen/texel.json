@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "texel",
+  "url": "/zonnepanelen/texel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Texel (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Texel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Texel",
+      "url": "/zonnepanelen/texel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Texel",
+      "url": "/gemeente/texel/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/texel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/texel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/texel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/texel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/texel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Helder",
+        "url": "/zonnepanelen/den-helder/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/zonnepanelen/vlieland/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/zonnepanelen/hollands-kroon/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/zonnepanelen/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Texel",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Texel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 33.0
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 64.3
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 67.2
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 68.6
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 78.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

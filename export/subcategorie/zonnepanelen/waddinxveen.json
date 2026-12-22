@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waddinxveen",
+  "url": "/zonnepanelen/waddinxveen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Waddinxveen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Waddinxveen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Waddinxveen",
+      "url": "/zonnepanelen/waddinxveen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waddinxveen",
+      "url": "/gemeente/waddinxveen/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waddinxveen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waddinxveen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waddinxveen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waddinxveen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waddinxveen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zuidplas",
+        "url": "/zonnepanelen/zuidplas/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/zonnepanelen/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/zonnepanelen/gouda/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/zonnepanelen/lansingerland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Waddinxveen",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Waddinxveen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 11.9
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 25.3
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 26.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 36.6
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 42.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

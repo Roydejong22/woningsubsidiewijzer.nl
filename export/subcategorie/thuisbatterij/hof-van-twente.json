@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hof-van-twente",
+  "url": "/thuisbatterij/hof-van-twente/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Hof van Twente (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Hof van Twente: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Hof van Twente",
+      "url": "/thuisbatterij/hof-van-twente/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hof van Twente",
+      "url": "/gemeente/hof-van-twente/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hof-van-twente/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hof-van-twente/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hof-van-twente/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hof-van-twente/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hof-van-twente/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berkelland",
+        "url": "/thuisbatterij/berkelland/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/thuisbatterij/hengelo/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/thuisbatterij/rijssen-holten/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/thuisbatterij/haaksbergen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Hof van Twente",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Hof van Twente nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 26.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 38.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 63.2
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 85.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 102.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

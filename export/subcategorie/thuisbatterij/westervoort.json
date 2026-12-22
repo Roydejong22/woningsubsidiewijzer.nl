@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westervoort",
+  "url": "/thuisbatterij/westervoort/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Westervoort (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Westervoort: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Westervoort",
+      "url": "/thuisbatterij/westervoort/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westervoort",
+      "url": "/gemeente/westervoort/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westervoort/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westervoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westervoort/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westervoort/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westervoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Duiven",
+        "url": "/thuisbatterij/duiven/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/thuisbatterij/arnhem/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/thuisbatterij/lingewaard/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/thuisbatterij/rheden/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/thuisbatterij/zevenaar/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Westervoort",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Westervoort nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 13.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 26.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 42.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 67.7
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 107.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

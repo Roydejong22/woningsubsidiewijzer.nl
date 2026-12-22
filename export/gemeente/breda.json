@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "breda",
+  "url": "/gemeente/breda/",
+  "meta_title": "Subsidie verduurzaming gemeente Breda (2026)",
+  "meta_description": "Subsidie van de gemeente Breda voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Breda",
+      "url": "/gemeente/breda/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/breda/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/breda/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/breda/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/breda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/breda/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/breda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/gemeente/alphen-chaam/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/gemeente/etten-leur/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/gemeente/zundert/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/gemeente/drimmelen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Breda",
+    "cbs_code": "GM0758",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/breda/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 8.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/breda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/breda/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 8.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/breda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/breda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/breda/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

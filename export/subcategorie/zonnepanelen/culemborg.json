@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "culemborg",
+  "url": "/zonnepanelen/culemborg/",
+  "meta_title": "Zonnepanelensubsidie gemeente Culemborg (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Culemborg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Culemborg",
+      "url": "/zonnepanelen/culemborg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Culemborg",
+      "url": "/gemeente/culemborg/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/culemborg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/culemborg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/culemborg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/culemborg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/culemborg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/zonnepanelen/west-betuwe/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/zonnepanelen/houten/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/zonnepanelen/buren/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/zonnepanelen/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Culemborg",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Culemborg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 17.6
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 21.2
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 24.1
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 26.1
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 28.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

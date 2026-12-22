@@ -1,0 +1,139 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schiermonnikoog",
+  "url": "/zonnepanelen/schiermonnikoog/",
+  "meta_title": "Zonnepanelensubsidie gemeente Schiermonnikoog (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de gemeente Schiermonnikoog. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Schiermonnikoog",
+      "url": "/zonnepanelen/schiermonnikoog/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schiermonnikoog",
+      "url": "/gemeente/schiermonnikoog/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schiermonnikoog/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schiermonnikoog/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schiermonnikoog/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schiermonnikoog/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schiermonnikoog/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/zonnepanelen/noardeast-fryslan/"
+      },
+      {
+        "naam": "Het Hogeland",
+        "url": "/zonnepanelen/het-hogeland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/zonnepanelen/dantumadiel/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/zonnepanelen/achtkarspelen/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/zonnepanelen/westerkwartier/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Schiermonnikoog",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schiermonnikoog heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1154,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR696713",
+        "titel": "Verordening Verzilverlening gemeente Schiermonnikoog 2023",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 50000.0,
+        "voorwaarden": [
+          "U bent eigenaar-bewoner en woont zelf in de woning; u bent minimaal 10 jaar onder de AOW-leeftijd.",
+          "De woning is minimaal één jaar oud en staat op Schiermonnikoog.",
+          "De lening is minimaal € 2.500 en maximaal 80% van de WOZ-waarde of getaxeerde marktwaarde minus lopende financieringen.",
+          "U vraagt de lening aan vóór de maatregelen worden uitgevoerd, met offertes.",
+          "Isolerend glas telt alleen voor monumenten/beschermd dorpsgezicht; zonnepanelen maximaal 80% tenzij minstens label B."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR696713/1",
+        "geldig_vanaf": "2023-06-02",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "kan nooit meer bedragen dan € 50.000,-"
+        },
+        "bedrag_tekst": "lening tot € 50.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Verzilverlening gemeente Schiermonnikoog 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR696713/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

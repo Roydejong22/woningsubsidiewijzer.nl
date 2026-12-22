@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "apeldoorn",
+  "url": "/thuisbatterij/apeldoorn/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Apeldoorn (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Apeldoorn: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Apeldoorn",
+      "url": "/thuisbatterij/apeldoorn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Apeldoorn",
+      "url": "/gemeente/apeldoorn/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/apeldoorn/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/apeldoorn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/apeldoorn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/apeldoorn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Epe",
+        "url": "/thuisbatterij/epe/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/thuisbatterij/voorst/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/thuisbatterij/barneveld/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/thuisbatterij/ede/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/thuisbatterij/brummen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Apeldoorn",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Apeldoorn nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 20.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 22.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 24.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 57.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 88.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

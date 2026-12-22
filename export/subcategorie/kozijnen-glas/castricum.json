@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "castricum",
+  "url": "/kozijnen-glas/castricum/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Castricum (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Castricum. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Castricum",
+      "url": "/kozijnen-glas/castricum/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Castricum",
+      "url": "/gemeente/castricum/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/castricum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/castricum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/castricum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/castricum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Uitgeest",
+        "url": "/kozijnen-glas/uitgeest/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Heiloo",
+        "url": "/kozijnen-glas/heiloo/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/kozijnen-glas/heemskerk/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/kozijnen-glas/bergen-nh/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Castricum",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Castricum heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 416,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749964",
+        "titel": "Subsidieregeling woningisolatie bestaande woningen Castricum 2025-2030",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in een grondgebonden woning in Castricum; appartementen en recreatiewoningen tellen niet mee.",
+          "Gewone regeling: WOZ-waarde tot € 543.000 (beperkt aantal plekken tot € 593.000). Heeft u label A, B, C of geen label, dan moet u minimaal twee bouwdelen isoleren.",
+          "Laag inkomen (tot 150% van het sociaal minimum): maximaal € 5.000 extra, samen tot € 7.000, met bewijs van inkomen of energietoeslag 2023. Voor dit extra deel noemt de regeling geen WOZ- of labeleis.",
+          "Vraag uiterlijk 6 maanden na plaatsing aan, of reserveer vooraf en voer het werk binnen 6 maanden uit. Zelf doen mag; u bewaart factuur, betaalbewijs en foto's.",
+          "Alleen materialen en isolatiewaarden volgens ISDE, natuurvriendelijk uitgevoerd; bodemisolatie telt niet. Biobased materiaal geeft extra subsidie bovenop het maximum."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2030-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749964/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal € 2.000,- van de daadwerkelijk gemaakte kosten (inclusief btw)",
+          "startdatum": "Deze regeling treedt in werking met ingang van 1 januari 2026.",
+          "deadline": "Deze regeling vervalt op 31 december 2030.\n5.\nAanvragen ingediend voor 1 januari 2031 worden nog op grond van deze regeling afgehandeld."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 412,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR673813",
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Castricum 2022",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U krijgt 25% van de kosten: maximaal € 1.000 bij één maatregel en € 2.000 bij twee of meer.",
+          "Sluit u ook het gas af (via de netbeheerder) en neemt u minstens twee voorzieningen, dan is het 50% tot maximaal € 2.500.",
+          "U bent eigenaar en bewoner van een bestaande woning in Castricum en laat het werk door een bedrijf doen (behalve een groen dak).",
+          "U vraagt aan na het werk, met facturen en betaalbewijzen; het werk is uitgevoerd van 1-1-2022 t/m 31-12-2023.",
+          "De subsidie moet minstens € 150 zijn; in een monument is akkoord van bureau Erfgoed nodig voor monumentenglas of achterzetramen."
+        ],
+        "startdatum": null,
+        "deadline": "2023-12-31",
+        "subsidieplafond": 150000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR673813/2",
+        "geldig_vanaf": "2022-12-31",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "één voorziening waar subsidie voor is aangevraagd, met een maximum subsidiebedrag van € 1.000,-",
+          "deadline": "Aanvragen die ná 31-12-2023 worden ingediend, worden niet in behandeling genomen.",
+          "subsidieplafond": "Het subsidieplafond is voor de looptijd van de regeling vastgesteld op € 150.000,-."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling woningisolatie bestaande woningen Castricum 2025-2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749964/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparing bestaande woningbouw Castricum 2022",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR673813/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

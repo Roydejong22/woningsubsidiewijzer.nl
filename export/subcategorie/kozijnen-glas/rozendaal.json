@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rozendaal",
+  "url": "/kozijnen-glas/rozendaal/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Rozendaal (2026)",
+  "meta_description": "Subsidie tot € 1.250 voor kozijnen en glas via de gemeente Rozendaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Rozendaal",
+      "url": "/kozijnen-glas/rozendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rozendaal",
+      "url": "/gemeente/rozendaal/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rozendaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rozendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rozendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rozendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rozendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rheden",
+        "url": "/kozijnen-glas/rheden/"
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/kozijnen-glas/arnhem/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/kozijnen-glas/apeldoorn/"
+      },
+      {
+        "naam": "Brummen",
+        "url": "/kozijnen-glas/brummen/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/kozijnen-glas/westervoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Rozendaal",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rozendaal heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 271,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR738427",
+        "titel": "Subsidieregeling lokale aanpak woningisolatie Rozendaal 2025-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Rozendaal, met een WOZ-waarde van maximaal € 646.000 (peiljaar 2022).",
+          "Uw woning heeft energielabel D t/m G (of is vergelijkbaar) en minstens twee onderdelen zijn slecht geïsoleerd: vloer/bodem, gevel, dak/zolder of glas.",
+          "U krijgt maximaal € 1.250 per adres, eenmalig, voor alle maatregelen samen. Doe-het-zelf mag, maar niet voor spouwmuurisolatie; dak of gevel van buitenaf alleen zelf na ecologisch onderzoek en eventuele vergunning.",
+          "Kiest u zelf een bedrijf of doet u het zelf, dan vraagt u binnen vier maanden na uitvoering aan, met onder meer foto's van vóór, tijdens en na het werk.",
+          "Het werk moet vóór 31 december 2027 klaar zijn (factuurdatum telt) en de subsidie stopt eerder als het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 40000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR738427/1",
+        "geldig_vanaf": "2025-04-24",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Het maximaal aan te vragen subsidiebedrag per woning voor het laten uitvoeren door een erkend isolatiebedrijf is (inclusief btw): € 1.250,-.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt € 40.000,-.",
+          "stapelen": "De subsidie is te combineren met andere subsidies, zoals de Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1302,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR633928",
+        "titel": "Verordening van het college van burgemeester en wethouders van de gemeente Rozendaal houdende regels omtrent subsidie energietransitie bestaande woningen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 33.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in de bestaande woning in Rozendaal en bent eigenaar.",
+          "Vraag de subsidie aan vóórdat u de maatregelen laat uitvoeren, met een offerte of koopovereenkomst.",
+          "De minimale investering is € 1.000,- per woning; per woning kunt u maar één keer aanvragen.",
+          "Een gespecialiseerd bedrijf moet de maatregelen installeren, en de isolatie of het glas moet aan de Rc- of U-waarde in de lijst voldoen.",
+          "Voer het werk binnen een jaar uit en dien binnen vier maanden na afronding de gereedmelding in met facturen en betaalbewijzen."
+        ],
+        "startdatum": "2020-01-01",
+        "deadline": null,
+        "subsidieplafond": 300000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR633928/1",
+        "geldig_vanaf": "2019-12-25",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "33% van de investering",
+          "maximum": "Het maximum subsidiebedrag bedraagt € 1.000,- per woning.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend met ingang van 1 januari 2020",
+          "subsidieplafond": "€ 300.000,-",
+          "stapelen": "Er wordt geen subsidie verstrekt als via andere regelingen al subsidie is verkregen voor dezelfde activiteiten."
+        },
+        "bedrag_tekst": "33% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak woningisolatie Rozendaal 2025-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR738427/1"
+      },
+      {
+        "titel": "Verordening van het college van burgemeester en wethouders van de gemeente Rozendaal houdende regels omtrent subsidie energietransitie bestaande woningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR633928/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

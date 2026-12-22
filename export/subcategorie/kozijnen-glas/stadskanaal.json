@@ -1,0 +1,240 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stadskanaal",
+  "url": "/kozijnen-glas/stadskanaal/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Stadskanaal (2026)",
+  "meta_description": "Subsidie tot € 8.000 voor kozijnen en glas via de gemeente Stadskanaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Stadskanaal",
+      "url": "/kozijnen-glas/stadskanaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stadskanaal",
+      "url": "/gemeente/stadskanaal/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stadskanaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stadskanaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stadskanaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Westerwolde",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/kozijnen-glas/pekela/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/kozijnen-glas/borger-odoorn/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/kozijnen-glas/aa-en-hunze/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/kozijnen-glas/veendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Stadskanaal",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Stadskanaal heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 25,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736517",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Stadskanaal 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Stadskanaal en de WOZ-waarde is maximaal € 441.000 (peiljaar 2023).",
+          "Uw woning is slecht geïsoleerd: energielabel D, E, F of G, of (bij label C of geen label) minimaal twee slecht geïsoleerde bouwdelen.",
+          "U vraagt achteraf aan, na uitvoering van de maatregelen, met een factuur; de maatregelen mogen niet vóór 19 januari 2024 zijn uitgevoerd.",
+          "U kunt maar één keer subsidie aanvragen; het maximum van € 2.000 geldt in totaal per woning, voor alle maatregelen samen.",
+          "Wie al subsidie kreeg onder de regeling 2024-2026 kan worden geweigerd; bij dakisolatie mag geen asbest in het dak zitten (tenzij verwijderd). Subsidie geldt alleen voor het hoofdgebouw."
+        ],
+        "startdatum": "2024-01-19",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 4394000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736517/1",
+        "geldig_vanaf": "2025-03-11",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "De subsidie wordt éénmalig verstrekt met een maximum van € 2.000 voor isolatiemaatregelen",
+          "startdatum": "Het aanvragen van de subsidie is mogelijk vanaf 19 januari 2024",
+          "deadline": "De uiterste aanvraagdatum is 31 december 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is vastgesteld op € 4.394.000."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 27,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749504",
+        "titel": "Subsidieregeling energiebesparende maatregelen huishoudens met lage inkomens gemeente Stadskanaal 2026-2027",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U woont in Stadskanaal en bent eigenaar-bewoner van een koopwoning uit 1995 of ouder.",
+          "Uw inkomen is niet hoger dan 140% van de bijstandsnorm.",
+          "U vraagt aan vóórdat de maatregel wordt uitgevoerd en voegt een offerte toe.",
+          "U kunt maar één keer subsidie aanvragen voor uw woning, het maximum is €3.500 per woning.",
+          "De maatregel mag niet vóór 1 januari 2026 al zijn gerealiseerd en moet binnen 12 maanden na verlening klaar zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 600000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749504/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "maximaal €3.500,00",
+          "deadline": "Aanvragen ingediend na 31 december 2027 worden niet in behandeling genomen.",
+          "subsidieplafond": "€ 600.000,00"
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 31,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR696570",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen gebiedsgerichte aanpak Maarsveld Stadskanaal 2023",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 8000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van, in de wijk Maarsveld in Stadskanaal.",
+          "Uw inkomen is maximaal de inkomensgrens voor passend toewijzen (in 2022: € 45.014).",
+          "U dient de aanvraag met een ondertekende offerte en een bespaarplan in bij de bespaarcoach, vóórdat de werkzaamheden beginnen.",
+          "De subsidie is maximaal 40% van de kosten inclusief btw, met een maximum van € 8.000 per adres.",
+          "Naast de maatregelen is er een vergoeding voor de 'onrendabele top' van maximaal € 2.500, alleen bij financiering met een sociaal krediet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 310000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR696570/2",
+        "geldig_vanaf": "2024-10-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 40% van de daadwerkelijk gemaakte kosten",
+          "maximum": "tot een maximum per adres van € 8.000",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op € 310.000,-."
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 8.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling woningverbetering Volkshuisvestingsfonds Stadskanaal 2026",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757470/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Stadskanaal 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736517/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen huishoudens met lage inkomens gemeente Stadskanaal 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749504/1"
+      },
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen gebiedsgerichte aanpak Maarsveld Stadskanaal 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR696570/2"
+      },
+      {
+        "titel": "Subsidieregeling woningverbetering Volkshuisvestingsfonds Stadskanaal 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757470/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

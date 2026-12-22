@@ -1,0 +1,194 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maashorst",
+  "url": "/kozijnen-glas/maashorst/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Maashorst (2026)",
+  "meta_description": "Subsidie tot € 1.250 voor kozijnen en glas via de gemeente Maashorst. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Maashorst",
+      "url": "/kozijnen-glas/maashorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maashorst",
+      "url": "/gemeente/maashorst/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maashorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/maashorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maashorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maashorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maashorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/kozijnen-glas/land-van-cuijk/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/kozijnen-glas/oss/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/kozijnen-glas/bernheze/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/kozijnen-glas/boekel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/kozijnen-glas/meierijstad/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Maashorst",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Maashorst heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1103,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757349",
+        "titel": "Subsidieregeling lokale aanpak isolatie Maashorst 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in een grondgebonden woning in Maashorst met een WOZ-waarde van maximaal € 477.000 op 1 januari 2024.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G (of vergelijkbaar), bijvoorbeeld minstens twee bouwdelen niet of slecht geïsoleerd.",
+          "Het maximum van € 1.250 geldt per woning voor alle maatregelen samen; bij een inkomen onder 130% van het sociaal minimum is dit maximaal € 6.000.",
+          "Uitgevoerde werken (vanaf 1 januari 2025, niet via de ontzorgingsroute) vraagt u binnen 24 maanden aan; nog uit te voeren werk moet binnen 6 maanden na het besluit klaar zijn.",
+          "Voor werk vanaf 17 mei 2025 is meestal een isolatiebedrijf met certificaat Natuurvriendelijk Isoleren nodig (niet bij o.a. vloerisolatie, binnendakisolatie of glas zonder nieuwe kozijnen)."
+        ],
+        "startdatum": "2026-03-02",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 2776680.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757349/2",
+        "geldig_vanaf": "2026-04-24",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de subsidiabele kosten",
+          "maximum": "ten hoogste tot het bedrag van € 1.250,- inclusief btw per woning",
+          "startdatum": "kan met ingang van 2 maart 2026 tot en met 31 december 2029 worden ingediend",
+          "deadline": "kan met ingang van 2 maart 2026 tot en met 31 december 2029 worden ingediend",
+          "subsidieplafond": "Het subsidieplafond voor de uitvoering van deze regeling bedraagt € 2.776.680,-. tot en met 31 december 2029.",
+          "stapelen": "De subsidie is te combineren met andere subsidieregelingen zoals de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE). Het te verstrekken subsidiebedrag tezamen met die van andere subsidieregelingen bedraagt nooit meer dan 100% van de totaal gemaakte kosten."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Maashorst 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757349/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

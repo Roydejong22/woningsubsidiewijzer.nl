@@ -1,0 +1,140 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ermelo",
+  "url": "/zonnepanelen/ermelo/",
+  "meta_title": "Zonnepanelensubsidie gemeente Ermelo (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de gemeente Ermelo. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Ermelo",
+      "url": "/zonnepanelen/ermelo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ermelo",
+      "url": "/gemeente/ermelo/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ermelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ermelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ermelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ermelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ermelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Harderwijk",
+        "url": "/zonnepanelen/harderwijk/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/zonnepanelen/putten/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/zonnepanelen/nunspeet/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/zonnepanelen/apeldoorn/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/zonnepanelen/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Ermelo",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ermelo heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1267,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768587",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Ermelo",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening (geen subsidie) via SVn: de gewone lening is € 2.500 tot € 35.000 met 2,6% rente; de verzilverlening 1,7% rente.",
+          "U bent eigenaar-bewoner of kleine verhuurder (maximaal drie woningen) van een grondgebonden woning in Ermelo; bij de gewone lening is minimaal één aanvrager jonger dan 76 jaar.",
+          "De woning heeft in principe energielabel C of lager en is 2 jaar of ouder.",
+          "U combineert elke investering met minimaal één energiebesparende maatregel en vraagt aan voordat de werkzaamheden beginnen.",
+          "Het budget is beperkt en SVn doet een eigen financiële toets; de maatwerklening is alleen voor noodzakelijke investeringen zoals asbestsanering of funderingsherstel."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768587/1",
+        "geldig_vanaf": "2026-11-03",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Bedraagt minimaal € 2.500, - en maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Ermelo",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768587/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

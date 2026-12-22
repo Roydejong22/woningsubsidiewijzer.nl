@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hattem",
+  "url": "/zonnepanelen/hattem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Hattem (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Hattem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Hattem",
+      "url": "/zonnepanelen/hattem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hattem",
+      "url": "/gemeente/hattem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hattem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hattem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hattem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hattem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hattem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/zonnepanelen/oldebroek/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/zonnepanelen/heerde/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/zonnepanelen/kampen/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/zonnepanelen/olst-wijhe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Hattem",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Hattem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 6.6
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 26.1
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 33.0
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 33.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 33.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

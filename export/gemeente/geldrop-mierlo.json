@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "geldrop-mierlo",
+  "url": "/gemeente/geldrop-mierlo/",
+  "meta_title": "Subsidie verduurzaming gemeente Geldrop-Mierlo (2026)",
+  "meta_description": "Subsidie van de gemeente Geldrop-Mierlo voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Geldrop-Mierlo",
+      "url": "/gemeente/geldrop-mierlo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geldrop-mierlo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geldrop-mierlo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geldrop-mierlo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geldrop-mierlo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/gemeente/heeze-leende/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/gemeente/helmond/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/gemeente/someren/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Geldrop-Mierlo",
+    "cbs_code": "GM1771",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/geldrop-mierlo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geldrop-mierlo/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geldrop-mierlo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geldrop-mierlo/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geldrop-mierlo/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/geldrop-mierlo/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

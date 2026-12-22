@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heerlen",
+  "url": "/thuisbatterij/heerlen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heerlen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Heerlen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heerlen",
+      "url": "/thuisbatterij/heerlen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heerlen",
+      "url": "/gemeente/heerlen/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heerlen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heerlen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heerlen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heerlen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heerlen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Landgraaf",
+        "url": "/thuisbatterij/landgraaf/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/thuisbatterij/brunssum/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heerlen",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Heerlen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 7.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 12.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 125.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 139.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 156.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

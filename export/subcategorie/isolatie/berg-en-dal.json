@@ -1,0 +1,242 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "berg-en-dal",
+  "url": "/isolatie/berg-en-dal/",
+  "meta_title": "Isolatiesubsidie gemeente Berg en Dal (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor isolatie via de gemeente Berg en Dal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Berg en Dal",
+      "url": "/isolatie/berg-en-dal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Berg en Dal",
+      "url": "/gemeente/berg-en-dal/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/berg-en-dal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/berg-en-dal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/berg-en-dal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/berg-en-dal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/berg-en-dal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lingewaard",
+        "url": "/isolatie/lingewaard/"
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/isolatie/nijmegen/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/isolatie/mook-en-middelaar/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/isolatie/heumen/"
+      },
+      {
+        "naam": "Gennep",
+        "url": "/isolatie/gennep/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Berg en Dal",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Berg en Dal heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1048,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741281",
+        "titel": "Subsidieverordening Isoleren, Doe-het-zelf gemeente Berg en Dal 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in de gemeente Berg en Dal en woont daar zelf als hoofdverblijf.",
+          "U isoleert zelf, zonder aannemer of installateur; de subsidie geldt voor de aankoop van materialen.",
+          "U vraagt aan na het werk, binnen 8 weken na uitvoering en binnen 12 maanden na aankoop van de materialen.",
+          "De isolatie heeft een Rd-waarde van minimaal 3,5: minimaal 20 m2 bij dak, zolder, vliering, vloer of bodem, en 10 m2 bij gevel.",
+          "U levert gedateerde foto's (voor, tijdens en na), productinformatie en de aankoopfactuur aan."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 70690.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741281/1",
+        "geldig_vanaf": "2025-06-28",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 30% van het totale aankoopbedrag",
+          "maximum": "met een maximum van € 2.000,-, inclusief BTW, per woning",
+          "deadline": "tot en met uiterlijk 31 december 2027",
+          "subsidieplafond": "Het plafond voor deze subsidie bedraagt in totaal € 70.690,-"
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening woningisolatie 2013 gemeente Groesbeek",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR277622/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Isoleren, Doe-het-zelf gemeente Berg en Dal 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741281/1"
+      },
+      {
+        "titel": "Subsidieverordening woningisolatie 2013 gemeente Groesbeek",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR277622/2"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

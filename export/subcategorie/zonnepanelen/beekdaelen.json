@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beekdaelen",
+  "url": "/zonnepanelen/beekdaelen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Beekdaelen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Beekdaelen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Beekdaelen",
+      "url": "/zonnepanelen/beekdaelen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beekdaelen",
+      "url": "/gemeente/beekdaelen/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beekdaelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beekdaelen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beekdaelen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beekdaelen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brunssum",
+        "url": "/zonnepanelen/brunssum/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/"
+      },
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/zonnepanelen/sittard-geleen/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/zonnepanelen/heerlen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Beekdaelen",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Beekdaelen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 6.2
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 57.0
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 66.9
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 98.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

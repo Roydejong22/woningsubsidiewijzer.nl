@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westerwolde",
+  "url": "/isolatie/westerwolde/",
+  "meta_title": "Isolatiesubsidie gemeente Westerwolde (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor isolatie via de gemeente Westerwolde. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Westerwolde",
+      "url": "/isolatie/westerwolde/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westerwolde",
+      "url": "/gemeente/westerwolde/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westerwolde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westerwolde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westerwolde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westerwolde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/isolatie/stadskanaal/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/isolatie/oldambt/"
+      },
+      {
+        "naam": "Emmen",
+        "url": "/isolatie/emmen/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/isolatie/borger-odoorn/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/isolatie/pekela/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Westerwolde",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Westerwolde heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1053,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766433",
+        "titel": "Subsidieregeling energiearmoede en verduurzaming particuliere woningen Westerwolde 2026-2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Westerwolde en uw inkomen is maximaal 140% van het sociaal minimum (2025: € 40.258 met partner, € 28.805 alleenstaand).",
+          "Isolatie en glas: bouwjaar vóór 2012 en energielabel D t/m G, of minstens twee slecht of niet geïsoleerde bouwdelen. Warmtepomp: bouwjaar vóór 2019, geen lucht-lucht.",
+          "Een vakbedrijf voert het werk uit. Stuur een offerte mee. Maatregelen van vóór 19 december 2023 tellen niet.",
+          "Het maximum van € 5.000 geldt per woning voor alle maatregelen samen. Komt u in aanmerking voor ISDE, dan gaat die eerst.",
+          "Aanvragen die op of na 1 januari 2028 binnenkomen, worden niet behandeld. Toekenning gaat op volgorde van binnenkomst, zolang er budget is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 4200000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766433/1",
+        "geldig_vanaf": "2026-09-12",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Voor elk adres waarvoor een aanvraag wordt ingediend bedraagt de subsidie voor maatregelen zoals genoemd in bijlage I, maximaal € 5.000,-.",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op een maximum van € 4.200.000,-",
+          "stapelen": "Deze subsidie kan aanvullend zijn op andere subsidies, maar het totaal aan de te ontvangen subsidies van de aanvrager kan niet hoger zijn dan 100% van de gemaakte kosten van de genomen subsidiemaatregelen."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1056,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR753785",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Westerwolde 2026-2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U woont in uw eigen woning in Westerwolde en uw inkomen is hoger dan 140% van het sociaal minimum.",
+          "Uw woning is van vóór 2012 en heeft energielabel D, E, F of G, of minstens twee niet of slecht geïsoleerde delen (vloer/bodem, gevel, dak/zolder, ramen).",
+          "Een bedrijf voert het werk uit, u stuurt een offerte mee, en maatregelen van vóór 19 december 2023 tellen niet.",
+          "De € 3.500 geldt per adres voor isolatie en glas samen; eerdere subsidie uit de regelingen van 2023/2024 telt mee.",
+          "Andere isolatiesubsidies gaan eerst; alle subsidies samen zijn nooit meer dan uw werkelijke kosten."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2000000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR753785/1",
+        "geldig_vanaf": "2025-12-30",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Voor elk adres waarvoor een aanvraag wordt ingediend bedraagt de subsidie voor maatregelen zoals genoemd in bijlage I, maximaal € 3.500,-.",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op een maximum van € 2.000.000, --;",
+          "stapelen": "Deze subsidie kan aanvullend zijn op een andere subsidies, maar het totaal aan de te ontvangen subsidies van de aanvrager kan niet hoger zijn dan 100% van de gemaakte kosten van de genomen subsidiemaatregelen."
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1116,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR719968",
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 120000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een pand in Overschild (postcode 9625) dat de gemeente als karakteristiek heeft aangewezen.",
+          "De NCG moet positief adviseren over het versterkingsadvies en de projectuitwerking, en instemmen met uw projectplan.",
+          "Werk waarvoor een omgevingsvergunning nodig is, moet vergund zijn; een architect of erfgoeddeskundige leidt de werkzaamheden.",
+          "U kunt aanvragen tot 1 januari 2031, zolang er budget is; volgorde van volledige aanvragen telt.",
+          "U start binnen zes maanden na de subsidieverlening en rondt het werk binnen twee jaar na de start af (verlenging is mogelijk)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1695700.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3",
+        "geldig_vanaf": "2026-06-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt maximaal 70% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 120.000",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.695.700, -",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, al een andere subsidie is verstrekt door het Rijk of de provincie Groningen voor de instandhouding van het karakteristiek pand;"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 120.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiearmoede en verduurzaming particuliere woningen Westerwolde 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766433/1"
+      },
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Westerwolde 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR753785/1"
+      },
+      {
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

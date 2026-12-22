@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "echt-susteren",
+  "url": "/thuisbatterij/echt-susteren/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Echt-Susteren (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Echt-Susteren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Echt-Susteren",
+      "url": "/thuisbatterij/echt-susteren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Echt-Susteren",
+      "url": "/gemeente/echt-susteren/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/echt-susteren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/echt-susteren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/echt-susteren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/echt-susteren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/echt-susteren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roerdalen",
+        "url": "/thuisbatterij/roerdalen/"
+      },
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/thuisbatterij/sittard-geleen/"
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/thuisbatterij/maasgouw/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/thuisbatterij/roermond/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/thuisbatterij/stein/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Echt-Susteren",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Echt-Susteren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 18.5
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 29.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 105.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 119.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 134.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

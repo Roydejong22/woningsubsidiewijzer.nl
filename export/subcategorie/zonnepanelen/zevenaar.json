@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zevenaar",
+  "url": "/zonnepanelen/zevenaar/",
+  "meta_title": "Zonnepanelensubsidie gemeente Zevenaar (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Zevenaar: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Zevenaar",
+      "url": "/zonnepanelen/zevenaar/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zevenaar",
+      "url": "/gemeente/zevenaar/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zevenaar/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zevenaar/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zevenaar/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zevenaar/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Duiven",
+        "url": "/zonnepanelen/duiven/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/zonnepanelen/montferland/"
+      },
+      {
+        "naam": "Rheden",
+        "url": "/zonnepanelen/rheden/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/zonnepanelen/lingewaard/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Zevenaar",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Zevenaar nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Verordening Toekomstbestendig Wonen 2026 gemeente Zevenaar",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757279/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 11.3
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 14.4
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 15.4
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 15.8
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 19.6
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Verordening Toekomstbestendig Wonen 2026 gemeente Zevenaar",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757279/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

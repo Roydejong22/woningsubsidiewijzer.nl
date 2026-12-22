@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "pijnacker-nootdorp",
+  "url": "/zonnepanelen/pijnacker-nootdorp/",
+  "meta_title": "Zonnepanelensubsidie gemeente Pijnacker-Nootdorp (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Pijnacker-Nootdorp: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Pijnacker-Nootdorp",
+      "url": "/zonnepanelen/pijnacker-nootdorp/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Pijnacker-Nootdorp",
+      "url": "/gemeente/pijnacker-nootdorp/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/pijnacker-nootdorp/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lansingerland",
+        "url": "/zonnepanelen/lansingerland/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/zonnepanelen/den-haag/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/zonnepanelen/delft/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/zonnepanelen/zoetermeer/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Pijnacker-Nootdorp",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Pijnacker-Nootdorp nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 12.5
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 12.9
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 31.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 51.0
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 51.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

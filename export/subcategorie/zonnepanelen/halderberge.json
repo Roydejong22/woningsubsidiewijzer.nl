@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "halderberge",
+  "url": "/zonnepanelen/halderberge/",
+  "meta_title": "Zonnepanelensubsidie gemeente Halderberge (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Halderberge: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Halderberge",
+      "url": "/zonnepanelen/halderberge/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Halderberge",
+      "url": "/gemeente/halderberge/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/halderberge/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/halderberge/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/halderberge/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/halderberge/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/halderberge/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Moerdijk",
+        "url": "/zonnepanelen/moerdijk/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/zonnepanelen/rucphen/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/zonnepanelen/steenbergen/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/zonnepanelen/roosendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Halderberge",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Halderberge nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 8.6
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 31.8
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 40.4
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 43.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 44.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "medemblik",
+  "url": "/zonnepanelen/medemblik/",
+  "meta_title": "Zonnepanelensubsidie gemeente Medemblik (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Medemblik: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Medemblik",
+      "url": "/zonnepanelen/medemblik/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Medemblik",
+      "url": "/gemeente/medemblik/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/medemblik/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/medemblik/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/medemblik/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/medemblik/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/medemblik/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Opmeer",
+        "url": "/zonnepanelen/opmeer/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/zonnepanelen/hollands-kroon/"
+      },
+      {
+        "naam": "Drechterland",
+        "url": "/zonnepanelen/drechterland/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/zonnepanelen/hoorn/"
+      },
+      {
+        "naam": "Stede Broec",
+        "url": "/zonnepanelen/stede-broec/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Medemblik",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Medemblik nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 24.7
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 29.4
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 36.2
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 40.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 55.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beesel",
+  "url": "/thuisbatterij/beesel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Beesel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Beesel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Beesel",
+      "url": "/thuisbatterij/beesel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beesel",
+      "url": "/gemeente/beesel/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beesel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beesel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/beesel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beesel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beesel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Peel en Maas",
+        "url": "/thuisbatterij/peel-en-maas/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/thuisbatterij/roermond/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/thuisbatterij/venlo/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Roerdalen",
+        "url": "/thuisbatterij/roerdalen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Beesel",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Beesel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 41.8
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 49.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 83.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 97.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 116.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

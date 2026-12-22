@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heerde",
+  "url": "/zonnepanelen/heerde/",
+  "meta_title": "Zonnepanelensubsidie gemeente Heerde (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Heerde: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Heerde",
+      "url": "/zonnepanelen/heerde/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heerde",
+      "url": "/gemeente/heerde/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heerde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heerde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heerde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heerde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heerde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/zonnepanelen/olst-wijhe/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/zonnepanelen/epe/"
+      },
+      {
+        "naam": "Oldebroek",
+        "url": "/zonnepanelen/oldebroek/"
+      },
+      {
+        "naam": "Hattem",
+        "url": "/zonnepanelen/hattem/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Heerde",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Heerde nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 13.4
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 19.9
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 29.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 29.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 32.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

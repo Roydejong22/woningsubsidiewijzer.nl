@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heusden",
+  "url": "/zonnepanelen/heusden/",
+  "meta_title": "Zonnepanelensubsidie gemeente Heusden (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Heusden. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Heusden",
+      "url": "/zonnepanelen/heusden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heusden",
+      "url": "/gemeente/heusden/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heusden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heusden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heusden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heusden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heusden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/zonnepanelen/vught/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/zonnepanelen/waalwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/zonnepanelen/loon-op-zand/"
+      },
+      {
+        "naam": "Zaltbommel",
+        "url": "/zonnepanelen/zaltbommel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Heusden",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Heusden.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 30.6
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 36.5
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 37.0
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 38.0
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 38.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

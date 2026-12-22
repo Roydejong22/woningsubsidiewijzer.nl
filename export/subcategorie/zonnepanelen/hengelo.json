@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hengelo",
+  "url": "/zonnepanelen/hengelo/",
+  "meta_title": "Zonnepanelensubsidie gemeente Hengelo (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Hengelo: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Hengelo",
+      "url": "/zonnepanelen/hengelo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hengelo",
+      "url": "/gemeente/hengelo/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hengelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hengelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hengelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hengelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hengelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Enschede",
+        "url": "/zonnepanelen/enschede/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/zonnepanelen/hof-van-twente/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/zonnepanelen/borne/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/zonnepanelen/haaksbergen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Hengelo",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Hengelo nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 17.9
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 23.8
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 24.7
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 37.1
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 39.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

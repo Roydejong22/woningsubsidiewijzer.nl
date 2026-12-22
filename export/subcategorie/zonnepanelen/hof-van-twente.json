@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hof-van-twente",
+  "url": "/zonnepanelen/hof-van-twente/",
+  "meta_title": "Zonnepanelensubsidie gemeente Hof van Twente (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Hof van Twente: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Hof van Twente",
+      "url": "/zonnepanelen/hof-van-twente/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hof van Twente",
+      "url": "/gemeente/hof-van-twente/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hof-van-twente/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hof-van-twente/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hof-van-twente/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hof-van-twente/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hof-van-twente/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berkelland",
+        "url": "/zonnepanelen/berkelland/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/zonnepanelen/hengelo/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/zonnepanelen/lochem/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/zonnepanelen/haaksbergen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Hof van Twente",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Hof van Twente nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 12.3
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 23.5
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 24.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 26.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,181 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "arnhem",
+  "url": "/zonnepanelen/arnhem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Arnhem (2026)",
+  "meta_description": "Subsidie tot € 150 voor zonnepanelen via de gemeente Arnhem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Arnhem",
+      "url": "/zonnepanelen/arnhem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Arnhem",
+      "url": "/gemeente/arnhem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/arnhem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/arnhem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/arnhem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/arnhem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/arnhem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ede",
+        "url": "/zonnepanelen/ede/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/zonnepanelen/renkum/"
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/zonnepanelen/overbetuwe/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/zonnepanelen/lingewaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Arnhem",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Arnhem heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 180,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767699",
+        "titel": "Subsidieregeling Verduurzaming Erfgoed Gemeente Arnhem",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 150.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar van één beschermd monument of een pand in een beschermd stads- of dorpsgezicht in Arnhem, niet binnen een VvE-complex.",
+          "Isolatie en glas komen alleen in aanmerking als standaardoplossingen door de beschermde status niet mogelijk of toegestaan zijn (speciaal glas, isolatie met Rd 2,5 of hoger).",
+          "Zonnepanelen: alleen gekleurde panelen als standaard zwarte panelen niet zijn toegestaan; 150 euro per paneel voor maximaal 12 panelen.",
+          "Maatregelen vraagt u vooraf aan met getekende offertes; voorbereidingskosten (zoals energiescan) vraagt u achteraf aan: 50% tot 5.000 euro.",
+          "Voor dezelfde werkzaamheden mag u geen andere subsidie of lening hebben; meestal is een omgevingsvergunning nodig."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 300000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767699/1",
+        "geldig_vanaf": "2026-10-13",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "eenmalig 150 euro per paneel",
+          "subsidieplafond": "bedraagt € 300.000, - totaal",
+          "stapelen": "Dus stapelen met een lokale en of landelijke regeling is niet toegestaan."
+        },
+        "bedrag_tekst": "€ 150",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1225,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR609449",
+        "titel": "REGELING DUURZAAMHEIDSLENINGEN ARNHEM 2018",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 25000.0,
+        "voorwaarden": [
+          "U bent meerderjarig en woont zelf in uw eigen woning in Arnhem.",
+          "Het gaat om een lening (via SVn) van minimaal 2.500 euro en maximaal 25.000 euro (incl. BTW); de lening dekt in beginsel de werkelijke kosten.",
+          "U vraagt aan voordat de maatregelen worden uitgevoerd, met offertes; de werkzaamheden zijn binnen 16 weken na het aangaan van de lening klaar.",
+          "Voor glas, ramen, buitendeuren en kozijnen is de lening maximaal 50% van de totale investering.",
+          "SVn doet een krediettoets; bij een negatieve toets krijgt u de lening niet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 4000000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR609449/3",
+        "geldig_vanaf": "2020-09-22",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "niet meer dan 25.000 euro",
+          "subsidieplafond": "verhoogd met 500.000 euro tot 4.000.000 euro",
+          "stapelen": "de aanvrager voor het treffen van de duurzaamheidsmaatregelen een subsidie heeft ontvangen van de Rijksoverheid of de provincie Gelderland"
+        },
+        "bedrag_tekst": "lening tot € 25.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Verduurzaming Erfgoed Gemeente Arnhem",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767699/1"
+      },
+      {
+        "titel": "REGELING DUURZAAMHEIDSLENINGEN ARNHEM 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR609449/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

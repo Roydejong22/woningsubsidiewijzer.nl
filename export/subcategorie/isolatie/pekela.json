@@ -1,0 +1,219 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "pekela",
+  "url": "/isolatie/pekela/",
+  "meta_title": "Isolatiesubsidie gemeente Pekela (2026)",
+  "meta_description": "Subsidie tot € 120.000 voor isolatie via de provincie Groningen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Pekela",
+      "url": "/isolatie/pekela/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Pekela",
+      "url": "/gemeente/pekela/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/pekela/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/pekela/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/pekela/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/pekela/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/pekela/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/isolatie/stadskanaal/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/isolatie/veendam/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/isolatie/westerwolde/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/isolatie/oldambt/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/isolatie/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Pekela",
+    "provincie": "Groningen",
+    "status": "alleen_provinciaal",
+    "status_tekst": "Alleen provinciale subsidie",
+    "uitleg": "De gemeentelijke regeling voor isolatie in Pekela is nu niet open voor aanvragen.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 1116,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR719968",
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 120000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een pand in Overschild (postcode 9625) dat de gemeente als karakteristiek heeft aangewezen.",
+          "De NCG moet positief adviseren over het versterkingsadvies en de projectuitwerking, en instemmen met uw projectplan.",
+          "Werk waarvoor een omgevingsvergunning nodig is, moet vergund zijn; een architect of erfgoeddeskundige leidt de werkzaamheden.",
+          "U kunt aanvragen tot 1 januari 2031, zolang er budget is; volgorde van volledige aanvragen telt.",
+          "U start binnen zes maanden na de subsidieverlening en rondt het werk binnen twee jaar na de start af (verlenging is mogelijk)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1695700.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3",
+        "geldig_vanaf": "2026-06-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt maximaal 70% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 120.000",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 1.695.700, -",
+          "stapelen": "voor de subsidiabele kosten van het project, waarop de aanvraag betrekking heeft, al een andere subsidie is verstrekt door het Rijk of de provincie Groningen voor de instandhouding van het karakteristiek pand;"
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 120.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [
+      {
+        "id": 691,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR715878",
+        "titel": "Subsidieregeling energiebesparing en isolatie woningen van eigenaar-bewoners gemeente Pekela",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1750.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in de gemeente Pekela. U vraagt minstens 4 weken vóór de start aan, en vóór aanschaf of installatie.",
+          "Zonnepanelen, warmtepomp en andere maatregelen uit bijlage 1: inkomen maximaal 125% van het minimumloon (of een schuldregeling), woning van vóór 1994. Aanvragen kon tot en met 31 december 2024.",
+          "Isolatie en isolatieglas (bijlage 2): WOZ-waarde in peiljaar 2023 maximaal € 249.000. Aanvragen kon tot en met 30 juni 2026.",
+          "Voor die isolatiesubsidie heeft de woning energielabel D, E, F of G, of zonder label minstens 2 slecht geïsoleerde bouwdelen.",
+          "De maximaal € 1.750 geldt per woning per onderdeel, niet per maatregel. Wie de inkomensregeling gebruikte, kan ook de isolatiesubsidie gebruiken."
+        ],
+        "startdatum": null,
+        "deadline": "2026-06-30",
+        "subsidieplafond": 650000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR715878/1",
+        "geldig_vanaf": "2024-01-21",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "De subsidie als bedoeld in artikel 3, eerste lid, aanhef en onderdeel b bedraagt maximaal € 1.750 per woning.",
+          "deadline": "Een aanvraag kan uiterlijk 30 juni 2026 worden ingediend voor een subsidie als bedoeld in artikel 3, eerste lid, aanhef en onderdeel b.",
+          "subsidieplafond": "Het budget voor de subsidie als bedoeld in artikel 3, eerste lid, aanhef en onderdeel b bedraagt € 650.000 voor de periode 1 januari 2023 tot en met 31 december 2026."
+        },
+        "bedrag_tekst": "maximaal € 1.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Veendam",
+        "url": "/isolatie/veendam/",
+        "afstand_km": 6.6
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/isolatie/stadskanaal/",
+        "afstand_km": 8.0
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/isolatie/westerwolde/",
+        "afstand_km": 11.7
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/isolatie/oldambt/",
+        "afstand_km": 14.9
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/isolatie/midden-groningen/",
+        "afstand_km": 17.8
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparing en isolatie woningen van eigenaar-bewoners gemeente Pekela",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR715878/1"
+      },
+      {
+        "titel": "Subsidieregeling Pilot Karakteristieke Panden Overschild provincie Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719968/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,228 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "terneuzen",
+  "url": "/kozijnen-glas/terneuzen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Terneuzen (2026)",
+  "meta_description": "Subsidie tot € 26.000 voor kozijnen en glas via de gemeente Terneuzen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Terneuzen",
+      "url": "/kozijnen-glas/terneuzen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Terneuzen",
+      "url": "/gemeente/terneuzen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/terneuzen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/terneuzen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terneuzen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terneuzen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terneuzen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sluis",
+        "url": "/kozijnen-glas/sluis/"
+      },
+      {
+        "naam": "Hulst",
+        "url": "/kozijnen-glas/hulst/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/kozijnen-glas/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/kozijnen-glas/kapelle/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/kozijnen-glas/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Terneuzen",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Terneuzen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1517,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743342",
+        "titel": "Subsidieregeling Energievouchers Terneuzen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in de gemeente Terneuzen en bent eigenaar.",
+          "Uw woning heeft energielabel E, F of G, of een Energieadviesplan/ZIP-rapport toont aan dat de woning slecht geïsoleerd is.",
+          "De WOZ-waarde (peildatum 1-1-2022) is niet hoger dan de NHG-grens.",
+          "Een erkend bouwbedrijf voert de maatregelen uit (geen doe-het-zelf).",
+          "U vraagt de subsidie aan voordat de maatregelen worden uitgevoerd. Voor isolatie van vloer, bodem of binnenkant dak is maximaal € 1.350,00 beschikbaar; voor isolatie van buitenkant dak en muren maximaal € 2.000,00."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 508065.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743342/1",
+        "geldig_vanaf": "2025-08-08",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Hiervoor is een Energievoucher van maximaal € 2.000,00 beschikbaar",
+          "subsidieplafond": "€ 508.065,00",
+          "stapelen": "De onder a en b genoemde Energievouchers zijn stapelbaar met alle andere subsidies, leningen en financiële regelingen van het Rijk, van de provincie Zeeland en van de gemeente Terneuzen"
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1520,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755722",
+        "titel": "Subsidieregeling volkshuisvestingsfonds gemeente Terneuzen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 26000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van.",
+          "De woning staat in de Raadsledenbuurt (postcodes 4531 AA t/m CR, zie bijlage 1 van de regeling).",
+          "Het maximum van € 26.000 geldt voor verduurzamen (schuindak-, buitengevel- en vloerisolatie en triple glas in nieuwe kozijnen) samen.",
+          "Aanpak van achterstallig onderhoud (o.a. kozijnen, glas, dak, vloer) kan apart tot € 15.000 en levensloopbestendig maken tot € 25.000.",
+          "Aanvragen worden op volgorde van binnenkomst behandeld en alleen verleend zolang het budget toereikend is (maximaal 100 woningen voor verduurzamen)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755722/1",
+        "geldig_vanaf": "2026-01-23",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 26.000,- inclusief BTW"
+        },
+        "bedrag_tekst": "maximaal € 26.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Energievouchers Terneuzen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743342/1"
+      },
+      {
+        "titel": "Subsidieregeling volkshuisvestingsfonds gemeente Terneuzen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755722/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

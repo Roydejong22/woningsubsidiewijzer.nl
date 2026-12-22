@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hardinxveld-giessendam",
+  "url": "/zonnepanelen/hardinxveld-giessendam/",
+  "meta_title": "Zonnepanelensubsidie gemeente Hardinxveld-Giessendam (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Hardinxveld-Giessendam: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Hardinxveld-Giessendam",
+      "url": "/zonnepanelen/hardinxveld-giessendam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hardinxveld-Giessendam",
+      "url": "/gemeente/hardinxveld-giessendam/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hardinxveld-giessendam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/zonnepanelen/dordrecht/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/zonnepanelen/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Hardinxveld-Giessendam",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Hardinxveld-Giessendam nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 5.5
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 31.7
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 39.1
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 39.2
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 40.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

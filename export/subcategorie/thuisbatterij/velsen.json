@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "velsen",
+  "url": "/thuisbatterij/velsen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Velsen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Velsen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Velsen",
+      "url": "/thuisbatterij/velsen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Velsen",
+      "url": "/gemeente/velsen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/velsen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/velsen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/velsen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/velsen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/velsen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Beverwijk",
+        "url": "/thuisbatterij/beverwijk/"
+      },
+      {
+        "naam": "Bloemendaal",
+        "url": "/thuisbatterij/bloemendaal/"
+      },
+      {
+        "naam": "Haarlem",
+        "url": "/thuisbatterij/haarlem/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/thuisbatterij/zaanstad/"
+      },
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/thuisbatterij/haarlemmermeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Velsen",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Velsen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 22.3
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 38.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 39.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 73.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

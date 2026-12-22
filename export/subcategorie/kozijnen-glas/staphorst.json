@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "staphorst",
+  "url": "/kozijnen-glas/staphorst/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Staphorst (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor kozijnen en glas via de gemeente Staphorst. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Staphorst",
+      "url": "/kozijnen-glas/staphorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Staphorst",
+      "url": "/gemeente/staphorst/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/staphorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/staphorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/staphorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/staphorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/staphorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meppel",
+        "url": "/kozijnen-glas/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/kozijnen-glas/zwartewaterland/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/kozijnen-glas/de-wolden/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/kozijnen-glas/dalfsen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/kozijnen-glas/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Staphorst",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Staphorst heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 151,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760836",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Staphorst 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 1812.0,
+        "maximum": 1812.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning en staat er ingeschreven.",
+          "De woning heeft energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen, en een WOZ-waarde onder € 477.000 (peildatum 1-1-2025).",
+          "U vraagt pas aan nadat de maatregelen zijn uitgevoerd; de factuur is niet ouder dan 24 maanden en de maatregelen zijn na 31 december 2023 uitgevoerd.",
+          "Spouw- of dakisolatie aan de buitenzijde moet door een aannemer worden uitgevoerd die werkt volgens 'natuurvriendelijk isoleren'.",
+          "Het bedrag van € 1.812 geldt per woning in totaal, niet per maatregel; u kunt één keer per type maatregel aanvragen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 393302.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760836/1",
+        "geldig_vanaf": "2026-04-23",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt € 1.812,- per woning.",
+          "maximum": "De hoogte van de subsidie bedraagt € 1.812,- per woning.",
+          "subsidieplafond": "gezamenlijk subsidieplafond van € 393.302,-",
+          "stapelen": "De subsidie kan niet worden gestapeld met de subsidieregeling Verhoogde Isolatieondersteuning gemeente Staphorst 2026."
+        },
+        "bedrag_tekst": "€ 1.812",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 153,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760801",
+        "titel": "Subsidieregeling Verhoogde Isolatieondersteuning gemeente Staphorst 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar en staat ingeschreven op het adres van de woning, en de WOZ-waarde is lager dan € 477.000,-.",
+          "De woning heeft energielabel D t/m G of minimaal twee slecht geïsoleerde bouwdelen.",
+          "U kwam in aanmerking voor de energietoeslag 2022/2023, of uw inkomen is lager dan 150% van de bijstandsnorm (IB-60 over 2024 of later).",
+          "U vraagt aan nadat de maatregelen zijn uitgevoerd (na 31 december 2023, factuur niet ouder dan 24 maanden). De subsidie is nooit hoger dan de kosten.",
+          "Het totaalbedrag (maximaal € 4.000,-) geldt voor alle maatregelen samen, inclusief ventilatie. Spouw- of dakisolatie aan de buitenzijde moet door een aannemer volgens 'natuurvriendelijk isoleren' worden uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 100000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760801/1",
+        "geldig_vanaf": "2026-04-23",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "De subsidie heeft een maximum van € 4.000,- per woning.",
+          "subsidieplafond": "Het subsidieplafond van de subsidieregeling is vastgesteld op € 100.000,-.",
+          "stapelen": "De subsidie kan niet worden gestapeld met de subsidieregeling Lokale Aanpak Isolatie gemeente Staphorst 2026."
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 155,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760817",
+        "titel": "Isolatiesubsidie voor doe-het-zelvers gemeente Staphorst 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U voert de isolatie of het glas zelf uit aan uw eigen bestaande woning.",
+          "Het maximum van € 750 geldt per adres voor alle maatregelen samen, alleen voor materialen.",
+          "U vraagt pas aan nadat de maatregelen klaar zijn, binnen 24 maanden, voor maatregelen vanaf 1 januari 2024.",
+          "De isolatie moet voldoen aan de vereiste Rd-waarden en het minimum aantal vierkante meters.",
+          "Per type isolatiemaatregel kunt u één keer aanvragen; huurders moeten aantonen dat de verhuurder het weet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 25000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760817/1",
+        "geldig_vanaf": "2026-04-23",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "maximaal € 750,- per adres",
+          "subsidieplafond": "€ 25.000,-",
+          "stapelen": "Een subsidie op grond van deze regeling mag gecombineerd worden met andere subsidies."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Staphorst 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760836/1"
+      },
+      {
+        "titel": "Subsidieregeling Verhoogde Isolatieondersteuning gemeente Staphorst 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760801/1"
+      },
+      {
+        "titel": "Isolatiesubsidie voor doe-het-zelvers gemeente Staphorst 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760817/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

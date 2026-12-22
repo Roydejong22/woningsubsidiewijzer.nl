@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "culemborg",
+  "url": "/thuisbatterij/culemborg/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Culemborg (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Culemborg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Culemborg",
+      "url": "/thuisbatterij/culemborg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Culemborg",
+      "url": "/gemeente/culemborg/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/culemborg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/culemborg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/culemborg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/culemborg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/culemborg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/thuisbatterij/houten/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/thuisbatterij/buren/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/thuisbatterij/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Culemborg",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Culemborg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 32.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 49.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 61.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 64.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 73.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

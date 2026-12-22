@@ -1,0 +1,140 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zutphen",
+  "url": "/thuisbatterij/zutphen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zutphen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij via de gemeente Zutphen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zutphen",
+      "url": "/thuisbatterij/zutphen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zutphen",
+      "url": "/gemeente/zutphen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zutphen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zutphen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zutphen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zutphen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zutphen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Brummen",
+        "url": "/thuisbatterij/brummen/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/thuisbatterij/bronckhorst/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/thuisbatterij/voorst/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zutphen",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zutphen heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1323,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR751546",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Zutphen 2025",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening, geen subsidie: minimaal € 2.500 en maximaal € 35.000, rente 2,6% (persoonlijke lening), looptijd max. 10 jaar tot € 15.000 en max. 15 jaar daarboven.",
+          "U bent eigenaar-bewoner of kleine verhuurder (max. 3 woningen) van een grondgebonden woning in Zutphen; minstens één aanvrager is jonger dan 76 jaar.",
+          "De woning heeft in principe energielabel C of lager (D, E, F of G).",
+          "U combineert de investering met minimaal één energiebesparende maatregel en begint pas met de werkzaamheden na toewijzing.",
+          "U toont aan dat er geen knelpunten op het elektriciteitsnet zijn (nodig bij o.a. zonnepanelen, warmtepomp en thuisbatterij)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751546/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 35.000,-"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Zutphen 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751546/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

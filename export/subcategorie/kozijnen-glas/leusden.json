@@ -1,0 +1,201 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leusden",
+  "url": "/kozijnen-glas/leusden/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Leusden (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Leusden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Leusden",
+      "url": "/kozijnen-glas/leusden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leusden",
+      "url": "/gemeente/leusden/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leusden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leusden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leusden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leusden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leusden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/kozijnen-glas/woudenberg/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/kozijnen-glas/amersfoort/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/kozijnen-glas/barneveld/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/kozijnen-glas/zeist/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/kozijnen-glas/scherpenzeel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Leusden",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leusden heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 337,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766904",
+        "titel": "Subsidieregeling isolatie koopwoningen gemeente Leusden",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Leusden; geen monument en niet in een VvE.",
+          "Uw woning is van vóór 1995, heeft energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen, en een WOZ-waarde van maximaal €513.000 (peildatum 2022, of aantoonbaar later daaronder gedaald).",
+          "Het maximum van €1.500 geldt samen voor alle isolatiemaatregelen. Met een inkomen tot 150% van het sociaal minimum is dit maximaal €4.000; biobased materiaal geeft maximaal €500 extra.",
+          "De subsidie vergoedt hooguit 100% van de kosten, alleen voor het deel dat andere regelingen niet vergoeden. U kunt maximaal één waardebon krijgen.",
+          "Een bouwbedrijf voert het werk uit (sommige isolatie mag u zelf doen), tussen 1 juli 2024 en 31 december 2028."
+        ],
+        "startdatum": null,
+        "deadline": "2028-06-30",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766904/1",
+        "geldig_vanaf": "2026-09-26",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Een aanvraag voor doelgroep 2 heeft een maximale waarde van €1.500,- inclusief btw.",
+          "deadline": "Subsidieaanvragen kunnen het gehele jaar doorlopend worden ingediend uiterlijk tot en met 30 juni 2028.",
+          "stapelen": "Indien er andere (subsidie)regelingen mogelijk zijn voor energiebesparende maatregelen, dan kan er alleen subsidie worden verkregen voor het deel van de kosten dat niet vergoed wordt door andere (subsidie)regelingen."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Verordening Subsidieregeling Eurowoningen Toekomstbestendig",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR682067/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie koopwoningen gemeente Leusden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766904/1"
+      },
+      {
+        "titel": "Verordening Subsidieregeling Eurowoningen Toekomstbestendig",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR682067/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

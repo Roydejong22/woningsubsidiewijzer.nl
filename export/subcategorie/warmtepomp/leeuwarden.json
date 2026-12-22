@@ -1,0 +1,201 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leeuwarden",
+  "url": "/warmtepomp/leeuwarden/",
+  "meta_title": "Warmtepompsubsidie gemeente Leeuwarden (2026)",
+  "meta_description": "Subsidie voor warmtepomp via de gemeente Leeuwarden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Leeuwarden",
+      "url": "/warmtepomp/leeuwarden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leeuwarden",
+      "url": "/gemeente/leeuwarden/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leeuwarden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leeuwarden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leeuwarden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waadhoeke",
+        "url": "/warmtepomp/waadhoeke/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/warmtepomp/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/warmtepomp/sudwest-fryslan/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/warmtepomp/smallingerland/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/warmtepomp/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Leeuwarden",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leeuwarden heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1140,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR285922",
+        "titel": "Verordening Duurzaamheidslening Gemeente Leeuwarden 2015",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 7500.0,
+        "voorwaarden": [
+          "Het is een laagrentende lening (via SVn) met 3% rentekorting, geen gift; de lening is minimaal € 2.500 en de kosten moeten minimaal € 2.500 zijn.",
+          "U moet de lening aanvragen vóórdat de maatregelen worden uitgevoerd.",
+          "U bent meerderjarig en woont als eigenaar in de bestaande woning in Leeuwarden.",
+          "Toekenning gebeurt onder voorbehoud van een positieve krediettoets van SVn.",
+          "Een VvE kan een Stimuleringslening aanvragen (minimaal € 7.500 en maximaal € 250.000 in totaal, per appartement € 2.500 tot € 7.500)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR285922/4",
+        "geldig_vanaf": "2026-06-02",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "niet minder dan € 2.500,00 en niet meer dan € 7.500,00",
+          "stapelen": "reeds eerder voor de betreffende duurzaamheidsmaatregelen en woningverbetering door de gemeente een subsidie is verstrekt"
+        },
+        "bedrag_tekst": "lening tot € 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Duurzaamheidslening Gemeente Leeuwarden 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR285922/4"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

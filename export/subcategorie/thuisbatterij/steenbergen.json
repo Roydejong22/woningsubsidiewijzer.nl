@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "steenbergen",
+  "url": "/thuisbatterij/steenbergen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Steenbergen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Steenbergen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Steenbergen",
+      "url": "/thuisbatterij/steenbergen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Steenbergen",
+      "url": "/gemeente/steenbergen/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/steenbergen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/steenbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/steenbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tholen",
+        "url": "/thuisbatterij/tholen/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/thuisbatterij/roosendaal/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/thuisbatterij/bergen-op-zoom/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/thuisbatterij/halderberge/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/thuisbatterij/moerdijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Steenbergen",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Steenbergen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 31.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 75.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 87.3
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 116.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 120.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ameland",
+  "url": "/zonnepanelen/ameland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Ameland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Ameland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Ameland",
+      "url": "/zonnepanelen/ameland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ameland",
+      "url": "/gemeente/ameland/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ameland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ameland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ameland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ameland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ameland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/zonnepanelen/noardeast-fryslan/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/zonnepanelen/dantumadiel/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/zonnepanelen/waadhoeke/"
+      },
+      {
+        "naam": "Terschelling",
+        "url": "/zonnepanelen/terschelling/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Ameland",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Ameland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 31.3
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 31.4
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 32.0
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 63.1
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 82.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

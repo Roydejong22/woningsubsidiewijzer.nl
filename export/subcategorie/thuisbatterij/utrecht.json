@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "utrecht",
+  "url": "/thuisbatterij/utrecht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Utrecht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Utrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Utrecht",
+      "url": "/thuisbatterij/utrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Utrecht",
+      "url": "/gemeente/utrecht/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/utrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/utrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/utrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/utrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/utrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/thuisbatterij/stichtse-vecht/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/thuisbatterij/de-bilt/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/thuisbatterij/nieuwegein/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/thuisbatterij/woerden/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/thuisbatterij/bunnik/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Utrecht",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Utrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 15.0
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 45.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 46.1
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 59.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 74.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

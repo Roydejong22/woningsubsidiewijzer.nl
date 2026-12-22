@@ -1,0 +1,151 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schouwen-duiveland",
+  "url": "/thuisbatterij/schouwen-duiveland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Schouwen-Duiveland (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor thuisbatterij via de gemeente Schouwen-Duiveland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Schouwen-Duiveland",
+      "url": "/thuisbatterij/schouwen-duiveland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schouwen-Duiveland",
+      "url": "/gemeente/schouwen-duiveland/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schouwen-duiveland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schouwen-duiveland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schouwen-duiveland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schouwen-duiveland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schouwen-duiveland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/thuisbatterij/goeree-overflakkee/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/thuisbatterij/noord-beveland/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/thuisbatterij/goes/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/thuisbatterij/tholen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Schouwen-Duiveland",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schouwen-Duiveland heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1652,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746405",
+        "titel": "Herziene nadere regels subsidie kleinschalige energieopslag gemeente Schouwen-Duiveland 2025",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 30.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning en staat er ingeschreven (BRP).",
+          "De batterij (elektrisch maximaal 10 kWh en 5 kW, of een warmtebatterij) wordt gevoed met op de eigen woning opgewekte duurzame stroom, bijvoorbeeld zonnepanelen.",
+          "De batterij heeft een (Home) Energie Management Systeem.",
+          "Een erkend bedrijf plaatst de batterij.",
+          "Per adres kunt u één keer subsidie aanvragen; met terugwerkende kracht kan als de factuur niet ouder is dan 12 maanden."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746405/1",
+        "geldig_vanaf": "2025-11-07",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "30 % van de werkelijke kosten met een maximum van 1500 euro voor natuurlijke personen",
+          "maximum": "30 % van de werkelijke kosten met een maximum van 1500 euro voor natuurlijke personen",
+          "stapelen": "De subsidie mag gestapeld worden met andere regelingen."
+        },
+        "bedrag_tekst": "30% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Nadere regels innovatiefonds lokale collectieve energieopslag gemeente Schouwen-Duiveland 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746409/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Herziene nadere regels subsidie kleinschalige energieopslag gemeente Schouwen-Duiveland 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746405/1"
+      },
+      {
+        "titel": "Nadere regels innovatiefonds lokale collectieve energieopslag gemeente Schouwen-Duiveland 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746409/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

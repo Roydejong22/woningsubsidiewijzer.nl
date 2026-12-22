@@ -1,0 +1,291 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "coevorden",
+  "url": "/warmtepomp/coevorden/",
+  "meta_title": "Warmtepompsubsidie gemeente Coevorden (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor warmtepomp via de gemeente Coevorden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Coevorden",
+      "url": "/warmtepomp/coevorden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Coevorden",
+      "url": "/gemeente/coevorden/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/coevorden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/coevorden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/coevorden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/coevorden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/coevorden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/warmtepomp/midden-drenthe/"
+      },
+      {
+        "naam": "Emmen",
+        "url": "/warmtepomp/emmen/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/warmtepomp/borger-odoorn/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/warmtepomp/hoogeveen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/warmtepomp/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Coevorden",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Coevorden heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 87,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723270",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Coevorden 2024-2025",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van (koopwoning in gemeente Coevorden).",
+          "Uw geregistreerde inkomen is hoogstens de inkomensgrens voor een sociale huurwoning (meerpersoonshuishouden); voor 2024 is dat € 52.671.",
+          "Een erkend, en waar nodig gecertificeerd, bedrijf voert de werkzaamheden uit.",
+          "U voegt een energiesubsidieadvies van een energieadviseur toe aan uw aanvraag.",
+          "U kunt vooraf of achteraf aanvragen; achteraf uiterlijk zes maanden na de factuurdatum."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3250000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723270/2",
+        "geldig_vanaf": "2025-02-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt de in totaal aan te vragen subsidie maximaal € 4.000,--",
+          "subsidieplafond": "maximumbedrag van € 3.250.000,--",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, zoals de Isolatiesubsidie Drenthe, ISDE subsidie en de Subsidieregeling verduurzaming Volkshuisvesting Drenthe"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1167,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR744107",
+        "titel": "Subsidieregeling voor omwonenden van windparken Hulteweg, Europark en Weijerswold 2025",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont binnen 1000 meter van de windturbines van Hulteweg of Europark, of binnen 1500 meter van Weijerswold (na het eerste jaar ook 1500 meter bij Hulteweg en Europark).",
+          "Rond Weijerswold is het maximum €2.500 per woning voor isolatie, warmtepomp en zonnepanelen; bij Hulteweg en Europark is het totaal maximaal €1.000.",
+          "U vraagt pas aan nadat de maatregel is uitgevoerd en betaald, met factuur en betaalbewijs; de maatregel is na 1 januari 2020 aangeschaft en gerealiseerd.",
+          "U houdt de voorziening minimaal vijf jaar in stand; herstel, reparatie of uitbreiding van een bestaande voorziening telt niet.",
+          "Ontvangt u ook ISDE-subsidie, dan krijgt u samen niet meer dan de werkelijke kosten; op=op volgens volgorde van binnenkomst."
+        ],
+        "startdatum": "2025-10-01",
+        "deadline": null,
+        "subsidieplafond": 450000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR744107/1",
+        "geldig_vanaf": "2025-10-01",
+        "geldig_tot": "2027-07-01",
+        "citaten": {
+          "maximum": "Voor een warmtepomp maximaal €1.000,-.",
+          "startdatum": "Deze regeling treedt in werking na bekendmaking op 1 oktober 2025",
+          "subsidieplafond": "een bedrag van €450.000 beschikbaar",
+          "stapelen": "Het is mogelijk om voor dezelfde activiteit meerdere subsidies of bijdragen te ontvangen, ook van andere regelingen of overheidsinstanties."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1169,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR698930",
+        "titel": "Subsidieregeling woning en gebouw gebonden maatregelen Aardgasvrij Dalen 2023-2030",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning, bent eigenaar en de woning staat in het dorp Dalen.",
+          "De woning is gebouwd vóór 21 maart 2022 en de maatregel is na 21 maart 2022 geïnstalleerd.",
+          "U heeft eerst een ISDE-subsidie gekregen en een ISDE-vaststellingsbeschikking.",
+          "U vraagt pas aan na uitvoering van de maatregelen, uiterlijk één jaar na de ISDE-vaststellingsbeschikking.",
+          "De subsidie is nooit hoger dan het verschil tussen de ISDE-subsidie en de werkelijke kosten; het maximum per woning is € 3.200 (overige maatregelen: ISDE verdubbeld tot max. € 700)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3443122.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR698930/1",
+        "geldig_vanaf": "2023-07-14",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "tot maximaal € 2500,-",
+          "subsidieplafond": "€ 3.443.122,-",
+          "stapelen": "Subsidies worden verleend in aanvulling op reeds verstrekte [en vastgestelde] ISDE-subsidies voor warmtepompen en andere maatregelen"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Coevorden 2024-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723270/2"
+      },
+      {
+        "titel": "Subsidieregeling voor omwonenden van windparken Hulteweg, Europark en Weijerswold 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR744107/1"
+      },
+      {
+        "titel": "Subsidieregeling woning en gebouw gebonden maatregelen Aardgasvrij Dalen 2023-2030",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR698930/1"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

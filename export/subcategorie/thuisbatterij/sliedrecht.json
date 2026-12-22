@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sliedrecht",
+  "url": "/thuisbatterij/sliedrecht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Sliedrecht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Sliedrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Sliedrecht",
+      "url": "/thuisbatterij/sliedrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sliedrecht",
+      "url": "/gemeente/sliedrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sliedrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sliedrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sliedrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sliedrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sliedrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dordrecht",
+        "url": "/thuisbatterij/dordrecht/"
+      },
+      {
+        "naam": "Molenlanden",
+        "url": "/thuisbatterij/molenlanden/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/thuisbatterij/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/thuisbatterij/papendrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/thuisbatterij/alblasserdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Sliedrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Sliedrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 48.9
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 52.7
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 62.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 79.7
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 85.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

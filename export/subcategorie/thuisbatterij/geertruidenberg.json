@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "geertruidenberg",
+  "url": "/thuisbatterij/geertruidenberg/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Geertruidenberg (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Geertruidenberg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Geertruidenberg",
+      "url": "/thuisbatterij/geertruidenberg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Geertruidenberg",
+      "url": "/gemeente/geertruidenberg/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geertruidenberg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geertruidenberg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geertruidenberg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geertruidenberg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geertruidenberg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oosterhout",
+        "url": "/thuisbatterij/oosterhout/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/thuisbatterij/altena/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/thuisbatterij/waalwijk/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/thuisbatterij/drimmelen/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/thuisbatterij/dongen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Geertruidenberg",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Geertruidenberg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 60.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 67.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 69.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 85.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 94.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

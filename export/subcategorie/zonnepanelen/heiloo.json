@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heiloo",
+  "url": "/zonnepanelen/heiloo/",
+  "meta_title": "Zonnepanelensubsidie gemeente Heiloo (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Heiloo: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Heiloo",
+      "url": "/zonnepanelen/heiloo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heiloo",
+      "url": "/gemeente/heiloo/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heiloo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heiloo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heiloo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heiloo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heiloo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Castricum",
+        "url": "/zonnepanelen/castricum/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/zonnepanelen/bergen-nh/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/zonnepanelen/alkmaar/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/zonnepanelen/uitgeest/"
+      },
+      {
+        "naam": "Heemskerk",
+        "url": "/zonnepanelen/heemskerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Heiloo",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Heiloo nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 14.7
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 15.9
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 20.7
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 44.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 48.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

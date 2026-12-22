@@ -1,0 +1,230 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "druten",
+  "url": "/kozijnen-glas/druten/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Druten (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor kozijnen en glas via de gemeente Druten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Druten",
+      "url": "/kozijnen-glas/druten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Druten",
+      "url": "/gemeente/druten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/druten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/druten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/druten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/druten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/druten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Maas en Waal",
+        "url": "/kozijnen-glas/west-maas-en-waal/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/kozijnen-glas/neder-betuwe/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/kozijnen-glas/wijchen/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/kozijnen-glas/beuningen/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/kozijnen-glas/wageningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Druten",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Druten heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 210,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743954",
+        "titel": "Subsidieregeling isolatiemaatregelen voor een smalle beurs",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Druten, gebouwd vóór 2005, en de woning is geen monument.",
+          "Uw verzamelinkomen is maximaal € 34.000 per jaar.",
+          "De WOZ-waarde (peildatum 1 januari 2024) is maximaal € 425.000.",
+          "De maatregelen worden uitgevoerd door de door de gemeente geselecteerde partij, vóór 1 januari 2028.",
+          "U vraagt de subsidie aan vóórdat de maatregelen worden uitgevoerd; het verwachte ISDE-bedrag wordt van de kosten afgetrokken. Het maximum van € 4.000 geldt voor alle maatregelen samen."
+        ],
+        "startdatum": "2025-11-03",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743954/1",
+        "geldig_vanaf": "2025-11-03",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "100% van de kostprijs van de maatregel(en)",
+          "maximum": "met een maximum van € 4.000 inclusief BTW",
+          "startdatum": "Deze regeling treedt in werking op 3 november 2025.",
+          "stapelen": "Het te verwachten ISDE-bedrag wordt afgetrokken van de kosten van de maatregelen waar subsidie over wordt verstrekt."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1258,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR747034",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Druten 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Het is een lening (geen subsidie): minimaal € 2.500 en maximaal € 35.000, rente 2,6% bij de gewone lening.",
+          "U bent eigenaar-bewoner (of kleine verhuurder) van een grondgebonden woning in Druten; bij de gewone lening is minstens één aanvrager jonger dan 76.",
+          "De woning heeft in de regel energielabel C of lager (D, E, F of G).",
+          "U combineert de investering met minimaal één energiemaatregel.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen; toekenning hangt af van het beschikbare budget en een financiële toets door SVn."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR747034/1",
+        "geldig_vanaf": "2025-11-20",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatiemaatregelen voor een smalle beurs",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743954/1"
+      },
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Druten 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR747034/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

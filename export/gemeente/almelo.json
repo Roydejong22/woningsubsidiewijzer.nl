@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "almelo",
+  "url": "/gemeente/almelo/",
+  "meta_title": "Subsidie verduurzaming gemeente Almelo (2026)",
+  "meta_description": "Subsidie van de gemeente Almelo voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Almelo",
+      "url": "/gemeente/almelo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/almelo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/almelo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/almelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/almelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/almelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/almelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wierden",
+        "url": "/gemeente/wierden/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/gemeente/twenterand/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/gemeente/tubbergen/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/gemeente/borne/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Almelo",
+    "cbs_code": "GM0141",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/almelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/almelo/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/almelo/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/almelo/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/almelo/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/almelo/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

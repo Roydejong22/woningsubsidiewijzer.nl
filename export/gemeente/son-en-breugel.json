@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "son-en-breugel",
+  "url": "/gemeente/son-en-breugel/",
+  "meta_title": "Subsidie verduurzaming gemeente Son en Breugel (2026)",
+  "meta_description": "Subsidie van de gemeente Son en Breugel voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Son en Breugel",
+      "url": "/gemeente/son-en-breugel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/son-en-breugel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/son-en-breugel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/son-en-breugel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/son-en-breugel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/son-en-breugel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/son-en-breugel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Best",
+        "url": "/gemeente/best/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Son en Breugel",
+    "cbs_code": "GM0848",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/son-en-breugel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/son-en-breugel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/son-en-breugel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "70% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/son-en-breugel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/son-en-breugel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/son-en-breugel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

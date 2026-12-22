@@ -1,0 +1,151 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "midden-groningen",
+  "url": "/kozijnen-glas/midden-groningen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Midden-Groningen (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor kozijnen en glas via de gemeente Midden-Groningen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Midden-Groningen",
+      "url": "/kozijnen-glas/midden-groningen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Midden-Groningen",
+      "url": "/gemeente/midden-groningen/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/midden-groningen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/midden-groningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/midden-groningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/midden-groningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/midden-groningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Groningen",
+        "url": "/kozijnen-glas/groningen/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/kozijnen-glas/oldambt/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/kozijnen-glas/veendam/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/kozijnen-glas/eemsdelta/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/kozijnen-glas/tynaarlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Midden-Groningen",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Midden-Groningen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1059,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723092",
+        "titel": "Nadere regels subsidie verduurzamende maatregelen Hoogezand gemeente Midden-Groningen 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "U woont in uw eigen grondgebonden woning, gebouwd vóór 1992, met een WOZ-waarde in 2021 van hooguit € 170.000, en uw adres staat in bijlage 1 (delen van Hoogezand).",
+          "U krijgt 50% tot € 20.000; met een inkomen tot en met 140% van het sociaal minimum is dat 100% tot € 40.000.",
+          "Daarnaast is er maximaal € 7.500 extra, onder meer voor achterstallig onderhoud; hiervoor moet u ook de isolatie- of energielabelmaatregelen laten uitvoeren (uitzondering bij een eerdere subsidie).",
+          "Vraag aan vóór u begint, uiterlijk 8 weken van tevoren, met een energieadvies van een door de gemeente aangewezen bureau.",
+          "Een gecertificeerde aannemer voert het werk uit; ISDE en maatregel 29 moet u ook aanvragen en die bedragen zijn onderdeel van deze subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2031-01-01",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723092/1",
+        "geldig_vanaf": "2024-07-24",
+        "geldig_tot": "2031-12-30",
+        "citaten": {
+          "maximum": "tot een maximum van € 20.000",
+          "deadline": "Een aanvraag kan tot uiterlijk 1 januari 2031 worden ingediend.",
+          "stapelen": "Als de aanvrager reeds gebruik heeft gemaakt van ISDE, wordt dat bedrag in mindering gebracht op de maximale subsidie."
+        },
+        "bedrag_tekst": "maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidie verduurzamende maatregelen Hoogezand gemeente Midden-Groningen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723092/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

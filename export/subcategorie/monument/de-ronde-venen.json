@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-ronde-venen",
+  "url": "/monument/de-ronde-venen/",
+  "meta_title": "Monumentensubsidie gemeente De Ronde Venen (2026)",
+  "meta_description": "Subsidie tot € 6.500 voor monument via de gemeente De Ronde Venen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "De Ronde Venen",
+      "url": "/monument/de-ronde-venen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Ronde Venen",
+      "url": "/gemeente/de-ronde-venen/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/de-ronde-venen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/de-ronde-venen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-ronde-venen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/de-ronde-venen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-ronde-venen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/monument/stichtse-vecht/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/monument/nieuwkoop/"
+      },
+      {
+        "naam": "Ouder-Amstel",
+        "url": "/monument/ouder-amstel/"
+      },
+      {
+        "naam": "Amsterdam",
+        "url": "/monument/amsterdam/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/monument/uithoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "De Ronde Venen",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente De Ronde Venen heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 661,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR712065",
+        "titel": "Subsidieverordening duurzaam benutten gemeentelijke monumenten De Ronde Venen 2024",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "Het gaat om een gemeentelijk monument in De Ronde Venen.",
+          "De subsidie is alleen voor onderzoek (energiescan of haalbaarheidsonderzoek naar herbestemming), niet voor het uitvoeren van maatregelen.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen.",
+          "Subsidies onder € 1.000 worden niet verstrekt; bij 25% moeten de onderzoekskosten dus hoog genoeg zijn.",
+          "Onderzoek dat u zelf of onbetaalde vrijwilligers doen, telt niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR712065/1",
+        "geldig_vanaf": "2024-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 25% van de kosten per activiteit",
+          "maximum": "Het maximaal uit te keren subsidiebedrag bedraagt € 2.500,- per haalbaarheidsonderzoek of energiescan.",
+          "stapelen": "Indien door een ander bestuursorgaan een hiervoor een subsidie is verstrekt, wordt de subsidie zodanig berekend dat de totale subsidie niet meer dan 100% van de totale kosten bedraagt."
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 664,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR712063",
+        "titel": "Subsidieverordening gemeentelijke monumenten en beeldbepalende panden De Ronde Venen 2024",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 6500.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gemeentelijk monument of beeldbepalend pand (geen rijksmonument); bij een beeldbepalend pand telt alleen de buitenkant, inclusief kap en draagconstructie.",
+          "Het maximum van € 6.500 geldt voor een monumentaal gebouw; voor een beeldbepalend pand is het € 3.000 en voor een monument dat geen gebouw is € 2.000.",
+          "Vraag aan vóór de start en begin pas nadat de gemeente over uw aanvraag heeft beslist.",
+          "Het gaat om noodzakelijk onderhoud of restauratie van minimaal € 1.250 aan subsidiabele kosten; zelf of door onbetaalde vrijwilligers uitgevoerd werk en verbetering van wooncomfort tellen niet mee.",
+          "U krijgt geen subsidie als voor dit pand in de 5 kalenderjaren vóór uw aanvraag al subsidie op grond van deze regeling is verleend."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR712063/1",
+        "geldig_vanaf": "2024-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "een gemeentelijk monument, gebouw zijnde: 25% van de subsidiabele instandhoudingskosten.",
+          "maximum": "Het maximaal uit te keren subsidiebedrag bedraagt € 6.500,- (bij subsidiabele instandhoudingskosten van € 26.000,-)",
+          "stapelen": "voor de uit te voeren werkzaamheden een andere subsidie is toegekend;"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 6.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening duurzaam benutten gemeentelijke monumenten De Ronde Venen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR712065/1"
+      },
+      {
+        "titel": "Subsidieverordening gemeentelijke monumenten en beeldbepalende panden De Ronde Venen 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR712063/1"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

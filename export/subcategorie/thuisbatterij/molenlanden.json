@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "molenlanden",
+  "url": "/thuisbatterij/molenlanden/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Molenlanden (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Molenlanden: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Molenlanden",
+      "url": "/thuisbatterij/molenlanden/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Molenlanden",
+      "url": "/gemeente/molenlanden/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/molenlanden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/molenlanden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/molenlanden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/molenlanden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/thuisbatterij/krimpenerwaard/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/thuisbatterij/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/thuisbatterij/alblasserdam/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/thuisbatterij/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Molenlanden",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Molenlanden nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 41.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 49.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 68.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 72.1
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 79.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

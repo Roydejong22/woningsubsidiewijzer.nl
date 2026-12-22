@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "rucphen",
+  "url": "/gemeente/rucphen/",
+  "meta_title": "Subsidie verduurzaming gemeente Rucphen (2026)",
+  "meta_description": "Geen gemeentesubsidie gevonden in Rucphen. Bekijk de provinciale en landelijke regelingen voor uw woning.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Rucphen",
+      "url": "/gemeente/rucphen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rucphen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rucphen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rucphen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rucphen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rucphen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rucphen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/gemeente/zundert/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/gemeente/halderberge/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/gemeente/etten-leur/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/gemeente/moerdijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Rucphen",
+    "cbs_code": "GM0840",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/rucphen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rucphen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rucphen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rucphen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rucphen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/rucphen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "molenlanden",
+  "url": "/kozijnen-glas/molenlanden/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Molenlanden (2026)",
+  "meta_description": "Subsidie tot € 1.400 voor kozijnen en glas via de gemeente Molenlanden. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Molenlanden",
+      "url": "/kozijnen-glas/molenlanden/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Molenlanden",
+      "url": "/gemeente/molenlanden/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/molenlanden/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/molenlanden/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/molenlanden/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/molenlanden/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/kozijnen-glas/krimpenerwaard/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/kozijnen-glas/vijfheerenlanden/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/kozijnen-glas/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/kozijnen-glas/alblasserdam/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/kozijnen-glas/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Molenlanden",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Molenlanden heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1090,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR755305",
+        "titel": "Tijdelijke Subsidieregeling Lokaal Aanpak Isolatie 2025-2028 gemeente Molenlanden",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Molenlanden, met energielabel D t/m G of minstens twee slecht of niet geïsoleerde bouwdelen.",
+          "De WOZ-waarde is maximaal €429.300 (peildatum 2022). Deze grens kan worden herzien, dus controleer de actuele waarde bij de gemeente.",
+          "Het maximum geldt eenmalig voor alle maatregelen samen: €1.400 via een aannemer of €750 als u zelf klust. Met minstens één biobased maatregel krijgt u €200 extra.",
+          "Met een laag inkomen (tot €39.561 samenwonend of €30.529,50 alleenstaand) of in schuldsanering is het maximum €3.800 bij uitvoering door een aannemer.",
+          "U vraagt aan via de intermediair en voert de werkzaamheden uit vóór 1 juli 2028. Werk vanaf 1 januari 2023 kan onder voorwaarden achteraf worden vergoed."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 1392400.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755305/1",
+        "geldig_vanaf": "2026-01-14",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 1.400,- voor het laten uitvoeren van een isolatiemaatregel(en) door een aangewezen of zelfgekozen aannemer",
+          "deadline": "De subsidie kan worden aangevraagd tot en met 31 december 2027.",
+          "subsidieplafond": "Het College stelt voor de regeling een subsidieplafond vast van €1.392.400,-.",
+          "stapelen": "De subsidie is een aanvulling naast eventueel het gebruik van landelijk beschikbare subsidies voor energiebesparende isolerende isolatiemaatregelen, zoals de ISDE."
+        },
+        "bedrag_tekst": "maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Tijdelijke Subsidieregeling Lokaal Aanpak Isolatie 2025-2028 gemeente Molenlanden",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755305/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

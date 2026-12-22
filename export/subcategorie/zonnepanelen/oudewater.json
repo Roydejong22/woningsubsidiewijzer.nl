@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oudewater",
+  "url": "/zonnepanelen/oudewater/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oudewater (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Oudewater: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oudewater",
+      "url": "/zonnepanelen/oudewater/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oudewater",
+      "url": "/gemeente/oudewater/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oudewater/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oudewater/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oudewater/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oudewater/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oudewater/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Montfoort",
+        "url": "/zonnepanelen/montfoort/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/zonnepanelen/krimpenerwaard/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/zonnepanelen/lopik/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/zonnepanelen/woerden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oudewater",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Oudewater nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 22.8
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 25.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 26.8
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 28.1
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 32.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

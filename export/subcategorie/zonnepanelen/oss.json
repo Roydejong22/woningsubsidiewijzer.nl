@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oss",
+  "url": "/zonnepanelen/oss/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oss (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Oss. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oss",
+      "url": "/zonnepanelen/oss/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oss",
+      "url": "/gemeente/oss/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oss/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oss/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oss/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oss/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oss/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Maas en Waal",
+        "url": "/zonnepanelen/west-maas-en-waal/"
+      },
+      {
+        "naam": "Maashorst",
+        "url": "/zonnepanelen/maashorst/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/zonnepanelen/maasdriel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oss",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Oss.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 12.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 12.7
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 15.5
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 22.3
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 34.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

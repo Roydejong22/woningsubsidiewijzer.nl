@@ -1,0 +1,275 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tilburg",
+  "url": "/isolatie/tilburg/",
+  "meta_title": "Isolatiesubsidie gemeente Tilburg (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor isolatie via de gemeente Tilburg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Tilburg",
+      "url": "/isolatie/tilburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tilburg",
+      "url": "/gemeente/tilburg/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tilburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tilburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tilburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tilburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tilburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oisterwijk",
+        "url": "/isolatie/oisterwijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/isolatie/loon-op-zand/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/isolatie/gilze-en-rijen/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/isolatie/goirle/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/isolatie/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Tilburg",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tilburg heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 764,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR770666",
+        "titel": "Subsidieregeling lokale aanpak isolatie Tilburg 2026 – 2028",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 2250.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Tilburg. De WOZ-waarde is maximaal € 477.000 (peildatum 1 januari 2022) en de woning is slecht geïsoleerd (label D t/m G of twee slecht geïsoleerde bouwdelen).",
+          "U krijgt 70% van de kosten, tot € 2.250. Is uw inkomen maximaal 120% van het sociaal minimum en uw vermogen beperkt, dan 100% tot € 4.000.",
+          "Het maximum geldt per adres voor alle maatregelen samen, waarvan maximaal € 500 voor advies en hulp bij aanvragen.",
+          "Doet u het zelf, dan krijgt u 100% van de materiaalkosten tot hetzelfde maximum; glas, spouwmuur en buitengevel zijn dan uitgesloten.",
+          "Woont u in een huis, dan vraagt u aan na de werkzaamheden (niet gestart vóór 1 april 2026). Een VvE vraagt aan met een offerte, uiterlijk zes maanden vóór het einde van de regeling."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR770666/1",
+        "geldig_vanaf": "2026-12-02",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Doelgroep B: 70% van de daadwerkelijke kosten aan energiebesparende maatregelen en services/ontzorging met een maximum van € 2.250,-",
+          "deadline": "Een aanvraag kan schriftelijk worden ingediend vanaf het moment van inwerkingtreding van deze subsidieregeling tot en met 31 december 2028",
+          "stapelen": "De kosten voor aanvraag van de ISDE- of SVVE-subsidie"
+        },
+        "bedrag_tekst": "maximaal € 2.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1580,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR770105",
+        "titel": "Subsidieregeling Volkshuisvestingsfonds Tilburg Wandelbos, fase 2 2026-2031 tweede herziening",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "Uw woning ligt in Wandelbos Noord of Zuid (postcodegebied 5044) en staat op de adressenlijst van het project.",
+          "De WOZ-waarde van uw woning is maximaal 364.000 euro (peildatum 01-01-2024).",
+          "Het gaat om een grondgebonden woning; een VvE kan ook aanvragen voor particuliere eigenaren.",
+          "U vraagt de subsidie aan voordat de maatregelen worden uitgevoerd, op basis van een maatwerkadvies, en de maatregelen worden uitgevoerd door de concessiehouder.",
+          "U betaalt een eigen bijdrage van 30%, maximaal 776 euro."
+        ],
+        "startdatum": "2026-02-01",
+        "deadline": "2031-06-01",
+        "subsidieplafond": 15000000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR770105/1",
+        "geldig_vanaf": "2026-12-01",
+        "geldig_tot": "2031-12-31",
+        "citaten": {
+          "bedrag": "tot 100% van de subsidiabele kosten",
+          "maximum": "bedraagt de maximale subsidie €20.000",
+          "startdatum": "tussen 01-02-2026 en 01-06-2031",
+          "deadline": "tussen 01-02-2026 en 01-06-2031",
+          "subsidieplafond": "subsidieplafond van €15.000.000"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Tilburg 2026 – 2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR770666/1"
+      },
+      {
+        "titel": "Subsidieregeling Volkshuisvestingsfonds Tilburg Wandelbos, fase 2 2026-2031 tweede herziening",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR770105/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

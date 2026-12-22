@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nijkerk",
+  "url": "/thuisbatterij/nijkerk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Nijkerk (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Nijkerk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Nijkerk",
+      "url": "/thuisbatterij/nijkerk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nijkerk",
+      "url": "/gemeente/nijkerk/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nijkerk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijkerk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nijkerk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nijkerk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nijkerk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Barneveld",
+        "url": "/thuisbatterij/barneveld/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/thuisbatterij/putten/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/thuisbatterij/bunschoten/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/thuisbatterij/leusden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Nijkerk",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Nijkerk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 15.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 27.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 50.1
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 51.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 63.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

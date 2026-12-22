@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tubbergen",
+  "url": "/kozijnen-glas/tubbergen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Tubbergen (2026)",
+  "meta_description": "Subsidie tot € 750 voor kozijnen en glas via de gemeente Tubbergen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Tubbergen",
+      "url": "/kozijnen-glas/tubbergen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tubbergen",
+      "url": "/gemeente/tubbergen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tubbergen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tubbergen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tubbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tubbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tubbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/kozijnen-glas/dinkelland/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/kozijnen-glas/twenterand/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/kozijnen-glas/almelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/kozijnen-glas/borne/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/kozijnen-glas/oldenzaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Tubbergen",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tubbergen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 157,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR762694",
+        "titel": "Subsidieregeling isolatie eigen woningen (lagere prijssegment) gemeente Tubbergen (aangepast)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U bent eigenaar van een koopwoning in Tubbergen die uw hoofdverblijf is (of dat direct na de renovatie wordt).",
+          "De woning is slecht geïsoleerd (label D t/m G of bouwjaar 1992 of ouder met minstens twee slecht geïsoleerde bouwdelen) en heeft een WOZ-waarde onder € 477.000 (peildatum 2024).",
+          "Een bouwbedrijf voert de maatregelen uit; zelf uitvoeren komt niet in aanmerking. De maatregelen worden na 1-1-2026 uitgevoerd.",
+          "Tarieven per m2 verschillen per maatregel: o.a. gevelisolatie € 20,25, spouwmuur € 5,25, dak € 16,25, vloer € 5,50, HR++ glas € 25,00 en triple glas € 111,00 (triple alleen met isolerende kozijnen); biobased materiaal geeft een bonus.",
+          "Aanvragen kan vooraf (minimaal vier weken voor aanvang, met offerte) of achteraf (binnen 26 weken na uitvoering, met factuur, betaalbewijs en foto's)."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2028-10-01",
+        "subsidieplafond": 92000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR762694/1",
+        "geldig_vanaf": "2026-06-11",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het maximale subsidiebedrag bedraagt € 750,- per woning",
+          "startdatum": "Deze regeling treedt in werking vanaf 1-1-2026",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 1 oktober 2028 of totdat het subsidieplafond is bereikt.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 92.000",
+          "stapelen": "de aanvrager gebruik maakt van een andere gemeentelijke isolatiesubsidieregeling voor dezelfde woning;"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie eigen woningen (lagere prijssegment) gemeente Tubbergen (aangepast)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR762694/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

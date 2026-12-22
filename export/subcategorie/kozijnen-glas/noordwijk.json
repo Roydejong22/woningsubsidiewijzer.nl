@@ -1,0 +1,231 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordwijk",
+  "url": "/kozijnen-glas/noordwijk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Noordwijk (2026)",
+  "meta_description": "Subsidie tot € 1.857,90 voor kozijnen en glas via de gemeente Noordwijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Noordwijk",
+      "url": "/kozijnen-glas/noordwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordwijk",
+      "url": "/gemeente/noordwijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Teylingen",
+        "url": "/kozijnen-glas/teylingen/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/kozijnen-glas/katwijk/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/kozijnen-glas/lisse/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/kozijnen-glas/zandvoort/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/kozijnen-glas/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Noordwijk",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Noordwijk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 577,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR720466",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Noordwijk inclusief de derde wijziging",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1857.9,
+        "voorwaarden": [
+          "U bent eigenaar van een koopwoning in Noordwijk, woont er zelf en de WOZ-waarde (peildatum 2024) ligt onder het gemiddelde van de koopwoningen in de gemeente.",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee niet of slecht geïsoleerde bouwdelen.",
+          "Een erkend, gecertificeerd bedrijf voert het werk uit; voor zelf klussen is er een aparte route met een kadokaart voor materialen (op=op).",
+          "Via inkoopactie of advies aan huis vraagt u vóór het werk aan; met het declaratieformulier erna (werk niet vóór 1 januari 2023).",
+          "Het maximum geldt per aanvraag voor alle maatregelen samen, nooit meer dan de werkelijke kosten, en per woning kunt u één keer gebruikmaken van de regeling."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 3232583.7,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720466/4",
+        "geldig_vanaf": "2025-08-13",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het maximaal uit te keren subsidiebedrag per aanvraag is niet hoger dan €1.857,90",
+          "deadline": "Aanvragen kunnen tot 31 december 2028 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt € 3.232.583,70.",
+          "stapelen": "Deze subsidie is niet stapelbaar met andere gemeentelijke subsidies. Deze subsidie is stapelbaar met landelijke en provinciale subsidies zolang er niet meer dan 100% van de investering van de isolatiemaatregel wordt gesubsidieerd"
+        },
+        "bedrag_tekst": "maximaal € 1.857,90",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1465,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758671",
+        "titel": "Verordening Duurzaamheidssubsidie Noordwijk 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Noordwijk.",
+          "Isolatie en glas: 25% van de kosten, maar nooit meer dan een norm per m2 (bodem/vloer/spouw €10, dak €20, gevel €30, HR++ €35, HR+++ €45, buitendeur €65, kozijnpaneel €45) en maximaal €1.000 per maatregel; vraag aan vóór de start en de woning moet minstens 2 jaar oud zijn.",
+          "Thuisbatterij: 25% met maximum €500 voor een plug-in batterij, €1.000 voor een vast opgestelde batterij en €500 voor een warmtebatterij; u vraagt aan na plaatsing en moet eigen zonnepanelen hebben.",
+          "Een vast opgestelde batterij, warmtebatterij of zonnestroomboiler moet door een erkend installateur worden geplaatst.",
+          "Per woning is maximaal €2.500 subsidie mogelijk; eerder verleende subsidie onder eerdere verordeningen wordt hiervan afgetrokken."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 150000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758671/1",
+        "geldig_vanaf": "2026-03-14",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "€1.000,-",
+          "subsidieplafond": "een budgetplafond van €150.000,-"
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Noordwijk inclusief de derde wijziging",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720466/4"
+      },
+      {
+        "titel": "Verordening Duurzaamheidssubsidie Noordwijk 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758671/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

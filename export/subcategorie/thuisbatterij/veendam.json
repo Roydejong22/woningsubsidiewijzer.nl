@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veendam",
+  "url": "/thuisbatterij/veendam/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Veendam (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Veendam: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Veendam",
+      "url": "/thuisbatterij/veendam/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veendam",
+      "url": "/gemeente/veendam/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veendam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veendam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/veendam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veendam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veendam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/thuisbatterij/midden-groningen/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/thuisbatterij/pekela/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/thuisbatterij/aa-en-hunze/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/thuisbatterij/oldambt/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Veendam",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Veendam nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 41.8
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 62.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 114.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 121.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 129.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

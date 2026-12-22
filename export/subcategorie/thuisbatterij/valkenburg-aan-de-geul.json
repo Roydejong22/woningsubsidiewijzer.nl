@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "valkenburg-aan-de-geul",
+  "url": "/thuisbatterij/valkenburg-aan-de-geul/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Valkenburg aan de Geul (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Valkenburg aan de Geul: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Valkenburg aan de Geul",
+      "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Valkenburg aan de Geul",
+      "url": "/gemeente/valkenburg-aan-de-geul/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/valkenburg-aan-de-geul/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eijsden-Margraten",
+        "url": "/thuisbatterij/eijsden-margraten/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/thuisbatterij/meerssen/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/thuisbatterij/gulpen-wittem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Valkenburg aan de Geul",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Valkenburg aan de Geul nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 7.9
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 12.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 130.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 144.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 159.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

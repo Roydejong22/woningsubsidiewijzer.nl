@@ -1,0 +1,258 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "s-hertogenbosch",
+  "url": "/warmtepomp/s-hertogenbosch/",
+  "meta_title": "Warmtepompsubsidie gemeente 's-Hertogenbosch (2026)",
+  "meta_description": "Subsidie voor warmtepomp in 's-Hertogenbosch: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "'s-Hertogenbosch",
+      "url": "/warmtepomp/s-hertogenbosch/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "'s-Hertogenbosch",
+      "url": "/gemeente/s-hertogenbosch/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/s-hertogenbosch/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/s-hertogenbosch/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/warmtepomp/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/warmtepomp/oss/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/warmtepomp/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/warmtepomp/heusden/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/warmtepomp/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "'s-Hertogenbosch",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor warmtepomp in 's-Hertogenbosch nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1564,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR705381",
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2024",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 750.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in een voormalige corporatiewoning (bouwjaar 1982 of ouder) in 's-Hertogenbosch; woningen in een VvE zijn uitgesloten.",
+          "U bent uitgenodigd voor een collectief renovatieproject van de woningcorporatie.",
+          "U krijgt subsidie voor maximaal 2 maatregelen, samen maximaal €1.500; bij lagere kosten (na aftrek RVO-subsidie) wordt het bedrag naar rato verlaagd.",
+          "U uploadt een goedgekeurde offerte en factuur van een aannemer of installateur; de maatregelen zijn vóór 31 december 2024 uitgevoerd.",
+          "De maatregelen staan op de ISDE-lijst van het RVO; wie het eerst komt, het eerst maalt."
+        ],
+        "startdatum": "2023-09-01",
+        "deadline": "2025-01-15",
+        "subsidieplafond": 60000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR705381/2",
+        "geldig_vanaf": "2024-04-16",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Per maatregel is een bedrag van maximaal € 750 beschikbaar.",
+          "maximum": "voor een bedrag van maximaal €1500",
+          "startdatum": "Deze subsidieregeling gaat in op 1 september 2023.",
+          "deadline": "uiterlijk 15 januari 2025 hebben ontvangen",
+          "subsidieplafond": "subsidieplafond van € 60.000,-",
+          "stapelen": "verminderd met te ontvangen subsidie van het RVO"
+        },
+        "bedrag_tekst": "€ 750, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2027",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR769964/1"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2026",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR748221/6"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2025",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR728156/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Druten",
+        "url": "/warmtepomp/druten/",
+        "afstand_km": 25.1
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/warmtepomp/wijchen/",
+        "afstand_km": 26.6
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/warmtepomp/neder-betuwe/",
+        "afstand_km": 27.4
+      },
+      {
+        "naam": "Eersel",
+        "url": "/warmtepomp/eersel/",
+        "afstand_km": 35.7
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/warmtepomp/nijmegen/",
+        "afstand_km": 36.1
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR705381/2"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR769964/1"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR748221/6"
+      },
+      {
+        "titel": "Subsidieregelingen gemeente ’s-Hertogenbosch 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR728156/2"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

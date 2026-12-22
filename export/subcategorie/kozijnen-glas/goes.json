@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "goes",
+  "url": "/kozijnen-glas/goes/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Goes (2026)",
+  "meta_description": "Subsidie tot € 1.700 voor kozijnen en glas via de gemeente Goes. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Goes",
+      "url": "/kozijnen-glas/goes/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Goes",
+      "url": "/gemeente/goes/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/goes/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goes/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/goes/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goes/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/goes/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Borsele",
+        "url": "/kozijnen-glas/borsele/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/kozijnen-glas/kapelle/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/kozijnen-glas/middelburg/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/kozijnen-glas/noord-beveland/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/kozijnen-glas/vlissingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Goes",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Goes heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1506,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767936",
+        "titel": "Beleidsregels Zeeuws Isolatieprogramma gemeente Goes (derde herziening)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1700.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) in Goes en de woning is slecht geïsoleerd (energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde (peildatum 1 januari 2022) is niet hoger dan €500.000.",
+          "Het maximum van €1.700 geldt eenmalig per woning in totaal; bodemisolatie €26,34 per m², spouwmuurisolatie €18,28 per m² (+ €300 eDNA, minimaal €1.100), biobased materiaal geeft een toeslag per m².",
+          "U vraagt aan binnen 12 maanden na de factuurdatum; subsidie is voor maximaal één maatregel door een bouwbedrijf of maximaal twee doe-het-zelf maatregelen.",
+          "Ingeblazen of ingespoten isolatie met factuurdatum vanaf 1 november 2026 moet door een toegelaten bedrijf (zie zeeuwsisolatieprogramma.nl) zijn uitgevoerd."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 3363900.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767936/1",
+        "geldig_vanaf": "2026-10-16",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "€ 1.700,-",
+          "startdatum": "treedt in werking op 1 oktober 2026",
+          "subsidieplafond": "€ 3.363.900,-"
+        },
+        "bedrag_tekst": "maximaal € 1.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Beleidsregels Zeeuws Isolatieprogramma gemeente Goes (derde herziening)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767936/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "baarn",
+  "url": "/zonnepanelen/baarn/",
+  "meta_title": "Zonnepanelensubsidie gemeente Baarn (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Baarn: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Baarn",
+      "url": "/zonnepanelen/baarn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Baarn",
+      "url": "/gemeente/baarn/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/baarn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/baarn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/baarn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/baarn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/baarn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eemnes",
+        "url": "/zonnepanelen/eemnes/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/zonnepanelen/de-bilt/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/zonnepanelen/bunschoten/"
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Baarn",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Baarn nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 5.7
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 8.9
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 11.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 12.5
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 17.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

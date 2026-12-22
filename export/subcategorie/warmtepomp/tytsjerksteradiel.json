@@ -1,0 +1,202 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tytsjerksteradiel",
+  "url": "/warmtepomp/tytsjerksteradiel/",
+  "meta_title": "Warmtepompsubsidie gemeente Tytsjerksteradiel (2026)",
+  "meta_description": "Subsidie tot € 8.300 voor warmtepomp via de gemeente Tytsjerksteradiel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Tytsjerksteradiel",
+      "url": "/warmtepomp/tytsjerksteradiel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tytsjerksteradiel",
+      "url": "/gemeente/tytsjerksteradiel/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tytsjerksteradiel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/warmtepomp/leeuwarden/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/warmtepomp/achtkarspelen/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/warmtepomp/smallingerland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/warmtepomp/dantumadiel/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/warmtepomp/noardeast-fryslan/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Tytsjerksteradiel",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Tytsjerksteradiel heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1525,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742152",
+        "titel": "Deelverordening subsidie aardgasvrij Garyp 2025",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 8300.0,
+        "voorwaarden": [
+          "Uw woning staat in Garyp (postcode 9263), is gebouwd vóór 1 november 2018 en is op het aardgas aangesloten.",
+          "Eerst moet een Woningscan zijn uitgevoerd; pas daarna kunt u aanvragen, en nog niet getroffen maatregelen worden alleen vergoed als ze na de scan zijn gedaan.",
+          "Aardgasvrij maken: 60% van de kosten (na aftrek van ISDE-subsidie), maximaal € 8.300; een warmtebron is verplicht. Thuisbatterij telt alleen hier mee, tot € 1.000 aan kosten.",
+          "Aardgasarm maken (hybride warmtepomp verplicht): 50% van de kosten (na aftrek van ISDE-subsidie), maximaal € 4.000; zonnepanelen tellen mee tot € 1.500 aan kosten (aardgasvrij: € 3.000). Samen nooit meer dan € 8.300.",
+          "Werkzaamheden en melding van gereedkomen moeten vóór 1 januari 2029 klaar zijn; u bent eigenaar van de woning en dient de aanvraag op papier in bij it Enerzjyhûs."
+        ],
+        "startdatum": "2025-01-01",
+        "deadline": null,
+        "subsidieplafond": 2200000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742152/1",
+        "geldig_vanaf": "2025-07-15",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag is maximaal € 8.300,--.",
+          "startdatum": "Deze verordening treedt met terugwerkende kracht in werking op 1 januari 2025",
+          "subsidieplafond": "Het subsidieplafond voor de periode van 1 januari 2025 tot en met 31 december 2028 is € 2.200.000,--.",
+          "stapelen": "Hierop wordt -voordat de subsidie wordt berekend- het te verkrijgen ISDE subsidie bedrag op basis van de apparaten- en meldcodelijst voor de ISDE zoals die geldt op het moment van installatie in mindering gebracht."
+        },
+        "bedrag_tekst": "maximaal € 8.300",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Deelverordening subsidie aardgasvrij Garyp 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742152/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

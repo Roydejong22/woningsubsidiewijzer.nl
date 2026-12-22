@@ -1,0 +1,234 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "son-en-breugel",
+  "url": "/kozijnen-glas/son-en-breugel/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Son en Breugel (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor kozijnen en glas via de gemeente Son en Breugel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Son en Breugel",
+      "url": "/kozijnen-glas/son-en-breugel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Son en Breugel",
+      "url": "/gemeente/son-en-breugel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/son-en-breugel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/son-en-breugel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/son-en-breugel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/son-en-breugel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/son-en-breugel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/kozijnen-glas/meierijstad/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Best",
+        "url": "/kozijnen-glas/best/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/kozijnen-glas/laarbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Son en Breugel",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Son en Breugel heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1575,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR770244",
+        "titel": "Ondersteuningsregeling Lokale Aanpak Isolatie (LAI) gemeente Son en Breugel 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Son en Breugel; de woning is gebouwd vóór 1990 en heeft een WOZ-waarde onder € 544.000 (peildatum 1 januari 2022).",
+          "De woning is slecht geïsoleerd (energielabel D t/m G, of minstens twee slecht geïsoleerde bouwdelen).",
+          "Laat een bouwbedrijf isoleren: 70% van de kosten, max. € 1.000 per woning; met biobased materiaal max. € 500 extra; bij energiearmoede max. € 3.000 extra.",
+          "Doe-het-zelf (alleen dak binnenzijde, zolder-/vlieringvloer, vloer/bodem, binnenmuur): 100% van de materiaalkosten, max. € 500 (energiearmoede +€ 1.000, biobased +€ 200); niet te combineren met bouwbedrijf-aanvraag.",
+          "Werkzaamheden moeten na 1 januari 2025 zijn uitgevoerd; aanvragen na afloop van de werkzaamheden, digitaal en volledig; slechts één keer per woning."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 829000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR770244/1",
+        "geldig_vanaf": "2026-11-25",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "bedraagt de subsidie maximaal 70% van de kosten",
+          "maximum": "met een maximum van € 1.000,- per slecht geïsoleerde woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2028 of tot het moment dat het beschikbare subsidieplafond is bereikt.",
+          "subsidieplafond": "bedraagt € 829.000, -",
+          "stapelen": "Indien de aanvrager tevens een rijksbijdrage ontvangt, zoals ISDE, geldt dat het totaal van gemeentelijke en rijksbijdragen gezamenlijk niet hoger mag zijn dan de totale kosten van de uitgevoerde maatregelen."
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 753,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR655914",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen 2021",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in Son en Breugel en staat daar ingeschreven.",
+          "U heeft een vouchercode van de gemeente nodig en vraagt aan na aankoop en betaling.",
+          "Het maximum van €70 geldt voor alle maatregelen samen; u vraagt minimaal €35 aan.",
+          "U kunt maar één keer per woning subsidie aanvragen.",
+          "De maatregel staat op de maatregelenlijst, voldoet aan de eisen en is uiterlijk 6 maanden na verlening aangebracht."
+        ],
+        "startdatum": null,
+        "deadline": "2021-12-31",
+        "subsidieplafond": 140691.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR655914/1",
+        "geldig_vanaf": "2021-03-26",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "kunnen voor 100% gesubsidieerd worden per Bestaande woning",
+          "maximum": "bedraagt maximaal €70 inclusief BTW per bestaande woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2021",
+          "subsidieplafond": "geldt een Subsidieplafond van €140.691"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Ondersteuningsregeling Lokale Aanpak Isolatie (LAI) gemeente Son en Breugel 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR770244/1"
+      },
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR655914/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oude-ijsselstreek",
+  "url": "/zonnepanelen/oude-ijsselstreek/",
+  "meta_title": "Zonnepanelensubsidie gemeente Oude IJsselstreek (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor zonnepanelen via de gemeente Oude IJsselstreek. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Oude IJsselstreek",
+      "url": "/zonnepanelen/oude-ijsselstreek/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oude IJsselstreek",
+      "url": "/gemeente/oude-ijsselstreek/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oude-ijsselstreek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Aalten",
+        "url": "/zonnepanelen/aalten/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/zonnepanelen/montferland/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/zonnepanelen/oost-gelre/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Oude IJsselstreek",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Oude IJsselstreek heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 847,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767098",
+        "titel": "“BELEIDSREGEL Isolatie subsidie Laag Inkomen Achterhoek 2026-2027 - september 2026",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Oude IJsselstreek, die het hele jaar bewoond mag worden.",
+          "Uw bruto gezinsinkomen is niet hoger dan € 46.500 per jaar (vanaf 1 januari 2027: € 48.500).",
+          "Voor isolatie is uw woning gebouwd vóór 2000; dit geldt niet voor zonnepanelen.",
+          "Neem eerst contact op met de inwonersadviseur en vraag subsidie aan met een offerte, vóórdat u de aannemer opdracht geeft.",
+          "Een aannemer voert het werk vóór 31 december 2027 uit; het maximum van € 5.000 geldt per woning."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 395000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767098/1",
+        "geldig_vanaf": "2026-09-30",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het subsidiebedrag per woning is maximaal € 5.000,- inclusief BTW.",
+          "deadline": "Een aanvrager kan tot en met 30 september 2027 een subsidieaanvraag doen.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieregeling is € 395.000,-."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "“BELEIDSREGEL Isolatie subsidie Laag Inkomen Achterhoek 2026-2027 - september 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767098/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

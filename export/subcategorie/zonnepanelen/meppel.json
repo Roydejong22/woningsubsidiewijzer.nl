@@ -1,0 +1,177 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "meppel",
+  "url": "/zonnepanelen/meppel/",
+  "meta_title": "Zonnepanelensubsidie gemeente Meppel (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de provincie Drenthe. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Meppel",
+      "url": "/zonnepanelen/meppel/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Meppel",
+      "url": "/gemeente/meppel/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/meppel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meppel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/meppel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meppel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/meppel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/zonnepanelen/staphorst/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/zonnepanelen/steenwijkerland/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/zonnepanelen/westerveld/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/zonnepanelen/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Meppel",
+    "provincie": "Drenthe",
+    "status": "alleen_provinciaal",
+    "status_tekst": "Alleen provinciale subsidie",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Meppel.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 1111,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 22.5
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 29.5
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 30.3
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 36.7
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

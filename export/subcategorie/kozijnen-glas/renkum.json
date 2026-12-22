@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "renkum",
+  "url": "/kozijnen-glas/renkum/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Renkum (2026)",
+  "meta_description": "Subsidie tot € 750 voor kozijnen en glas via de gemeente Renkum. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Renkum",
+      "url": "/kozijnen-glas/renkum/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Renkum",
+      "url": "/gemeente/renkum/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/renkum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/renkum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/renkum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/renkum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/renkum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Arnhem",
+        "url": "/kozijnen-glas/arnhem/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/kozijnen-glas/overbetuwe/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/kozijnen-glas/ede/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/kozijnen-glas/wageningen/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/kozijnen-glas/westervoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Renkum",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Renkum heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 265,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743561",
+        "titel": "Subsidieregeling Woningisolatie eigenaar-bewoners gemeente Renkum 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Renkum, of gaat er direct na de verbouwing wonen.",
+          "De WOZ-waarde van uw woning (peildatum 1 januari 2022) is lager dan € 496.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D, E, F of G, of minstens 2 bouwdelen niet of slecht geïsoleerd (voor VvE's gelden aparte eisen).",
+          "Het maximum is € 750 met een bouwbedrijf of de collectieve inkoopactie, en € 1.250 als u zelf klust met een voucher voor de bouwmarkt.",
+          "Kiest u zelf een bouwbedrijf, dan vraagt u pas na uitvoering aan. Per adres wordt maar één keer subsidie gegeven."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 520000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743561/1",
+        "geldig_vanaf": "2025-08-27",
+        "geldig_tot": "2027-08-31",
+        "citaten": {
+          "maximum": "Tot een maximum van € 750 in het geval van een aanvraag zoals bedoeld in artikel 4, lid 1, sub a of artikel 4, lid 1, sub b;",
+          "subsidieplafond": "Het subsidieplafond voor de duur van deze regeling is vastgesteld op een bedrag van € 520.000."
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Woningisolatie eigenaar-bewoners gemeente Renkum 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743561/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

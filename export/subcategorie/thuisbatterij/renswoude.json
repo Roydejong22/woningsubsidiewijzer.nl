@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "renswoude",
+  "url": "/thuisbatterij/renswoude/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Renswoude (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Renswoude: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Renswoude",
+      "url": "/thuisbatterij/renswoude/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Renswoude",
+      "url": "/gemeente/renswoude/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/renswoude/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/renswoude/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/renswoude/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/renswoude/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/renswoude/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ede",
+        "url": "/thuisbatterij/ede/"
+      },
+      {
+        "naam": "Scherpenzeel",
+        "url": "/thuisbatterij/scherpenzeel/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/thuisbatterij/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Veenendaal",
+        "url": "/thuisbatterij/veenendaal/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/thuisbatterij/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Renswoude",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Renswoude nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 26.0
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 35.4
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 42.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 48.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 75.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

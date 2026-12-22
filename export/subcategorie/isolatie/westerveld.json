@@ -1,0 +1,276 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westerveld",
+  "url": "/isolatie/westerveld/",
+  "meta_title": "Isolatiesubsidie gemeente Westerveld (2026)",
+  "meta_description": "Subsidie voor isolatie in Westerveld: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Westerveld",
+      "url": "/isolatie/westerveld/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westerveld",
+      "url": "/gemeente/westerveld/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/westerveld/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westerveld/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westerveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westerveld/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westerveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/isolatie/midden-drenthe/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/isolatie/de-wolden/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/isolatie/steenwijkerland/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/isolatie/weststellingwerf/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/isolatie/ooststellingwerf/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Westerveld",
+    "provincie": "Drenthe",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor isolatie in Westerveld nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 1110,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen - gemeente Westerveld",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR718315/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Meppel",
+        "url": "/isolatie/meppel/",
+        "afstand_km": 15.2
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/isolatie/ooststellingwerf/",
+        "afstand_km": 16.1
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/isolatie/de-wolden/",
+        "afstand_km": 16.1
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/isolatie/weststellingwerf/",
+        "afstand_km": 19.2
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/isolatie/hoogeveen/",
+        "afstand_km": 19.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen - gemeente Westerveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR718315/3"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

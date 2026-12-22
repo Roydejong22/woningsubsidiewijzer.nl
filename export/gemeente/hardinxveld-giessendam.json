@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hardinxveld-giessendam",
+  "url": "/gemeente/hardinxveld-giessendam/",
+  "meta_title": "Subsidie verduurzaming gemeente Hardinxveld-Giessendam (2026)",
+  "meta_description": "Subsidie van de gemeente Hardinxveld-Giessendam voor: monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Hardinxveld-Giessendam",
+      "url": "/gemeente/hardinxveld-giessendam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hardinxveld-giessendam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/gemeente/molenlanden/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/gemeente/sliedrecht/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/gemeente/altena/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/gemeente/gorinchem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hardinxveld-Giessendam",
+    "cbs_code": "GM0523",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hardinxveld-giessendam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hardinxveld-giessendam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hardinxveld-giessendam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hardinxveld-giessendam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hardinxveld-giessendam/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hardinxveld-giessendam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

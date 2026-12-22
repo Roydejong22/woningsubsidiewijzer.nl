@@ -1,0 +1,229 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wormerland",
+  "url": "/kozijnen-glas/wormerland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Wormerland (2026)",
+  "meta_description": "Subsidie tot € 1.800 voor kozijnen en glas via de gemeente Wormerland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Wormerland",
+      "url": "/kozijnen-glas/wormerland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wormerland",
+      "url": "/gemeente/wormerland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wormerland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wormerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/wormerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wormerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wormerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Purmerend",
+        "url": "/kozijnen-glas/purmerend/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/kozijnen-glas/zaanstad/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/kozijnen-glas/alkmaar/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/kozijnen-glas/oostzaan/"
+      },
+      {
+        "naam": "Landsmeer",
+        "url": "/kozijnen-glas/landsmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Wormerland",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wormerland heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 786,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR759753",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Wormerland 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U bezit en bewoont een grondgebonden woning in Wormerland; geen monument en niet in een VvE.",
+          "Uw woning heeft energielabel D t/m G, of geen label of label A t/m C met minstens twee slecht geïsoleerde bouwdelen (vloer/bodem, gevel, dak, ramen).",
+          "De WOZ-waarde (peildatum 1 januari 2022) is onder €496.000; dit geldt niet bij hoog risico op energiearmoede (energietoeslag 2023, bijstand of schuldsanering).",
+          "Het maximum van €1.800 geldt per huishouden; hoger is mogelijk bij energiearmoede (€10.000), in Wijdewormer/Neck (€3.000) of met biobased materiaal (€3.600, in Neck €4.800).",
+          "U vraagt digitaal aan via Woonwijzerwinkel, één keer per adres, en de maatregelen zijn uiterlijk 6 maanden na de aanvraag uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR759753/1",
+        "geldig_vanaf": "2026-04-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "De subsidiebijdrage bedraagt voor doelgroep 1 maximaal €1.800.- inclusief btw",
+          "deadline": "Aanvragen kunnen ingediend worden tot en met 31 december 2026."
+        },
+        "bedrag_tekst": "maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1587,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR657059",
+        "titel": "Verordening van de gemeenteraad van de gemeente Wormerland houdende regels omtrent het stimuleren van bewoners om kleine of grote energiebesparende en/of energie opwekkende maatregelen in huis te treffen (Verordening Reductie Energiegebruik Wormerland)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 70.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Wormerland.",
+          "U vraagt aan nadat de maatregel is uitgevoerd, met factuur en betaalbewijs.",
+          "De maatregel wordt direct uw eigendom (huur of lease telt niet).",
+          "U krijgt één keer per woning een voucher van maximaal € 70, en u moet minimaal € 70 hebben geïnvesteerd.",
+          "Materialen die vóór 1 september 2020 zijn gekocht komen niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 93310.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR657059/1",
+        "geldig_vanaf": "2021-04-29",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Het subsidiebedrag per woning bedraagt eenmalig maximaal € 70,-",
+          "maximum": "Het subsidiebedrag per woning bedraagt eenmalig maximaal € 70,-",
+          "subsidieplafond": "totaalbedrag beschikbaar van 93.310 euro"
+        },
+        "bedrag_tekst": "€ 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Wormerland 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR759753/1"
+      },
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Wormerland houdende regels omtrent het stimuleren van bewoners om kleine of grote energiebesparende en/of energie opwekkende maatregelen in huis te treffen (Verordening Reductie Energiegebruik Wormerland)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR657059/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

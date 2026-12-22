@@ -1,0 +1,202 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "twenterand",
+  "url": "/warmtepomp/twenterand/",
+  "meta_title": "Warmtepompsubsidie gemeente Twenterand (2026)",
+  "meta_description": "Subsidie tot € 7.500 voor warmtepomp via de gemeente Twenterand. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Twenterand",
+      "url": "/warmtepomp/twenterand/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Twenterand",
+      "url": "/gemeente/twenterand/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/twenterand/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/twenterand/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/twenterand/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/twenterand/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hellendoorn",
+        "url": "/warmtepomp/hellendoorn/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/warmtepomp/ommen/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/warmtepomp/tubbergen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/warmtepomp/hardenberg/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/warmtepomp/almelo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Twenterand",
+    "provincie": "Overijssel",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Twenterand heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1688,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756859",
+        "titel": "Verordening maatwerksubsidie energiearmoede Twenterand 2026 - 2027",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 7500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (hoofdverblijf) en bent eigenaar; huur- en nieuwbouwwoningen vallen erbuiten.",
+          "Het inkomen van uw huishouden is maximaal 150% van de bijstandsnorm en uw spaargeld is niet genoeg om zelf te investeren.",
+          "U vraagt vooraf aan met akkoord van het Meldpunt geldzorgen en een offerte; de subsidie gaat rechtstreeks naar de aannemer.",
+          "Het minimale subsidiebedrag is €250; het maximum van €7.500 geldt in totaal per woning en u krijgt maar één keer subsidie.",
+          "Bij dak- of spouwmuurisolatie moet u natuurvriendelijk isoleren; de werkzaamheden moeten uiterlijk 31 december 2027 klaar zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-11-30",
+        "subsidieplafond": 200000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756859/1",
+        "geldig_vanaf": "2026-02-13",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "100%",
+          "maximum": "maximaal €7.500,-",
+          "deadline": "uiterlijk 30 november 2027 subsidie aan",
+          "subsidieplafond": "2026: € 200.000;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening maatwerksubsidie energiearmoede Twenterand 2026 - 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756859/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

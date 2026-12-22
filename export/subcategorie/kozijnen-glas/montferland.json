@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "montferland",
+  "url": "/kozijnen-glas/montferland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Montferland (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Montferland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Montferland",
+      "url": "/kozijnen-glas/montferland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Montferland",
+      "url": "/gemeente/montferland/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/montferland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/montferland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/montferland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montferland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/montferland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zevenaar",
+        "url": "/kozijnen-glas/zevenaar/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/kozijnen-glas/doetinchem/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/kozijnen-glas/doesburg/"
+      },
+      {
+        "naam": "Duiven",
+        "url": "/kozijnen-glas/duiven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Montferland",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Montferland heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1065,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743655",
+        "titel": "Subsidieregeling Isolatie Subsidie Achterhoek (ISA) – Montferland 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Montferland (geen recreatiewoning) en de WOZ-waarde op 1 januari 2024 is niet hoger dan € 477.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D of lager, of minimaal 2 bouwdelen niet of slecht geïsoleerd.",
+          "Vraag aan via Energieloket Achterhoek met offerte of kostenindicatie; maatregelen van na 1 januari 2025 die op de ISDE-lijst staan, uiterlijk 31 december 2027 uitgevoerd.",
+          "Zelf isoleren mag, maar alleen gemaakte kosten zoals materiaal en gehuurd gereedschap worden vergoed, niet uw werkuren.",
+          "Per adres kunt u maar één keer subsidie krijgen uit deze regeling."
+        ],
+        "startdatum": "2025-09-01",
+        "deadline": "2027-09-30",
+        "subsidieplafond": 1055170.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743655/1",
+        "geldig_vanaf": "2025-09-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Een subsidie bedraagt maximaal € 2.000.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend vanaf 1 september 2025.",
+          "deadline": "De uiterste aanvraagdatum voor een aanvraag is 30 september 2027.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is vastgesteld op €1.055.170,-.",
+          "stapelen": "Voor dezelfde maatregel kan niet van meerdere gemeentelijke subsidieregelingen gebruik worden gemaakt."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1067,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757416",
+        "titel": "Isolatiesubsidie Laag Inkomen Achterhoek",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in gemeente Montferland; de woning is gebouwd vóór 2000.",
+          "Uw bruto jaarinkomen, samen met dat van een eventuele fiscale partner, is niet hoger dan modaal (voor aanvragen in 2026: €46.500; voor 2027 geldt het modale inkomen van 2026).",
+          "De maatregel is na 1 juli 2025 en vóór 31 december 2027 uitgevoerd, en na de voorlopige toekenning binnen 12 maanden.",
+          "Een bedrijf voert het werk uit, met materialen van de ISDE-meldcodelijst en volgens de regels voor Natuurvriendelijk Isoleren.",
+          "Het maximum van €5.000 geldt per woning voor alle maatregelen samen; op is op, daarna komt u op een wachtlijst."
+        ],
+        "startdatum": null,
+        "deadline": "2027-09-30",
+        "subsidieplafond": 236000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757416/1",
+        "geldig_vanaf": "2026-02-24",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag per woning is maximaal € 5.000,- inclusief btw.",
+          "deadline": "Een aanvrager kan tot en met 30 september 2027 een aanvraag doen.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieregeling is € 236.000,-.",
+          "stapelen": "De aanvrager mag voor dezelfde maatregel niet meerdere gemeentelijke subsidies aanvragen."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Isolatie Subsidie Achterhoek (ISA) – Montferland 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743655/1"
+      },
+      {
+        "titel": "Isolatiesubsidie Laag Inkomen Achterhoek",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757416/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

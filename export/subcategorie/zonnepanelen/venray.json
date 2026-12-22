@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "venray",
+  "url": "/zonnepanelen/venray/",
+  "meta_title": "Zonnepanelensubsidie gemeente Venray (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Venray: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Venray",
+      "url": "/zonnepanelen/venray/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Venray",
+      "url": "/gemeente/venray/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/venray/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/venray/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/venray/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/venray/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/venray/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/zonnepanelen/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/zonnepanelen/land-van-cuijk/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/zonnepanelen/bergen-li/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/zonnepanelen/gemert-bakel/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/zonnepanelen/deurne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Venray",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Venray nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 37.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 38.1
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 46.8
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 49.0
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 51.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

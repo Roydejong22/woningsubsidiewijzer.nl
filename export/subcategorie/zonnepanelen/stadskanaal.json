@@ -1,0 +1,180 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stadskanaal",
+  "url": "/zonnepanelen/stadskanaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Stadskanaal (2026)",
+  "meta_description": "Subsidie tot € 8.000 voor zonnepanelen via de gemeente Stadskanaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Stadskanaal",
+      "url": "/zonnepanelen/stadskanaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stadskanaal",
+      "url": "/gemeente/stadskanaal/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stadskanaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stadskanaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/stadskanaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stadskanaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stadskanaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Westerwolde",
+        "url": "/zonnepanelen/westerwolde/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/zonnepanelen/pekela/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Stadskanaal",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Stadskanaal heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 28,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR749504",
+        "titel": "Subsidieregeling energiebesparende maatregelen huishoudens met lage inkomens gemeente Stadskanaal 2026-2027",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U woont in Stadskanaal en bent eigenaar-bewoner van een koopwoning uit 1995 of ouder.",
+          "Uw inkomen is niet hoger dan 140% van de bijstandsnorm.",
+          "U vraagt aan vóórdat de maatregel wordt uitgevoerd en voegt een offerte toe.",
+          "U kunt maar één keer subsidie aanvragen voor uw woning, het maximum is €3.500 per woning.",
+          "De maatregel mag niet vóór 1 januari 2026 al zijn gerealiseerd en moet binnen 12 maanden na verlening klaar zijn."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": 600000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR749504/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "maximaal €3.500,00",
+          "deadline": "Aanvragen ingediend na 31 december 2027 worden niet in behandeling genomen.",
+          "subsidieplafond": "€ 600.000,00"
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 32,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR696570",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen gebiedsgerichte aanpak Maarsveld Stadskanaal 2023",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 8000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van, in de wijk Maarsveld in Stadskanaal.",
+          "Uw inkomen is maximaal de inkomensgrens voor passend toewijzen (in 2022: € 45.014).",
+          "U dient de aanvraag met een ondertekende offerte en een bespaarplan in bij de bespaarcoach, vóórdat de werkzaamheden beginnen.",
+          "De subsidie is maximaal 40% van de kosten inclusief btw, met een maximum van € 8.000 per adres.",
+          "Naast de maatregelen is er een vergoeding voor de 'onrendabele top' van maximaal € 2.500, alleen bij financiering met een sociaal krediet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 310000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR696570/2",
+        "geldig_vanaf": "2024-10-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 40% van de daadwerkelijk gemaakte kosten",
+          "maximum": "tot een maximum per adres van € 8.000",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op € 310.000,-."
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 8.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen huishoudens met lage inkomens gemeente Stadskanaal 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR749504/1"
+      },
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen gebiedsgerichte aanpak Maarsveld Stadskanaal 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR696570/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "westerwolde",
+  "url": "/zonnepanelen/westerwolde/",
+  "meta_title": "Zonnepanelensubsidie gemeente Westerwolde (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Westerwolde: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Westerwolde",
+      "url": "/zonnepanelen/westerwolde/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Westerwolde",
+      "url": "/gemeente/westerwolde/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/westerwolde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/westerwolde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/westerwolde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/westerwolde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/"
+      },
+      {
+        "naam": "Emmen",
+        "url": "/zonnepanelen/emmen/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/zonnepanelen/pekela/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Westerwolde",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Westerwolde nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/",
+        "afstand_km": 7.5
+      },
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/",
+        "afstand_km": 18.1
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 26.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

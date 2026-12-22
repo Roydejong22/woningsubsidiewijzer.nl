@@ -1,0 +1,271 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waadhoeke",
+  "url": "/isolatie/waadhoeke/",
+  "meta_title": "Isolatiesubsidie gemeente Waadhoeke (2026)",
+  "meta_description": "Subsidie tot € 3.000 voor isolatie via de gemeente Waadhoeke. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Waadhoeke",
+      "url": "/isolatie/waadhoeke/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waadhoeke",
+      "url": "/gemeente/waadhoeke/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waadhoeke/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waadhoeke/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waadhoeke/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waadhoeke/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waadhoeke/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/isolatie/sudwest-fryslan/"
+      },
+      {
+        "naam": "Harlingen",
+        "url": "/isolatie/harlingen/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/isolatie/noardeast-fryslan/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/isolatie/tytsjerksteradiel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Waadhoeke",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Waadhoeke heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1051,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR717953",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Waadhoeke",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U bent eigenaar, woont zelf in de woning (hoofdverblijf) en staat daar ingeschreven in de gemeente Waadhoeke.",
+          "De WOZ-waarde was op 1 januari 2022 niet hoger dan € 300.000.",
+          "Uw woning heeft energielabel D, E, F of G (of is vergelijkbaar), of minimaal twee slecht geïsoleerde bouwdelen.",
+          "De € 3.000 is het maximum voor alle maatregelen samen, één keer per woning. Ventilatie telt alleen mee samen met isolatie.",
+          "U kunt zelf isoleren of dit laten doen, ook al uitgevoerd werk vanaf 1 juni 2024 telt. Er gelden technische en natuurregels, en u moet facturen of aankoopbewijzen met foto's aanleveren."
+        ],
+        "startdatum": "2024-06-01",
+        "deadline": "2027-08-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717953/3",
+        "geldig_vanaf": "2026-05-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 3.000,- per aanvraag",
+          "startdatum": "in de periode van 1 juni 2024 tot en met 31 augustus 2027",
+          "deadline": "in de periode van 1 juni 2024 tot en met 31 augustus 2027",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Waadhoeke",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717953/3"
+      },
+      {
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

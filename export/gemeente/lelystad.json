@@ -1,0 +1,259 @@
+{
+  "paginatype": "gemeente",
+  "slug": "lelystad",
+  "url": "/gemeente/lelystad/",
+  "meta_title": "Subsidie verduurzaming gemeente Lelystad (2026)",
+  "meta_description": "Subsidie van de gemeente Lelystad voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    {
+      "naam": "Lelystad",
+      "url": "/gemeente/lelystad/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lelystad/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lelystad/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lelystad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lelystad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lelystad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dronten",
+        "url": "/gemeente/dronten/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/gemeente/zeewolde/"
+      },
+      {
+        "naam": "Almere",
+        "url": "/gemeente/almere/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/gemeente/enkhuizen/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/gemeente/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Lelystad",
+    "cbs_code": "GM0995",
+    "provincie": "Flevoland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/lelystad/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "80% van de kosten, maximaal € 2.000",
+          "100% van de kosten, maximaal € 1.000",
+          "50% van de kosten, maximaal € 15.000",
+          "maximaal € 36.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lelystad/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lelystad/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "80% van de kosten, maximaal € 2.000",
+          "maximaal € 36.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lelystad/",
+        "status": "alleen_provinciaal",
+        "status_tekst": "Alleen provinciale subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lelystad/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/lelystad/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1113,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1112,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 5,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR750157",
+        "titel": "Nadere regels Subsidie Thuisbatterij Provincie Flevoland",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, of huurder met schriftelijke toestemming van de verhuurder (ook voor meenemen bij verhuizing).",
+          "De subsidiabele kosten zijn minimaal € 3.000 exclusief btw.",
+          "De batterij heeft 5 tot 20 kWh opslagcapaciteit en u heeft zonnepanelen en levert stroom terug (of verwacht dat).",
+          "Factuur en betaalbewijs zijn niet van vóór 1 januari 2026.",
+          "Bij niet-plug & play batterijen is installatie door een gecertificeerd installateur verplicht; registratie op energieleveren.nl is verplicht."
+        ],
+        "startdatum": "2026-01-12",
+        "deadline": "2027-10-01",
+        "subsidieplafond": 1750000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR750157/2",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": "2027-10-30",
+        "citaten": {
+          "bedrag": "maximaal 25% van de subsidiabele kosten",
+          "maximum": "De subsidie bedraagt maximaal € 1.250.",
+          "startdatum": "van 12 januari 2026 tot en met 1 oktober 2027",
+          "deadline": "van 12 januari 2026 tot en met 1 oktober 2027",
+          "subsidieplafond": "12-01-2026 tot en met 31-12-2027 € 1.750.000"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "krimpenerwaard",
+  "url": "/thuisbatterij/krimpenerwaard/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Krimpenerwaard (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Krimpenerwaard: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Krimpenerwaard",
+      "url": "/thuisbatterij/krimpenerwaard/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Krimpenerwaard",
+      "url": "/gemeente/krimpenerwaard/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/krimpenerwaard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/krimpenerwaard/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/krimpenerwaard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/krimpenerwaard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/krimpenerwaard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Molenlanden",
+        "url": "/thuisbatterij/molenlanden/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/thuisbatterij/zuidplas/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/thuisbatterij/oudewater/"
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/thuisbatterij/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/thuisbatterij/gouda/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Krimpenerwaard",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Krimpenerwaard nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 38.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 39.3
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 64.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 72.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 73.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

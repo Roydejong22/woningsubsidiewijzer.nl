@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oude-ijsselstreek",
+  "url": "/thuisbatterij/oude-ijsselstreek/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Oude IJsselstreek (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Oude IJsselstreek: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Oude IJsselstreek",
+      "url": "/thuisbatterij/oude-ijsselstreek/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oude IJsselstreek",
+      "url": "/gemeente/oude-ijsselstreek/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oude-ijsselstreek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Aalten",
+        "url": "/thuisbatterij/aalten/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/thuisbatterij/montferland/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/thuisbatterij/oost-gelre/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/thuisbatterij/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Oude IJsselstreek",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Oude IJsselstreek nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 21.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 28.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 66.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 97.5
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 116.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

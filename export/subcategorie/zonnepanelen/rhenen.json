@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rhenen",
+  "url": "/zonnepanelen/rhenen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Rhenen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Rhenen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Rhenen",
+      "url": "/zonnepanelen/rhenen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rhenen",
+      "url": "/gemeente/rhenen/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rhenen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/rhenen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rhenen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rhenen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rhenen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/zonnepanelen/buren/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/zonnepanelen/wageningen/"
+      },
+      {
+        "naam": "Veenendaal",
+        "url": "/zonnepanelen/veenendaal/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/zonnepanelen/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/zonnepanelen/ede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Rhenen",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Rhenen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 7.4
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 12.3
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 14.5
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 20.7
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 22.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

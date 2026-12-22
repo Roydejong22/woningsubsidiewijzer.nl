@@ -1,0 +1,147 @@
+{
+  "paginatype": "gemeente",
+  "slug": "culemborg",
+  "url": "/gemeente/culemborg/",
+  "meta_title": "Subsidie verduurzaming gemeente Culemborg (2026)",
+  "meta_description": "Subsidie van de gemeente Culemborg voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Culemborg",
+      "url": "/gemeente/culemborg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/culemborg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/culemborg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/culemborg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/culemborg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/culemborg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/culemborg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Betuwe",
+        "url": "/gemeente/west-betuwe/"
+      },
+      {
+        "naam": "Houten",
+        "url": "/gemeente/houten/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/gemeente/vijfheerenlanden/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/gemeente/buren/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/gemeente/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Culemborg",
+    "cbs_code": "GM0216",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/culemborg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.000",
+          "maximaal € 500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/culemborg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/culemborg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/culemborg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/culemborg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/culemborg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

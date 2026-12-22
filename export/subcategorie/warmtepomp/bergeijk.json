@@ -1,0 +1,202 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bergeijk",
+  "url": "/warmtepomp/bergeijk/",
+  "meta_title": "Warmtepompsubsidie gemeente Bergeijk (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor warmtepomp via de gemeente Bergeijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Bergeijk",
+      "url": "/warmtepomp/bergeijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bergeijk",
+      "url": "/gemeente/bergeijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergeijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergeijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergeijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergeijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergeijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Valkenswaard",
+        "url": "/warmtepomp/valkenswaard/"
+      },
+      {
+        "naam": "Eersel",
+        "url": "/warmtepomp/eersel/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/warmtepomp/veldhoven/"
+      },
+      {
+        "naam": "Bladel",
+        "url": "/warmtepomp/bladel/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/warmtepomp/waalre/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Bergeijk",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bergeijk heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1705,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR754922",
+        "titel": "Subsidieverordening duurzame energiemaatregelen gemeente Bergeijk 2026-2027",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U bent (mede-)eigenaar van een bestaande woning in Bergeijk (gebouwd voor 1 juli 2018) of door een VvE gemachtigd; de maatregel moet door een erkend bedrijf zijn uitgevoerd en betaald vóór aanvraag.",
+          "Tarieven isolatie per m2: vloer €5,50, muur/gevel €4, dak €10, zolder/vliering €4; met biobased materiaal het dubbele en maximaal €1500. Glas per m2: HR++ €23, triple €50.",
+          "Warmtepomp en zonnepanelen: 25% van de factuur; de maatregel is uitgevoerd op of na 1 januari 2026 en u vraagt aan binnen 24 maanden na uitvoering.",
+          "Eigenaar-bewoners van een slecht geïsoleerde woning (WOZ-waarde onder €520.000, peiljaar 2024) kunnen de isolatie- en glassubsidie verdubbeld krijgen; bij een inkomen tot 140% van het sociaal minimum verdrievoudigd (niet voor warmtepomp en zonnepanelen).",
+          "Doe-het-zelvers met een slecht geïsoleerde woning kunnen subsidie krijgen voor alleen isolatiemateriaal; de subsidie is nooit hoger dan het factuurbedrag."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR754922/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt 25% van het factuurbedrag",
+          "maximum": "maximum van € 1000,- per installatie",
+          "startdatum": "vanaf 1 januari 2026"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening duurzame energiemaatregelen gemeente Bergeijk 2026-2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR754922/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

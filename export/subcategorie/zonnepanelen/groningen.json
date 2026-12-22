@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "groningen",
+  "url": "/zonnepanelen/groningen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Groningen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Groningen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Groningen",
+      "url": "/zonnepanelen/groningen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Groningen",
+      "url": "/gemeente/groningen/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/groningen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/groningen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/groningen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/groningen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/groningen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/zonnepanelen/midden-groningen/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/zonnepanelen/tynaarlo/"
+      },
+      {
+        "naam": "Het Hogeland",
+        "url": "/zonnepanelen/het-hogeland/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/zonnepanelen/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/zonnepanelen/westerkwartier/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Groningen",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Groningen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Nadere regels subsidies gemeente Groningen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR123111/117"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Veendam",
+        "url": "/zonnepanelen/veendam/",
+        "afstand_km": 22.6
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 26.1
+      },
+      {
+        "naam": "Oldambt",
+        "url": "/zonnepanelen/oldambt/",
+        "afstand_km": 29.2
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 34.7
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/",
+        "afstand_km": 35.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Nadere regels subsidies gemeente Groningen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR123111/117"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

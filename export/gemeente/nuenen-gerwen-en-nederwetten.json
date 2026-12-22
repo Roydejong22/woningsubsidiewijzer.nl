@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "nuenen-gerwen-en-nederwetten",
+  "url": "/gemeente/nuenen-gerwen-en-nederwetten/",
+  "meta_title": "Subsidie verduurzaming gemeente Nuenen, Gerwen en Nederwetten (2026)",
+  "meta_description": "Subsidie van de gemeente Nuenen, Gerwen en Nederwetten voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Nuenen, Gerwen en Nederwetten",
+      "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nuenen-gerwen-en-nederwetten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/gemeente/helmond/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/gemeente/son-en-breugel/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/gemeente/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Nuenen, Gerwen en Nederwetten",
+    "cbs_code": "GM0820",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/nuenen-gerwen-en-nederwetten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.750"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "70% van de kosten, maximaal € 1.750"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nuenen-gerwen-en-nederwetten/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/nuenen-gerwen-en-nederwetten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

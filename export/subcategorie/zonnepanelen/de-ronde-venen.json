@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-ronde-venen",
+  "url": "/zonnepanelen/de-ronde-venen/",
+  "meta_title": "Zonnepanelensubsidie gemeente De Ronde Venen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in De Ronde Venen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "De Ronde Venen",
+      "url": "/zonnepanelen/de-ronde-venen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Ronde Venen",
+      "url": "/gemeente/de-ronde-venen/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/de-ronde-venen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-ronde-venen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/de-ronde-venen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-ronde-venen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/de-ronde-venen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/zonnepanelen/stichtse-vecht/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/zonnepanelen/nieuwkoop/"
+      },
+      {
+        "naam": "Ouder-Amstel",
+        "url": "/zonnepanelen/ouder-amstel/"
+      },
+      {
+        "naam": "Amsterdam",
+        "url": "/zonnepanelen/amsterdam/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/zonnepanelen/uithoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "De Ronde Venen",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in De Ronde Venen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 11.4
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 26.9
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 27.1
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 27.4
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 28.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

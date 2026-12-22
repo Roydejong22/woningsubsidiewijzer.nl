@@ -1,0 +1,182 @@
+{
+  "paginatype": "gemeente",
+  "slug": "noardeast-fryslan",
+  "url": "/gemeente/noardeast-fryslan/",
+  "meta_title": "Subsidie verduurzaming gemeente Noardeast-Fryslân (2026)",
+  "meta_description": "Subsidie van de gemeente Noardeast-Fryslân voor: isolatie, kozijnen en glas, warmtepomp. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    {
+      "naam": "Noardeast-Fryslân",
+      "url": "/gemeente/noardeast-fryslan/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noardeast-fryslan/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noardeast-fryslan/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noardeast-fryslan/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noardeast-fryslan/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noardeast-fryslan/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noardeast-fryslan/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dantumadiel",
+        "url": "/gemeente/dantumadiel/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/gemeente/achtkarspelen/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/gemeente/westerkwartier/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/gemeente/leeuwarden/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/gemeente/waadhoeke/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Noardeast-Fryslân",
+    "cbs_code": "GM1970",
+    "provincie": "Fryslân",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/noardeast-fryslan/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.800",
+          "maximaal € 50.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noardeast-fryslan/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noardeast-fryslan/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 2.800",
+          "maximaal € 50.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noardeast-fryslan/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noardeast-fryslan/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/noardeast-fryslan/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

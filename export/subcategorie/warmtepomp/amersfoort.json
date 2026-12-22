@@ -1,0 +1,201 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "amersfoort",
+  "url": "/warmtepomp/amersfoort/",
+  "meta_title": "Warmtepompsubsidie gemeente Amersfoort (2026)",
+  "meta_description": "Subsidie voor warmtepomp via de gemeente Amersfoort. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Amersfoort",
+      "url": "/warmtepomp/amersfoort/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Amersfoort",
+      "url": "/gemeente/amersfoort/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/amersfoort/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/amersfoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/amersfoort/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/amersfoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leusden",
+        "url": "/warmtepomp/leusden/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/warmtepomp/soest/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/warmtepomp/nijkerk/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/warmtepomp/bunschoten/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/warmtepomp/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Amersfoort",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Amersfoort heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1334,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764504",
+        "titel": "Verordening Duurzaam Wonen Lening Amersfoort 2026",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 30000.0,
+        "voorwaarden": [
+          "Het is een lening, geen gift: persoonlijke lening 2,0% rente, hypothecaire lening 1,7% rente. Bij verzilverlening bepaalt SVn de rente.",
+          "Persoonlijke lening: €2.500 tot €30.000 (tot €50.000 bij aardgasvrij maken); hypothecaire lening en verzilverlening: €2.500 tot €50.000.",
+          "U bent eigenaar-bewoner of kleine verhuurder (maximaal 3 woningen) in Amersfoort. Huurders kunnen een persoonlijke lening aanvragen met toestemming van de verhuurder.",
+          "Bij een persoonlijke lening is de aanvrager jonger dan 76 jaar. Voor een verzilverlening geldt een minimumleeftijd van 10 jaar voor de AOW-leeftijd.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen. SVn toetst daarna uw financiën en kan de lening afwijzen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764504/1",
+        "geldig_vanaf": "2026-07-24",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "maximaal € 30.000",
+          "stapelen": "kan nooit meer bedragen dan de werkelijke kosten verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten."
+        },
+        "bedrag_tekst": "lening tot € 30.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Duurzaam Wonen Lening Amersfoort 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764504/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

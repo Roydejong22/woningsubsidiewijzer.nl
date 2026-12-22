@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "brunssum",
+  "url": "/thuisbatterij/brunssum/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Brunssum (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Brunssum: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Brunssum",
+      "url": "/thuisbatterij/brunssum/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Brunssum",
+      "url": "/gemeente/brunssum/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/brunssum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/brunssum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/brunssum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/brunssum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/brunssum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Beekdaelen",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/thuisbatterij/heerlen/"
+      },
+      {
+        "naam": "Landgraaf",
+        "url": "/thuisbatterij/landgraaf/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/thuisbatterij/kerkrade/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Brunssum",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Brunssum nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 12.0
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 12.7
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 120.3
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 134.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 151.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

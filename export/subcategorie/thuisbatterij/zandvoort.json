@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zandvoort",
+  "url": "/thuisbatterij/zandvoort/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Zandvoort (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Zandvoort: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Zandvoort",
+      "url": "/thuisbatterij/zandvoort/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zandvoort",
+      "url": "/gemeente/zandvoort/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zandvoort/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zandvoort/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zandvoort/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zandvoort/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zandvoort/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bloemendaal",
+        "url": "/thuisbatterij/bloemendaal/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/"
+      },
+      {
+        "naam": "Heemstede",
+        "url": "/thuisbatterij/heemstede/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/thuisbatterij/hillegom/"
+      },
+      {
+        "naam": "Haarlem",
+        "url": "/thuisbatterij/haarlem/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Zandvoort",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Zandvoort nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 10.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 32.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 39.7
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 49.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 77.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,143 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "simpelveld",
+  "url": "/zonnepanelen/simpelveld/",
+  "meta_title": "Zonnepanelensubsidie gemeente Simpelveld (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de gemeente Simpelveld. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Simpelveld",
+      "url": "/zonnepanelen/simpelveld/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Simpelveld",
+      "url": "/gemeente/simpelveld/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/simpelveld/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/simpelveld/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/simpelveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/simpelveld/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/simpelveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerlen",
+        "url": "/zonnepanelen/heerlen/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/zonnepanelen/gulpen-wittem/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/zonnepanelen/voerendaal/"
+      },
+      {
+        "naam": "Vaals",
+        "url": "/zonnepanelen/vaals/"
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/zonnepanelen/kerkrade/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Simpelveld",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Simpelveld heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1616,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR752931",
+        "titel": "Verordening 2e tranche Duurzaamheidslening Simpelveld",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "U vraagt een lening aan voor een bestaand gebouw dat u in eigendom heeft in Simpelveld.",
+          "U begint pas met de werkzaamheden nadat u de aanvraag heeft ingediend.",
+          "De aanvraag gaat over minimaal € 1.000,- en u voegt offertes toe die niet ouder zijn dan zes maanden.",
+          "De maximale looptijd is 15 jaar met een vaste rente. Het maximum van € 35.000,- geldt per adres; een VvE kan maximaal € 50.000,- lenen.",
+          "Aanvragen worden behandeld in volgorde van ontvangst, zolang het budget niet op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 500000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752931/1",
+        "geldig_vanaf": "2025-12-24",
+        "geldig_tot": "2028-12-23",
+        "citaten": {
+          "maximum": "De hoofdsom bedraagt maximaal € 35.000,- per adres.",
+          "subsidieplafond": "bedraagt maximaal € 500.000,-",
+          "stapelen": "Indien voor de duurzaamheidsmaatregelen subsidie uit enige andere regeling wordt ontvangen, dan wordt voor dat deel van de kosten geen lening verstrekt."
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening 2e tranche Duurzaamheidslening Simpelveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752931/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "maasgouw",
+  "url": "/zonnepanelen/maasgouw/",
+  "meta_title": "Zonnepanelensubsidie gemeente Maasgouw (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Maasgouw: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Maasgouw",
+      "url": "/zonnepanelen/maasgouw/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Maasgouw",
+      "url": "/gemeente/maasgouw/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/maasgouw/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/maasgouw/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/maasgouw/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/maasgouw/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/maasgouw/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Leudal",
+        "url": "/zonnepanelen/leudal/"
+      },
+      {
+        "naam": "Echt-Susteren",
+        "url": "/zonnepanelen/echt-susteren/"
+      },
+      {
+        "naam": "Roermond",
+        "url": "/zonnepanelen/roermond/"
+      },
+      {
+        "naam": "Roerdalen",
+        "url": "/zonnepanelen/roerdalen/"
+      },
+      {
+        "naam": "Weert",
+        "url": "/zonnepanelen/weert/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Maasgouw",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Maasgouw nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 26.2
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 37.7
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 41.3
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 50.7
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 74.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

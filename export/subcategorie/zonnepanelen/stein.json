@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stein",
+  "url": "/zonnepanelen/stein/",
+  "meta_title": "Zonnepanelensubsidie gemeente Stein (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Stein: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Stein",
+      "url": "/zonnepanelen/stein/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stein",
+      "url": "/gemeente/stein/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stein/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stein/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/stein/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stein/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stein/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/zonnepanelen/sittard-geleen/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/zonnepanelen/meerssen/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/zonnepanelen/beekdaelen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Stein",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Stein nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 5.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 22.1
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 48.2
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 58.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 94.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

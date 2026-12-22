@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "waalwijk",
+  "url": "/kozijnen-glas/waalwijk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Waalwijk (2026)",
+  "meta_description": "Subsidie tot € 1.200 voor kozijnen en glas via de gemeente Waalwijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Waalwijk",
+      "url": "/kozijnen-glas/waalwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Waalwijk",
+      "url": "/gemeente/waalwijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waalwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waalwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waalwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waalwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waalwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Altena",
+        "url": "/kozijnen-glas/altena/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/kozijnen-glas/loon-op-zand/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/kozijnen-glas/heusden/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/kozijnen-glas/dongen/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/kozijnen-glas/geertruidenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Waalwijk",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Waalwijk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 778,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746133",
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Waalwijk",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1200.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Waalwijk. De WOZ-waarde (2024) is lager dan €461.000, of u kreeg eerder energietoeslag op dit adres.",
+          "Uw woning is gebouwd vóór 1993 met minstens twee slecht geïsoleerde delen, of heeft energielabel D, E, F of G.",
+          "Maximum bij WOZ onder €300.000 of na energietoeslag, met aannemer: €1.600 (één maatregel) of €2.500 (meerdere). WOZ €300.000-€461.000: €1.200 of €1.800.",
+          "Doet u het zelf of met een aannemer zonder KvK-inschrijving, dan krijgt u maximaal €1.000, alleen voor isolatiemateriaal.",
+          "De werkzaamheden zijn begonnen na 1 januari 2023. Er gelden eisen voor isolatiewaarde en oppervlakte, en u krijgt nooit meer dan uw kosten."
+        ],
+        "startdatum": "2025-11-01",
+        "deadline": "2028-12-31",
+        "subsidieplafond": 5261044.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746133/1",
+        "geldig_vanaf": "2025-11-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Doelgroep B: €1.200,- bij één maatregel en €1.800,- bij meerdere, inclusief BTW.",
+          "startdatum": "Deze regeling treedt in werking op 1 november 2025",
+          "deadline": "Subsidieaanvragen kunnen worden ingediend tot en met 31 december 2028, of totdat het subsidieplafond is bereikt, indien dit eerder het geval is.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 5.261.044, verdeeld over doelgroepen:"
+        },
+        "bedrag_tekst": "maximaal € 1.200",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie gemeente Waalwijk",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746133/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

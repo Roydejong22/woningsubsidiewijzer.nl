@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "steenbergen",
+  "url": "/gemeente/steenbergen/",
+  "meta_title": "Subsidie verduurzaming gemeente Steenbergen (2026)",
+  "meta_description": "Geen gemeentesubsidie gevonden in Steenbergen. Bekijk de provinciale en landelijke regelingen voor uw woning.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Steenbergen",
+      "url": "/gemeente/steenbergen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/steenbergen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/steenbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenbergen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/steenbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tholen",
+        "url": "/gemeente/tholen/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/gemeente/bergen-op-zoom/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/gemeente/halderberge/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/gemeente/moerdijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Steenbergen",
+    "cbs_code": "GM0851",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/steenbergen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/steenbergen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenbergen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenbergen/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenbergen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/steenbergen/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lochem",
+  "url": "/zonnepanelen/lochem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Lochem (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Lochem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Lochem",
+      "url": "/zonnepanelen/lochem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lochem",
+      "url": "/gemeente/lochem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lochem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lochem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lochem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lochem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/zonnepanelen/berkelland/"
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/zonnepanelen/voorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Lochem",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Lochem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "SUBSIDIEREGELING STERK MAKEN VOOR ZON OP DAK",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR692497/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 9.1
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 12.5
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 13.8
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 15.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 22.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "SUBSIDIEREGELING STERK MAKEN VOOR ZON OP DAK",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR692497/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

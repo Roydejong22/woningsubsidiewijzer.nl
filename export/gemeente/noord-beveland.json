@@ -1,0 +1,145 @@
+{
+  "paginatype": "gemeente",
+  "slug": "noord-beveland",
+  "url": "/gemeente/noord-beveland/",
+  "meta_title": "Subsidie verduurzaming gemeente Noord-Beveland (2026)",
+  "meta_description": "Subsidie van de gemeente Noord-Beveland voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Noord-Beveland",
+      "url": "/gemeente/noord-beveland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noord-beveland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noord-beveland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noord-beveland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noord-beveland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noord-beveland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noord-beveland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goes",
+        "url": "/gemeente/goes/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/gemeente/veere/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/gemeente/middelburg/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/gemeente/schouwen-duiveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Noord-Beveland",
+    "cbs_code": "GM1695",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/noord-beveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.050"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noord-beveland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noord-beveland/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.050",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noord-beveland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noord-beveland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/noord-beveland/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

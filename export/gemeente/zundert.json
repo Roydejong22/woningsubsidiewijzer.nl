@@ -1,0 +1,142 @@
+{
+  "paginatype": "gemeente",
+  "slug": "zundert",
+  "url": "/gemeente/zundert/",
+  "meta_title": "Subsidie verduurzaming gemeente Zundert (2026)",
+  "meta_description": "Subsidie van de gemeente Zundert voor: monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Zundert",
+      "url": "/gemeente/zundert/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zundert/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zundert/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zundert/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zundert/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zundert/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zundert/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rucphen",
+        "url": "/gemeente/rucphen/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/gemeente/breda/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/gemeente/etten-leur/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/gemeente/halderberge/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Zundert",
+    "cbs_code": "GM0879",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/zundert/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zundert/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zundert/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zundert/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zundert/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/zundert/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

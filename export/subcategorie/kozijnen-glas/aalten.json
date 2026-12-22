@@ -1,0 +1,273 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "aalten",
+  "url": "/kozijnen-glas/aalten/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Aalten (2026)",
+  "meta_description": "Subsidie tot € 5.000 voor kozijnen en glas via de gemeente Aalten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Aalten",
+      "url": "/kozijnen-glas/aalten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Aalten",
+      "url": "/gemeente/aalten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/aalten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/aalten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/aalten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aalten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aalten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Winterswijk",
+        "url": "/kozijnen-glas/winterswijk/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/kozijnen-glas/oost-gelre/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/kozijnen-glas/doetinchem/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/kozijnen-glas/berkelland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Aalten",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Aalten heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 170,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR743621",
+        "titel": "Subsidieregeling Isolatie Subsidie Achterhoek - Aalten 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in de gemeente Aalten en bent eigenaar.",
+          "Uw woning is slecht geïsoleerd: energielabel D of lager, of minstens 2 bouwdelen zijn niet of slecht geïsoleerd.",
+          "De WOZ-waarde van uw woning is niet hoger dan € 477.000 (peildatum 1 januari 2024).",
+          "De maatregelen zijn na 1 januari 2025 uitgevoerd en de materialen staan op de ISDE-maatregelenlijst.",
+          "Per adres wordt maar één keer subsidie verleend; aanvragen via het portaal van Energieloket Achterhoek."
+        ],
+        "startdatum": "2025-09-01",
+        "deadline": "2028-09-30",
+        "subsidieplafond": 1400000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR743621/1",
+        "geldig_vanaf": "2025-09-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "Een subsidie bedraagt maximaal € 2.000.",
+          "startdatum": "Subsidieaanvragen kunnen worden ingediend vanaf 1 september 2025",
+          "deadline": "De uiterste aanvraagdatum voor een aanvraag is 30 september 2028.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling is vastgesteld op € 1.400.000.",
+          "stapelen": "Voor dezelfde maatregel kan niet van meerdere gemeentelijke subsidieregelingen gebruik worden gemaakt."
+        },
+        "bedrag_tekst": "maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 172,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR757794",
+        "titel": "Subsidieregeling Isolatiesubsidie laag inkomen Achterhoek - Aalten",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in de gemeente Aalten, gebouwd vóór 2000.",
+          "Uw gezamenlijk inkomen is niet meer dan € 46.500,-.",
+          "De maatregel is uitgevoerd na 1 juli 2025 en vóór 31 december 2027, met materialen van de ISDE-meldcodelijst.",
+          "U vraagt vooraf aan via het portaal van Energieloket Achterhoek en heeft na de voorlopige beschikking 12 maanden om te laten uitvoeren.",
+          "Per maatregel kunt u maar één keer subsidie per woning aanvragen."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 121000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR757794/1",
+        "geldig_vanaf": "2026-03-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag per woning is maximaal € 5.000,- inclusief btw.",
+          "deadline": "Een aanvrager kan tot en met 31 december 2026 een aanvraag doen.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieregeling is € 121.000,-.",
+          "stapelen": "De aanvrager mag voor dezelfde maatregel niet meerdere gemeentelijke subsidies aanvragen."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1223,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR362860",
+        "titel": "Subsidieverordening Achterhoek bespaart 2014 II",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U woont zelf in de koopwoning in de gemeente Aalten en de woning heeft een woonbestemming.",
+          "De subsidie is 1/3 van de gemaakte en betaalde kosten; voor het maximum van € 500,- moet u minimaal € 1.500,- investeren.",
+          "Dakisolatie en vloerisolatie moeten een Rd-waarde van minimaal 2,5 m2 K/W hebben; HR++-glas moet bestaand glas vervangen.",
+          "Bij een burenactie (aanvragen ondertekend door minimaal zes eigenaar-bewoners uit Aalten) is het maximum € 750,- per woning.",
+          "Maatregelen moeten tussen 1 januari 2013 en 1 december 2015 zijn uitgevoerd (factuurdatum); kosten van vóór 1 januari 2013 tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": "2015-11-01",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR362860/1",
+        "geldig_vanaf": "2015-03-25",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 500,-",
+          "deadline": "De uiterste aanvraagdatum voor subsidie is 1 november 2015.",
+          "subsidieplafond": "€ 300.000,-"
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Isolatie Subsidie Achterhoek - Aalten 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR743621/1"
+      },
+      {
+        "titel": "Subsidieregeling Isolatiesubsidie laag inkomen Achterhoek - Aalten",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR757794/1"
+      },
+      {
+        "titel": "Subsidieverordening Achterhoek bespaart 2014 II",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR362860/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

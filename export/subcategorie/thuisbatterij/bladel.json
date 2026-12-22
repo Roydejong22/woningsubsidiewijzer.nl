@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bladel",
+  "url": "/thuisbatterij/bladel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bladel (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Bladel. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bladel",
+      "url": "/thuisbatterij/bladel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bladel",
+      "url": "/gemeente/bladel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bladel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bladel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bladel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bladel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bladel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eersel",
+        "url": "/thuisbatterij/eersel/"
+      },
+      {
+        "naam": "Reusel-De Mierden",
+        "url": "/thuisbatterij/reusel-de-mierden/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/thuisbatterij/bergeijk/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/thuisbatterij/veldhoven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bladel",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Bladel.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 63.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 80.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 95.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 95.6
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 99.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

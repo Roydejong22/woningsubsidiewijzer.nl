@@ -1,0 +1,334 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "smallingerland",
+  "url": "/isolatie/smallingerland/",
+  "meta_title": "Isolatiesubsidie gemeente Smallingerland (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor isolatie via de gemeente Smallingerland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Smallingerland",
+      "url": "/isolatie/smallingerland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Smallingerland",
+      "url": "/gemeente/smallingerland/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/smallingerland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/smallingerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/smallingerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/smallingerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/smallingerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Opsterland",
+        "url": "/isolatie/opsterland/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/isolatie/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/isolatie/leeuwarden/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/isolatie/achtkarspelen/"
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/isolatie/heerenveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Smallingerland",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Smallingerland heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 67,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR720733",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Smallingerland",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning (ingeschreven in Smallingerland als hoofdverblijf).",
+          "De WOZ-waarde van de woning is niet hoger dan € 429.300 (peildatum 1 januari 2022).",
+          "De woning heeft energielabel D, E, F of G, of minimaal twee slecht geïsoleerde bouwdelen.",
+          "De maatregelen voldoen aan de ISDE-isolatiecriteria; doe-het-zelf mag, zonder minimale oppervlakte- en isolatiewaarde-eisen.",
+          "Ventilatie wordt alleen vergoed in combinatie met minimaal één isolatiemaatregel; werkzaamheden niet vóór 1 juni 2024 uitgevoerd."
+        ],
+        "startdatum": "2024-06-01",
+        "deadline": "2027-08-31",
+        "subsidieplafond": 4576000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR720733/2",
+        "geldig_vanaf": "2025-04-11",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van €2000 per aanvraag",
+          "startdatum": "in de periode van 1 juni 2024 tot en met 31 augustus 2027",
+          "deadline": "in de periode van 1 juni 2024 tot en met 31 augustus 2027",
+          "subsidieplafond": "bedraagt € 4.576.000.",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [
+      {
+        "id": 68,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735929",
+        "titel": "Beleidsregels subsidie woningisolatie huizenbezitters laag inkomen gemeente Smallingerland",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Smallingerland en woont er zelf (hoofdverblijf).",
+          "U heeft een laag inkomen (tot en met 120% van het sociaal minimum, peiljaar 2023) of heeft de Energietoeslag 2023 ontvangen.",
+          "U dient de aanvraag in bij het Duurzaam Bouwloket, met een inkomensverklaring van de Belastingdienst (peiljaar 2023).",
+          "U heeft voor deze maatregel nog geen andere subsidie ontvangen; doe-het-zelf wordt geweigerd.",
+          "Werkzaamheden moeten binnen 12 maanden na verlening en uiterlijk 31 december 2026 klaar zijn."
+        ],
+        "startdatum": "2025-03-01",
+        "deadline": "2026-08-31",
+        "subsidieplafond": 1120000.0,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735929/1",
+        "geldig_vanaf": "2025-02-25",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 4.000,00 per aanvraag",
+          "startdatum": "in de periode van 1 maart 2025 tot en met 31 augustus 2026",
+          "deadline": "in de periode van 1 maart 2025 tot en met 31 augustus 2026",
+          "subsidieplafond": "€ 1.120.000,00",
+          "stapelen": "heeft niet eerder subsidie ontvangen voor de betreffende maatregel vanuit deze regeling of een andere overheidsregeling;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Transitievisie warmte gemeente Smallingerland",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR672717/1"
+      },
+      {
+        "titel": "Warmteprogramma Smallingerland",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR759120/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Smallingerland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR720733/2"
+      },
+      {
+        "titel": "Beleidsregels subsidie woningisolatie huizenbezitters laag inkomen gemeente Smallingerland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735929/1"
+      },
+      {
+        "titel": "Transitievisie warmte gemeente Smallingerland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR672717/1"
+      },
+      {
+        "titel": "Warmteprogramma Smallingerland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR759120/1"
+      },
+      {
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

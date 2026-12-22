@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "buren",
+  "url": "/thuisbatterij/buren/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Buren (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Buren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Buren",
+      "url": "/thuisbatterij/buren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Buren",
+      "url": "/gemeente/buren/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/buren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/buren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/buren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/buren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/buren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/thuisbatterij/neder-betuwe/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/thuisbatterij/west-betuwe/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/thuisbatterij/tiel/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/thuisbatterij/wijk-bij-duurstede/"
+      },
+      {
+        "naam": "Rhenen",
+        "url": "/thuisbatterij/rhenen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Buren",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Buren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 38.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 42.9
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 51.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 61.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 73.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

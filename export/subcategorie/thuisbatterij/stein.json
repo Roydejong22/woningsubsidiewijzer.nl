@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "stein",
+  "url": "/thuisbatterij/stein/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Stein (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Stein: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Stein",
+      "url": "/thuisbatterij/stein/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Stein",
+      "url": "/gemeente/stein/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/stein/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/stein/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/stein/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/stein/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/stein/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sittard-Geleen",
+        "url": "/thuisbatterij/sittard-geleen/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/thuisbatterij/meerssen/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Stein",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Stein nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 5.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 22.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 119.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 133.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 146.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,204 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "neder-betuwe",
+  "url": "/warmtepomp/neder-betuwe/",
+  "meta_title": "Warmtepompsubsidie gemeente Neder-Betuwe (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor warmtepomp via de gemeente Neder-Betuwe. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Neder-Betuwe",
+      "url": "/warmtepomp/neder-betuwe/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Neder-Betuwe",
+      "url": "/gemeente/neder-betuwe/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/neder-betuwe/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/neder-betuwe/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/neder-betuwe/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/neder-betuwe/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/neder-betuwe/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Buren",
+        "url": "/warmtepomp/buren/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/warmtepomp/overbetuwe/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/warmtepomp/druten/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/warmtepomp/tiel/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/warmtepomp/wageningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Neder-Betuwe",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Neder-Betuwe heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 957,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR741396",
+        "titel": "Nadere subsidieregel voor de verduurzaming van koopwoningen in de gemeente Neder-Betuwe",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bent eigenaar van een koopwoning in Neder-Betuwe (ook particuliere verhuurders en VvE's); huurders komen niet in aanmerking.",
+          "In totaal krijgt u per woning maximaal €1.500 bij een WOZ-waarde onder €429.300 (peildatum 1 januari 2022), en maximaal €750 daarboven.",
+          "U voert de maatregelen eerst uit en vraagt daarna aan via het woningdossier, met facturen en foto's (VvE's via Energie Samen Rivierenland).",
+          "De maatregelen voldoen aan de ISDE-eisen (VvE: SVVE); zelf doen mag, als u dit kunt aantonen.",
+          "Voor zonnepanelen geldt een minimale investering van €2.500."
+        ],
+        "startdatum": null,
+        "deadline": "2029-12-31",
+        "subsidieplafond": 2000000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR741396/2",
+        "geldig_vanaf": "2026-04-18",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Voor woningen met een WOZ-waarde van < €429.300 kan een subsidie tot €1.500,- worden aangevraagd.",
+          "deadline": "Subsidie is beschikbaar tot en met 31 december 2029 of tot het moment dat het beschikbare Subsidieplafond is bereikt.",
+          "subsidieplafond": "Voor deze Nadere regel geldt een Subsidieplafond van €2.000.000 (zegge: twee miljoen euro).",
+          "stapelen": "De subsidie is stapelbaar met andere regelingen, zoals het ISDE en Nationaal Isolatieprogramma (NIP)."
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere subsidieregel voor de verduurzaming van koopwoningen in de gemeente Neder-Betuwe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR741396/2"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,280 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "emmen",
+  "url": "/monument/emmen/",
+  "meta_title": "Monumentensubsidie gemeente Emmen (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor monument via de gemeente Emmen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Emmen",
+      "url": "/monument/emmen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Emmen",
+      "url": "/gemeente/emmen/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/emmen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/emmen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/emmen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/emmen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/emmen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Coevorden",
+        "url": "/monument/coevorden/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/monument/borger-odoorn/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/monument/westerwolde/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/monument/stadskanaal/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/monument/hoogeveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Emmen",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Emmen heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 97,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR717170",
+        "titel": "Subsidieregeling gemeentelijke monumenten van Gemeente Emmen",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "Uw woning is een gemeentelijk monument in de gemeente Emmen en staat op de gemeentelijke monumentenlijst.",
+          "U vraagt de subsidie zelf aan als eigenaar.",
+          "Een erkend bedrijf voert de werkzaamheden uit, uiterlijk 18 maanden na de subsidiebeschikking.",
+          "De subsidiabele kosten zijn minimaal € 1000,- (minimum subsidie € 1000,-) en u kunt één keer per vijf jaar aanvragen.",
+          "U kunt aanvragen vóór of binnen zes maanden na de werkzaamheden, tot en met september van elk jaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 40000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR717170/2",
+        "geldig_vanaf": "2026-07-14",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 40% van de subsidiabele kosten",
+          "maximum": "met een maximum van € 4000,-",
+          "subsidieplafond": "Het subsidieplafond van €40.000,- voor het subsidiëren van de gemeentelijke monumenten per kalenderjaar"
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 8,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR729407",
+        "titel": "Subsidieregeling restauratie en herbestemming monumenten in Drenthe 2025-2028",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar van een rijks-, provinciaal of gemeentelijk monument in Drenthe en de werkzaamheden zijn nog niet begonnen bij aanvraag (tenzij schriftelijk toestemming).",
+          "De subsidie is 60% van het maximumbedrag; bij uitvoering door een ERM-gecertificeerd bedrijf of een bedrijf uit het Register Kennis & Kunde wordt dit aangevuld tot 100%.",
+          "Maximum voor overige monumenten (zoals particuliere woningen) bij restauratie, al dan niet met verduurzaming: €50.000 (rijksmonument), €30.000 (provinciaal) en €20.000 (gemeentelijk); voor restauratie met herbestemming geldt voor deze groep 0.",
+          "U levert een inspectierapport van Monumentenwacht Drenthe (maximaal 2 jaar oud) en een bouwplan met begroting aan.",
+          "Voor dezelfde monumentnummer krijgt u niet opnieuw subsidie binnen vier kalenderjaren; energieopwekking (zoals zonnepanelen) valt niet onder de subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729407/2",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "deadline": "van 15 oktober tot en met 31 december 2027"
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling gemeentelijke monumenten van Gemeente Emmen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR717170/2"
+      },
+      {
+        "titel": "Subsidieregeling restauratie en herbestemming monumenten in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729407/2"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

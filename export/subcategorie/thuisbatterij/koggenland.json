@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "koggenland",
+  "url": "/thuisbatterij/koggenland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Koggenland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Koggenland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Koggenland",
+      "url": "/thuisbatterij/koggenland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Koggenland",
+      "url": "/gemeente/koggenland/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/koggenland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/koggenland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/koggenland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/koggenland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/koggenland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/"
+      },
+      {
+        "naam": "Edam-Volendam",
+        "url": "/thuisbatterij/edam-volendam/"
+      },
+      {
+        "naam": "Hoorn",
+        "url": "/thuisbatterij/hoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Koggenland",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Koggenland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 10.9
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 20.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 47.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 52.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 63.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "den-helder",
+  "url": "/thuisbatterij/den-helder/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Den Helder (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Den Helder: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Den Helder",
+      "url": "/thuisbatterij/den-helder/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Den Helder",
+      "url": "/gemeente/den-helder/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/den-helder/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/den-helder/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/den-helder/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/den-helder/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/den-helder/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hollands Kroon",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Texel",
+        "url": "/thuisbatterij/texel/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Den Helder",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Den Helder nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 15.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 35.9
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 74.9
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 80.7
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 86.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

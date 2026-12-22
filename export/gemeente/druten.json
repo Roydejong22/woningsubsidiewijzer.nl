@@ -1,0 +1,153 @@
+{
+  "paginatype": "gemeente",
+  "slug": "druten",
+  "url": "/gemeente/druten/",
+  "meta_title": "Subsidie verduurzaming gemeente Druten (2026)",
+  "meta_description": "Subsidie van de gemeente Druten voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Druten",
+      "url": "/gemeente/druten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/druten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/druten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/druten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/druten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/druten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/druten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "West Maas en Waal",
+        "url": "/gemeente/west-maas-en-waal/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/gemeente/neder-betuwe/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/gemeente/wijchen/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/gemeente/beuningen/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/gemeente/wageningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Druten",
+    "cbs_code": "GM0225",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/druten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.600",
+          "100% van de kosten, maximaal € 4.000",
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/druten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/druten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 4.000",
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/druten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/druten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 35.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/druten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "25% van de kosten, maximaal € 8.690"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

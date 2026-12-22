@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "peel-en-maas",
+  "url": "/thuisbatterij/peel-en-maas/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Peel en Maas (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Peel en Maas: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Peel en Maas",
+      "url": "/thuisbatterij/peel-en-maas/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Peel en Maas",
+      "url": "/gemeente/peel-en-maas/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/peel-en-maas/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/peel-en-maas/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/peel-en-maas/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/peel-en-maas/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/peel-en-maas/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Venlo",
+        "url": "/thuisbatterij/venlo/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/thuisbatterij/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Beesel",
+        "url": "/thuisbatterij/beesel/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/thuisbatterij/deurne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Peel en Maas",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Peel en Maas nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 46.9
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 56.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 76.7
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 90.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 108.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

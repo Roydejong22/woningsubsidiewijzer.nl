@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "best",
+  "url": "/zonnepanelen/best/",
+  "meta_title": "Zonnepanelensubsidie gemeente Best (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Best: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Best",
+      "url": "/zonnepanelen/best/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Best",
+      "url": "/gemeente/best/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/best/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/best/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/best/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/best/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/best/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oirschot",
+        "url": "/zonnepanelen/oirschot/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/zonnepanelen/son-en-breugel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/zonnepanelen/eindhoven/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/zonnepanelen/boxtel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/zonnepanelen/meierijstad/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Best",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Best nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 19.2
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 23.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 39.7
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 42.8
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 46.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

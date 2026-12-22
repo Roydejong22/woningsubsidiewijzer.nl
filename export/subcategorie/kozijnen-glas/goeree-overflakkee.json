@@ -1,0 +1,228 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "goeree-overflakkee",
+  "url": "/kozijnen-glas/goeree-overflakkee/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Goeree-Overflakkee (2026)",
+  "meta_description": "Subsidie tot € 1.600 voor kozijnen en glas via de gemeente Goeree-Overflakkee. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Goeree-Overflakkee",
+      "url": "/kozijnen-glas/goeree-overflakkee/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Goeree-Overflakkee",
+      "url": "/gemeente/goeree-overflakkee/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/goeree-overflakkee/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goeree-overflakkee/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/goeree-overflakkee/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goeree-overflakkee/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/goeree-overflakkee/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Moerdijk",
+        "url": "/kozijnen-glas/moerdijk/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/kozijnen-glas/schouwen-duiveland/"
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/kozijnen-glas/voorne-aan-zee/"
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/kozijnen-glas/nissewaard/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/kozijnen-glas/tholen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Goeree-Overflakkee",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Goeree-Overflakkee heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1032,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR747808",
+        "titel": "Tijdelijke subsidieregeling isolatiemaatregelen slechte energielabels voor doe-het-zelvers Goeree-Overflakkee",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1600.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning, de WOZ-waarde is maximaal € 424.000 en de woning heeft energielabel D, E, F of G of is slecht geïsoleerd.",
+          "U voert het werk zelf uit (niet door een bouwbedrijf), alleen aan de binnenkant van de woning en volgens de regels voor natuurvriendelijk isoleren. Spouwmuur- en buitenisolatie tellen niet mee.",
+          "U krijgt uw kosten vergoed tot € 1.600 in totaal per woning, voor alle maatregelen samen. Dit kan eenmalig per adres.",
+          "Het maximum is € 4.000 als u een energietoeslag (2023), het voordeel-busabonnement voor minima of het Kindpakket (2025-2028) kunt aantonen.",
+          "U vraagt aan met facturen of kassabonnen van het materiaal. Kosten van vóór 1 januari 2023 of werk dat eerder is begonnen tellen niet."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 1200000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR747808/1",
+        "geldig_vanaf": "2025-11-26",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maar bedraagt maximaal € 1.600,-.",
+          "subsidieplafond": "Het subsidieplafond bedraagt in totaal € 1.200.000,- voor de periode 1 januari 2023 tot en met 31 december 2028."
+        },
+        "bedrag_tekst": "maximaal € 1.600",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1034,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR718132",
+        "titel": "Tijdelijke subsidieregeling isolatiemaatregelen slechte energielabels Goeree-Overflakkee",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1600.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning op Goeree-Overflakkee, met een WOZ-waarde (vorig jaar) van maximaal € 424.000.",
+          "Uw woning heeft energielabel D, E, F of G, of is op minimaal twee onderdelen niet of slecht geïsoleerd.",
+          "Isolatie moet worden uitgevoerd door een bedrijf met het certificaat ‘Natuurvriendelijk Isoleren’; zelf doen telt niet.",
+          "De vergoeding is gelijk aan uw kosten tot € 1.600, of tot € 4.000 met bewijs van energietoeslag, voordeel-busabonnement of Kindpakket.",
+          "U kunt voor uw adres maar één keer subsidie krijgen en vraagt aan met een offerte of factuur."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2358400.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR718132/3",
+        "geldig_vanaf": "2025-11-26",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maar ten hoogste € 1.600,-",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 2.358.400,- voor de periode van 1 januari 2023 tot en met 31 december 2028."
+        },
+        "bedrag_tekst": "maximaal € 1.600",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Tijdelijke subsidieregeling isolatiemaatregelen slechte energielabels voor doe-het-zelvers Goeree-Overflakkee",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR747808/1"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling isolatiemaatregelen slechte energielabels Goeree-Overflakkee",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR718132/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

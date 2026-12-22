@@ -1,0 +1,154 @@
+{
+  "paginatype": "gemeente",
+  "slug": "oude-ijsselstreek",
+  "url": "/gemeente/oude-ijsselstreek/",
+  "meta_title": "Subsidie verduurzaming gemeente Oude IJsselstreek (2026)",
+  "meta_description": "Subsidie van de gemeente Oude IJsselstreek voor: isolatie, zonnepanelen, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Oude IJsselstreek",
+      "url": "/gemeente/oude-ijsselstreek/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oude-ijsselstreek/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Aalten",
+        "url": "/gemeente/aalten/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/gemeente/montferland/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/gemeente/doetinchem/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/gemeente/oost-gelre/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/gemeente/bronckhorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Oude IJsselstreek",
+    "cbs_code": "GM1509",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/oude-ijsselstreek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000",
+          "30% van de kosten, maximaal € 600",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oude-ijsselstreek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oude-ijsselstreek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000",
+          "30% van de kosten, maximaal € 600",
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oude-ijsselstreek/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oude-ijsselstreek/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/oude-ijsselstreek/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "40% van de kosten, maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "moerdijk",
+  "url": "/kozijnen-glas/moerdijk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Moerdijk (2026)",
+  "meta_description": "Subsidie tot € 1.000 voor kozijnen en glas via de gemeente Moerdijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Moerdijk",
+      "url": "/kozijnen-glas/moerdijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Moerdijk",
+      "url": "/gemeente/moerdijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/moerdijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/moerdijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/moerdijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/moerdijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/moerdijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Drimmelen",
+        "url": "/kozijnen-glas/drimmelen/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/kozijnen-glas/halderberge/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/kozijnen-glas/steenbergen/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/kozijnen-glas/etten-leur/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/kozijnen-glas/breda/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Moerdijk",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Moerdijk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 928,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR724764",
+        "titel": "Subsidieregeling isolatie eigen woningen gemeente Moerdijk",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning (geen appartement) in Moerdijk, gebouwd vóór 1993, met een WOZ-waarde tot € 477.000 (peildatum 1 januari 2024).",
+          "Uw woning heeft energielabel D t/m G of minstens 2 slecht geïsoleerde bouwdelen.",
+          "Maximaal € 1.000 per maatregel. In totaal is het maximaal € 2.000 bij een WOZ-waarde onder € 401.000 en € 1.000 vanaf € 401.000; met schuldhulp of energietoeslag in 2023 is het € 4.000 (€ 2.000 per maatregel).",
+          "Door een vakbedrijf krijgt u maximaal 70% van de subsidiabele kosten; doet u het zelf, dan alleen materiaalkosten (niet bij spouwmuur, buitengevel en buitenkant dak). Voor biobased materiaal is er eenmalig € 250 extra (maatregelen vanaf november 2025).",
+          "Met de laat-het-doen voucher vraagt u aan vóór de uitvoering; met de geld-terug bon mag het ook achteraf. De werkzaamheden vallen tussen 1 januari 2024 en 31 december 2028."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 3500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724764/5",
+        "geldig_vanaf": "2026-07-09",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "met een maximum van €1.000,-- per afzonderlijke maatregel",
+          "deadline": "ingediend na inwerkingtreding van deze regeling en uiterlijk 31 december 2028.",
+          "subsidieplafond": "De raad heeft het subsidieplafond t/m 31 december 2028 vastgesteld op €3.500.000,--.",
+          "stapelen": "De totale subsidie (inclusief ISDE en andere regelingen) mag niet hoger zijn dan de daadwerkelijk gemaakte kosten."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie eigen woningen gemeente Moerdijk",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724764/5"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

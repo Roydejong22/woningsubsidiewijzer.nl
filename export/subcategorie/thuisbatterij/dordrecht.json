@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dordrecht",
+  "url": "/thuisbatterij/dordrecht/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Dordrecht (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Dordrecht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Dordrecht",
+      "url": "/thuisbatterij/dordrecht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dordrecht",
+      "url": "/gemeente/dordrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dordrecht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/dordrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dordrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dordrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dordrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Altena",
+        "url": "/thuisbatterij/altena/"
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/thuisbatterij/hoeksche-waard/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/thuisbatterij/sliedrecht/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/thuisbatterij/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/thuisbatterij/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Dordrecht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Dordrecht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 55.7
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 56.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 56.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 86.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 91.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

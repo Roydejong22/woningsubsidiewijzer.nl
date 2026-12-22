@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "alphen-chaam",
+  "url": "/gemeente/alphen-chaam/",
+  "meta_title": "Subsidie verduurzaming gemeente Alphen-Chaam (2026)",
+  "meta_description": "Subsidie van de gemeente Alphen-Chaam voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Alphen-Chaam",
+      "url": "/gemeente/alphen-chaam/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-chaam/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alphen-chaam/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-chaam/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-chaam/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-chaam/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/alphen-chaam/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/gemeente/gilze-en-rijen/"
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/gemeente/baarle-nassau/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/gemeente/breda/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/gemeente/goirle/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Alphen-Chaam",
+    "cbs_code": "GM1723",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/alphen-chaam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/alphen-chaam/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/alphen-chaam/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/alphen-chaam/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/alphen-chaam/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/alphen-chaam/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

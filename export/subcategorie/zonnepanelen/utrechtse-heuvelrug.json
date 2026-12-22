@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "utrechtse-heuvelrug",
+  "url": "/zonnepanelen/utrechtse-heuvelrug/",
+  "meta_title": "Zonnepanelensubsidie gemeente Utrechtse Heuvelrug (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Utrechtse Heuvelrug: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Utrechtse Heuvelrug",
+      "url": "/zonnepanelen/utrechtse-heuvelrug/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Utrechtse Heuvelrug",
+      "url": "/gemeente/utrechtse-heuvelrug/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/utrechtse-heuvelrug/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/zonnepanelen/wijk-bij-duurstede/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/zonnepanelen/bunnik/"
+      },
+      {
+        "naam": "Buren",
+        "url": "/zonnepanelen/buren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Utrechtse Heuvelrug",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Utrechtse Heuvelrug nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 5.8
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 11.8
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 14.9
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 15.5
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 19.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

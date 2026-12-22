@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "winterswijk",
+  "url": "/zonnepanelen/winterswijk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Winterswijk (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Winterswijk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Winterswijk",
+      "url": "/zonnepanelen/winterswijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Winterswijk",
+      "url": "/gemeente/winterswijk/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/winterswijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/winterswijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/winterswijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/winterswijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/winterswijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oost Gelre",
+        "url": "/zonnepanelen/oost-gelre/"
+      },
+      {
+        "naam": "Aalten",
+        "url": "/zonnepanelen/aalten/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/zonnepanelen/berkelland/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/zonnepanelen/haaksbergen/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Winterswijk",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Winterswijk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/",
+        "afstand_km": 22.8
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 30.2
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 30.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/",
+        "afstand_km": 38.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 40.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

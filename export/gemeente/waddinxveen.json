@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "waddinxveen",
+  "url": "/gemeente/waddinxveen/",
+  "meta_title": "Subsidie verduurzaming gemeente Waddinxveen (2026)",
+  "meta_description": "Subsidie van de gemeente Waddinxveen voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Waddinxveen",
+      "url": "/gemeente/waddinxveen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/waddinxveen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waddinxveen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waddinxveen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waddinxveen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waddinxveen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/waddinxveen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zuidplas",
+        "url": "/gemeente/zuidplas/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/gemeente/gouda/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/gemeente/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/gemeente/lansingerland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Waddinxveen",
+    "cbs_code": "GM0627",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/waddinxveen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/waddinxveen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/waddinxveen/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/waddinxveen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/waddinxveen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/waddinxveen/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

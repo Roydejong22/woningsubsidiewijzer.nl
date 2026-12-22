@@ -1,0 +1,276 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zeist",
+  "url": "/kozijnen-glas/zeist/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Zeist (2026)",
+  "meta_description": "Subsidie tot € 2.000 voor kozijnen en glas via de gemeente Zeist. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Zeist",
+      "url": "/kozijnen-glas/zeist/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zeist",
+      "url": "/gemeente/zeist/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zeist/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zeist/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zeist/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zeist/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Bilt",
+        "url": "/kozijnen-glas/de-bilt/"
+      },
+      {
+        "naam": "Soest",
+        "url": "/kozijnen-glas/soest/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/kozijnen-glas/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Bunnik",
+        "url": "/kozijnen-glas/bunnik/"
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/kozijnen-glas/woudenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Zeist",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zeist heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 376,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR759526",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zeist 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Zeist, die niet onder een VvE valt.",
+          "Uw woning is gebouwd vóór 1995 en had op 1 januari 2022 een WOZ-waarde van maximaal € 700.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen zijn niet of slecht geïsoleerd.",
+          "Het maximum van € 1.500 geldt per woning voor alle maatregelen samen; ventilatie telt alleen mee samen met isolatie.",
+          "Zelf klussen of zelf een bedrijf kiezen: aanvragen mag ook achteraf, binnen 24 maanden (uitgevoerd vanaf 1 januari 2025). Via de ontzorgingsroute: vooraf."
+        ],
+        "startdatum": "2026-04-01",
+        "deadline": null,
+        "subsidieplafond": 1432224.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR759526/1",
+        "geldig_vanaf": "2026-03-28",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de subsidiabele kosten, tot maximaal €1.500, inclusief btw per woning.",
+          "maximum": "tot maximaal €1.500, inclusief btw per woning",
+          "startdatum": "Een aanvraag voor subsidie op grond van deze regeling kan met ingang van 1 april 2026 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor de uitvoering van deze regeling bedraagt € 1.432.224.",
+          "stapelen": "De subsidie is te stapelen/combineren met andere subsidieregelingen zoals de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE)"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 378,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR725641",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zeist",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1460.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een grondgebonden woning in Zeist, of u vraagt aan als VvE (dan gelden aparte eisen).",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "Uw woning heeft een lage WOZ-waarde: lager dan € 586.000 in 2022.",
+          "Het maximum geldt per woning, voor alle maatregelen samen. Er gelden eisen voor oppervlakte en isolatiewaarde.",
+          "Zelf klussen mag, maar uw eigen arbeid wordt niet vergoed. Werk uitgevoerd vóór 1 januari 2023 komt niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 645320.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR725641/1",
+        "geldig_vanaf": "2024-10-18",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "bedrag": "bedraagt 100% van de werkelijke kosten tot maximaal € 1.460 per woning",
+          "maximum": "tot maximaal € 1.460 per woning",
+          "subsidieplafond": "Voor deze regeling geldt een subsidieplafond van € 645.320.",
+          "stapelen": "De subsidie is te combineren met de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE) en met andere financiële regelingen."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.460",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 380,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR703468",
+        "titel": "Subsidieregeling leges duurzaamheidsmaatregelen Zeist 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "De subsidie is alleen een vergoeding van betaalde leges voor een omgevingsvergunning, niet van de kosten van de maatregel zelf.",
+          "De maatregel is vergunningplichtig en u hebt de leges voor de vergunning betaald.",
+          "Bij een gewone bestaande woning moet minimaal 50% van de leges direct komen door maatregelen die energie besparen of duurzame energie opwekken.",
+          "Monument: 50% van de leges bij een rijksmonument of rijksbeschermd dorpsgezicht, 100% bij een gemeentelijk monument; installaties zoals zonnepanelen of warmtepomp daar: 50%, maximaal € 2.000 per 10 jaar.",
+          "Aanvragen worden op volgorde van binnenkomst behandeld; is het subsidieplafond bereikt, dan wordt uw aanvraag afgewezen."
+        ],
+        "startdatum": "2024-01-01",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR703468/1",
+        "geldig_vanaf": "2024-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "geldt een teruggave van 50% van de betaalde leges",
+          "maximum": "Het maximale subsidiebedrag per adres/object waarop de aanvraag omgevingsvergunning betrekking heeft is € 2.000,00.",
+          "startdatum": "Deze regeling treedt in werking op 1 januari 2024."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zeist 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR759526/1"
+      },
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Zeist",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR725641/1"
+      },
+      {
+        "titel": "Subsidieregeling leges duurzaamheidsmaatregelen Zeist 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR703468/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

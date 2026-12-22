@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "eindhoven",
+  "url": "/zonnepanelen/eindhoven/",
+  "meta_title": "Zonnepanelensubsidie gemeente Eindhoven (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Eindhoven: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Eindhoven",
+      "url": "/zonnepanelen/eindhoven/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Eindhoven",
+      "url": "/gemeente/eindhoven/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/eindhoven/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eindhoven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eindhoven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veldhoven",
+        "url": "/zonnepanelen/veldhoven/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/zonnepanelen/waalre/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/zonnepanelen/son-en-breugel/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Eindhoven",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Eindhoven nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 17.6
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 17.6
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 44.1
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 48.4
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 50.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bergen-nh",
+  "url": "/zonnepanelen/bergen-nh/",
+  "meta_title": "Zonnepanelensubsidie gemeente Bergen (NH) (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Bergen (NH): bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Bergen (NH)",
+      "url": "/zonnepanelen/bergen-nh/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bergen (NH)",
+      "url": "/gemeente/bergen-nh/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-nh/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergen-nh/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bergen-nh/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-nh/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergen-nh/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alkmaar",
+        "url": "/zonnepanelen/alkmaar/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/"
+      },
+      {
+        "naam": "Heiloo",
+        "url": "/zonnepanelen/heiloo/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/zonnepanelen/castricum/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/zonnepanelen/dijk-en-waard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Bergen (NH)",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Bergen (NH) nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 14.4
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 21.9
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 23.4
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 51.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 56.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

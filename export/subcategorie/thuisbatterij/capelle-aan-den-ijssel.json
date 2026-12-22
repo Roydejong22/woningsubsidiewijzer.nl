@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "capelle-aan-den-ijssel",
+  "url": "/thuisbatterij/capelle-aan-den-ijssel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Capelle aan den IJssel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Capelle aan den IJssel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Capelle aan den IJssel",
+      "url": "/thuisbatterij/capelle-aan-den-ijssel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Capelle aan den IJssel",
+      "url": "/gemeente/capelle-aan-den-ijssel/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/capelle-aan-den-ijssel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/thuisbatterij/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/thuisbatterij/zuidplas/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/thuisbatterij/krimpenerwaard/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/thuisbatterij/ridderkerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Capelle aan den IJssel",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Capelle aan den IJssel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 37.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 47.4
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 54.4
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 75.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 84.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

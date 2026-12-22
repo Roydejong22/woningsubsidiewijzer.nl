@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tholen",
+  "url": "/thuisbatterij/tholen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Tholen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Tholen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Tholen",
+      "url": "/thuisbatterij/tholen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tholen",
+      "url": "/gemeente/tholen/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tholen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/tholen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tholen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tholen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tholen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Steenbergen",
+        "url": "/thuisbatterij/steenbergen/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/thuisbatterij/bergen-op-zoom/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/thuisbatterij/reimerswaal/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/thuisbatterij/kapelle/"
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/thuisbatterij/goeree-overflakkee/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Tholen",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Tholen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 20.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 81.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 97.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 123.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 132.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

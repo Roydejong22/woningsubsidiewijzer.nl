@@ -1,0 +1,399 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lelystad",
+  "url": "/isolatie/lelystad/",
+  "meta_title": "Isolatiesubsidie gemeente Lelystad (2026)",
+  "meta_description": "Subsidie tot € 36.000 voor isolatie via de gemeente Lelystad. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Lelystad",
+      "url": "/isolatie/lelystad/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lelystad",
+      "url": "/gemeente/lelystad/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lelystad/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lelystad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lelystad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lelystad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dronten",
+        "url": "/isolatie/dronten/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/isolatie/zeewolde/"
+      },
+      {
+        "naam": "Almere",
+        "url": "/isolatie/almere/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/isolatie/enkhuizen/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/isolatie/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Lelystad",
+    "provincie": "Flevoland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Lelystad heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 838,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763395",
+        "titel": "Subsidieregeling Laat-het-doen-isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 80.0,
+        "maximum": 2000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Lelystad, met een WOZ-waarde onder € 477.000 op 1 januari 2024.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G (of vergelijkbaar), of minstens twee bouwdelen niet of slecht geïsoleerd. U kreeg niet eerder subsidie uit bepaalde andere isolatieregelingen van Lelystad.",
+          "Een bouwbedrijf voert het werk uit (bij isolatie van de buitenschil gecertificeerd voor natuurvriendelijk isoleren). U vraagt aan vóór de uitvoering, met een offerte van maximaal 1 maand oud.",
+          "Uitzondering: voor werk uitgevoerd van 16 oktober 2025 t/m 30 juni 2026 kunt u achteraf aanvragen, van 1 juli 2026 t/m 30 juni 2027.",
+          "Het maximum van € 2.000 is € 2.250 bij uitsluitend biobased materiaal. Bij een VvE geldt het per appartement, en minstens 80% van de woningen moet onder de WOZ-grens vallen."
+        ],
+        "startdatum": "2026-07-01",
+        "deadline": "2028-10-30",
+        "subsidieplafond": 3500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763395/1",
+        "geldig_vanaf": "2026-06-26",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 80% van de kosten die voor subsidie in aanmerking komen",
+          "maximum": "ten hoogste 2000 Euro",
+          "startdatum": "vanaf 1 juli 2026 tot en met 30 oktober 2028",
+          "deadline": "vanaf 1 juli 2026 tot en met 30 oktober 2028",
+          "subsidieplafond": "een subsidieplafond van 3.500.000 Euro",
+          "stapelen": "Een subsidie op grond van deze regeling mag worden gestapeld subsidies op grond van de ISDE en SVVE."
+        },
+        "bedrag_tekst": "80% van de kosten, maximaal € 2.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 840,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763475",
+        "titel": "Subsidieregeling Doe-het-zelf-isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in Lelystad; de WOZ-waarde op 1 januari 2024 is lager dan € 477.000.",
+          "Uw woning was slecht geïsoleerd: energielabel D t/m G, of een vergelijkbare staat (minstens twee slecht geïsoleerde bouwdelen).",
+          "U voert de isolatie zelf uit of zonder bouwinstallatiebedrijf; alleen materiaalkosten tellen en de eisen van de ISDE gelden.",
+          "U vraagt na uitvoering aan, met foto's en een betaalde factuur van maximaal 12 maanden oud; gebruikt u alleen biobased materiaal, dan noemt de regeling € 1.250.",
+          "U kreeg niet eerder subsidie uit deze regeling of bepaalde andere Lelystadse isolatieregelingen, zoals Laat-het-doen-isolatie."
+        ],
+        "startdatum": "2026-07-01",
+        "deadline": "2028-10-30",
+        "subsidieplafond": 180000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763475/1",
+        "geldig_vanaf": "2026-07-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 100% van de kosten die voor subsidie in aanmerking komen",
+          "maximum": "ten hoogste 1.000 Euro",
+          "startdatum": "vanaf 1 juli 2026 tot en met 30 oktober 2028",
+          "deadline": "vanaf 1 juli 2026 tot en met 30 oktober 2028",
+          "subsidieplafond": "geldt een subsidieplafond van 180.000 Euro",
+          "stapelen": "Een subsidie op grond van deze regeling mag worden gestapeld met een subsidie op grond van de ISDE."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1633,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR764556",
+        "titel": "Subsidieregeling Lelystad warm en asbestvrij 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "Het gaat om verwijdering van een asbestdak (of asbestgevel in Schouw/Punter) door een gecertificeerd asbestbedrijf; isolatie wordt alleen vergoed samen met de asbestsanering.",
+          "U woont zelf in de woning (eigenaar-bewoner) of bent een VvE; bij een VvE hangt het bedrag af van het aandeel zelfbewonende eigenaren.",
+          "Bij een laag inkomen (maximaal € 25.000 alleenstaand, € 35.000 samenwonend) is de subsidie 80% van de kosten, ook maximaal € 15.000.",
+          "U vraagt de subsidie aan vóórdat u de kosten maakt, via het digitale aanvraagportal van de gemeente, met offertes.",
+          "Alle asbestdaken en gevels op het perceel moeten worden gesaneerd; per aanvrager wordt maar één keer subsidie verstrekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 226423.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR764556/1",
+        "geldig_vanaf": "2026-07-17",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "bedrag": "bedraagt 50% van de subsidiabele kosten",
+          "maximum": "bedraagt maximaal € 15.000",
+          "subsidieplafond": "€ 226.423,-"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1634,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR751921",
+        "titel": "Subsidieregeling ‘Woningverbetering Lelystad-Oost – fase 2’",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 36000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, en de woning ligt in een straat van het projectgebied (Lelystad-Oost).",
+          "Uw toetsingsinkomen is maximaal €75.000, de WOZ-waarde (peildatum 2021) maximaal €300.000 en de woning heeft nu energielabel C, D, E, F of G.",
+          "Het percentage hangt af van uw inkomen: tot €40.000 80% (max. €64.000), tot €50.000 70% (max. €56.000), tot €60.000 60% (max. €48.000), tot €75.000 45% (max. €36.000).",
+          "De woning moet na de werkzaamheden energielabel B halen (of drie labelstappen omhoog); alleen curatief onderhoud wordt niet gesubsidieerd.",
+          "Vraag aan vóór u verplichtingen aangaat; de werkzaamheden moeten worden uitgevoerd door de door de gemeente gecontracteerde partij."
+        ],
+        "startdatum": "2026-01-05",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 24000000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751921/1",
+        "geldig_vanaf": "2026-01-05",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximum van €36.000,-",
+          "startdatum": "Deze subsidieregeling treedt in werking op 5 januari 2026.",
+          "deadline": "uiterlijk 31 december 2029 door het college zijn ontvangen",
+          "subsidieplafond": "een subsidieplafond vastgesteld van €24.000.000,-",
+          "stapelen": "reeds voor subsidie zijn opgegeven of gesubsidieerd zijn op basis van andere subsidieregelingen"
+        },
+        "bedrag_tekst": "maximaal € 36.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1113,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR739034",
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 9000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning bij een provinciale weg, minstens 20 jaar oud, met een geluidbelasting van 54 dB of hoger en vanuit een woon- of slaapkamer of grote keuken zicht op de weg.",
+          "Bij 54 tot 60 dB krijgt u maximaal 25% van de kosten (tot € 3.000), vanaf 60 dB maximaal 50% (tot € 9.000).",
+          "Moet bij 64 dB of hoger een hellend dak evenwijdig aan de weg worden aangepast, dan is het maximum € 2.000 hoger.",
+          "Vraag minstens 13 weken vóór de start aan, met een offerte van een erkende aannemer; al uitgevoerd werk en subsidie onder € 500 worden afgewezen.",
+          "De maatregelen moeten aan technische eisen voldoen; geen subsidie als in de afgelopen 20 jaar voor de woning een hogere geluidgrenswaarde is vastgesteld."
+        ],
+        "startdatum": "2025-06-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 300000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "bedraagt maximaal 50% van de subsidiabele kosten tot een maximum van € 9.000.",
+          "startdatum": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "deadline": "Subsidieaanvragen kunnen vanaf 1 juni 2025 tot en met 31 december 2029 het hele jaar door worden aangevraagd",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt voor de periode 1 juni 2025 tot en met 31 december 2029 € 300.000."
+        },
+        "bedrag_tekst": "maximaal € 9.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Laat-het-doen-isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763395/1"
+      },
+      {
+        "titel": "Subsidieregeling Doe-het-zelf-isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763475/1"
+      },
+      {
+        "titel": "Subsidieregeling Lelystad warm en asbestvrij 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR764556/1"
+      },
+      {
+        "titel": "Subsidieregeling ‘Woningverbetering Lelystad-Oost – fase 2’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751921/1"
+      },
+      {
+        "titel": "Nadere regels Verbeteren van de geluidwering van woningen 2025-2029",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739034/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

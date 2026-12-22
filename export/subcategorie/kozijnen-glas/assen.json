@@ -1,0 +1,246 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "assen",
+  "url": "/kozijnen-glas/assen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Assen (2026)",
+  "meta_description": "Subsidie tot € 2.500 voor kozijnen en glas via de gemeente Assen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Assen",
+      "url": "/kozijnen-glas/assen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Assen",
+      "url": "/gemeente/assen/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/assen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/assen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/assen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/assen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/assen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/kozijnen-glas/midden-drenthe/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/kozijnen-glas/tynaarlo/"
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/kozijnen-glas/aa-en-hunze/"
+      },
+      {
+        "naam": "Noordenveld",
+        "url": "/kozijnen-glas/noordenveld/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/kozijnen-glas/ooststellingwerf/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Assen",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Assen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 80,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR770848",
+        "titel": "Doe-het-zelf isolatiesubsidie gemeente Assen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1981.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Assen en bent er eigenaar van.",
+          "Uw woning is slecht geïsoleerd (energielabel D t/m G of minimaal twee slecht geïsoleerde bouwdelen) en heeft een WOZ-waarde van maximaal € 340.000 (peildatum 1 januari 2024).",
+          "U voert de isolatie zelf uit; u huurt geen bedrijf in.",
+          "U dient de aanvraag tijdens of na de uitvoering in, uiterlijk 12 maanden na aankoop van de materialen; minimaal € 500 per aanvraag.",
+          "Het maximum is € 1.981 per woning in totaal; wie het eerst komt, wie het eerst maalt. Niet voor bewoners van een VvE, wooncoöperatie of woonvereniging."
+        ],
+        "startdatum": "2026-12-01",
+        "deadline": "2028-12-31",
+        "subsidieplafond": 214561.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR770848/1",
+        "geldig_vanaf": "2026-12-01",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten tot een maximum van € 1.981,-",
+          "maximum": "100% van de subsidiabele kosten tot een maximum van € 1.981,-",
+          "startdatum": "van 1 december 2026 tot en met 31 december 2028",
+          "deadline": "van 1 december 2026 tot en met 31 december 2028",
+          "subsidieplafond": "een subsidieplafond van € 214.561,-",
+          "stapelen": "De toe te kennen subsidie samen met andere subsidies die de aanvrager heeft ontvangen of nog zal ontvangen het maximum van 100% van de subsidiabele kosten van de betreffende activiteit overstijgt"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.981",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 84,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR716048",
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in Assen (of gaat er direct na de renovatie wonen) en bent eigenaar.",
+          "Uw geregistreerde inkomen in het jaar voor de aanvraag is samen lager dan € 42.000,-.",
+          "U vraagt aan vóórdat de isolatie wordt uitgevoerd, met een offerte van een bouwbedrijf.",
+          "Het werk wordt door een bouwbedrijf uitgevoerd; isolatie met UF-schuim wordt niet vergoed.",
+          "Het maximum van € 2.500,- geldt per woning voor alle maatregelen samen (isolatie en glasisolatie)."
+        ],
+        "startdatum": "2024-04-03",
+        "deadline": "2027-12-31",
+        "subsidieplafond": 1260000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR716048/3",
+        "geldig_vanaf": "2026-11-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten",
+          "maximum": "maximum van € 2.500,- per woning",
+          "startdatum": "van 3 april 2024 tot en met 31 december 2027",
+          "deadline": "van 3 april 2024 tot en met 31 december 2027",
+          "subsidieplafond": "€ 1.260.000,-",
+          "stapelen": "de toe te kennen subsidie samen met andere subsidies die de aanvrager heeft ontvangen of nog zal ontvangen het maximum van 100% van de subsidiabele kosten van de betreffende activiteit overstijgt"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Doe-het-zelf isolatiesubsidie gemeente Assen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR770848/1"
+      },
+      {
+        "titel": "Gemeentelijke Subsidieregeling energiebesparende isolatiemaatregelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR716048/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

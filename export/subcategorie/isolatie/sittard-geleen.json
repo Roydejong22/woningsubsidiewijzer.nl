@@ -1,0 +1,317 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sittard-geleen",
+  "url": "/isolatie/sittard-geleen/",
+  "meta_title": "Isolatiesubsidie gemeente Sittard-Geleen (2026)",
+  "meta_description": "Subsidie tot € 1.650 voor isolatie via de gemeente Sittard-Geleen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Sittard-Geleen",
+      "url": "/isolatie/sittard-geleen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sittard-Geleen",
+      "url": "/gemeente/sittard-geleen/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sittard-geleen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sittard-geleen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sittard-geleen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sittard-geleen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sittard-geleen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Echt-Susteren",
+        "url": "/isolatie/echt-susteren/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/isolatie/stein/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/isolatie/beekdaelen/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/isolatie/beek/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/isolatie/brunssum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Sittard-Geleen",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Sittard-Geleen heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 993,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758420",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Sittard-Geleen 2025-2029",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1650.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen grondgebonden koopwoning in Sittard-Geleen (geen appartement).",
+          "Uw woning heeft energielabel D t/m G of minstens twee slecht geïsoleerde bouwdelen.",
+          "De WOZ-waarde is lager dan € 477.000 (peildatum 1-1-2024).",
+          "Het maximum is per woning, voor alle maatregelen samen; met een laag inkomen (energietoeslaggerechtigd, tot 120% bijstandsnorm) is het € 3.000 in plaats van € 1.650.",
+          "Maatregelen van vóór 1 januari 2025 tellen niet; na toekenning moet de isolatie binnen 6 maanden zijn uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": "2028-06-30",
+        "subsidieplafond": 10962848.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758420/1",
+        "geldig_vanaf": "2026-03-11",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "bedrag": "maximaal 100% van de daadwerkelijk gemaakte kosten",
+          "maximum": "voor de doelgroep onder artikel 5 lid 2 maximaal 100% van de daadwerkelijk gemaakte kosten tot maximaal € 1.650,- inclusief BTW.",
+          "deadline": "Aanvragen kunnen ingediend worden vanaf inwerkingtreding van deze regeling tot en met 30 juni 2028.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is vastgesteld op € 10.962.848.-.",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijk beschikbare Investeringssubsidie Duurzaam Energie en Energiebesparing (ISDE) ."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.650",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 6,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [
+      {
+        "id": 988,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756532",
+        "titel": "Subsidieregeling verduurzaming Limbrichterveld Noord 2024 - 2027",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U bent eigenaar van een bestaande woning op de adreslijst van de wijk Limbrichterveld Noord.",
+          "Het maximum van € 3.500 per woning geldt voor alle maatregelen samen; u krijgt nooit meer dan uw werkelijke kosten, en eigen arbeid telt niet mee.",
+          "De meeste maatregelen moet een erkend of gecertificeerd bedrijf uitvoeren en aan technische eisen voldoen; voor warmtepompen en zonneboilers moet de woning van vóór 2019 zijn.",
+          "Voor een thuisbatterij moet u zelf in de woning wonen en moeten de kosten minimaal € 5.000 zijn.",
+          "U start binnen 1 maand na de toekenning en rondt het werk binnen 12 maanden af; werk dat vóór 2024 is gestart kan worden afgewezen."
+        ],
+        "startdatum": null,
+        "deadline": "2026-09-30",
+        "subsidieplafond": 2155000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756532/1",
+        "geldig_vanaf": "2026-02-09",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "komen per woning tot een maximum bedrag van € 3.500,- inclusief BTW voor subsidiëring in aanmerking",
+          "deadline": "Aanvragen dienen uiterlijk 30 september 2026 om 17:00 uur te zijn ontvangen.",
+          "subsidieplafond": "Het subsidieplafond voor subsidieverlening in het kader van deze subsidieregeling bedraagt € 2.155.000,-.",
+          "stapelen": "Een opgave van bij anderen aangevraagde en/of verkregen subsidies, vergoedingen of feitelijke verstrekkingen ten behoeve van dezelfde activiteiten en doelen (het verduurzamen), onder vermelding van de stand van zaken daarvan."
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Sittard-Geleen 2025-2029",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758420/1"
+      },
+      {
+        "titel": "Subsidieregeling verduurzaming Limbrichterveld Noord 2024 - 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756532/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

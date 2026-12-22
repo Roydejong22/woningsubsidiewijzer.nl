@@ -1,0 +1,311 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ooststellingwerf",
+  "url": "/isolatie/ooststellingwerf/",
+  "meta_title": "Isolatiesubsidie gemeente Ooststellingwerf (2026)",
+  "meta_description": "Subsidie tot € 2.177 voor isolatie via de gemeente Ooststellingwerf. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Ooststellingwerf",
+      "url": "/isolatie/ooststellingwerf/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ooststellingwerf",
+      "url": "/gemeente/ooststellingwerf/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ooststellingwerf/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ooststellingwerf/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ooststellingwerf/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ooststellingwerf/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ooststellingwerf/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerenveen",
+        "url": "/isolatie/heerenveen/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/isolatie/weststellingwerf/"
+      },
+      {
+        "naam": "Noordenveld",
+        "url": "/isolatie/noordenveld/"
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/isolatie/opsterland/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/isolatie/westerveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Ooststellingwerf",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ooststellingwerf heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 61,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR737256",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Ooststellingwerf 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2177.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning (ingeschreven in de gemeente Ooststellingwerf).",
+          "De WOZ-waarde van de woning is niet hoger dan € 429.300 (peildatum 1 januari 2022).",
+          "De woning heeft energielabel D, E, F of G, of minimaal twee slecht geïsoleerde bouwdelen.",
+          "De maatregelen moeten voldoen aan de ISDE-isolatiecriteria; bij doe-het-zelf gelden geen minimale oppervlakte- en isolatiewaarde-eisen.",
+          "De subsidie wordt eenmalig per woning verleend en de werkzaamheden mogen niet voor 1 juni 2024 zijn uitgevoerd; uiterlijk 31 december 2027 klaar."
+        ],
+        "startdatum": "2024-06-01",
+        "deadline": "2027-08-31",
+        "subsidieplafond": 3652961.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR737256/1",
+        "geldig_vanaf": "2025-03-28",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "€2.177,-",
+          "startdatum": "van 1 juni 2024 tot en met 31 augustus 2027",
+          "deadline": "van 1 juni 2024 tot en met 31 augustus 2027",
+          "subsidieplafond": "€3.652.961",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.177",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1147,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735063",
+        "titel": "Stimuleringsregeling duurzaam en leefbaar Ooststellingwerf 2025",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 40000.0,
+        "voorwaarden": [
+          "Dit is een lening via SVn, geen gift. U betaalt het geleende bedrag terug.",
+          "U bent eigenaar en woont zelf in een bestaande woning in Ooststellingwerf.",
+          "Een persoonlijke lening is € 2.500 tot € 20.000 (10–15 jaar). Een hypothecaire lening is € 20.001 tot € 40.000 (maximaal 30 jaar).",
+          "U vraagt de lening aan vóórdat u met de maatregelen begint. Voeg offertes en een EPA-maatwerkadvies of energielabel toe.",
+          "Aanvragen worden behandeld op volgorde van binnenkomst, totdat het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3000000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735063/1",
+        "geldig_vanaf": "2025-02-07",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 20.001 tot € 40.000",
+          "subsidieplafond": "tot een bedrag van € 3.000.000",
+          "stapelen": "verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten"
+        },
+        "bedrag_tekst": "lening tot € 40.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Ooststellingwerf 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR737256/1"
+      },
+      {
+        "titel": "Stimuleringsregeling duurzaam en leefbaar Ooststellingwerf 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735063/1"
+      },
+      {
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

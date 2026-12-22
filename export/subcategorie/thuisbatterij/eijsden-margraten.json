@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "eijsden-margraten",
+  "url": "/thuisbatterij/eijsden-margraten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Eijsden-Margraten (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Eijsden-Margraten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Eijsden-Margraten",
+      "url": "/thuisbatterij/eijsden-margraten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Eijsden-Margraten",
+      "url": "/gemeente/eijsden-margraten/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/eijsden-margraten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eijsden-margraten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eijsden-margraten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eijsden-margraten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eijsden-margraten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/thuisbatterij/gulpen-wittem/"
+      },
+      {
+        "naam": "Maastricht",
+        "url": "/thuisbatterij/maastricht/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/thuisbatterij/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Meerssen",
+        "url": "/thuisbatterij/meerssen/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Eijsden-Margraten",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Eijsden-Margraten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 14.6
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 15.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 137.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 152.0
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 163.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

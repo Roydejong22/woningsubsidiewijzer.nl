@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "borger-odoorn",
+  "url": "/zonnepanelen/borger-odoorn/",
+  "meta_title": "Zonnepanelensubsidie gemeente Borger-Odoorn (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor zonnepanelen via de gemeente Borger-Odoorn. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Borger-Odoorn",
+      "url": "/zonnepanelen/borger-odoorn/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Borger-Odoorn",
+      "url": "/gemeente/borger-odoorn/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/borger-odoorn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/borger-odoorn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/borger-odoorn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/borger-odoorn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/borger-odoorn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/"
+      },
+      {
+        "naam": "Emmen",
+        "url": "/zonnepanelen/emmen/"
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/zonnepanelen/westerwolde/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Borger-Odoorn",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Borger-Odoorn heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 907,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR715160",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Borger-Odoorn",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bezit een koopwoning in Borger-Odoorn en woont er zelf.",
+          "Uw geregistreerde inkomen blijft onder de inkomensgrens voor sociale huur (meerpersoonshuishouden) van het aanvraagjaar; voor 2023 was dat € 48.625.",
+          "Een bedrijf voert het werk uit; u stuurt een ondertekende offerte of de factuur mee.",
+          "U kunt vooraf of achteraf aanvragen; achteraf uiterlijk 6 maanden na de factuurdatum, vooraf moet het werk binnen 18 maanden na de beschikking klaar zijn.",
+          "Het maximum van € 4.000 geldt per adres voor alle maatregelen samen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3728844.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR715160/1",
+        "geldig_vanaf": "2024-02-09",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Voor elk adres waarvoor een aanvraag wordt ingediend bedraagt de in totaal aan te vragen subsidie maximaal €4.000",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op een maximumbedrag van €3.728.844,-",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, zoals de Isolatiesubsidie Drenthe, ISDE subsidie"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1111,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Borger-Odoorn",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR715160/1"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

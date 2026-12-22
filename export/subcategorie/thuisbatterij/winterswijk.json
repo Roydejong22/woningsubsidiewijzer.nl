@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "winterswijk",
+  "url": "/thuisbatterij/winterswijk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Winterswijk (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Winterswijk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Winterswijk",
+      "url": "/thuisbatterij/winterswijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Winterswijk",
+      "url": "/gemeente/winterswijk/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/winterswijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/winterswijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/winterswijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/winterswijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/winterswijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oost Gelre",
+        "url": "/thuisbatterij/oost-gelre/"
+      },
+      {
+        "naam": "Aalten",
+        "url": "/thuisbatterij/aalten/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/thuisbatterij/berkelland/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/thuisbatterij/haaksbergen/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/thuisbatterij/oude-ijsselstreek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Winterswijk",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Winterswijk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 38.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 40.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 80.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 116.0
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 116.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

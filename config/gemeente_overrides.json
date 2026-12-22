@@ -1,0 +1,5 @@
+{
+  "_uitleg": "Per CBS-code: weergavenaam (bepaalt ook de slug) en extra aliassen waarvoor redirects worden gemaakt.",
+  "GM0518": {"weergavenaam": "Den Haag", "aliassen": ["'s-Gravenhage"]},
+  "GM0796": {"aliassen": ["Den Bosch"]}
+}

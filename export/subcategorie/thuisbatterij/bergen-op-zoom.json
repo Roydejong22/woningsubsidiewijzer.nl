@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bergen-op-zoom",
+  "url": "/thuisbatterij/bergen-op-zoom/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bergen op Zoom (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Bergen op Zoom. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bergen op Zoom",
+      "url": "/thuisbatterij/bergen-op-zoom/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bergen op Zoom",
+      "url": "/gemeente/bergen-op-zoom/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bergen-op-zoom/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bergen-op-zoom/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bergen-op-zoom/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bergen-op-zoom/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bergen-op-zoom/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roosendaal",
+        "url": "/thuisbatterij/roosendaal/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/thuisbatterij/woensdrecht/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/thuisbatterij/steenbergen/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/thuisbatterij/tholen/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/thuisbatterij/reimerswaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bergen op Zoom",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Bergen op Zoom.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 33.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 86.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 97.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 123.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 127.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

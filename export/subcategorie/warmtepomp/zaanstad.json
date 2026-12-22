@@ -1,0 +1,246 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zaanstad",
+  "url": "/warmtepomp/zaanstad/",
+  "meta_title": "Warmtepompsubsidie gemeente Zaanstad (2026)",
+  "meta_description": "Subsidie tot € 7.500 voor warmtepomp via de gemeente Zaanstad. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Zaanstad",
+      "url": "/warmtepomp/zaanstad/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zaanstad",
+      "url": "/gemeente/zaanstad/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zaanstad/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/zaanstad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zaanstad/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zaanstad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zaanstad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amsterdam",
+        "url": "/warmtepomp/amsterdam/"
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/warmtepomp/wormerland/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/warmtepomp/uitgeest/"
+      },
+      {
+        "naam": "Oostzaan",
+        "url": "/warmtepomp/oostzaan/"
+      },
+      {
+        "naam": "Beverwijk",
+        "url": "/warmtepomp/beverwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Zaanstad",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Zaanstad heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 506,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR740723",
+        "titel": "Subsidieregeling Verduurzamen Woningen postcodes 1501 t/m 1508 en 1541 (2024-2028)",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 7500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (of uw VvE vraagt aan), in postcodegebied 1501 t/m 1508 of 1541 in Zaanstad.",
+          "Uw woning heeft label C t/m G en een WOZ-waarde van maximaal € 477.000 (2022 of later).",
+          "Met de maatregelen gaat uw woning 3 labelstappen vooruit of minimaal naar label B. Van C naar B is het maximum € 3.000 in plaats van € 7.500.",
+          "Vóór uw aanvraag laat u een woningplan maken door het adviesbureau van de gemeente; een erkend bedrijf voert het werk uit.",
+          "Zonnepanelen, warmtepomp en ventilatie krijgt u alleen vergoed samen met isolatie of nieuw glas."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 4875000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR740723/3",
+        "geldig_vanaf": "2026-10-15",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt per aanvraag maximaal 50% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 7.500,-",
+          "deadline": "tot en met 31 december 2028 of tot het subsidieplafond is bereikt",
+          "subsidieplafond": "Het subsidieplafond is € 4.875.000 ,- tot en met 31 december 2028.",
+          "stapelen": "Deze subsidie is stapelbaar met andere gemeentelijke, landelijke en provinciale subsidies zolang er niet meer dan 100% van de subsidiabele kosten van de maatregelen wordt gesubsidieerd."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1423,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR252133",
+        "titel": "Beleidsregels subsidieverstrekking Duurzame Energie 2012",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U bent natuurlijk persoon en eigenaar van een bestaande woning in Zaanstad.",
+          "Subsidie is 25% van de kosten, met per maatregel een maximum per eenheid (bijv. zonnepanelen € 0,75/Wp, dakisolatie € 12/m2, vloerisolatie € 9/m2, spouwmuur € 5/m2, massieve muur € 25/m2, HR++-glas € 50/m2).",
+          "Het totaal is maximaal € 2.500 per aanvrager; aanvragen onder € 500 worden afgewezen.",
+          "Een erkend installateur voert het werk uit; maatregelen moeten uiterlijk 31 juli 2013 klaar zijn.",
+          "Bij de aanvraag voegt u een offerte en een foto van de woning; nieuwe uitbouwen en bodemisolatie komen niet in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": "2013-05-31",
+        "subsidieplafond": 93750.0,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR252133/1",
+        "geldig_vanaf": "2013-01-30",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt 25% van de daadwerkelijk gemaakte kosten",
+          "maximum": "€ 2500 / instalatie",
+          "deadline": "De subsidieaanvraag moet uiterlijk 31 mei 2013 bij de gemeente zijn gediend.",
+          "subsidieplafond": "€ 93.750,-",
+          "stapelen": "Als er al subsidie is toegekend voor de betreffende maatregelen, door gebruikmaking van een andere (subsidie)regeling, wordt de al toegekende subsidie in mindering gebracht"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Verduurzamen Woningen postcodes 1501 t/m 1508 en 1541 (2024-2028)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR740723/3"
+      },
+      {
+        "titel": "Beleidsregels subsidieverstrekking Duurzame Energie 2012",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR252133/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

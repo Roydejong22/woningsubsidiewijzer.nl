@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "oirschot",
+  "url": "/gemeente/oirschot/",
+  "meta_title": "Subsidie verduurzaming gemeente Oirschot (2026)",
+  "meta_description": "Subsidie van de gemeente Oirschot voor: isolatie, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Oirschot",
+      "url": "/gemeente/oirschot/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oirschot/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oirschot/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oirschot/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oirschot/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oirschot/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/gemeente/hilvarenbeek/"
+      },
+      {
+        "naam": "Eersel",
+        "url": "/gemeente/eersel/"
+      },
+      {
+        "naam": "Best",
+        "url": "/gemeente/best/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/gemeente/oisterwijk/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/gemeente/boxtel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Oirschot",
+    "cbs_code": "GM0823",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/oirschot/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oirschot/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oirschot/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oirschot/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oirschot/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/oirschot/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 10.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

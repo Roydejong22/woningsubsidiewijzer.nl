@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "roosendaal",
+  "url": "/gemeente/roosendaal/",
+  "meta_title": "Subsidie verduurzaming gemeente Roosendaal (2026)",
+  "meta_description": "Subsidie van de gemeente Roosendaal voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Roosendaal",
+      "url": "/gemeente/roosendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/roosendaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/roosendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/roosendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/roosendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/roosendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/roosendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/gemeente/bergen-op-zoom/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/gemeente/rucphen/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/gemeente/steenbergen/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/gemeente/halderberge/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/gemeente/woensdrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Roosendaal",
+    "cbs_code": "GM1674",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/roosendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/roosendaal/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/roosendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.460"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/roosendaal/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/roosendaal/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/roosendaal/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 20.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

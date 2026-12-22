@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "nieuwkoop",
+  "url": "/gemeente/nieuwkoop/",
+  "meta_title": "Subsidie verduurzaming gemeente Nieuwkoop (2026)",
+  "meta_description": "Subsidie van de gemeente Nieuwkoop voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Nieuwkoop",
+      "url": "/gemeente/nieuwkoop/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nieuwkoop/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nieuwkoop/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nieuwkoop/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nieuwkoop/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nieuwkoop/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nieuwkoop/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/gemeente/woerden/"
+      },
+      {
+        "naam": "De Ronde Venen",
+        "url": "/gemeente/de-ronde-venen/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/"
+      },
+      {
+        "naam": "Uithoorn",
+        "url": "/gemeente/uithoorn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Nieuwkoop",
+    "cbs_code": "GM0569",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/nieuwkoop/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "40% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nieuwkoop/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nieuwkoop/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "40% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nieuwkoop/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nieuwkoop/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/nieuwkoop/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 20.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

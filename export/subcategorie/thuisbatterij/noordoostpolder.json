@@ -1,0 +1,170 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordoostpolder",
+  "url": "/thuisbatterij/noordoostpolder/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Noordoostpolder (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Noordoostpolder: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Noordoostpolder",
+      "url": "/thuisbatterij/noordoostpolder/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordoostpolder",
+      "url": "/gemeente/noordoostpolder/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordoostpolder/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordoostpolder/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordoostpolder/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordoostpolder/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordoostpolder/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Steenwijkerland",
+        "url": "/thuisbatterij/steenwijkerland/"
+      },
+      {
+        "naam": "Urk",
+        "url": "/thuisbatterij/urk/"
+      },
+      {
+        "naam": "De Fryske Marren",
+        "url": "/thuisbatterij/de-fryske-marren/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/thuisbatterij/kampen/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/thuisbatterij/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Noordoostpolder",
+    "provincie": "Flevoland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Noordoostpolder nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 5,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR750157",
+        "titel": "Nadere regels Subsidie Thuisbatterij Provincie Flevoland",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 25.0,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar, of huurder met schriftelijke toestemming van de verhuurder (ook voor meenemen bij verhuizing).",
+          "De subsidiabele kosten zijn minimaal € 3.000 exclusief btw.",
+          "De batterij heeft 5 tot 20 kWh opslagcapaciteit en u heeft zonnepanelen en levert stroom terug (of verwacht dat).",
+          "Factuur en betaalbewijs zijn niet van vóór 1 januari 2026.",
+          "Bij niet-plug & play batterijen is installatie door een gecertificeerd installateur verplicht; registratie op energieleveren.nl is verplicht."
+        ],
+        "startdatum": "2026-01-12",
+        "deadline": "2027-10-01",
+        "subsidieplafond": 1750000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR750157/2",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": "2027-10-30",
+        "citaten": {
+          "bedrag": "maximaal 25% van de subsidiabele kosten",
+          "maximum": "De subsidie bedraagt maximaal € 1.250.",
+          "startdatum": "van 12 januari 2026 tot en met 1 oktober 2027",
+          "deadline": "van 12 januari 2026 tot en met 1 oktober 2027",
+          "subsidieplafond": "12-01-2026 tot en met 31-12-2027 € 1.750.000"
+        },
+        "bedrag_tekst": "25% van de kosten, maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 45.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 47.8
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 55.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 66.4
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 69.3
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Nadere regels Subsidie Thuisbatterij Provincie Flevoland",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR750157/2"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

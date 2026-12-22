@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heemstede",
+  "url": "/thuisbatterij/heemstede/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heemstede (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Heemstede: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heemstede",
+      "url": "/thuisbatterij/heemstede/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heemstede",
+      "url": "/gemeente/heemstede/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heemstede/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heemstede/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heemstede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heemstede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heemstede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bloemendaal",
+        "url": "/thuisbatterij/bloemendaal/"
+      },
+      {
+        "naam": "Haarlem",
+        "url": "/thuisbatterij/haarlem/"
+      },
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/thuisbatterij/haarlemmermeer/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/thuisbatterij/zandvoort/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/thuisbatterij/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heemstede",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Heemstede nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 31.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 34.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 49.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 72.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

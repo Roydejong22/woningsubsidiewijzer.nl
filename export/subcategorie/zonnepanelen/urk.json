@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "urk",
+  "url": "/zonnepanelen/urk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Urk (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Urk. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Urk",
+      "url": "/zonnepanelen/urk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Urk",
+      "url": "/gemeente/urk/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/urk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/urk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/urk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/urk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/urk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noordoostpolder",
+        "url": "/zonnepanelen/noordoostpolder/"
+      },
+      {
+        "naam": "Dronten",
+        "url": "/zonnepanelen/dronten/"
+      },
+      {
+        "naam": "Lelystad",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/zonnepanelen/kampen/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/zonnepanelen/enkhuizen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Urk",
+    "provincie": "Flevoland",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Urk.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 37.3
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 41.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 42.1
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 50.9
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 55.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

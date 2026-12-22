@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "peel-en-maas",
+  "url": "/zonnepanelen/peel-en-maas/",
+  "meta_title": "Zonnepanelensubsidie gemeente Peel en Maas (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Peel en Maas: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Peel en Maas",
+      "url": "/zonnepanelen/peel-en-maas/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Peel en Maas",
+      "url": "/gemeente/peel-en-maas/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/peel-en-maas/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/peel-en-maas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/peel-en-maas/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/peel-en-maas/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/peel-en-maas/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Venlo",
+        "url": "/zonnepanelen/venlo/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/zonnepanelen/leudal/"
+      },
+      {
+        "naam": "Horst aan de Maas",
+        "url": "/zonnepanelen/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Beesel",
+        "url": "/zonnepanelen/beesel/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/zonnepanelen/deurne/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Peel en Maas",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Peel en Maas nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 45.7
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 46.9
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 52.8
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 56.5
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 56.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

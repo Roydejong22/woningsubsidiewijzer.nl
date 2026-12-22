@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "renkum",
+  "url": "/zonnepanelen/renkum/",
+  "meta_title": "Zonnepanelensubsidie gemeente Renkum (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Renkum: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Renkum",
+      "url": "/zonnepanelen/renkum/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Renkum",
+      "url": "/gemeente/renkum/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/renkum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/renkum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/renkum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/renkum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/renkum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/zonnepanelen/overbetuwe/"
+      },
+      {
+        "naam": "Ede",
+        "url": "/zonnepanelen/ede/"
+      },
+      {
+        "naam": "Wageningen",
+        "url": "/zonnepanelen/wageningen/"
+      },
+      {
+        "naam": "Westervoort",
+        "url": "/zonnepanelen/westervoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Renkum",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Renkum nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 7.5
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 13.9
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/zonnepanelen/neder-betuwe/",
+        "afstand_km": 15.9
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 17.2
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 17.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

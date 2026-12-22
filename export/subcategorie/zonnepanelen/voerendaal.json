@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "voerendaal",
+  "url": "/zonnepanelen/voerendaal/",
+  "meta_title": "Zonnepanelensubsidie gemeente Voerendaal (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Voerendaal: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Voerendaal",
+      "url": "/zonnepanelen/voerendaal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Voerendaal",
+      "url": "/gemeente/voerendaal/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/voerendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/voerendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/voerendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/voerendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Beekdaelen",
+        "url": "/zonnepanelen/beekdaelen/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/zonnepanelen/gulpen-wittem/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/zonnepanelen/heerlen/"
+      },
+      {
+        "naam": "Valkenburg aan de Geul",
+        "url": "/zonnepanelen/valkenburg-aan-de-geul/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Voerendaal",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Voerendaal nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 6.7
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 10.2
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 63.5
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 73.4
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 106.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

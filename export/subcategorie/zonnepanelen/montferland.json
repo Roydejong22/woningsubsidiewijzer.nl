@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "montferland",
+  "url": "/zonnepanelen/montferland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Montferland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Montferland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Montferland",
+      "url": "/zonnepanelen/montferland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Montferland",
+      "url": "/gemeente/montferland/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/montferland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/montferland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/montferland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/montferland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/montferland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zevenaar",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/"
+      },
+      {
+        "naam": "Duiven",
+        "url": "/zonnepanelen/duiven/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Montferland",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Montferland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 7.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/",
+        "afstand_km": 13.5
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 15.5
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/zonnepanelen/rozendaal/",
+        "afstand_km": 21.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

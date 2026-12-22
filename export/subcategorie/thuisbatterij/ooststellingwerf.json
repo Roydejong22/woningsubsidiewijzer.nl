@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ooststellingwerf",
+  "url": "/thuisbatterij/ooststellingwerf/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Ooststellingwerf (2026)",
+  "meta_description": "Subsidie voor thuisbatterij via de gemeente Ooststellingwerf. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Ooststellingwerf",
+      "url": "/thuisbatterij/ooststellingwerf/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ooststellingwerf",
+      "url": "/gemeente/ooststellingwerf/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ooststellingwerf/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ooststellingwerf/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ooststellingwerf/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ooststellingwerf/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ooststellingwerf/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerenveen",
+        "url": "/thuisbatterij/heerenveen/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/thuisbatterij/weststellingwerf/"
+      },
+      {
+        "naam": "Noordenveld",
+        "url": "/thuisbatterij/noordenveld/"
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/thuisbatterij/opsterland/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/thuisbatterij/westerveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Ooststellingwerf",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ooststellingwerf heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1149,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR735063",
+        "titel": "Stimuleringsregeling duurzaam en leefbaar Ooststellingwerf 2025",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 40000.0,
+        "voorwaarden": [
+          "Dit is een lening via SVn, geen gift. U betaalt het geleende bedrag terug.",
+          "U bent eigenaar en woont zelf in een bestaande woning in Ooststellingwerf.",
+          "Een persoonlijke lening is € 2.500 tot € 20.000 (10–15 jaar). Een hypothecaire lening is € 20.001 tot € 40.000 (maximaal 30 jaar).",
+          "U vraagt de lening aan vóórdat u met de maatregelen begint. Voeg offertes en een EPA-maatwerkadvies of energielabel toe.",
+          "Aanvragen worden behandeld op volgorde van binnenkomst, totdat het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3000000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR735063/1",
+        "geldig_vanaf": "2025-02-07",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "€ 20.001 tot € 40.000",
+          "subsidieplafond": "tot een bedrag van € 3.000.000",
+          "stapelen": "verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten"
+        },
+        "bedrag_tekst": "lening tot € 40.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Stimuleringsregeling duurzaam en leefbaar Ooststellingwerf 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR735063/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

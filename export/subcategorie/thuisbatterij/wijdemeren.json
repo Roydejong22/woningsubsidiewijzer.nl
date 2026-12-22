@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "wijdemeren",
+  "url": "/thuisbatterij/wijdemeren/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Wijdemeren (2026)",
+  "meta_description": "Subsidie voor thuisbatterij via de gemeente Wijdemeren. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Wijdemeren",
+      "url": "/thuisbatterij/wijdemeren/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Wijdemeren",
+      "url": "/gemeente/wijdemeren/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/wijdemeren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/wijdemeren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/wijdemeren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/wijdemeren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/wijdemeren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/thuisbatterij/stichtse-vecht/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/thuisbatterij/hilversum/"
+      },
+      {
+        "naam": "Amsterdam",
+        "url": "/thuisbatterij/amsterdam/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/thuisbatterij/de-bilt/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/thuisbatterij/gooise-meren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Wijdemeren",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Wijdemeren heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1683,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR662663",
+        "titel": "Verordening Blijverslening Wijdemeren 2021",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 40000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en heeft een zorgvraag waarvoor de woning aangepast moet worden.",
+          "U bent maximaal 58 jaar op het moment van aanvragen (bij twee aanvragers geldt dit voor beiden).",
+          "De lening is minimaal € 2.500 en maximaal € 40.000, en de totale financiering is maximaal 80% van de WOZ-waarde.",
+          "Verduurzamingsmaatregelen (isolatie, glas, warmtepomp, zonnepanelen) kunnen alleen mee in combinatie met minimaal 2 aanpassingsmaatregelen, zoals badkamer, drempels of traplift.",
+          "U vraagt aan voordat de werkzaamheden beginnen; de lening is hypothecair en wordt verstrekt via SVn na een financiële toets."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 300000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR662663/1",
+        "geldig_vanaf": "2021-10-06",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "een maximum van € 40.000,-",
+          "subsidieplafond": "een budget van € 300.000,-",
+          "stapelen": "Het is mogelijk om de Blijverslening te combineren met subsidie."
+        },
+        "bedrag_tekst": "lening tot € 40.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Blijverslening Wijdemeren 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR662663/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

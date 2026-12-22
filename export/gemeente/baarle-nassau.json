@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "baarle-nassau",
+  "url": "/gemeente/baarle-nassau/",
+  "meta_title": "Subsidie verduurzaming gemeente Baarle-Nassau (2026)",
+  "meta_description": "Subsidie van de gemeente Baarle-Nassau voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Baarle-Nassau",
+      "url": "/gemeente/baarle-nassau/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/baarle-nassau/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/baarle-nassau/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/baarle-nassau/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/baarle-nassau/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/baarle-nassau/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/baarle-nassau/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/gemeente/alphen-chaam/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/gemeente/goirle/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/gemeente/gilze-en-rijen/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/gemeente/zundert/"
+      },
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/gemeente/hilvarenbeek/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Baarle-Nassau",
+    "cbs_code": "GM0744",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/baarle-nassau/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/baarle-nassau/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/baarle-nassau/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/baarle-nassau/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/baarle-nassau/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/baarle-nassau/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 15.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

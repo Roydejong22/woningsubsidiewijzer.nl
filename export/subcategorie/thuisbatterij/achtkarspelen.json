@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "achtkarspelen",
+  "url": "/thuisbatterij/achtkarspelen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Achtkarspelen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Achtkarspelen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Achtkarspelen",
+      "url": "/thuisbatterij/achtkarspelen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Achtkarspelen",
+      "url": "/gemeente/achtkarspelen/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/achtkarspelen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/achtkarspelen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/achtkarspelen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/achtkarspelen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/achtkarspelen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/thuisbatterij/noardeast-fryslan/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/thuisbatterij/westerkwartier/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/thuisbatterij/smallingerland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/thuisbatterij/dantumadiel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Achtkarspelen",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Achtkarspelen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 12.2
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 27.7
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 105.3
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 108.2
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 113.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

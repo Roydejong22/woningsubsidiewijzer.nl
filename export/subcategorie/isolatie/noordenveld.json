@@ -1,0 +1,187 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordenveld",
+  "url": "/isolatie/noordenveld/",
+  "meta_title": "Isolatiesubsidie gemeente Noordenveld (2026)",
+  "meta_description": "Subsidie voor isolatie via de provincie Drenthe. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Noordenveld",
+      "url": "/isolatie/noordenveld/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordenveld",
+      "url": "/gemeente/noordenveld/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noordenveld/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordenveld/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordenveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordenveld/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordenveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Tynaarlo",
+        "url": "/isolatie/tynaarlo/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/isolatie/westerkwartier/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/isolatie/ooststellingwerf/"
+      },
+      {
+        "naam": "Assen",
+        "url": "/isolatie/assen/"
+      },
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/isolatie/midden-drenthe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Noordenveld",
+    "provincie": "Drenthe",
+    "status": "alleen_provinciaal",
+    "status_tekst": "Alleen provinciale subsidie",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor isolatie in Noordenveld.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 1110,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Assen",
+        "url": "/isolatie/assen/",
+        "afstand_km": 12.9
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/isolatie/ooststellingwerf/",
+        "afstand_km": 16.4
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/isolatie/aa-en-hunze/",
+        "afstand_km": 22.4
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/isolatie/opsterland/",
+        "afstand_km": 22.6
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/isolatie/achtkarspelen/",
+        "afstand_km": 24.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

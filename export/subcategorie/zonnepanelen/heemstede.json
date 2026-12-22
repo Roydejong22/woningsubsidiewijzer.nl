@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heemstede",
+  "url": "/zonnepanelen/heemstede/",
+  "meta_title": "Zonnepanelensubsidie gemeente Heemstede (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Heemstede: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Heemstede",
+      "url": "/zonnepanelen/heemstede/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heemstede",
+      "url": "/gemeente/heemstede/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heemstede/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heemstede/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/heemstede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heemstede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heemstede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bloemendaal",
+        "url": "/zonnepanelen/bloemendaal/"
+      },
+      {
+        "naam": "Haarlem",
+        "url": "/zonnepanelen/haarlem/"
+      },
+      {
+        "naam": "Haarlemmermeer",
+        "url": "/zonnepanelen/haarlemmermeer/"
+      },
+      {
+        "naam": "Zandvoort",
+        "url": "/zonnepanelen/zandvoort/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/zonnepanelen/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Heemstede",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Heemstede nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 17.0
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 23.9
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 26.5
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 34.6
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 43.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

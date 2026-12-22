@@ -1,0 +1,247 @@
+{
+  "paginatype": "gemeente",
+  "slug": "meppel",
+  "url": "/gemeente/meppel/",
+  "meta_title": "Subsidie verduurzaming gemeente Meppel (2026)",
+  "meta_description": "Subsidie van de gemeente Meppel voor: isolatie. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    {
+      "naam": "Meppel",
+      "url": "/gemeente/meppel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/meppel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/meppel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meppel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/meppel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meppel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/meppel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Wolden",
+        "url": "/gemeente/de-wolden/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/gemeente/staphorst/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/gemeente/steenwijkerland/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/gemeente/westerveld/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/gemeente/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Meppel",
+    "cbs_code": "GM0119",
+    "provincie": "Drenthe",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/meppel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/meppel/",
+        "status": "alleen_provinciaal",
+        "status_tekst": "Alleen provinciale subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meppel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/meppel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meppel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/meppel/",
+        "status": "alleen_provinciaal",
+        "status_tekst": "Alleen provinciale subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1110,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1111,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 8,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR729407",
+        "titel": "Subsidieregeling restauratie en herbestemming monumenten in Drenthe 2025-2028",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U bent eigenaar van een rijks-, provinciaal of gemeentelijk monument in Drenthe en de werkzaamheden zijn nog niet begonnen bij aanvraag (tenzij schriftelijk toestemming).",
+          "De subsidie is 60% van het maximumbedrag; bij uitvoering door een ERM-gecertificeerd bedrijf of een bedrijf uit het Register Kennis & Kunde wordt dit aangevuld tot 100%.",
+          "Maximum voor overige monumenten (zoals particuliere woningen) bij restauratie, al dan niet met verduurzaming: €50.000 (rijksmonument), €30.000 (provinciaal) en €20.000 (gemeentelijk); voor restauratie met herbestemming geldt voor deze groep 0.",
+          "U levert een inspectierapport van Monumentenwacht Drenthe (maximaal 2 jaar oud) en een bouwplan met begroting aan.",
+          "Voor dezelfde monumentnummer krijgt u niet opnieuw subsidie binnen vier kalenderjaren; energieopwekking (zoals zonnepanelen) valt niet onder de subsidie."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729407/2",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "deadline": "van 15 oktober tot en met 31 december 2027"
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

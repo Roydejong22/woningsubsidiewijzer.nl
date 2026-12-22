@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "raalte",
+  "url": "/zonnepanelen/raalte/",
+  "meta_title": "Zonnepanelensubsidie gemeente Raalte (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Raalte: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Raalte",
+      "url": "/zonnepanelen/raalte/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Raalte",
+      "url": "/gemeente/raalte/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/raalte/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/raalte/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/raalte/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/raalte/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/raalte/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/zonnepanelen/olst-wijhe/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/zonnepanelen/dalfsen/"
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/zonnepanelen/hellendoorn/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Raalte",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Raalte nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 15.1
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 18.2
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 19.8
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 22.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

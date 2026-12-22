@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sluis",
+  "url": "/zonnepanelen/sluis/",
+  "meta_title": "Zonnepanelensubsidie gemeente Sluis (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Sluis: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Sluis",
+      "url": "/zonnepanelen/sluis/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sluis",
+      "url": "/gemeente/sluis/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sluis/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sluis/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sluis/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sluis/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sluis/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Terneuzen",
+        "url": "/zonnepanelen/terneuzen/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/zonnepanelen/vlissingen/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Sluis",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Sluis nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Middelburg",
+        "url": "/zonnepanelen/middelburg/",
+        "afstand_km": 21.4
+      },
+      {
+        "naam": "Terneuzen",
+        "url": "/zonnepanelen/terneuzen/",
+        "afstand_km": 23.5
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/",
+        "afstand_km": 24.4
+      },
+      {
+        "naam": "Hulst",
+        "url": "/zonnepanelen/hulst/",
+        "afstand_km": 38.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/zonnepanelen/schouwen-duiveland/",
+        "afstand_km": 48.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

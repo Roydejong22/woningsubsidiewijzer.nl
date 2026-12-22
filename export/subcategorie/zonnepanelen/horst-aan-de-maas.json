@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "horst-aan-de-maas",
+  "url": "/zonnepanelen/horst-aan-de-maas/",
+  "meta_title": "Zonnepanelensubsidie gemeente Horst aan de Maas (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Horst aan de Maas: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Horst aan de Maas",
+      "url": "/zonnepanelen/horst-aan-de-maas/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Horst aan de Maas",
+      "url": "/gemeente/horst-aan-de-maas/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/horst-aan-de-maas/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/horst-aan-de-maas/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Venray",
+        "url": "/zonnepanelen/venray/"
+      },
+      {
+        "naam": "Venlo",
+        "url": "/zonnepanelen/venlo/"
+      },
+      {
+        "naam": "Peel en Maas",
+        "url": "/zonnepanelen/peel-en-maas/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/zonnepanelen/deurne/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/zonnepanelen/bergen-li/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Horst aan de Maas",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Horst aan de Maas nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 46.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 47.6
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 51.1
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 56.3
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 56.4
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lopik",
+  "url": "/thuisbatterij/lopik/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Lopik (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Lopik: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Lopik",
+      "url": "/thuisbatterij/lopik/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lopik",
+      "url": "/gemeente/lopik/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lopik/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lopik/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lopik/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lopik/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lopik/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/thuisbatterij/vijfheerenlanden/"
+      },
+      {
+        "naam": "IJsselstein",
+        "url": "/thuisbatterij/ijsselstein/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/thuisbatterij/oudewater/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/thuisbatterij/krimpenerwaard/"
+      },
+      {
+        "naam": "Montfoort",
+        "url": "/thuisbatterij/montfoort/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Lopik",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Lopik nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 28.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 44.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 59.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 69.3
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 79.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

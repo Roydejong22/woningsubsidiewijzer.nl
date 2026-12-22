@@ -1,0 +1,240 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hilversum",
+  "url": "/warmtepomp/hilversum/",
+  "meta_title": "Warmtepompsubsidie gemeente Hilversum (2026)",
+  "meta_description": "Subsidie tot € 7.500 voor warmtepomp via de gemeente Hilversum. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Hilversum",
+      "url": "/warmtepomp/hilversum/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hilversum",
+      "url": "/gemeente/hilversum/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hilversum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hilversum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hilversum/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hilversum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hilversum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/warmtepomp/wijdemeren/"
+      },
+      {
+        "naam": "Gooise Meren",
+        "url": "/warmtepomp/gooise-meren/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/warmtepomp/de-bilt/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/warmtepomp/laren/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/warmtepomp/baarn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Hilversum",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hilversum heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1390,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763773",
+        "titel": "Subsidieregeling Aanpak Energiearmoede Woningeigenaren Hilversum – Derde wijziging",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 7000.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent er eigenaar van; de woning is gebouwd vóór 2010 en heeft energielabel C t/m G of mist isolatie aan een bouwdeel.",
+          "Uw huishoudinkomen is maximaal 130% van de bijstandsnorm, of u ontvangt bijstand of gebruikt een gemeentelijke minimaregeling.",
+          "Uw direct beschikbare vermogen blijft onder de vermogensgrens (€15.000 alleenstaand, €23.000 alleenstaande ouder of gezin).",
+          "Vraag uiterlijk acht weken vóór de uitvoering aan; het totaal is maximaal €7.000 per woning.",
+          "Zelf isoleren kan voor gevel, dak, zolder/vliering, vloer en bodem, met vaste bedragen per m2 (eigen uren tellen niet mee); overige maatregelen door een bouwbedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763773/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 100% van de kosten van de Verduurzamingsmaatregelen",
+          "maximum": "met een maximum van €7.000,- inclusief BTW per Woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 december 2027 of tot het moment dat het beschikbare Subsidieplafond is bereikt.",
+          "stapelen": "Deze subsidie mag wel gestapeld worden met andere beschikbare subsidies en leningen, zoals de subsidieregeling behorend bij het Project Proeftuin Aardgasvrije Wijken, de duurzaam wonen Lening of de Subsidie restauratie gemeentelijke monumenten."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 7.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1392,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR761713",
+        "titel": "Subsidieregeling Programma Aardgasvrije Wijken Noordelijke Meent Hilversum’",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 7500.0,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw woning staat in de Hilversumse Meent (noordelijke Meent) in een cluster waar minimaal 50% van de woningen tijdens het Eerste Inschrijfmoment een aansluiting aanvraagt.",
+          "Aanvragen kan alleen tijdens het Eerste Inschrijfmoment van uw cluster (minimaal twee maanden), dat de gemeente bekendmaakt.",
+          "Aanvragen moet minimaal 13 weken voor de start van de werkzaamheden, met een ondertekende offerte van de ESCO.",
+          "Extra: € 2.000 als u meedoet bij het Eerste Inschrijfmoment en uw CV-ketel inlevert, en maximaal € 2.000 voor noodzakelijke aanvullende maatregelen (waterzijdig inregelen maximaal € 500).",
+          "Werkzaamheden moeten uiterlijk 1 december 2028 klaar zijn; er geldt een eerst-komt-eerst-maalt-systeem tot het plafond bereikt is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR761713/1",
+        "geldig_vanaf": "2026-05-14",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt een maximaal bedrag van € 7.500 per Koopwoning.",
+          "stapelen": "Indien voor dezelfde of vergelijkbare activiteiten reeds een subsidieaanvraag is toegekend, mag dit in geen geval leiden tot een situatie waarin de totale ontvangen subsidies hoger zijn dan de daadwerkelijk gemaakte kosten voor die activiteiten;"
+        },
+        "bedrag_tekst": "€ 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Aanpak Energiearmoede Woningeigenaren Hilversum – Derde wijziging",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763773/1"
+      },
+      {
+        "titel": "Subsidieregeling Programma Aardgasvrije Wijken Noordelijke Meent Hilversum’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR761713/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

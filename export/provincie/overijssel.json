@@ -1,0 +1,353 @@
+{
+  "paginatype": "provincie",
+  "slug": "overijssel",
+  "url": "/provincie/overijssel/",
+  "meta_title": "Subsidie verduurzaming provincie Overijssel (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Overijssel: bekijk alle 25 gemeenten en de provinciale regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": [
+      {
+        "naam": "Almelo",
+        "url": "/gemeente/almelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/gemeente/borne/"
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/gemeente/dalfsen/"
+      },
+      {
+        "naam": "Deventer",
+        "url": "/gemeente/deventer/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/gemeente/dinkelland/"
+      },
+      {
+        "naam": "Enschede",
+        "url": "/gemeente/enschede/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/gemeente/haaksbergen/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/gemeente/hardenberg/"
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/gemeente/hellendoorn/"
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/"
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/gemeente/kampen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/gemeente/losser/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/gemeente/oldenzaal/"
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/gemeente/olst-wijhe/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/gemeente/ommen/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/gemeente/raalte/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/gemeente/rijssen-holten/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/gemeente/staphorst/"
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/gemeente/steenwijkerland/"
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/gemeente/tubbergen/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/gemeente/twenterand/"
+      },
+      {
+        "naam": "Wierden",
+        "url": "/gemeente/wierden/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/gemeente/zwartewaterland/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/gemeente/zwolle/"
+      }
+    ]
+  },
+  "inhoud": {
+    "provincie": "Overijssel",
+    "provinciaal": [],
+    "gemeenten": [
+      {
+        "naam": "Almelo",
+        "url": "/gemeente/almelo/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Borne",
+        "url": "/gemeente/borne/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Dalfsen",
+        "url": "/gemeente/dalfsen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Deventer",
+        "url": "/gemeente/deventer/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/gemeente/dinkelland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Enschede",
+        "url": "/gemeente/enschede/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/gemeente/haaksbergen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/gemeente/hardenberg/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Hellendoorn",
+        "url": "/gemeente/hellendoorn/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Hengelo",
+        "url": "/gemeente/hengelo/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Hof van Twente",
+        "url": "/gemeente/hof-van-twente/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Kampen",
+        "url": "/gemeente/kampen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Losser",
+        "url": "/gemeente/losser/",
+        "maatregelen_met_subsidie": [
+          "isolatie"
+        ]
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/gemeente/oldenzaal/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Olst-Wijhe",
+        "url": "/gemeente/olst-wijhe/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Ommen",
+        "url": "/gemeente/ommen/",
+        "maatregelen_met_subsidie": [
+          "isolatie"
+        ]
+      },
+      {
+        "naam": "Raalte",
+        "url": "/gemeente/raalte/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/gemeente/rijssen-holten/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/gemeente/staphorst/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Steenwijkerland",
+        "url": "/gemeente/steenwijkerland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Tubbergen",
+        "url": "/gemeente/tubbergen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/gemeente/twenterand/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Wierden",
+        "url": "/gemeente/wierden/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/gemeente/zwartewaterland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/gemeente/zwolle/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

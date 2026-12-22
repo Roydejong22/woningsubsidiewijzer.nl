@@ -1,0 +1,142 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "soest",
+  "url": "/zonnepanelen/soest/",
+  "meta_title": "Zonnepanelensubsidie gemeente Soest (2026)",
+  "meta_description": "Subsidie tot € 65 voor zonnepanelen via de gemeente Soest. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Soest",
+      "url": "/zonnepanelen/soest/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Soest",
+      "url": "/gemeente/soest/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/soest/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/soest/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/soest/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/soest/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/soest/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/zonnepanelen/baarn/"
+      },
+      {
+        "naam": "De Bilt",
+        "url": "/zonnepanelen/de-bilt/"
+      },
+      {
+        "naam": "Leusden",
+        "url": "/zonnepanelen/leusden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Soest",
+    "provincie": "Utrecht",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Soest heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1347,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR639255",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Soest houdende regels omtrent energievoucher subsidie (Regeling Energievoucher Subsidie)",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 65.0,
+        "maximum": 65.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in Baarn, Bunschoten, Leusden, Soest of Woudenberg.",
+          "U vraagt aan nadat de maatregel is uitgevoerd en stuurt een betaalbewijs mee.",
+          "U investeert zelf minimaal € 65,- in maatregelen.",
+          "De maatregel wordt direct uw eigendom (huren of leasen telt niet).",
+          "Materialen mogen niet vóór 1 januari 2020 zijn aangekocht; per woning kan maar één keer een voucher worden vastgesteld."
+        ],
+        "startdatum": "2020-01-01",
+        "deadline": null,
+        "subsidieplafond": 390000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR639255/1",
+        "geldig_vanaf": "2020-04-09",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "eenmalig € 65,- per adres (maximaal)",
+          "maximum": "Het subsidiebedrag per woning bedraagt eenmalig (maximaal) € 65,-",
+          "startdatum": "Per 1 januari 2020 is in de bovenstaande gemeenten subsidie beschikbaar",
+          "subsidieplafond": "Het beschikbare budget van € 390.000,- is voor de gemeenten Baarn, Bunschoten, Leusden, Soest en Woudenberg gezamenlijk"
+        },
+        "bedrag_tekst": "€ 65",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Soest houdende regels omtrent energievoucher subsidie (Regeling Energievoucher Subsidie)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR639255/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

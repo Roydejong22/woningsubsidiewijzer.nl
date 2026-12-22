@@ -1,0 +1,149 @@
+{
+  "paginatype": "gemeente",
+  "slug": "katwijk",
+  "url": "/gemeente/katwijk/",
+  "meta_title": "Subsidie verduurzaming gemeente Katwijk (2026)",
+  "meta_description": "Subsidie van de gemeente Katwijk voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Katwijk",
+      "url": "/gemeente/katwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/katwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/katwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/katwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/katwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/katwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/katwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oegstgeest",
+        "url": "/gemeente/oegstgeest/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/gemeente/wassenaar/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/gemeente/noordwijk/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/gemeente/leiden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Katwijk",
+    "cbs_code": "GM0537",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/katwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.440",
+          "40% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/katwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/katwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.440",
+          "40% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/katwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/katwijk/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/katwijk/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 5.000",
+          "lening tot € 100.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sudwest-fryslan",
+  "url": "/zonnepanelen/sudwest-fryslan/",
+  "meta_title": "Zonnepanelensubsidie gemeente Súdwest-Fryslân (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Súdwest-Fryslân. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Súdwest-Fryslân",
+      "url": "/zonnepanelen/sudwest-fryslan/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Súdwest-Fryslân",
+      "url": "/gemeente/sudwest-fryslan/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sudwest-fryslan/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sudwest-fryslan/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sudwest-fryslan/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sudwest-fryslan/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sudwest-fryslan/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "De Fryske Marren",
+        "url": "/zonnepanelen/de-fryske-marren/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/zonnepanelen/waadhoeke/"
+      },
+      {
+        "naam": "Harlingen",
+        "url": "/zonnepanelen/harlingen/"
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/zonnepanelen/heerenveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Súdwest-Fryslân",
+    "provincie": "Fryslân",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Súdwest-Fryslân.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 33.9
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 49.5
+      },
+      {
+        "naam": "Schagen",
+        "url": "/zonnepanelen/schagen/",
+        "afstand_km": 60.1
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 66.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

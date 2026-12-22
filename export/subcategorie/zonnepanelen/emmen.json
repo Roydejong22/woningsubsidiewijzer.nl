@@ -1,0 +1,186 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "emmen",
+  "url": "/zonnepanelen/emmen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Emmen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Emmen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Emmen",
+      "url": "/zonnepanelen/emmen/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Emmen",
+      "url": "/gemeente/emmen/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/emmen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/emmen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/emmen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/emmen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/emmen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/"
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/zonnepanelen/westerwolde/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/zonnepanelen/hoogeveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Emmen",
+    "provincie": "Drenthe",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Emmen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [
+      {
+        "id": 1111,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Verordening Duurzaamheidslening en Stimuleringslening (Particuliere Woning Verbetering) gemeente Emmen 2013",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR323198/1"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 15.3
+      },
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/",
+        "afstand_km": 18.4
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/",
+        "afstand_km": 28.3
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 31.4
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 32.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Verordening Duurzaamheidslening en Stimuleringslening (Particuliere Woning Verbetering) gemeente Emmen 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR323198/1"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

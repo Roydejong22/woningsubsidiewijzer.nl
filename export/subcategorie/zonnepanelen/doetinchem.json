@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "doetinchem",
+  "url": "/zonnepanelen/doetinchem/",
+  "meta_title": "Zonnepanelensubsidie gemeente Doetinchem (2026)",
+  "meta_description": "Subsidie tot € 750 voor zonnepanelen via de gemeente Doetinchem. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Doetinchem",
+      "url": "/zonnepanelen/doetinchem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Doetinchem",
+      "url": "/gemeente/doetinchem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/doetinchem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/doetinchem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/doetinchem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/doetinchem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/doetinchem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/"
+      },
+      {
+        "naam": "Montferland",
+        "url": "/zonnepanelen/montferland/"
+      },
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/zonnepanelen/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Zevenaar",
+        "url": "/zonnepanelen/zevenaar/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Doetinchem",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Doetinchem heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1252,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR719693",
+        "titel": "Subsidieregeling toekomstbestendige particuliere woningen Overstegen - west, Muziekbuurt en Schrijvers en dichtersbuurt 2023-2031",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U woont zelf in de koopwoning en die ligt in Overstegen-west, de Muziekbuurt of de Schrijvers en dichtersbuurt.",
+          "Uw woning heeft nu energielabel C of slechter en komt na de maatregelen minimaal 3 labelstappen hoger of op label B.",
+          "Het maximum voor isolatie en warmtepomp hangt af van uw huidige label: van € 5.901,00 (label C) tot € 16.023,70 (label G).",
+          "De maatregelen moeten zijn uitgevoerd (factuurdatum) vanaf 1 januari 2024 en u betaalt ze zelf; subsidie gaat op volgorde van binnenkomst.",
+          "Het lijstje ISDE-maatregelen geldt; zonnepanelen krijgen maximaal € 750,00 en u vraagt aan via het Energieloket Achterhoek."
+        ],
+        "startdatum": null,
+        "deadline": "2031-12-31",
+        "subsidieplafond": 2000000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719693/1",
+        "geldig_vanaf": "2024-05-14",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Zonnepanelen met een maximum van € 750,00 subsidie",
+          "deadline": "De uiterste aanvraagdatum voor een subsidie is 31 december 2031.",
+          "subsidieplafond": "wordt vastgesteld op € 2.000.000"
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling toekomstbestendige particuliere woningen Overstegen - west, Muziekbuurt en Schrijvers en dichtersbuurt 2023-2031",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719693/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

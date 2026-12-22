@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-fryske-marren",
+  "url": "/zonnepanelen/de-fryske-marren/",
+  "meta_title": "Zonnepanelensubsidie gemeente De Fryske Marren (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in De Fryske Marren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "De Fryske Marren",
+      "url": "/zonnepanelen/de-fryske-marren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Fryske Marren",
+      "url": "/gemeente/de-fryske-marren/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/de-fryske-marren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-fryske-marren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/de-fryske-marren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-fryske-marren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/de-fryske-marren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/zonnepanelen/sudwest-fryslan/"
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/zonnepanelen/heerenveen/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/zonnepanelen/weststellingwerf/"
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/zonnepanelen/noordoostpolder/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "De Fryske Marren",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in De Fryske Marren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 28.7
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 35.4
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 38.3
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 49.9
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 51.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

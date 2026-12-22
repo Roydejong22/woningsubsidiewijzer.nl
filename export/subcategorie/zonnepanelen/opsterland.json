@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "opsterland",
+  "url": "/zonnepanelen/opsterland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Opsterland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Opsterland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Opsterland",
+      "url": "/zonnepanelen/opsterland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Opsterland",
+      "url": "/gemeente/opsterland/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/opsterland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/opsterland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/opsterland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/opsterland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/opsterland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerenveen",
+        "url": "/zonnepanelen/heerenveen/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/zonnepanelen/smallingerland/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/zonnepanelen/westerkwartier/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/"
+      },
+      {
+        "naam": "Noordenveld",
+        "url": "/zonnepanelen/noordenveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Opsterland",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Opsterland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 19.6
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 25.0
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 41.7
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 42.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

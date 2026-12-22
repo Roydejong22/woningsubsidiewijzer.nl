@@ -1,0 +1,295 @@
+{
+  "paginatype": "provincie",
+  "slug": "fryslan",
+  "url": "/provincie/fryslan/",
+  "meta_title": "Subsidie verduurzaming provincie Fryslân (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Fryslân: bekijk alle 18 gemeenten en de provinciale regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    }
+  ],
+  "content_kwaliteit": "regionaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": [
+      {
+        "naam": "Achtkarspelen",
+        "url": "/gemeente/achtkarspelen/"
+      },
+      {
+        "naam": "Ameland",
+        "url": "/gemeente/ameland/"
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/gemeente/dantumadiel/"
+      },
+      {
+        "naam": "De Fryske Marren",
+        "url": "/gemeente/de-fryske-marren/"
+      },
+      {
+        "naam": "Harlingen",
+        "url": "/gemeente/harlingen/"
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/gemeente/heerenveen/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/gemeente/leeuwarden/"
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/gemeente/noardeast-fryslan/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/gemeente/ooststellingwerf/"
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/gemeente/opsterland/"
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/gemeente/schiermonnikoog/"
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/gemeente/smallingerland/"
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/gemeente/sudwest-fryslan/"
+      },
+      {
+        "naam": "Terschelling",
+        "url": "/gemeente/terschelling/"
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/gemeente/tytsjerksteradiel/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/gemeente/vlieland/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/gemeente/waadhoeke/"
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/gemeente/weststellingwerf/"
+      }
+    ]
+  },
+  "inhoud": {
+    "provincie": "Fryslân",
+    "provinciaal": [
+      {
+        "id": 9,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR722226",
+        "titel": "Subsidieregeling Provinciale plus lokale aanpak isolatie",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Uw geregistreerde inkomen is maximaal € 25.350 (alleenstaand) of € 35.908 (gehuwd of gelijkgesteld).",
+          "U heeft al subsidie gekregen van uw Friese gemeente via een regeling uit bijlage 1.",
+          "De werkzaamheden zijn niet gestart voor 1 juni 2024 en zijn geen doe-het-zelf maatregel.",
+          "U vraagt aan via Duurzaam Bouwloket binnen de door de provincie vastgestelde aanvraagperiode."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722226/3",
+        "geldig_vanaf": "2026-08-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot een maximum van € 2.500,- per woning"
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "gemeenten": [
+      {
+        "naam": "Achtkarspelen",
+        "url": "/gemeente/achtkarspelen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Ameland",
+        "url": "/gemeente/ameland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Dantumadiel",
+        "url": "/gemeente/dantumadiel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "De Fryske Marren",
+        "url": "/gemeente/de-fryske-marren/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Harlingen",
+        "url": "/gemeente/harlingen/",
+        "maatregelen_met_subsidie": [
+          "isolatie"
+        ]
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/gemeente/heerenveen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/gemeente/leeuwarden/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Noardeast-Fryslân",
+        "url": "/gemeente/noardeast-fryslan/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/gemeente/ooststellingwerf/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "thuisbatterij",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Opsterland",
+        "url": "/gemeente/opsterland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/gemeente/schiermonnikoog/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Smallingerland",
+        "url": "/gemeente/smallingerland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Súdwest-Fryslân",
+        "url": "/gemeente/sudwest-fryslan/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Terschelling",
+        "url": "/gemeente/terschelling/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/gemeente/tytsjerksteradiel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "thuisbatterij",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/gemeente/vlieland/",
+        "maatregelen_met_subsidie": [
+          "isolatie"
+        ]
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/gemeente/waadhoeke/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Weststellingwerf",
+        "url": "/gemeente/weststellingwerf/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

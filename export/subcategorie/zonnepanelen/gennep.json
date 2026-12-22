@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gennep",
+  "url": "/zonnepanelen/gennep/",
+  "meta_title": "Zonnepanelensubsidie gemeente Gennep (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Gennep: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Gennep",
+      "url": "/zonnepanelen/gennep/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gennep",
+      "url": "/gemeente/gennep/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/gennep/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gennep/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gennep/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gennep/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gennep/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Land van Cuijk",
+        "url": "/zonnepanelen/land-van-cuijk/"
+      },
+      {
+        "naam": "Bergen (LI)",
+        "url": "/zonnepanelen/bergen-li/"
+      },
+      {
+        "naam": "Mook en Middelaar",
+        "url": "/zonnepanelen/mook-en-middelaar/"
+      },
+      {
+        "naam": "Berg en Dal",
+        "url": "/zonnepanelen/berg-en-dal/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/zonnepanelen/heumen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Gennep",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Gennep nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 18.6
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 23.6
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 32.4
+      },
+      {
+        "naam": "Arnhem",
+        "url": "/zonnepanelen/arnhem/",
+        "afstand_km": 34.2
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/",
+        "afstand_km": 35.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

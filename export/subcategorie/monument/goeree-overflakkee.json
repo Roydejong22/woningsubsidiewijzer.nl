@@ -1,0 +1,241 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "goeree-overflakkee",
+  "url": "/monument/goeree-overflakkee/",
+  "meta_title": "Monumentensubsidie gemeente Goeree-Overflakkee (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor monument via de gemeente Goeree-Overflakkee. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Goeree-Overflakkee",
+      "url": "/monument/goeree-overflakkee/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Goeree-Overflakkee",
+      "url": "/gemeente/goeree-overflakkee/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/goeree-overflakkee/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/goeree-overflakkee/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/goeree-overflakkee/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/goeree-overflakkee/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/goeree-overflakkee/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Moerdijk",
+        "url": "/monument/moerdijk/"
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/monument/schouwen-duiveland/"
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/monument/voorne-aan-zee/"
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/monument/nissewaard/"
+      },
+      {
+        "naam": "Tholen",
+        "url": "/monument/tholen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Goeree-Overflakkee",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Goeree-Overflakkee heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1035,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766287",
+        "titel": "Subsidieregeling instandhouding monumenten Goeree-Overflakkee",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar, erfpachter of opstalhouder. Onderhoud telt alleen bij een gemeentelijk monument; bij een rijksmonument alleen verplicht bouwhistorisch onderzoek.",
+          "Het maximum is € 2.000 per jaar, of € 4.000 als de subsidie in één keer voor twee jaar wordt verleend.",
+          "Begin pas nadat de subsidie is verleend. Is voor het onderhoud een omgevingsvergunning nodig, dan moet u die hebben.",
+          "Voert u het werk zelf uit, dan tellen alleen de materiaalkosten. Bouwhistorisch onderzoek moet door een professionele deskundige gebeuren.",
+          "U krijgt niets als voor hetzelfde monument in de afgelopen drie kalenderjaren al subsidie uit deze regeling is gegeven, of als een verzekering de kosten dekt."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 65900.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766287/2",
+        "geldig_vanaf": "2026-11-12",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt 50% van de subsidiabele kosten",
+          "maximum": "De subsidie kan in één keer worden verleend voor een periode van ten hoogste twee jaar, met een maximum van € 4.000,-.",
+          "subsidieplafond": "Het subsidieplafond voor het jaar 2026 is vastgesteld op € 65.900,-."
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling instandhouding monumenten Goeree-Overflakkee",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766287/2"
+      },
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

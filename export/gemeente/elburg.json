@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "elburg",
+  "url": "/gemeente/elburg/",
+  "meta_title": "Subsidie verduurzaming gemeente Elburg (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Elburg: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Elburg",
+      "url": "/gemeente/elburg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/elburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/elburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/elburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/elburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/elburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/elburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oldebroek",
+        "url": "/gemeente/oldebroek/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/gemeente/nunspeet/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/gemeente/epe/"
+      },
+      {
+        "naam": "Heerde",
+        "url": "/gemeente/heerde/"
+      },
+      {
+        "naam": "Dronten",
+        "url": "/gemeente/dronten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Elburg",
+    "cbs_code": "GM0230",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/elburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/elburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/elburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/elburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/elburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/elburg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

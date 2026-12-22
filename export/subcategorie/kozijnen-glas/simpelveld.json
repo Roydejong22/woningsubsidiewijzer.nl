@@ -1,0 +1,316 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "simpelveld",
+  "url": "/kozijnen-glas/simpelveld/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Simpelveld (2026)",
+  "meta_description": "Subsidie tot € 2.300 voor kozijnen en glas via de gemeente Simpelveld. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Simpelveld",
+      "url": "/kozijnen-glas/simpelveld/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Simpelveld",
+      "url": "/gemeente/simpelveld/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/simpelveld/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/simpelveld/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/simpelveld/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/simpelveld/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/simpelveld/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heerlen",
+        "url": "/kozijnen-glas/heerlen/"
+      },
+      {
+        "naam": "Gulpen-Wittem",
+        "url": "/kozijnen-glas/gulpen-wittem/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/kozijnen-glas/voerendaal/"
+      },
+      {
+        "naam": "Vaals",
+        "url": "/kozijnen-glas/vaals/"
+      },
+      {
+        "naam": "Kerkrade",
+        "url": "/kozijnen-glas/kerkrade/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Simpelveld",
+    "provincie": "Limburg",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Simpelveld heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 821,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736165",
+        "titel": "Nadere regel subsidie Lokale Aanpak Isolatie gemeente Simpelveld",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1300.0,
+        "voorwaarden": [
+          "Aanvragen kon tot en met 31 maart 2026 (70%, maximaal € 1.300). Daarna kan het alleen nog tot en met 31 maart 2027 als u in 2023 energietoeslag van Simpelveld kreeg.",
+          "Met die energietoeslag krijgt u 100%, maximaal € 10.000, en moet u twee isolatiemaatregelen nemen.",
+          "U woont in uw eigen, slecht geïsoleerde koophuis in Simpelveld (geen appartement), met op 1 januari 2022 een WOZ-waarde onder het gemeentelijk gemiddelde.",
+          "U vraagt aan vóór de start van het werk en laat het uitvoeren door een bouwbedrijf.",
+          "De maxima gelden per woning voor alle maatregelen samen; u kunt maximaal twee isolatiemaatregelen laten uitvoeren."
+        ],
+        "startdatum": "2024-08-01",
+        "deadline": "2027-03-31",
+        "subsidieplafond": 440100.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736165/1",
+        "geldig_vanaf": "2025-03-04",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "doelgroep A: 70% van de daadwerkelijke kosten aan isolatiemaatregelen en eventuele ventilatiemaatregelen tot een maximum van € 1.300,-",
+          "startdatum": "Het aanvragen van de subsidie is mogelijk vanaf 1 augustus 2024.",
+          "deadline": "De uiterste aanvraagdatum voor doelgroep B is 31 maart 2027.",
+          "subsidieplafond": "Het subsidieplafond is € 440.100.",
+          "stapelen": "De toegekende subsidie mag er niet toe leiden dat meer dan 100% van de investering in de isolatiemaatregel en eventuele ventilatiemaatregelen wordt gesubsidieerd door een stapeling met andere gemeentelijke, provinciale en landelijke subsidies."
+        },
+        "bedrag_tekst": "maximaal € 1.300",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 823,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR752355",
+        "titel": "Nadere regel subsidie Lokale Aanpak Isolatie gemeente Simpelveld",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": 2300.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning (geen appartement) in Simpelveld, gebouwd vóór 1992, slecht geïsoleerd en met een WOZ-waarde (1-1-2022) onder het gemeentelijk gemiddelde.",
+          "Vraag aan vóór de werkzaamheden; u heeft vooraf een energiebespaarplan van WoonWijzerWinkel Limburg nodig en een bouwbedrijf voert het werk uit.",
+          "Maximaal 2 isolatiemaatregelen: tot €1.300 voor de eerste en €1.000 voor de tweede, samen hooguit €2.300 per woning (isolatie en glas samen).",
+          "Ontving u de energietoeslag 2023 van Simpelveld? Dan 100% tot €5.000 (één maatregel) of €10.000 (twee); aanvragen kan dan tot en met 31 augustus 2027.",
+          "Ventilatie wordt alleen samen met isolatie vergoed; er is geen aanspraak als voor uw adres al subsidie via LAI-DHZ of LAI-GV is toegekend."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2028-08-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752355/1",
+        "geldig_vanaf": "2025-12-24",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "70% van de daadwerkelijke kosten voor één isolatiemaatregel",
+          "maximum": "niet meer dan €2.300,- kan bedragen",
+          "startdatum": "De subsidie kan aangevraagd worden vanaf 1 januari 2026",
+          "deadline": "tot en met 31 augustus 2028 voor doelgroep A",
+          "stapelen": "De toe te kennen subsidie mag er niet toe leiden dat meer dan 100% van de investering in de isolatiemaatregel(en) en een eventuele ventilatiemaatregel wordt gesubsidieerd door een stapeling met andere gemeentelijke, provinciale en landelijke subsidies."
+        },
+        "bedrag_tekst": "70% van de kosten, maximaal € 2.300",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1618,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR752931",
+        "titel": "Verordening 2e tranche Duurzaamheidslening Simpelveld",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "U vraagt een lening aan voor een bestaand gebouw dat u in eigendom heeft in Simpelveld.",
+          "U begint pas met de werkzaamheden nadat u de aanvraag heeft ingediend.",
+          "De aanvraag gaat over minimaal € 1.000,- en u voegt offertes toe die niet ouder zijn dan zes maanden.",
+          "De maximale looptijd is 15 jaar met een vaste rente. Het maximum van € 35.000,- geldt per adres; een VvE kan maximaal € 50.000,- lenen.",
+          "Aanvragen worden behandeld in volgorde van ontvangst, zolang het budget niet op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 500000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752931/1",
+        "geldig_vanaf": "2025-12-24",
+        "geldig_tot": "2028-12-23",
+        "citaten": {
+          "maximum": "De hoofdsom bedraagt maximaal € 35.000,- per adres.",
+          "subsidieplafond": "bedraagt maximaal € 500.000,-",
+          "stapelen": "Indien voor de duurzaamheidsmaatregelen subsidie uit enige andere regeling wordt ontvangen, dan wordt voor dat deel van de kosten geen lening verstrekt."
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 7,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR763635",
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in de gemeente Peel en Maas en bent eigenaar.",
+          "Uw inkomen is maximaal 150% van het sociaal minimum.",
+          "De WOZ-waarde van uw woning is maximaal € 435.000 (peildatum 1-1-2025).",
+          "Uw woning is slecht geïsoleerd en valt onder het project 'Hart voor Thuis'.",
+          "U vraagt aan via Stichting Peel en Maas Verduurzaamt, met een offerte van een erkend bouwbedrijf (niet ouder dan 2 maanden), nadat LAI en ISDE maximaal zijn benut."
+        ],
+        "startdatum": "2026-07-14",
+        "deadline": "2027-12-31",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1",
+        "geldig_vanaf": "2026-07-02",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "een eenmalig, maximaal subsidiebedrag van €2.800 inclusief BTW",
+          "startdatum": "vanaf 14 juli 2026 worden ingediend",
+          "deadline": "uiterlijk 31 december 2027 te zijn ontvangen",
+          "stapelen": "Deze subsidieregeling is aanvullend op de bestaande LAI- en ISDE-regelingen"
+        },
+        "bedrag_tekst": "maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Nadere regel subsidie Lokale Aanpak Isolatie gemeente Simpelveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736165/1"
+      },
+      {
+        "titel": "Nadere regel subsidie Lokale Aanpak Isolatie gemeente Simpelveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752355/1"
+      },
+      {
+        "titel": "Verordening 2e tranche Duurzaamheidslening Simpelveld",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752931/1"
+      },
+      {
+        "titel": "Nadere subsidieregels Provinciale Energiediensten Maatschappij (PEM)-pilot voor versnelling woningisolatie in Peel en Maas",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763635/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

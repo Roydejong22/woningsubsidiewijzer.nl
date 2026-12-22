@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "vlaardingen",
+  "url": "/kozijnen-glas/vlaardingen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Vlaardingen (2026)",
+  "meta_description": "Subsidie voor kozijnen en glas via de gemeente Vlaardingen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Vlaardingen",
+      "url": "/kozijnen-glas/vlaardingen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Vlaardingen",
+      "url": "/gemeente/vlaardingen/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/vlaardingen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/vlaardingen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/vlaardingen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/vlaardingen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/vlaardingen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/kozijnen-glas/rotterdam/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/kozijnen-glas/schiedam/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/kozijnen-glas/midden-delfland/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/kozijnen-glas/maassluis/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/kozijnen-glas/delft/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Vlaardingen",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Vlaardingen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 601,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763290",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Vlaardingen 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U krijgt maximaal € 4.500 per woning (eerste 667 woningen) of € 2.600 (volgende 895 woningen), voor alle maatregelen samen.",
+          "U woont zelf in de woning (of VvE); de WOZ-waarde op 1 januari 2024 is maximaal € 367.000 en de woning ligt niet in Westwijk.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen niet of slecht geïsoleerd.",
+          "U vraagt aan vóór de uitvoering en een bouwbedrijf doet het werk, uiterlijk binnen 6 maanden na vaststelling en vóór eind 2028.",
+          "Komt u in aanmerking voor de landelijke ISDE-subsidie, dan moet u die ook aanvragen (de uitvoerder doet dit gratis voor u)."
+        ],
+        "startdatum": null,
+        "deadline": "2028-09-30",
+        "subsidieplafond": 5328500.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763290/1",
+        "geldig_vanaf": "2026-06-25",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie bedraagt maximaal 100% van de daadwerkelijke gemaakte subsidiabele kosten aan energiebesparende isolatiemaatregelen",
+          "deadline": "Het aanvragen van subsidie is mogelijk vanaf de inwerkingtreding van deze regeling tot en met 30 september 2028.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling bedraagt €5.328.500-.",
+          "stapelen": "Dit betekent dat de subsidie op grond van deze regeling aanvullend is op overige subsidies die de aanvrager ontvangt."
+        },
+        "bedrag_tekst": "100% van de kosten",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1485,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR759095",
+        "titel": "Subsidieregeling Pilot Volkshuisvestingsfonds Westwijk gemeente Vlaardingen 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in de woning in Westwijk (Vlaardingen, postcodegebied bijlage 1) en de WOZ-waarde was op 1 januari 2024 niet hoger dan € 367.000.",
+          "U bent door de gemeente aangewezen voor de pilot (20 grondgebonden woningen en 2 VvE's) en heeft meegewerkt aan de schouw.",
+          "Vraag aan vóór de uitvoering; een bouwbedrijf voert het werk uit (niet u zelf). Heeft u een ondertekend afspraakdocument of offerte nodig.",
+          "De subsidie dekt de kosten uit het schouwrapport (isolatie en achterstallig onderhoud samen), tot een maximum per woningtype: appartement € 15.787,31, tussenwoning € 15.377,98, hoekwoning € 19.121,55, 2-onder-1-kap € 21.504,27, vrijstaand € 24.999,00 (incl. btw).",
+          "U moet zich inspannen ook landelijke subsidie (zoals ISDE) aan te vragen; andere subsidies worden verrekend met de kosten."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 650000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR759095/1",
+        "geldig_vanaf": "2026-03-20",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "deadline": "tot en met 31 december 2026",
+          "subsidieplafond": "€650.000,-",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten"
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Vlaardingen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763290/1"
+      },
+      {
+        "titel": "Subsidieregeling Pilot Volkshuisvestingsfonds Westwijk gemeente Vlaardingen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR759095/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,370 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oldambt",
+  "url": "/kozijnen-glas/oldambt/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Oldambt (2026)",
+  "meta_description": "Subsidie tot € 17.000 voor kozijnen en glas via de gemeente Oldambt. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Oldambt",
+      "url": "/kozijnen-glas/oldambt/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oldambt",
+      "url": "/gemeente/oldambt/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oldambt/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oldambt/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oldambt/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oldambt/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oldambt/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Midden-Groningen",
+        "url": "/kozijnen-glas/midden-groningen/"
+      },
+      {
+        "naam": "Eemsdelta",
+        "url": "/kozijnen-glas/eemsdelta/"
+      },
+      {
+        "naam": "Westerwolde",
+        "url": "/kozijnen-glas/westerwolde/"
+      },
+      {
+        "naam": "Pekela",
+        "url": "/kozijnen-glas/pekela/"
+      },
+      {
+        "naam": "Veendam",
+        "url": "/kozijnen-glas/veendam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Oldambt",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Oldambt heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1007,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR761246",
+        "titel": "Subsidieregeling isolatie en ventilatie Oldambt Verwarmt 2026 – 2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "Uw woning in Oldambt is slecht geïsoleerd (energielabel D t/m G of vergelijkbaar) en u komt in aanmerking voor de subsidie van Nij Begun.",
+          "U krijgt hooguit nog eens hetzelfde bedrag als van Nij Begun (bij 30% of 50% nogmaals 30% of 50%), samen voor isolatie, glas en ventilatie maximaal € 5.000 per woning.",
+          "Voor noodzakelijk onderhoud is er apart maximaal € 5.000, alleen bij een inkomen tot 140% van het sociaal minimum en met een isolatieplan of bouwkundig rapport.",
+          "U vraagt aan na uw aanvraag bij Nij Begun; werk vanaf 3 juni 2025 telt mee en zelf klussen mag alleen als Nij Begun dat toestaat.",
+          "De totale subsidie is nooit hoger dan uw werkelijke kosten en op is op."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 7500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR761246/1",
+        "geldig_vanaf": "2026-05-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum van € 5.000 per woning",
+          "deadline": "Aanvragen kunnen worden ingediend tot en met 31 december 2028.",
+          "subsidieplafond": "Het subsidieplafond voor de aanvullende subsidie voor activiteiten bedraagt € 7.500.000.",
+          "stapelen": "Deze regeling is aanvullend op de Subsidie isolatieaanpak Nij Begun."
+        },
+        "bedrag_tekst": "maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1750,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760910",
+        "titel": "Nadere regels subsidie gebouweigenaren aardbevingsgebied als tegemoetkoming voor niet-uitlegbare verschillen met betrekking tot versterkingsmaatregelen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 17000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gebouw in Nieuwolda, Nieuw Scheemda of 't Waar (clustering), of in het versterkingsprogramma opgenomen op of voor 6 november 2020.",
+          "Het gebouw valt niet onder de Rijksregeling en u kreeg geen keuze voor aanvullende maatregelen aangeboden.",
+          "Het maximum van € 17.000 geldt per adres, in hooguit twee aanvragen; het adres moet op 6 november 2020 bestaan hebben.",
+          "Isolatie en glas moeten aan minimale Rd-/U-waarden voldoen en worden door een onderneming aangebracht.",
+          "Kosten gemaakt na 6 november 2020 komen ook in aanmerking; u dient aan via het formulier van SNN. Daarnaast is een vrij besteedbare tegemoetkoming van € 13.000 mogelijk."
+        ],
+        "startdatum": "2021-11-15",
+        "deadline": "2031-05-31",
+        "subsidieplafond": 7500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760910/1",
+        "geldig_vanaf": "2026-04-23",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten",
+          "maximum": "ten hoogste € 17.000,–",
+          "startdatum": "vanaf 15 november 2021 tot en met 31 mei 2031",
+          "deadline": "vanaf 15 november 2021 tot en met 31 mei 2031",
+          "subsidieplafond": "€ 7.500.000,-",
+          "stapelen": "Op grond van deze regeling kan ook subsidie worden verstrekt voor activiteiten als bedoeld in het tweede lid die ook uit anderen hoofde zijn of worden gesubsidieerd of gefinancierd."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 17.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1754,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR700877",
+        "titel": "Subsidieregeling Kans voor Schans",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Bad Nieuweschans.",
+          "U vraagt aan op basis van een bespaarplan van een bespaarcoach.",
+          "U vraagt de subsidie aan voordat de maatregelen worden uitgevoerd.",
+          "In het aandachtsgebied Bad Nieuweschans Noord is het maximum € 8.000 per adres, elders in het plangebied € 4.000.",
+          "Aanvragen op of na 1 januari 2025 worden niet in behandeling genomen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 327500.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR700877/1",
+        "geldig_vanaf": "2023-09-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "maximaal 40% van de daadwerkelijk gemaakte kosten inclusief BTW",
+          "maximum": "tot een maximum van € 4.000",
+          "subsidieplafond": "€ 327.500"
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1766,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR754778",
+        "titel": "Subsidieregeling woningverbetering Volkshuisvestingsfonds gemeente Oldambt",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in de woning (eigenaar-bewoner) in postcodegebied 9693 (Bad Nieuweschans) of 9673 (Winschoten-Zuid).",
+          "De woning is gebouwd vóór 1991 en de WOZ-waarde is maximaal €255.000 (peildatum 2025).",
+          "U vraagt aan voordat de werkzaamheden beginnen en levert een bouwkundig rapport van een door de gemeente aangewezen bouwkundige en offertes aan.",
+          "Vervanging van kozijnen valt onder 'Uitstraling' (max. €2.500); groot onderhoud heeft een eigen maximum van €25.000.",
+          "Subsidie onder €1.000 wordt niet verstrekt."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 4155210.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR754778/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie draagt 100% van de noodzakelijke kosten",
+          "maximum": "Uitstraling: €2500,-",
+          "startdatum": "vanaf 1 januari 2026 tot en met 31 december 2029",
+          "deadline": "vanaf 1 januari 2026 tot en met 31 december 2029",
+          "subsidieplafond": "€4.155.210",
+          "stapelen": "Kosten die niet in aanmerking komen voor subsidie zijn kosten die op grond van een andere overheidsregeling in aanmerking komen voor subsidie."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1757,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR661960",
+        "titel": "Subsidieregeling Waarm en Zuneg Thoes gemeente Oldambt 2021",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 50.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "Alleen voor woningen in Nieuwolda en Wagenborgen (postcode 9944 en 9945) met een gasaansluiting op uw naam.",
+          "De woning is uw hoofdverblijfplaats; u kunt ook als particuliere verhuurder aanvragen.",
+          "Isolatie, glas en warmtepomp (deelroute 3 en 4) zijn alleen voor eigenaren; huurders kunnen alleen kleine maatregelen (deelroute 2) aanvragen.",
+          "Advies en installatie moeten gebeuren door een bedrijf met erkend kwaliteitskeurmerk, of u koopt zelf materiaal in.",
+          "U moet eerst een gesprek hebben met Nieuwborgen.net en schriftelijk advies krijgen voordat u aanvraagt."
+        ],
+        "startdatum": "2021-09-15",
+        "deadline": "2022-09-14",
+        "subsidieplafond": 1800000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR661960/1",
+        "geldig_vanaf": "2021-09-16",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie is 50% voor de activiteiten in de deelroutes 2, 3 en 4",
+          "maximum": "De maximale totale bijdrage per woning bedraagt € 5.000,-.",
+          "startdatum": "Het webformulier kan ingevuld worden met ingang van 9.00 uur op 15 september 2021 tot en met 23:59 uur 14 september 2022.",
+          "deadline": "Het webformulier kan ingevuld worden met ingang van 9.00 uur op 15 september 2021 tot en met 23:59 uur 14 september 2022.",
+          "subsidieplafond": "een maximumbedrag van € 1.800.000 beschikbaar wordt gesteld"
+        },
+        "bedrag_tekst": "50% van de kosten, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1760,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR655474",
+        "titel": "Subsidieregeling Waarm en Zuneg Thoes gemeente Oldambt 2020",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "Alleen voor woningen in postcodegebied 9944 en 9945 (Nieuwolda en Wagenborgen); het moet uw hoofdverblijfplaats zijn.",
+          "Maximaal 52 woningen krijgen de kans een aanvraag voor deelroute 3 en 4 te doen; vooraf overleg met Nieuwborgen.net is verplicht.",
+          "Vaste bedragen per maatregel: dakisolatie € 920, HR++ € 880, HR+++ € 1.040, spouwmuur € 400, binnenmuur € 1.080, bodem € 240, vloer € 380, hybride warmtepomp € 820, lucht/water-warmtepomp € 2.050.",
+          "Maximaal € 5.000 per woning in totaal; de maatregel moet worden uitgevoerd door een erkend bedrijf met kwaliteitskeurmerk.",
+          "Uitvoering start uiterlijk in 2021 en is binnen 12 maanden na subsidieverlening klaar."
+        ],
+        "startdatum": "2021-01-25",
+        "deadline": "2021-06-30",
+        "subsidieplafond": 175000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR655474/1",
+        "geldig_vanaf": "2021-01-21",
+        "geldig_tot": null,
+        "citaten": {
+          "startdatum": "Het webformulier kan ingevuld worden met ingang van 9.00 uur op 25 januari 2021 tot en met 23:59 uur 30 juni 2021.",
+          "deadline": "Het webformulier kan ingevuld worden met ingang van 9.00 uur op 25 januari 2021 tot en met 23:59 uur 30 juni 2021.",
+          "subsidieplafond": "Het subsidieplafond hiervoor bedraagt in de eerste projectperiode € 175.000,- voor deelroutes 3 en 4."
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Waarm en Zuneg Thoes gemeente Oldambt 2020",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR653125/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie en ventilatie Oldambt Verwarmt 2026 – 2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR761246/1"
+      },
+      {
+        "titel": "Nadere regels subsidie gebouweigenaren aardbevingsgebied als tegemoetkoming voor niet-uitlegbare verschillen met betrekking tot versterkingsmaatregelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760910/1"
+      },
+      {
+        "titel": "Subsidieregeling Kans voor Schans",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR700877/1"
+      },
+      {
+        "titel": "Subsidieregeling woningverbetering Volkshuisvestingsfonds gemeente Oldambt",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR754778/1"
+      },
+      {
+        "titel": "Subsidieregeling Waarm en Zuneg Thoes gemeente Oldambt 2021",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR661960/1"
+      },
+      {
+        "titel": "Subsidieregeling Waarm en Zuneg Thoes gemeente Oldambt 2020",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR655474/1"
+      },
+      {
+        "titel": "Subsidieregeling Waarm en Zuneg Thoes gemeente Oldambt 2020",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR653125/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

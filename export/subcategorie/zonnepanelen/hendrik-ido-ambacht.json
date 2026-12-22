@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hendrik-ido-ambacht",
+  "url": "/zonnepanelen/hendrik-ido-ambacht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Hendrik-Ido-Ambacht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Hendrik-Ido-Ambacht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/zonnepanelen/hendrik-ido-ambacht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/gemeente/hendrik-ido-ambacht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hendrik-ido-ambacht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ridderkerk",
+        "url": "/zonnepanelen/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/zonnepanelen/zwijndrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/zonnepanelen/alblasserdam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/zonnepanelen/papendrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/zonnepanelen/barendrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Hendrik-Ido-Ambacht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Hendrik-Ido-Ambacht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 9.3
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 24.9
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 29.3
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 31.6
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 51.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,312 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schagen",
+  "url": "/kozijnen-glas/schagen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Schagen (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Schagen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Schagen",
+      "url": "/kozijnen-glas/schagen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schagen",
+      "url": "/gemeente/schagen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schagen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schagen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schagen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schagen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hollands Kroon",
+        "url": "/kozijnen-glas/hollands-kroon/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/kozijnen-glas/dijk-en-waard/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/kozijnen-glas/bergen-nh/"
+      },
+      {
+        "naam": "Den Helder",
+        "url": "/kozijnen-glas/den-helder/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/kozijnen-glas/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Schagen",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schagen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 488,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR772711",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Schagen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Schagen en die is slecht geïsoleerd (label D t/m G of vergelijkbaar).",
+          "Uw WOZ-waarde ligt onder de NHG-grens, of u kreeg energietoeslag 2023 (dan maximaal € 4.000 per woning).",
+          "Maximaal 2 maatregelen bij de WOZ-groep (2x isolatie, of isolatie plus nieuwe energiezuinige ventilatie); biobased materiaal geeft tot € 250 extra per isolatiemaatregel.",
+          "Laat u een erkend bedrijf werken, vraag dan aan na akkoord op de offerte; achteraf aanvragen kan tot 24 maanden na uitvoering (werk vanaf 16 juli 2024).",
+          "Zelf isoleren mag, maar dan krijgt u alleen de materiaalkosten vergoed."
+        ],
+        "startdatum": null,
+        "deadline": "2028-12-31",
+        "subsidieplafond": 5200000.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR772711/1",
+        "geldig_vanaf": "2026-12-17",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "bedraagt de subsidie maximaal 100% van de subsidiabele kosten",
+          "maximum": "met een maximum van € 1.500 inclusief btw per maatregel",
+          "deadline": "Aanvragen kan vanaf ingebruikname van onderhavige subsidieregeling tot uiterlijk 31 december 2028 of tot het subsidieplafond is bereikt.",
+          "subsidieplafond": "Het subsidieplafond van deze regeling bedraagt € 5.200.000,-",
+          "stapelen": "de subsidie hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele activiteiten"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 490,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR455865",
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Schagen houdende regels omtrent energiebesparing bestaande koopwoningen Uitvoeringsregeling subsidiëring energiebesparing bestaande koopwoningen 2016 - 2018",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "Let op: deze regeling is vervallen. Aanvragen ingediend op of na 1 januari 2019 worden niet in behandeling genomen.",
+          "U krijgt maximaal 10% van de kosten (tot € 500) bij één maatregel, of maximaal 15% (tot € 750) bij twee of meer maatregelen, per adres per kalenderjaar.",
+          "U bent eigenaar van een bestaande woning in de gemeente Schagen en woont er zelf.",
+          "U vraagt aan vóórdat de werkzaamheden beginnen, met een offerte of koopovereenkomst.",
+          "Een gespecialiseerd bedrijf voert het werk uit en de maatregel voldoet aan de eisen van de Duurzame Energielijst."
+        ],
+        "startdatum": "2016-05-12",
+        "deadline": null,
+        "subsidieplafond": 30000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR455865/2",
+        "geldig_vanaf": "2017-06-21",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum van € 500, -",
+          "startdatum": "Subsidieaanvragen voor 2016 kunnen worden ingediend met ingang van 12 mei 2016.",
+          "subsidieplafond": "Het subsidieplafond voor 2016 is vastgesteld op € 30.000,--",
+          "stapelen": "Voor zover aan de eigenaar-bewoner subsidie is toegekend op grond van een andere regeling, wordt dit bedrag in mindering gebracht op het bedrag waarop de eigenaar-bewoner recht heeft op grond van deze regeling."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1402,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR620079",
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 25000.0,
+        "voorwaarden": [
+          "Het gaat om een lening, geen subsidie; u betaalt het geleende bedrag terug.",
+          "De lening is minimaal € 2.500 en maximaal € 25.000 en is nooit hoger dan de kosten min andere subsidies.",
+          "U bent meerderjarig en eigenaar, huurder of kleine verhuurder van een bestaande woning in Schagen.",
+          "U vraagt de lening aan vóór de maatregelen worden uitgevoerd, met een offerte die niet ouder is dan zes maanden.",
+          "De lening wordt verstrekt door SVn na een krediettoets en alleen zolang het gemeentelijk budget toereikend is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1",
+        "geldig_vanaf": "2019-01-16",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "kan nooit meer bedragen dan € 25.000,- inclusief BTW",
+          "stapelen": "De Duurzaamheidslening kan nooit meer bedragen dan de werkelijke kosten verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten."
+        },
+        "bedrag_tekst": "lening tot € 25.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1407,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR659913",
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent de subsidie voor de reductie van energieverbruik (Verordening Reductie Energiegebruik – energievoucher Schagen 2020)",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 70.0,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar én bewoner van een bestaande woning in de gemeente Schagen.",
+          "U vraagt pas aan nadat de maatregel is uitgevoerd en betaald; factuur en betaalbewijs zijn nodig.",
+          "U moet eerst minimaal € 70,- investeren in duurzaamheidsmaatregelen.",
+          "Er wordt maar één keer subsidie per woning vastgesteld; het bedrag is eenmalig voor alle maatregelen samen.",
+          "Materialen mogen niet vóór 1 januari 2020 zijn aangekocht; geen subsidie voor maatregelen bij een aanbouw."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 261000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR659913/1",
+        "geldig_vanaf": "2021-07-08",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "van € 70,- per woning",
+          "maximum": "eenmalig maximaal € 70,-",
+          "subsidieplafond": "€ 261.000"
+        },
+        "bedrag_tekst": "€ 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Schagen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR772711/1"
+      },
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Schagen houdende regels omtrent energiebesparing bestaande koopwoningen Uitvoeringsregeling subsidiëring energiebesparing bestaande koopwoningen 2016 - 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR455865/2"
+      },
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1"
+      },
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent de subsidie voor de reductie van energieverbruik (Verordening Reductie Energiegebruik – energievoucher Schagen 2020)",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR659913/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "lelystad",
+  "url": "/zonnepanelen/lelystad/",
+  "meta_title": "Zonnepanelensubsidie gemeente Lelystad (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Lelystad. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Lelystad",
+      "url": "/zonnepanelen/lelystad/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Lelystad",
+      "url": "/gemeente/lelystad/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lelystad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lelystad/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lelystad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lelystad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lelystad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dronten",
+        "url": "/zonnepanelen/dronten/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/zonnepanelen/zeewolde/"
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/"
+      },
+      {
+        "naam": "Enkhuizen",
+        "url": "/zonnepanelen/enkhuizen/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/zonnepanelen/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Lelystad",
+    "provincie": "Flevoland",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Lelystad.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 19.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 25.0
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 34.4
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 37.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 38.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

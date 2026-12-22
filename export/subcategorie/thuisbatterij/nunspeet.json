@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nunspeet",
+  "url": "/thuisbatterij/nunspeet/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Nunspeet (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Nunspeet: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Nunspeet",
+      "url": "/thuisbatterij/nunspeet/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nunspeet",
+      "url": "/gemeente/nunspeet/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nunspeet/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nunspeet/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nunspeet/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nunspeet/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nunspeet/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Elburg",
+        "url": "/thuisbatterij/elburg/"
+      },
+      {
+        "naam": "Epe",
+        "url": "/thuisbatterij/epe/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/thuisbatterij/apeldoorn/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/thuisbatterij/harderwijk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Nunspeet",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Nunspeet nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 9.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 38.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 43.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 49.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 72.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

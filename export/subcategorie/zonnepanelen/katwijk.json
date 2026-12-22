@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "katwijk",
+  "url": "/zonnepanelen/katwijk/",
+  "meta_title": "Zonnepanelensubsidie gemeente Katwijk (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Katwijk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Katwijk",
+      "url": "/zonnepanelen/katwijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Katwijk",
+      "url": "/gemeente/katwijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/katwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/katwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/katwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/katwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/katwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oegstgeest",
+        "url": "/zonnepanelen/oegstgeest/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/zonnepanelen/wassenaar/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/zonnepanelen/noordwijk/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/zonnepanelen/teylingen/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/zonnepanelen/leiden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Katwijk",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Katwijk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zoeterwoude",
+        "url": "/zonnepanelen/zoeterwoude/",
+        "afstand_km": 10.4
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 30.4
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/zonnepanelen/zaanstad/",
+        "afstand_km": 38.7
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 45.5
+      },
+      {
+        "naam": "Wormerland",
+        "url": "/zonnepanelen/wormerland/",
+        "afstand_km": 45.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

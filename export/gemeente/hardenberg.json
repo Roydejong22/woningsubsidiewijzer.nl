@@ -1,0 +1,152 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hardenberg",
+  "url": "/gemeente/hardenberg/",
+  "meta_title": "Subsidie verduurzaming gemeente Hardenberg (2026)",
+  "meta_description": "Subsidie van de gemeente Hardenberg voor: isolatie, zonnepanelen, kozijnen en glas, warmtepomp. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    {
+      "naam": "Hardenberg",
+      "url": "/gemeente/hardenberg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hardenberg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hardenberg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hardenberg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hardenberg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hardenberg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hardenberg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ommen",
+        "url": "/gemeente/ommen/"
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/gemeente/de-wolden/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/gemeente/twenterand/"
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/gemeente/coevorden/"
+      },
+      {
+        "naam": "Hoogeveen",
+        "url": "/gemeente/hoogeveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hardenberg",
+    "cbs_code": "GM0160",
+    "provincie": "Overijssel",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hardenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800",
+          "100% van de kosten, maximaal € 1.800",
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hardenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hardenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.800",
+          "100% van de kosten, maximaal € 1.800",
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hardenberg/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hardenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hardenberg/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

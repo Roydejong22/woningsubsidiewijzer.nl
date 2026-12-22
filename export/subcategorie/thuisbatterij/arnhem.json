@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "arnhem",
+  "url": "/thuisbatterij/arnhem/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Arnhem (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Arnhem: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Arnhem",
+      "url": "/thuisbatterij/arnhem/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Arnhem",
+      "url": "/gemeente/arnhem/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/arnhem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/arnhem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/arnhem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/arnhem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/arnhem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ede",
+        "url": "/thuisbatterij/ede/"
+      },
+      {
+        "naam": "Renkum",
+        "url": "/thuisbatterij/renkum/"
+      },
+      {
+        "naam": "Rozendaal",
+        "url": "/thuisbatterij/rozendaal/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/thuisbatterij/overbetuwe/"
+      },
+      {
+        "naam": "Lingewaard",
+        "url": "/thuisbatterij/lingewaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Arnhem",
+    "provincie": "Gelderland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Arnhem nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 17.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 27.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 35.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 60.7
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 99.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

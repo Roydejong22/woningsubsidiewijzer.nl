@@ -1,0 +1,242 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bronckhorst",
+  "url": "/warmtepomp/bronckhorst/",
+  "meta_title": "Warmtepompsubsidie gemeente Bronckhorst (2026)",
+  "meta_description": "Subsidie tot € 11.212 voor warmtepomp via de gemeente Bronckhorst. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Bronckhorst",
+      "url": "/warmtepomp/bronckhorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bronckhorst",
+      "url": "/gemeente/bronckhorst/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bronckhorst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bronckhorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bronckhorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bronckhorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Doetinchem",
+        "url": "/warmtepomp/doetinchem/"
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/warmtepomp/zutphen/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/warmtepomp/berkelland/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/warmtepomp/lochem/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/warmtepomp/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Bronckhorst",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bronckhorst heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1733,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736077",
+        "titel": "Beleidsregels subsidies Buitengebied gemeente Bronckhorst 2025-2033",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 40.0,
+        "maximum": 11212.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning met woonbestemming in het buitengebied van Bronckhorst.",
+          "Uw woning heeft label D of slechter, of is van voor 1980.",
+          "Het bruto jaarinkomen van uw huishouden is niet hoger dan modaal.",
+          "Na de maatregelen moet de woning minimaal energielabel C hebben, vastgesteld en meegestuurd bij uitbetaling.",
+          "U dient eerst een aanvraag met beknopt plan van aanpak in via het Energieloket Achterhoek; de maximale 40% geldt voor alle energiemaatregelen samen."
+        ],
+        "startdatum": null,
+        "deadline": "2033-11-30",
+        "subsidieplafond": 1681800.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736077/1",
+        "geldig_vanaf": "2025-03-01",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Deze regeling vergoed maximaal 40% van de gemaakte kosten van de onderstaande maatregelen met een maximum van € 11.212,-.",
+          "maximum": "Deze regeling vergoed maximaal 40% van de gemaakte kosten van de onderstaande maatregelen met een maximum van € 11.212,-.",
+          "deadline": "De uiterste aanvraagdatum voor een subsidie is 30 november 2033.",
+          "subsidieplafond": "Het subsidieplafond van de energieregeling (artikel 6) bedraagt € 1.681.800,-.",
+          "stapelen": "Andere subsidies mogen worden gecombineerd."
+        },
+        "bedrag_tekst": "40% van de kosten, maximaal € 11.212",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1738,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR682026",
+        "titel": "Subsidiebeleidsregels Bloemenbuurt Zelhem 2021 - 2031",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 70.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in de Bloemenbuurt in Zelhem (gebied volgens bijlage 1).",
+          "Uw woning heeft nu energielabel C of slechter en komt na de maatregelen minimaal 3 labelstappen hoger of op label B uit.",
+          "De subsidie is maximaal 70% van de kosten, met een plafond per huidig label (G: 70% van €7.438, F: 70% van €10.130, E: 70% van €16.187, D: 70% van €12.306, C: 70% van €8.430).",
+          "Kosten gemaakt vóór 9 juli 2021 tellen niet mee; na toekenning heeft u 24 maanden om de maatregelen uit te voeren.",
+          "Er is ook beperkte subsidie voor afkoppelen hemelwater, achterstallig onderhoud/asbest en levensloopbestendig maken (max. €2.500 per adres)."
+        ],
+        "startdatum": null,
+        "deadline": "2031-12-31",
+        "subsidieplafond": 1104334.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR682026/1",
+        "geldig_vanaf": "2022-10-06",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "De subsidie bedraagt maximaal 70% van het factuurbedrag",
+          "deadline": "De uiterste aanvraagdatum voor een subsidie is 31 december 2031.",
+          "subsidieplafond": "€ 1.104.334,="
+        },
+        "bedrag_tekst": "70% van de kosten",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Beleidsregels subsidies Buitengebied gemeente Bronckhorst 2025-2033",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736077/1"
+      },
+      {
+        "titel": "Subsidiebeleidsregels Bloemenbuurt Zelhem 2021 - 2031",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR682026/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

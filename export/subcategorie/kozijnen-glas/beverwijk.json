@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "beverwijk",
+  "url": "/kozijnen-glas/beverwijk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Beverwijk (2026)",
+  "meta_description": "Subsidie tot € 1.700 voor kozijnen en glas via de gemeente Beverwijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Beverwijk",
+      "url": "/kozijnen-glas/beverwijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Beverwijk",
+      "url": "/gemeente/beverwijk/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/beverwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/beverwijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/beverwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/beverwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/beverwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heemskerk",
+        "url": "/kozijnen-glas/heemskerk/"
+      },
+      {
+        "naam": "Velsen",
+        "url": "/kozijnen-glas/velsen/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/kozijnen-glas/zaanstad/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/kozijnen-glas/uitgeest/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/kozijnen-glas/castricum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Beverwijk",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Beverwijk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1375,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR722141",
+        "titel": "Subsidieregeling Ruimtelijk Domein en Veiligheid",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1700.0,
+        "voorwaarden": [
+          "Isolatie en glas: u woont zelf in een grondgebonden koopwoning in Beverwijk met bouwjaar vóór 1992 en een WOZ-waarde tot het landelijk gemiddelde.",
+          "Isolatie en glas: de woning heeft energielabel D, E, F of G, of heeft minimaal twee te isoleren bouwdelen. Totaal van isolatie en glas samen max. €1700 per woning.",
+          "Isolatie en glas: vraag aan na het adviestraject van de gemeente en laat de maatregel binnen 6 maanden na de aanvraag uitvoeren. Appartementen en VvE's doen niet mee.",
+          "Monument: gemeentelijk monument of beeldbepalend pand; restauratie 25% tot €15.000 per 10 jaar, onderhoud 25% tot €2.000 per 5 jaar.",
+          "Monument: vraag aan voordat de werkzaamheden starten; subsidiabele kosten moeten minimaal €500 zijn."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 2613300.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR722141/5",
+        "geldig_vanaf": "2026-02-20",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "100% van de werkelijke kosten tot maximaal €1700,- per woning",
+          "maximum": "maximaal €1700,- per woning",
+          "subsidieplafond": "subsidieplafond van €2.613.300",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijke Investeringssubsidie Duurzame Energie (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Ruimtelijk Domein en Veiligheid",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR722141/5"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

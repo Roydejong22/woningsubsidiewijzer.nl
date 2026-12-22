@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hendrik-ido-ambacht",
+  "url": "/gemeente/hendrik-ido-ambacht/",
+  "meta_title": "Subsidie verduurzaming gemeente Hendrik-Ido-Ambacht (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Hendrik-Ido-Ambacht: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/gemeente/hendrik-ido-ambacht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hendrik-ido-ambacht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/gemeente/zwijndrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/gemeente/alblasserdam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/gemeente/papendrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/gemeente/barendrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hendrik-Ido-Ambacht",
+    "cbs_code": "GM0531",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hendrik-ido-ambacht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hendrik-ido-ambacht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hendrik-ido-ambacht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hendrik-ido-ambacht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hendrik-ido-ambacht/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

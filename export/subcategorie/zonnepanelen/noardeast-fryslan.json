@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noardeast-fryslan",
+  "url": "/zonnepanelen/noardeast-fryslan/",
+  "meta_title": "Zonnepanelensubsidie gemeente Noardeast-Fryslân (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Noardeast-Fryslân: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Noardeast-Fryslân",
+      "url": "/zonnepanelen/noardeast-fryslan/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noardeast-Fryslân",
+      "url": "/gemeente/noardeast-fryslan/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noardeast-fryslan/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noardeast-fryslan/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noardeast-fryslan/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noardeast-fryslan/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noardeast-fryslan/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dantumadiel",
+        "url": "/zonnepanelen/dantumadiel/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/zonnepanelen/achtkarspelen/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/zonnepanelen/westerkwartier/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/zonnepanelen/waadhoeke/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Noardeast-Fryslân",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Noardeast-Fryslân nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 15.2
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/zonnepanelen/schiermonnikoog/",
+        "afstand_km": 22.5
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 23.3
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 42.8
+      },
+      {
+        "naam": "Aa en Hunze",
+        "url": "/zonnepanelen/aa-en-hunze/",
+        "afstand_km": 60.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

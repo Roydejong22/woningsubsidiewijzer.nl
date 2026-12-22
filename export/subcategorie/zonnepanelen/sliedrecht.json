@@ -1,0 +1,140 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sliedrecht",
+  "url": "/zonnepanelen/sliedrecht/",
+  "meta_title": "Zonnepanelensubsidie gemeente Sliedrecht (2026)",
+  "meta_description": "Subsidie voor zonnepanelen via de gemeente Sliedrecht. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Sliedrecht",
+      "url": "/zonnepanelen/sliedrecht/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sliedrecht",
+      "url": "/gemeente/sliedrecht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sliedrecht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sliedrecht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/sliedrecht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sliedrecht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sliedrecht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dordrecht",
+        "url": "/zonnepanelen/dordrecht/"
+      },
+      {
+        "naam": "Molenlanden",
+        "url": "/zonnepanelen/molenlanden/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/zonnepanelen/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/zonnepanelen/papendrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/zonnepanelen/alblasserdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Sliedrecht",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Sliedrecht heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1480,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR699913",
+        "titel": "Verordening Duurzaamheidslening Sliedrecht",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 15000.0,
+        "voorwaarden": [
+          "U woont zelf in de bestaande woning in Sliedrecht en bent er eigenaar van.",
+          "De lening bedraagt minimaal €2.500 en maximaal €15.000 inclusief btw, en nooit meer dan de kosten min andere ontvangen subsidies.",
+          "U vraagt de lening aan vóór de werkzaamheden beginnen.",
+          "U levert een bewijs van afwijzing van een Energiebespaarlening van het Nationaal Warmtefonds aan.",
+          "SVn toetst uw financiën en bepaalt de definitieve hoogte van de lening; er is alleen lening beschikbaar zolang het budget toereikend is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699913/1",
+        "geldig_vanaf": "2023-08-03",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximum €15.000,- inclusief BTW",
+          "stapelen": "verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten"
+        },
+        "bedrag_tekst": "lening tot € 15.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening Duurzaamheidslening Sliedrecht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699913/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

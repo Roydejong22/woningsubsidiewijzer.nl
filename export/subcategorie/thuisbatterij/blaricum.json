@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "blaricum",
+  "url": "/thuisbatterij/blaricum/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Blaricum (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Blaricum: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Blaricum",
+      "url": "/thuisbatterij/blaricum/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Blaricum",
+      "url": "/gemeente/blaricum/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/blaricum/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/blaricum/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/blaricum/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/blaricum/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/blaricum/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Huizen",
+        "url": "/thuisbatterij/huizen/"
+      },
+      {
+        "naam": "Eemnes",
+        "url": "/thuisbatterij/eemnes/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/thuisbatterij/laren/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/thuisbatterij/bunschoten/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/thuisbatterij/baarn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Blaricum",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Blaricum nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 13.4
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 27.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 47.4
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 52.9
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 66.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

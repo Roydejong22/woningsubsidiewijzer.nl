@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "geertruidenberg",
+  "url": "/zonnepanelen/geertruidenberg/",
+  "meta_title": "Zonnepanelensubsidie gemeente Geertruidenberg (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Geertruidenberg: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Geertruidenberg",
+      "url": "/zonnepanelen/geertruidenberg/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Geertruidenberg",
+      "url": "/gemeente/geertruidenberg/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geertruidenberg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geertruidenberg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geertruidenberg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geertruidenberg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geertruidenberg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oosterhout",
+        "url": "/zonnepanelen/oosterhout/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/zonnepanelen/altena/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/zonnepanelen/waalwijk/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/zonnepanelen/drimmelen/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/zonnepanelen/dongen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Geertruidenberg",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Geertruidenberg nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 16.6
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 21.1
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 43.8
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 47.3
+      },
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 51.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

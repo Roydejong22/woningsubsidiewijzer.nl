@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "weststellingwerf",
+  "url": "/zonnepanelen/weststellingwerf/",
+  "meta_title": "Zonnepanelensubsidie gemeente Weststellingwerf (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Weststellingwerf: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Weststellingwerf",
+      "url": "/zonnepanelen/weststellingwerf/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Weststellingwerf",
+      "url": "/gemeente/weststellingwerf/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/weststellingwerf/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/weststellingwerf/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/weststellingwerf/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/weststellingwerf/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/weststellingwerf/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Steenwijkerland",
+        "url": "/zonnepanelen/steenwijkerland/"
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/"
+      },
+      {
+        "naam": "De Fryske Marren",
+        "url": "/zonnepanelen/de-fryske-marren/"
+      },
+      {
+        "naam": "Heerenveen",
+        "url": "/zonnepanelen/heerenveen/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/zonnepanelen/westerveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Weststellingwerf",
+    "provincie": "Fryslân",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Weststellingwerf nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 21.4
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 30.9
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 35.9
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/zonnepanelen/tytsjerksteradiel/",
+        "afstand_km": 36.3
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 40.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

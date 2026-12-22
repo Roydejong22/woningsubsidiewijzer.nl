@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "dalfsen",
+  "url": "/zonnepanelen/dalfsen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Dalfsen (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Dalfsen. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Dalfsen",
+      "url": "/zonnepanelen/dalfsen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Dalfsen",
+      "url": "/gemeente/dalfsen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/dalfsen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/dalfsen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/dalfsen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/dalfsen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/dalfsen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ommen",
+        "url": "/zonnepanelen/ommen/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/zonnepanelen/raalte/"
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/"
+      },
+      {
+        "naam": "Staphorst",
+        "url": "/zonnepanelen/staphorst/"
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Dalfsen",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Dalfsen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 10.8
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 21.7
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 21.8
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 23.1
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 27.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

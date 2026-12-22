@@ -1,0 +1,181 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bronckhorst",
+  "url": "/zonnepanelen/bronckhorst/",
+  "meta_title": "Zonnepanelensubsidie gemeente Bronckhorst (2026)",
+  "meta_description": "Subsidie tot € 750 voor zonnepanelen via de gemeente Bronckhorst. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Bronckhorst",
+      "url": "/zonnepanelen/bronckhorst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bronckhorst",
+      "url": "/gemeente/bronckhorst/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bronckhorst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bronckhorst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bronckhorst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bronckhorst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bronckhorst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Doetinchem",
+        "url": "/zonnepanelen/doetinchem/"
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/zonnepanelen/zutphen/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/zonnepanelen/berkelland/"
+      },
+      {
+        "naam": "Lochem",
+        "url": "/zonnepanelen/lochem/"
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/zonnepanelen/doesburg/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Bronckhorst",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bronckhorst heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1739,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR682026",
+        "titel": "Subsidiebeleidsregels Bloemenbuurt Zelhem 2021 - 2031",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 750.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in de Bloemenbuurt in Zelhem (gebied volgens bijlage 1).",
+          "Uw woning heeft nu energielabel C of slechter en komt na de maatregelen minimaal 3 labelstappen hoger of op label B uit.",
+          "De subsidie is maximaal 70% van de kosten, met een plafond per huidig label (G: 70% van €7.438, F: 70% van €10.130, E: 70% van €16.187, D: 70% van €12.306, C: 70% van €8.430).",
+          "Kosten gemaakt vóór 9 juli 2021 tellen niet mee; na toekenning heeft u 24 maanden om de maatregelen uit te voeren.",
+          "Er is ook beperkte subsidie voor afkoppelen hemelwater, achterstallig onderhoud/asbest en levensloopbestendig maken (max. €2.500 per adres)."
+        ],
+        "startdatum": null,
+        "deadline": "2031-12-31",
+        "subsidieplafond": 1104334.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR682026/1",
+        "geldig_vanaf": "2022-10-06",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Zonnepanelen maximaal €750,= subsidie.",
+          "deadline": "De uiterste aanvraagdatum voor een subsidie is 31 december 2031.",
+          "subsidieplafond": "€ 1.104.334,="
+        },
+        "bedrag_tekst": "maximaal € 750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1736,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR684826",
+        "titel": "Subsidiebeleidsregels Energiearmoede Woningeigenaren",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2500.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning in de gemeente Bronckhorst.",
+          "U heeft energietoeslag ontvangen.",
+          "Het maximum van € 2.500 geldt in totaal per adres, voor alle maatregelen samen; per adres kunt u één aanvraag indienen.",
+          "Subsidie geldt voor spouwmuurisolatie, vloerisolatie, isolerend glas en zonnepanelen; u vraagt aan samen met de energiebespaarcoach van de gemeente.",
+          "De maatregelen moeten vóór 31 december 2023 zijn uitgevoerd (factuurdatum); de gemeente betaalt de factuur rechtstreeks aan het bedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2023-11-30",
+        "subsidieplafond": 250000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR684826/1",
+        "geldig_vanaf": "2022-12-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het te vergoeden bedrag is gemaximeerd tot € 2.500,= per adres.",
+          "deadline": "De uiterste aanvraagdatum voor subsidie is 30 november 2023.",
+          "subsidieplafond": "Het subsidieplafond voor deze regeling bedraagt € 250.000,="
+        },
+        "bedrag_tekst": "maximaal € 2.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidiebeleidsregels Bloemenbuurt Zelhem 2021 - 2031",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR682026/1"
+      },
+      {
+        "titel": "Subsidiebeleidsregels Energiearmoede Woningeigenaren",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR684826/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

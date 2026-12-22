@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "bernheze",
+  "url": "/gemeente/bernheze/",
+  "meta_title": "Subsidie verduurzaming gemeente Bernheze (2026)",
+  "meta_description": "Subsidie van de gemeente Bernheze voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Bernheze",
+      "url": "/gemeente/bernheze/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bernheze/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bernheze/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bernheze/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bernheze/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bernheze/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bernheze/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/"
+      },
+      {
+        "naam": "Maashorst",
+        "url": "/gemeente/maashorst/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/gemeente/s-hertogenbosch/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/gemeente/sint-michielsgestel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Bernheze",
+    "cbs_code": "GM1721",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/bernheze/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.400"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bernheze/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bernheze/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 1.400"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bernheze/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bernheze/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/bernheze/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 7.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

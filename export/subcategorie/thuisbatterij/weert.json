@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "weert",
+  "url": "/thuisbatterij/weert/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Weert (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Weert: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Weert",
+      "url": "/thuisbatterij/weert/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Weert",
+      "url": "/gemeente/weert/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/weert/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/weert/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/weert/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/weert/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/weert/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nederweert",
+        "url": "/thuisbatterij/nederweert/"
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/thuisbatterij/cranendonck/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/thuisbatterij/maasgouw/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/thuisbatterij/someren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Weert",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Weert nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 34.7
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 49.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 92.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 107.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 117.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

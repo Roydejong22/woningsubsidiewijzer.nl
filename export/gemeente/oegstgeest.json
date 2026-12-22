@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "oegstgeest",
+  "url": "/gemeente/oegstgeest/",
+  "meta_title": "Subsidie verduurzaming gemeente Oegstgeest (2026)",
+  "meta_description": "Subsidie van de gemeente Oegstgeest voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Oegstgeest",
+      "url": "/gemeente/oegstgeest/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oegstgeest/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oegstgeest/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oegstgeest/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oegstgeest/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oegstgeest/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oegstgeest/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Katwijk",
+        "url": "/gemeente/katwijk/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/gemeente/leiden/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/gemeente/leiderdorp/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/gemeente/voorschoten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Oegstgeest",
+    "cbs_code": "GM0579",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/oegstgeest/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.300"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oegstgeest/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oegstgeest/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.300"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/oegstgeest/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oegstgeest/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/oegstgeest/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

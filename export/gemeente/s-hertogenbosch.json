@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "s-hertogenbosch",
+  "url": "/gemeente/s-hertogenbosch/",
+  "meta_title": "Subsidie verduurzaming gemeente 's-Hertogenbosch (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in 's-Hertogenbosch: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "'s-Hertogenbosch",
+      "url": "/gemeente/s-hertogenbosch/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/s-hertogenbosch/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/s-hertogenbosch/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/s-hertogenbosch/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/s-hertogenbosch/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/s-hertogenbosch/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/s-hertogenbosch/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/gemeente/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/gemeente/maasdriel/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/gemeente/heusden/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/gemeente/bernheze/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "'s-Hertogenbosch",
+    "cbs_code": "GM0796",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/s-hertogenbosch/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/s-hertogenbosch/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/s-hertogenbosch/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/s-hertogenbosch/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/s-hertogenbosch/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/s-hertogenbosch/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

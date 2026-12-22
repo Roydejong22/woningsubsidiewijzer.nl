@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "oirschot",
+  "url": "/thuisbatterij/oirschot/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Oirschot (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Oirschot. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Oirschot",
+      "url": "/thuisbatterij/oirschot/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Oirschot",
+      "url": "/gemeente/oirschot/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/oirschot/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/oirschot/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/oirschot/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/oirschot/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/oirschot/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/thuisbatterij/hilvarenbeek/"
+      },
+      {
+        "naam": "Eersel",
+        "url": "/thuisbatterij/eersel/"
+      },
+      {
+        "naam": "Best",
+        "url": "/thuisbatterij/best/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/thuisbatterij/oisterwijk/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/thuisbatterij/boxtel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Oirschot",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Oirschot.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 72.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 82.8
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 83.2
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 88.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 92.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

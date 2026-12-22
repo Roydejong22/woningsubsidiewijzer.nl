@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "geertruidenberg",
+  "url": "/gemeente/geertruidenberg/",
+  "meta_title": "Subsidie verduurzaming gemeente Geertruidenberg (2026)",
+  "meta_description": "Subsidie van de gemeente Geertruidenberg voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Geertruidenberg",
+      "url": "/gemeente/geertruidenberg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geertruidenberg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geertruidenberg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geertruidenberg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geertruidenberg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geertruidenberg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geertruidenberg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/gemeente/altena/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/gemeente/waalwijk/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/gemeente/drimmelen/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/gemeente/dongen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Geertruidenberg",
+    "cbs_code": "GM0779",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/geertruidenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geertruidenberg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geertruidenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geertruidenberg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/geertruidenberg/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/geertruidenberg/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "lening tot € 50.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

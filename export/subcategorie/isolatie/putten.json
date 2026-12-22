@@ -1,0 +1,278 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "putten",
+  "url": "/isolatie/putten/",
+  "meta_title": "Isolatiesubsidie gemeente Putten (2026)",
+  "meta_description": "Subsidie tot € 20.000 voor isolatie via de gemeente Putten. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Putten",
+      "url": "/isolatie/putten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Putten",
+      "url": "/gemeente/putten/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/putten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/putten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/putten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/putten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/putten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nijkerk",
+        "url": "/isolatie/nijkerk/"
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/isolatie/ermelo/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/isolatie/barneveld/"
+      },
+      {
+        "naam": "Harderwijk",
+        "url": "/isolatie/harderwijk/"
+      },
+      {
+        "naam": "Zeewolde",
+        "url": "/isolatie/zeewolde/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Putten",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Putten heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 260,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR739467",
+        "titel": "Subsidieregeling ‘Isoleren op maat’",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 20000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een woning in Putten en staat op dat adres ingeschreven.",
+          "Uw inkomen is maximaal 130% van de bijstandsnorm en uw vermogen op 1 januari 2025 maximaal € 57.684.",
+          "De gemeente laat eerst een energieadvies opstellen. U kiest maatregelen uit dat rapport; het maximum van € 20.000 geldt per aanvraag, voor alle maatregelen samen.",
+          "Een NVI-gecertificeerd installatiebedrijf voert het werk uit, binnen 6 maanden na vaststelling van de subsidie.",
+          "De subsidie kunt u maar één keer krijgen, per persoon en per adres."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 250000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR739467/1",
+        "geldig_vanaf": "2025-06-01",
+        "geldig_tot": "2027-12-30",
+        "citaten": {
+          "maximum": "Dit tot een maximum bedrag van € 20.000,-.",
+          "subsidieplafond": "Het subsidieplafond van de subsidieregeling 'Maatwerk isoleren' bedraagt € 250.000,- voor de gehele duur van de subsidieregeling."
+        },
+        "bedrag_tekst": "maximaal € 20.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1294,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR724651",
+        "titel": "Subsidieregeling 'Putten isoleert 2.0'",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1600.0,
+        "voorwaarden": [
+          "U woont zelf in de grondgebonden woning in Putten die u in eigendom heeft; de woning is geen onderdeel van een VvE.",
+          "De woning is gebouwd in 2001 of eerder en heeft een WOZ-waarde lager dan €482.001 (peildatum 01-01-2022).",
+          "De woning heeft een D-, E-, F- of G-label, of minimaal twee slecht geïsoleerde bouwdelen.",
+          "U kiest één isolatiemaatregel; het maximum van €1.600 geldt per woning en per adres wordt de subsidie maar één keer toegekend.",
+          "Vooraf of achteraf aanvragen kan; buitenkant dak-, spouwmuur- en gevelisolatie moet door een NVI-gecertificeerde installateur worden uitgevoerd."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 532000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724651/1",
+        "geldig_vanaf": "2024-09-24",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "maximaal €1.600,-",
+          "subsidieplafond": "€532.000,-"
+        },
+        "bedrag_tekst": "maximaal € 1.600",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening energiebesparing bestaande bouw particulieren",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR85918/5"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling ‘Isoleren op maat’",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR739467/1"
+      },
+      {
+        "titel": "Subsidieregeling 'Putten isoleert 2.0'",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724651/1"
+      },
+      {
+        "titel": "Subsidieverordening energiebesparing bestaande bouw particulieren",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR85918/5"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

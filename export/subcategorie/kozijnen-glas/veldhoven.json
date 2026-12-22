@@ -1,0 +1,230 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "veldhoven",
+  "url": "/kozijnen-glas/veldhoven/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Veldhoven (2026)",
+  "meta_description": "Subsidie tot € 2.150 voor kozijnen en glas via de gemeente Veldhoven. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Veldhoven",
+      "url": "/kozijnen-glas/veldhoven/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Veldhoven",
+      "url": "/gemeente/veldhoven/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/veldhoven/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/veldhoven/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/veldhoven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/veldhoven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/veldhoven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eersel",
+        "url": "/kozijnen-glas/eersel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/kozijnen-glas/bergeijk/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/kozijnen-glas/waalre/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/kozijnen-glas/valkenswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Veldhoven",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Veldhoven heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 770,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766601",
+        "titel": "Tijdelijke subsidieregeling glasisolatie gemeente Veldhoven",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2150.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Veldhoven (geen appartement of VvE), met een WOZ-waarde van maximaal € 435.000 (peildatum 1 januari 2022).",
+          "Uw woning heeft energielabel D t/m G, of label C of geen label met minstens twee slecht geïsoleerde bouwdelen, waaronder het glas.",
+          "U vervangt enkel glas, oud dubbelglas of glas met Ug 1,6 of hoger door minstens HR++ (Ug maximaal 1,2) of gelijkwaardig.",
+          "Een door de gemeente geselecteerde glaszetter voert het werk uit en vraagt namens u aan; de subsidie (hooguit het factuurbedrag) gaat rechtstreeks naar de glaszetter.",
+          "De aanvraag moet ingediend zijn vóór de start van het werk; er is ruimte voor maximaal 100 huishoudens."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 217000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766601/1",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Per huishouden/woning kan maximaal € 2150 subsidie worden verstrekt.",
+          "subsidieplafond": "Het subsidieplafond voor deze tijdelijke regeling bedraagt in totaal maximaal € 217.000.",
+          "stapelen": "Combinatie met de landelijke ISDE-subsidie is toegestaan, voor zover het totaal aan subsidies niet hoger is dan de werkelijke subsidiabele kosten."
+        },
+        "bedrag_tekst": "maximaal € 2.150",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 772,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758216",
+        "titel": "Subsidieregeling woningisolatie gemeente Veldhoven",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een grondgebonden woning in Veldhoven die niet onder een VvE valt.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is niet hoger dan € 435.000.",
+          "Uw woning is slecht geïsoleerd (bijvoorbeeld label D t/m G) en u isoleert een slecht geïsoleerd onderdeel, volgens de ISDE-eisen.",
+          "De maatregelen zijn na 1 januari 2023 aangebracht, door een in Nederland gevestigde aannemer of door uzelf, volgens de natuurregels. U levert de factuur en foto's van voor en na aan.",
+          "U krijgt hooguit de factuurkosten, samen maximaal € 1500 per woning voor alle maatregelen (eventueel in delen aangevraagd)."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3443289.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758216/1",
+        "geldig_vanaf": "2026-02-28",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "met een maximum van €1500 per slecht geïsoleerde woning",
+          "subsidieplafond": "totaal subsidieplafond vastgesteld van €3.443.289,00",
+          "stapelen": "het aangevraagde subsidiebedrag hoger is dan de werkelijk gemaakte kosten na aftrek van andere aangevraagde of verleende subsidies voor dezelfde subsidiabele isolatiemaatregelen"
+        },
+        "bedrag_tekst": "maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Tijdelijke subsidieregeling glasisolatie gemeente Veldhoven",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766601/1"
+      },
+      {
+        "titel": "Subsidieregeling woningisolatie gemeente Veldhoven",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758216/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

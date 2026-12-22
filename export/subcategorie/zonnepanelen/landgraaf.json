@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "landgraaf",
+  "url": "/zonnepanelen/landgraaf/",
+  "meta_title": "Zonnepanelensubsidie gemeente Landgraaf (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Landgraaf: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Landgraaf",
+      "url": "/zonnepanelen/landgraaf/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Landgraaf",
+      "url": "/gemeente/landgraaf/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/landgraaf/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/landgraaf/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/landgraaf/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/landgraaf/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/landgraaf/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kerkrade",
+        "url": "/zonnepanelen/kerkrade/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/zonnepanelen/heerlen/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/zonnepanelen/brunssum/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/zonnepanelen/voerendaal/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Landgraaf",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Landgraaf nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/zonnepanelen/simpelveld/",
+        "afstand_km": 9.2
+      },
+      {
+        "naam": "Beek",
+        "url": "/zonnepanelen/beek/",
+        "afstand_km": 16.0
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 66.1
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 76.0
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 103.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "meierijstad",
+  "url": "/thuisbatterij/meierijstad/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Meierijstad (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Meierijstad: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Meierijstad",
+      "url": "/thuisbatterij/meierijstad/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Meierijstad",
+      "url": "/gemeente/meierijstad/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/meierijstad/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/meierijstad/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/meierijstad/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/meierijstad/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/meierijstad/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/thuisbatterij/sint-michielsgestel/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/thuisbatterij/bernheze/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/thuisbatterij/laarbeek/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/thuisbatterij/son-en-breugel/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/thuisbatterij/boxtel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Meierijstad",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Meierijstad nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 64.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 76.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 76.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 78.2
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 78.6
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

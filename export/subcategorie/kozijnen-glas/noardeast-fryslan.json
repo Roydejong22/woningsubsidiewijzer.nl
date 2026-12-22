@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noardeast-fryslan",
+  "url": "/kozijnen-glas/noardeast-fryslan/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Noardeast-Fryslân (2026)",
+  "meta_description": "Subsidie tot € 50.000 voor kozijnen en glas via de gemeente Noardeast-Fryslân. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Noardeast-Fryslân",
+      "url": "/kozijnen-glas/noardeast-fryslan/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noardeast-Fryslân",
+      "url": "/gemeente/noardeast-fryslan/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noardeast-fryslan/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/noardeast-fryslan/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noardeast-fryslan/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noardeast-fryslan/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noardeast-fryslan/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dantumadiel",
+        "url": "/kozijnen-glas/dantumadiel/"
+      },
+      {
+        "naam": "Achtkarspelen",
+        "url": "/kozijnen-glas/achtkarspelen/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/kozijnen-glas/westerkwartier/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/kozijnen-glas/leeuwarden/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/kozijnen-glas/waadhoeke/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Noardeast-Fryslân",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Noardeast-Fryslân heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1085,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR719880",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Noardeast-Fryslân",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2800.0,
+        "voorwaarden": [
+          "U bent eigenaar, woont zelf in de woning en de WOZ-waarde (peildatum 1 januari 2022) is niet hoger dan de NHG-grens.",
+          "Uw woning heeft energielabel D, E, F of G (of is vergelijkbaar), of heeft minimaal twee slecht geïsoleerde bouwdelen.",
+          "U kunt het werk laten doen of zelf doen. Laat u het doen, dan gelden de ISDE-eisen voor oppervlakte en isolatiewaarde; bij zelf doen niet.",
+          "U krijgt één keer per woning maximaal € 2.800 voor alle maatregelen samen. Nieuwe ventilatie telt alleen mee in combinatie met isolatie.",
+          "Bij aanvragen na 1 december 2025 mag het werk niet vóór 1 mei 2024 zijn uitgevoerd. Voer het uit binnen 12 maanden na toekenning en uiterlijk 31 december 2027."
+        ],
+        "startdatum": "2024-05-01",
+        "deadline": "2027-08-31",
+        "subsidieplafond": 8301513.0,
+        "stapelen": "nee",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR719880/3",
+        "geldig_vanaf": "2025-12-05",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "ten hoogste 100% van de subsidiabele kosten",
+          "maximum": "tot een maximum van € 2.800 per aanvraag",
+          "startdatum": "in de periode van 1 mei 2024 tot en met 31 augustus 2027",
+          "deadline": "in de periode van 1 mei 2024 tot en met 31 augustus 2027",
+          "subsidieplafond": "Het subsidieplafond voor activiteiten zoals bedoeld onder artikel 3, eerste lid, bedraagt € 8.301.513.",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1088,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR738625",
+        "titel": "Subsidieregeling Volkshuisvestingsfonds isolatie en onderhoud gemeente Noardeast-Fryslân 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 50000.0,
+        "voorwaarden": [
+          "U woont zelf in uw koopwoning en uw inkomen (gemiddeld over de 2 recentste jaren) is hoogstens 150% van het sociaal minimum.",
+          "U krijgt 70% van de factuur bij een inkomen onder 130% van het sociaal minimum, 60% bij 130–140% en 50% bij 140–150%.",
+          "Uw woning is slecht geïsoleerd (beoordeeld door de energieadviseur) en haalt na de werkzaamheden minimaal 75% van de Standaard voor woningisolatie.",
+          "Vraag de subsidie aan vóórdat de werkzaamheden worden uitgevoerd; u kunt maar één keer subsidie krijgen.",
+          "Het maximum van € 50.000 geldt voor isolatie en onderhoud; ook bepaalde ventilatie en onderhoud aan het aanzicht van de woning komen in aanmerking."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 4300000.0,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR738625/1",
+        "geldig_vanaf": "2025-04-26",
+        "geldig_tot": "2029-12-30",
+        "citaten": {
+          "maximum": "geldt voor elke inkomensgroep een maximum subsidiebedrag van € 50.000,-.",
+          "subsidieplafond": "Het subsidieplafond bedraagt € 4.300.000,-;",
+          "stapelen": "kosten die uit anderen hoofde worden gesubsidieerd;"
+        },
+        "bedrag_tekst": "maximaal € 50.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Noardeast-Fryslân",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR719880/3"
+      },
+      {
+        "titel": "Subsidieregeling Volkshuisvestingsfonds isolatie en onderhoud gemeente Noardeast-Fryslân 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR738625/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

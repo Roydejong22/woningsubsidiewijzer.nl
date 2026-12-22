@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ijsselstein",
+  "url": "/zonnepanelen/ijsselstein/",
+  "meta_title": "Zonnepanelensubsidie gemeente IJsselstein (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in IJsselstein: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "IJsselstein",
+      "url": "/zonnepanelen/ijsselstein/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "IJsselstein",
+      "url": "/gemeente/ijsselstein/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ijsselstein/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ijsselstein/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ijsselstein/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ijsselstein/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ijsselstein/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Montfoort",
+        "url": "/zonnepanelen/montfoort/"
+      },
+      {
+        "naam": "Lopik",
+        "url": "/zonnepanelen/lopik/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/zonnepanelen/utrecht/"
+      },
+      {
+        "naam": "Nieuwegein",
+        "url": "/zonnepanelen/nieuwegein/"
+      },
+      {
+        "naam": "Vijfheerenlanden",
+        "url": "/zonnepanelen/vijfheerenlanden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "IJsselstein",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in IJsselstein nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zeist",
+        "url": "/zonnepanelen/zeist/",
+        "afstand_km": 17.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 22.4
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 23.2
+      },
+      {
+        "naam": "Woudenberg",
+        "url": "/zonnepanelen/woudenberg/",
+        "afstand_km": 27.9
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 28.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

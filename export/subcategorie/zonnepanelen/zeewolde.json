@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "zeewolde",
+  "url": "/zonnepanelen/zeewolde/",
+  "meta_title": "Zonnepanelensubsidie gemeente Zeewolde (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Zeewolde: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Zeewolde",
+      "url": "/zonnepanelen/zeewolde/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Zeewolde",
+      "url": "/gemeente/zeewolde/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/zeewolde/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/zeewolde/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/zeewolde/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/zeewolde/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/zeewolde/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Lelystad",
+        "url": "/zonnepanelen/lelystad/"
+      },
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/"
+      },
+      {
+        "naam": "Dronten",
+        "url": "/zonnepanelen/dronten/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/zonnepanelen/nijkerk/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/zonnepanelen/bunschoten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Zeewolde",
+    "provincie": "Flevoland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Zeewolde nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Almere",
+        "url": "/zonnepanelen/almere/",
+        "afstand_km": 14.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 16.2
+      },
+      {
+        "naam": "Amersfoort",
+        "url": "/zonnepanelen/amersfoort/",
+        "afstand_km": 19.7
+      },
+      {
+        "naam": "Soest",
+        "url": "/zonnepanelen/soest/",
+        "afstand_km": 23.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/zonnepanelen/wijdemeren/",
+        "afstand_km": 28.3
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

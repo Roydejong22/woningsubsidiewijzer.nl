@@ -1,0 +1,153 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "het-hogeland",
+  "url": "/kozijnen-glas/het-hogeland/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Het Hogeland (2026)",
+  "meta_description": "Subsidie tot € 2.700 voor kozijnen en glas via de gemeente Het Hogeland. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Het Hogeland",
+      "url": "/kozijnen-glas/het-hogeland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Het Hogeland",
+      "url": "/gemeente/het-hogeland/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/het-hogeland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/het-hogeland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/het-hogeland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/het-hogeland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/het-hogeland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eemsdelta",
+        "url": "/kozijnen-glas/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/kozijnen-glas/westerkwartier/"
+      },
+      {
+        "naam": "Groningen",
+        "url": "/kozijnen-glas/groningen/"
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/kozijnen-glas/schiermonnikoog/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/kozijnen-glas/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Het Hogeland",
+    "provincie": "Groningen",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Het Hogeland heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1081,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR736837",
+        "titel": "Subsidieregeling isolatie- en ventilatiemaatregelen gemeente Het Hogeland 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2700.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Het Hogeland en woont er zelf. Het maximum van €2.700 geldt voor alle isolatie en ventilatie samen.",
+          "Uw woning is gebouwd vóór 1994 en de WOZ-waarde (peildatum 1 januari 2022) is lager dan € 429.300.",
+          "Uit een energieadvies blijkt dat minstens twee bouwdelen slecht geïsoleerd zijn. U krijgt alleen geld voor de geadviseerde maatregelen.",
+          "Doet u het zelf, dan vraagt u vóór het werk een kadokaart aan, alleen voor materiaal. Dit is niet te combineren met ISDE.",
+          "U krijgt niets als u recht hebt op 100% vergoeding via de Isolatieaanpak Groningen en Noord-Drenthe, of bij NCG-versterking waardoor u minstens vier maanden niet thuis kunt wonen."
+        ],
+        "startdatum": "2025-03-11",
+        "deadline": null,
+        "subsidieplafond": 7546022.7,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736837/1",
+        "geldig_vanaf": "2025-03-19",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "maximum": "Je kunt maximaal €2.700 krijgen voor het uitvoeren van isolatie- en ventilatiemaatregelen aan je woning.",
+          "startdatum": "Deze regeling gaat in op 11 maart 2025 tot en met 31 december 2026.",
+          "subsidieplafond": "Voor deze regeling mogen wij een bedrag van maximaal € 7.546.022,70 verdelen.",
+          "stapelen": "Je mag deze vergoeding gebruiken samen met andere vergoedingen (subsidies) om je woning te isoleren."
+        },
+        "bedrag_tekst": "maximaal € 2.700",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": false,
+      "toelichting": "In de provincie Groningen en in Aa en Hunze, Noordenveld en Tynaarlo krijgt u geen ISDE voor isolatie. Daar geldt Maatregel 29 van het Samenwerkingsverband Noord-Nederland (SNN)."
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie- en ventilatiemaatregelen gemeente Het Hogeland 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736837/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

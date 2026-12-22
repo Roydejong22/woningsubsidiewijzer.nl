@@ -1,0 +1,146 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "breda",
+  "url": "/zonnepanelen/breda/",
+  "meta_title": "Zonnepanelensubsidie gemeente Breda (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Breda: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Breda",
+      "url": "/zonnepanelen/breda/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Breda",
+      "url": "/gemeente/breda/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/breda/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/breda/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/breda/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/breda/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/breda/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/zonnepanelen/alphen-chaam/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/zonnepanelen/oosterhout/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/zonnepanelen/zundert/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/zonnepanelen/drimmelen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Breda",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Breda nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Doornbos-Linie Breda 2023",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR690901/3"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Hoge Vucht Breda 2024",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR699751/3"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 8.1
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 27.3
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 40.7
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/zonnepanelen/rotterdam/",
+        "afstand_km": 49.4
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 50.5
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Doornbos-Linie Breda 2023",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR690901/3"
+      },
+      {
+        "titel": "Tijdelijke subsidieregeling VHF Hoge Vucht Breda 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR699751/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

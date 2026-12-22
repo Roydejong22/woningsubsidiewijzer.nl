@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sluis",
+  "url": "/thuisbatterij/sluis/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Sluis (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Sluis: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Sluis",
+      "url": "/thuisbatterij/sluis/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sluis",
+      "url": "/gemeente/sluis/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sluis/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sluis/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sluis/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sluis/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sluis/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Terneuzen",
+        "url": "/thuisbatterij/terneuzen/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/thuisbatterij/vlissingen/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/thuisbatterij/middelburg/"
+      },
+      {
+        "naam": "Veere",
+        "url": "/thuisbatterij/veere/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/thuisbatterij/borsele/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Sluis",
+    "provincie": "Zeeland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Sluis nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 48.1
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 124.2
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 147.3
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 166.5
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 167.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

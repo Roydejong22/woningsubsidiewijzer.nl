@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heeze-leende",
+  "url": "/thuisbatterij/heeze-leende/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heeze-Leende (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor thuisbatterij in Heeze-Leende. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heeze-Leende",
+      "url": "/thuisbatterij/heeze-leende/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heeze-Leende",
+      "url": "/gemeente/heeze-leende/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heeze-leende/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heeze-leende/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heeze-leende/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heeze-leende/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heeze-leende/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Cranendonck",
+        "url": "/thuisbatterij/cranendonck/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/thuisbatterij/valkenswaard/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/thuisbatterij/someren/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/thuisbatterij/waalre/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heeze-Leende",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor thuisbatterij in Heeze-Leende.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 50.7
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 66.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 83.5
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 97.8
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 101.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

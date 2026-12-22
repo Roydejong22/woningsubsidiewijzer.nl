@@ -1,0 +1,230 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ermelo",
+  "url": "/kozijnen-glas/ermelo/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Ermelo (2026)",
+  "meta_description": "Subsidie tot € 1.800 voor kozijnen en glas via de gemeente Ermelo. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Ermelo",
+      "url": "/kozijnen-glas/ermelo/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ermelo",
+      "url": "/gemeente/ermelo/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ermelo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ermelo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/ermelo/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ermelo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ermelo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Harderwijk",
+        "url": "/kozijnen-glas/harderwijk/"
+      },
+      {
+        "naam": "Putten",
+        "url": "/kozijnen-glas/putten/"
+      },
+      {
+        "naam": "Nunspeet",
+        "url": "/kozijnen-glas/nunspeet/"
+      },
+      {
+        "naam": "Apeldoorn",
+        "url": "/kozijnen-glas/apeldoorn/"
+      },
+      {
+        "naam": "Barneveld",
+        "url": "/kozijnen-glas/barneveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Ermelo",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Ermelo heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 221,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760683",
+        "titel": "Subsidieregeling lokale aanpak isolatie Ermelo 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden woning in Ermelo, en de woning is slecht geïsoleerd (energielabel D t/m G of geen label, of minstens twee slecht geïsoleerde bouwdelen).",
+          "De WOZ-waarde is maximaal €525.000 (peildatum 1 januari 2024).",
+          "Maximaal €1.800 per aanvraag, of €2.000 bij biobased isolatiemateriaal; het maximum geldt per woning voor alle maatregelen samen, via één aanvraagroute.",
+          "Bij de route kadokaart (doe-het-zelf) krijgt u 100% van de aanschafkosten van isolatiemateriaal, maximaal €1.000.",
+          "Bij vrije keuze installateur moet een erkend bouwbedrijf alle werk doen; aanvragen kan alleen via de projectwebsite, op volgorde van binnenkomst."
+        ],
+        "startdatum": null,
+        "deadline": "2030-12-31",
+        "subsidieplafond": 1500000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760683/1",
+        "geldig_vanaf": "2026-04-18",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "maximum": "maximaal €1.800,-",
+          "deadline": "een looptijd tot en met 31 december 2030",
+          "subsidieplafond": "Het subsidieplafond bedraagt €1.500.000,-",
+          "stapelen": "De gemeentelijke subsidie kan aanvullend worden aangevraagd (stapelen) naast landelijke of regionale subsidies voor energiebesparende isolerende maatregelen, zoals de Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1266,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR768587",
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Ermelo",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 35000.0,
+        "voorwaarden": [
+          "Dit is een lening (geen subsidie) via SVn: de gewone lening is € 2.500 tot € 35.000 met 2,6% rente; de verzilverlening 1,7% rente.",
+          "U bent eigenaar-bewoner of kleine verhuurder (maximaal drie woningen) van een grondgebonden woning in Ermelo; bij de gewone lening is minimaal één aanvrager jonger dan 76 jaar.",
+          "De woning heeft in principe energielabel C of lager en is 2 jaar of ouder.",
+          "U combineert elke investering met minimaal één energiebesparende maatregel en vraagt aan voordat de werkzaamheden beginnen.",
+          "Het budget is beperkt en SVn doet een eigen financiële toets; de maatwerklening is alleen voor noodzakelijke investeringen zoals asbestsanering of funderingsherstel."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR768587/1",
+        "geldig_vanaf": "2026-11-03",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Bedraagt minimaal € 2.500, - en maximaal € 35.000, -"
+        },
+        "bedrag_tekst": "lening tot € 35.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling lokale aanpak isolatie Ermelo 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760683/1"
+      },
+      {
+        "titel": "Verordening Toekomstbestendig Wonen Gelderland gemeente Ermelo",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR768587/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

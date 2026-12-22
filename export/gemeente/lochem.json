@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "lochem",
+  "url": "/gemeente/lochem/",
+  "meta_title": "Subsidie verduurzaming gemeente Lochem (2026)",
+  "meta_description": "Subsidie van de gemeente Lochem voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Lochem",
+      "url": "/gemeente/lochem/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/lochem/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lochem/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lochem/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lochem/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lochem/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/lochem/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deventer",
+        "url": "/gemeente/deventer/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/gemeente/berkelland/"
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/gemeente/zutphen/"
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/gemeente/bronckhorst/"
+      },
+      {
+        "naam": "Voorst",
+        "url": "/gemeente/voorst/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Lochem",
+    "cbs_code": "GM0262",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/lochem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 1.000",
+          "20% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/lochem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/lochem/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 1.000",
+          "20% van de kosten, maximaal € 2.500"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/lochem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/lochem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/lochem/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

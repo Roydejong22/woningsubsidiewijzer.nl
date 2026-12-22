@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "aalten",
+  "url": "/gemeente/aalten/",
+  "meta_title": "Subsidie verduurzaming gemeente Aalten (2026)",
+  "meta_description": "Subsidie van de gemeente Aalten voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Aalten",
+      "url": "/gemeente/aalten/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/aalten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/aalten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aalten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/aalten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aalten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aalten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oude IJsselstreek",
+        "url": "/gemeente/oude-ijsselstreek/"
+      },
+      {
+        "naam": "Winterswijk",
+        "url": "/gemeente/winterswijk/"
+      },
+      {
+        "naam": "Oost Gelre",
+        "url": "/gemeente/oost-gelre/"
+      },
+      {
+        "naam": "Doetinchem",
+        "url": "/gemeente/doetinchem/"
+      },
+      {
+        "naam": "Berkelland",
+        "url": "/gemeente/berkelland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Aalten",
+    "cbs_code": "GM0197",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/aalten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/aalten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aalten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 2.000",
+          "maximaal € 5.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/aalten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aalten/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/aalten/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "20% van de kosten, maximaal € 5.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

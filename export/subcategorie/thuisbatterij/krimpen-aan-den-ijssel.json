@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "krimpen-aan-den-ijssel",
+  "url": "/thuisbatterij/krimpen-aan-den-ijssel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Krimpen aan den IJssel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Krimpen aan den IJssel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Krimpen aan den IJssel",
+      "url": "/thuisbatterij/krimpen-aan-den-ijssel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Krimpen aan den IJssel",
+      "url": "/gemeente/krimpen-aan-den-ijssel/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/krimpen-aan-den-ijssel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/thuisbatterij/krimpenerwaard/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/thuisbatterij/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/thuisbatterij/ridderkerk/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/thuisbatterij/alblasserdam/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Krimpen aan den IJssel",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Krimpen aan den IJssel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 40.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 47.9
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 54.6
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 77.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 84.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

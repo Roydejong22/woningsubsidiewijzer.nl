@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "tubbergen",
+  "url": "/zonnepanelen/tubbergen/",
+  "meta_title": "Zonnepanelensubsidie gemeente Tubbergen (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Tubbergen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Tubbergen",
+      "url": "/zonnepanelen/tubbergen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Tubbergen",
+      "url": "/gemeente/tubbergen/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/tubbergen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/tubbergen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/tubbergen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/tubbergen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/tubbergen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Dinkelland",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Almelo",
+        "url": "/zonnepanelen/almelo/"
+      },
+      {
+        "naam": "Borne",
+        "url": "/zonnepanelen/borne/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/zonnepanelen/oldenzaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Tubbergen",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Tubbergen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Tubbergen houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR636654/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 12.8
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 16.5
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 23.8
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 26.9
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 36.8
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Besluit van het college van burgemeester en wethouders van de gemeente Tubbergen houdende regels omtrent Groene Leges als instrument om duurzaamheidsdoelen te realiseren in Noordoost Twente",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR636654/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

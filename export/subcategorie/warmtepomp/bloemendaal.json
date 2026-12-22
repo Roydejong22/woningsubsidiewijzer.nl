@@ -1,0 +1,203 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bloemendaal",
+  "url": "/warmtepomp/bloemendaal/",
+  "meta_title": "Warmtepompsubsidie gemeente Bloemendaal (2026)",
+  "meta_description": "Subsidie tot € 250 voor warmtepomp via de gemeente Bloemendaal. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Bloemendaal",
+      "url": "/warmtepomp/bloemendaal/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bloemendaal",
+      "url": "/gemeente/bloemendaal/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bloemendaal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bloemendaal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bloemendaal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/bloemendaal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bloemendaal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zandvoort",
+        "url": "/warmtepomp/zandvoort/"
+      },
+      {
+        "naam": "Haarlem",
+        "url": "/warmtepomp/haarlem/"
+      },
+      {
+        "naam": "Velsen",
+        "url": "/warmtepomp/velsen/"
+      },
+      {
+        "naam": "Heemstede",
+        "url": "/warmtepomp/heemstede/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/warmtepomp/hillegom/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Bloemendaal",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Bloemendaal heeft een regeling voor warmtepomp. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 409,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR753392",
+        "titel": "Subsidieregeling (hybride) warmtepompen Bloemendaal 2026",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 250.0,
+        "maximum": 250.0,
+        "voorwaarden": [
+          "U bent eigenaar en bewoner van een grondgebonden woning in de gemeente Bloemendaal.",
+          "Voor dezelfde warmtepomp is al ISDE-subsidie verleend, niet eerder dan 1 november 2023. U stuurt dat besluit mee.",
+          "De warmtepomp (hybride of niet) staat op de meldcodelijst van RVO.",
+          "Per woning is er subsidie voor maximaal één warmtepomp.",
+          "Volledige aanvragen gaan op volgorde van binnenkomst. Is het budget op, dan worden nieuwe aanvragen aangehouden."
+        ],
+        "startdatum": null,
+        "deadline": "2026-12-31",
+        "subsidieplafond": 10000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR753392/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "De hoogte van de subsidie voor een warmtepomp bedraagt € 250,- per woning.",
+          "maximum": "De hoogte van de subsidie voor een warmtepomp bedraagt € 250,- per woning.",
+          "deadline": "Aanvragen kunnen worden ingediend vanaf inwerkingtreding van deze regeling en tot en met 31 december 2026.",
+          "subsidieplafond": "Het subsidieplafond voor de looptijd bedraagt € 10.000,-.",
+          "stapelen": "Voor dezelfde warmtepomp is ISDE-subsidie verleend."
+        },
+        "bedrag_tekst": "€ 250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling (hybride) warmtepompen Bloemendaal 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR753392/1"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "texel",
+  "url": "/thuisbatterij/texel/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Texel (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Texel: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Texel",
+      "url": "/thuisbatterij/texel/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Texel",
+      "url": "/gemeente/texel/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/texel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/texel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/texel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/texel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/texel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Helder",
+        "url": "/thuisbatterij/den-helder/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/thuisbatterij/vlieland/"
+      },
+      {
+        "naam": "Hollands Kroon",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Texel",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Texel nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 33.0
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 53.1
+      },
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 78.6
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 92.6
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 96.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

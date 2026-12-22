@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "someren",
+  "url": "/thuisbatterij/someren/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Someren (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Someren: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Someren",
+      "url": "/thuisbatterij/someren/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Someren",
+      "url": "/gemeente/someren/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/someren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/someren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/someren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/someren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/someren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Asten",
+        "url": "/thuisbatterij/asten/"
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/thuisbatterij/heeze-leende/"
+      },
+      {
+        "naam": "Nederweert",
+        "url": "/thuisbatterij/nederweert/"
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/thuisbatterij/cranendonck/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Someren",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Someren nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 50.5
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 64.6
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 77.8
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 92.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 101.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,137 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "steenwijkerland",
+  "url": "/zonnepanelen/steenwijkerland/",
+  "meta_title": "Zonnepanelensubsidie gemeente Steenwijkerland (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Steenwijkerland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Steenwijkerland",
+      "url": "/zonnepanelen/steenwijkerland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Steenwijkerland",
+      "url": "/gemeente/steenwijkerland/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/steenwijkerland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/steenwijkerland/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/steenwijkerland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/steenwijkerland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/steenwijkerland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Weststellingwerf",
+        "url": "/zonnepanelen/weststellingwerf/"
+      },
+      {
+        "naam": "Noordoostpolder",
+        "url": "/zonnepanelen/noordoostpolder/"
+      },
+      {
+        "naam": "Westerveld",
+        "url": "/zonnepanelen/westerveld/"
+      },
+      {
+        "naam": "Meppel",
+        "url": "/zonnepanelen/meppel/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/zonnepanelen/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Steenwijkerland",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Steenwijkerland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieverordening Duurzaam Bouwen Steenwijkerland 2011",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR79868/1"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 24.0
+      },
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 27.0
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 30.5
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 41.4
+      },
+      {
+        "naam": "Coevorden",
+        "url": "/zonnepanelen/coevorden/",
+        "afstand_km": 47.7
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieverordening Duurzaam Bouwen Steenwijkerland 2011",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR79868/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

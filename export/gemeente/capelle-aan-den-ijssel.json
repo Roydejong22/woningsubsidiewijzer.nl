@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "capelle-aan-den-ijssel",
+  "url": "/gemeente/capelle-aan-den-ijssel/",
+  "meta_title": "Subsidie verduurzaming gemeente Capelle aan den IJssel (2026)",
+  "meta_description": "Subsidie van de gemeente Capelle aan den IJssel voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    {
+      "naam": "Capelle aan den IJssel",
+      "url": "/gemeente/capelle-aan-den-ijssel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/capelle-aan-den-ijssel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/gemeente/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/gemeente/zuidplas/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/gemeente/krimpenerwaard/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Capelle aan den IJssel",
+    "cbs_code": "GM0502",
+    "provincie": "Zuid-Holland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/capelle-aan-den-ijssel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/capelle-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/capelle-aan-den-ijssel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 1.000"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/capelle-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/capelle-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/capelle-aan-den-ijssel/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

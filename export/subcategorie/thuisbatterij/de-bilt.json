@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "de-bilt",
+  "url": "/thuisbatterij/de-bilt/",
+  "meta_title": "Thuisbatterijsubsidie gemeente De Bilt (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in De Bilt: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "De Bilt",
+      "url": "/thuisbatterij/de-bilt/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "De Bilt",
+      "url": "/gemeente/de-bilt/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/de-bilt/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/de-bilt/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/de-bilt/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/de-bilt/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/de-bilt/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Zeist",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/thuisbatterij/utrecht/"
+      },
+      {
+        "naam": "Hilversum",
+        "url": "/thuisbatterij/hilversum/"
+      },
+      {
+        "naam": "Stichtse Vecht",
+        "url": "/thuisbatterij/stichtse-vecht/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/thuisbatterij/baarn/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "De Bilt",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in De Bilt nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 11.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 37.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 49.3
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 57.1
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 68.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "best",
+  "url": "/thuisbatterij/best/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Best (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Best: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Best",
+      "url": "/thuisbatterij/best/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Best",
+      "url": "/gemeente/best/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/best/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/best/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/best/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/best/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/best/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oirschot",
+        "url": "/thuisbatterij/oirschot/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/thuisbatterij/son-en-breugel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/thuisbatterij/boxtel/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/thuisbatterij/meierijstad/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Best",
+    "provincie": "Noord-Brabant",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Best nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 71.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 76.4
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 82.1
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 86.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 88.1
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,282 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leidschendam-voorburg",
+  "url": "/monument/leidschendam-voorburg/",
+  "meta_title": "Monumentensubsidie gemeente Leidschendam-Voorburg (2026)",
+  "meta_description": "Subsidie tot € 7.500 voor monument via de gemeente Leidschendam-Voorburg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Monument",
+      "url": "/monument/"
+    },
+    {
+      "naam": "Leidschendam-Voorburg",
+      "url": "/monument/leidschendam-voorburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leidschendam-Voorburg",
+      "url": "/gemeente/leidschendam-voorburg/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leidschendam-voorburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/monument/den-haag/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/monument/zoetermeer/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/monument/voorschoten/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/monument/zoeterwoude/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/monument/wassenaar/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "monument",
+      "naam": "Monument"
+    },
+    "gemeente": "Leidschendam-Voorburg",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leidschendam-Voorburg heeft een regeling voor monument. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1029,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR742863",
+        "titel": "Specifieke nadere regels subsidieverstrekking Isolatie en Groen dak Leidschendam-Voorburg 2025",
+        "maatregel": "monument",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "per_m2",
+        "bedrag": 137.0,
+        "maximum": 5000.0,
+        "voorwaarden": [
+          "U vraagt aan vóór plaatsing, met een offerte. Binnen 20 weken na verlening vraagt u de vaststelling aan (bij een omgevingsvergunning: 24 weken na de vergunning).",
+          "Uw woning is van vóór 1 januari 2019 (nieuwere woningen: alleen groen dak). Een erkend bedrijf plaatst de isolatie en het glas; aan de buitenzijde (dak, gevel, spouw) moet dit natuurvriendelijk isoleren.",
+          "U investeert minimaal € 1000 (uitzondering: HR++/HR+++ glas met nieuwe kozijnen). Isolatie staat op de RVO-meldcodelijst. Geen subsidie voor nieuwe aanbouw, opbouw, dakkapel of dakraam.",
+          "Per m2 (biobased / niet-biobased): dak €35 / €4, muur of gevel €46 / €5, vloer €18 / €2; niet-biobased bodem €6, spouw €8. Groen dak €20 (minimaal 5 m2 en € 250).",
+          "Het maximum van € 5.000 per woning per jaar geldt voor alle maatregelen samen (VvE: € 25.000). Geen subsidie als voor dezelfde maatregel al subsidie is via de Lokale Aanpak Isolatie 2025."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR742863/1",
+        "geldig_vanaf": "2025-07-29",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "Energiezuinig glas voor monumenten/beschermd dorpsgezicht\nn.v.t.\n€137,00",
+          "maximum": "Voor isolerende maatregelen en een groen dak geldt een maximum subsidiebedrag van € 5.000,- per woning per kalenderjaar."
+        },
+        "bedrag_tekst": "€ 137 per m2, maximaal € 5.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1030,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR754719",
+        "titel": "Specifieke nadere regels subsidieverstrekking restauratie monumenten Leidschendam-Voorburg 2026",
+        "maatregel": "monument",
+        "doelgroep": [
+          "monumenteigenaar",
+          "eigenaar-bewoner",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 7500.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gemeentelijk monument, een groenmonument (boom) of een karakteristiek pand: ouder dan 50 jaar, in een rijksbeschermd dorpsgezicht en geen (rijks)monument.",
+          "Pand: maximaal 60% tot € 7.500, eens per 3 jaar (onderhoudsplan maximaal € 1.000). Boom: maximaal 50% tot € 500, eens per 5 jaar.",
+          "U vraagt aan vóór de uitvoering. Restauratie is binnen 12 maanden na toekenning uitgevoerd; gewoon onderhoud aan gebouwen wordt niet vergoed.",
+          "Voor een pand heeft u een abonnement op de Monumentenwacht en een Meerjaren Onderhoudsplan nodig. Boomwerk laat u doen door een erkend boomverzorgingsbedrijf.",
+          "U kreeg in de afgelopen 15 jaar geen overheidssteun voor dezelfde voorziening. Aanvragen worden op volgorde van binnenkomst behandeld tot het budget op is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR754719/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "ten hoogste 60% van de subsidiabele kosten van de restauratie, met een maximum van € 7.500,-",
+          "stapelen": "Subsidie als bedoeld in artikel 7 wordt slechts verstrekt indien voor het treffen van een bepaalde voorziening, binnen 15 jaar voorafgaand aan de indiening van een subsidie als bedoeld in artikel 7, voor diezelfde voorziening geen geldelijke steun van een overheid is verleend."
+        },
+        "bedrag_tekst": "maximaal € 7.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatie van een monument",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. De bedragen voor monumentenglas in 2027 zijn nog niet bevestigd door RVO en staan hier daarom niet.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar van een woning met een monumentenstatus en woont er zelf.",
+        "Voor gevel-, dak- en zoldervloerisolatie geldt een lagere eis: een Rd-waarde van 2,5 in plaats van 3,5.",
+        "Voor glas geldt een soepelere U-waarde; voor- en achterzetbeglazing telt ook mee.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "monumenteigenaar",
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Specifieke nadere regels subsidieverstrekking Isolatie en Groen dak Leidschendam-Voorburg 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR742863/1"
+      },
+      {
+        "titel": "Specifieke nadere regels subsidieverstrekking restauratie monumenten Leidschendam-Voorburg 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR754719/1"
+      },
+      {
+        "titel": "Subsidieregeling restauratie rijksmonumenten Zuid-Holland 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR310799/17"
+      },
+      {
+        "titel": "ISDE: isolatie van een monument",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isde-voor-monumenteigenaren"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

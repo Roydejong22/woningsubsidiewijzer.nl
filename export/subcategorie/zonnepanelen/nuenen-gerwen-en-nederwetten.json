@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nuenen-gerwen-en-nederwetten",
+  "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/",
+  "meta_title": "Zonnepanelensubsidie gemeente Nuenen, Gerwen en Nederwetten (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Nuenen, Gerwen en Nederwetten. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Nuenen, Gerwen en Nederwetten",
+      "url": "/zonnepanelen/nuenen-gerwen-en-nederwetten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nuenen, Gerwen en Nederwetten",
+      "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nuenen-gerwen-en-nederwetten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eindhoven",
+        "url": "/zonnepanelen/eindhoven/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/zonnepanelen/helmond/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/zonnepanelen/son-en-breugel/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/zonnepanelen/laarbeek/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Nuenen, Gerwen en Nederwetten",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Nuenen, Gerwen en Nederwetten.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 23.7
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 24.6
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/zonnepanelen/wijchen/",
+        "afstand_km": 39.1
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 44.3
+      },
+      {
+        "naam": "Nijmegen",
+        "url": "/zonnepanelen/nijmegen/",
+        "afstand_km": 44.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

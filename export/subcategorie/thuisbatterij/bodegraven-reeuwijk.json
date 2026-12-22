@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bodegraven-reeuwijk",
+  "url": "/thuisbatterij/bodegraven-reeuwijk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bodegraven-Reeuwijk (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Bodegraven-Reeuwijk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bodegraven-Reeuwijk",
+      "url": "/thuisbatterij/bodegraven-reeuwijk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bodegraven-Reeuwijk",
+      "url": "/gemeente/bodegraven-reeuwijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bodegraven-reeuwijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/thuisbatterij/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Woerden",
+        "url": "/thuisbatterij/woerden/"
+      },
+      {
+        "naam": "Oudewater",
+        "url": "/thuisbatterij/oudewater/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/thuisbatterij/gouda/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/thuisbatterij/waddinxveen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bodegraven-Reeuwijk",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Bodegraven-Reeuwijk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 28.2
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 29.8
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 59.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 66.5
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 72.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

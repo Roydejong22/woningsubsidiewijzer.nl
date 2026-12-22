@@ -1,0 +1,309 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "gemert-bakel",
+  "url": "/isolatie/gemert-bakel/",
+  "meta_title": "Isolatiesubsidie gemeente Gemert-Bakel (2026)",
+  "meta_description": "Subsidie tot € 2.200 voor isolatie via de gemeente Gemert-Bakel. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Gemert-Bakel",
+      "url": "/isolatie/gemert-bakel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Gemert-Bakel",
+      "url": "/gemeente/gemert-bakel/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/gemert-bakel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/gemert-bakel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/gemert-bakel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/gemert-bakel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/gemert-bakel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Deurne",
+        "url": "/isolatie/deurne/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/isolatie/laarbeek/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/isolatie/boekel/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/isolatie/land-van-cuijk/"
+      },
+      {
+        "naam": "Venray",
+        "url": "/isolatie/venray/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Gemert-Bakel",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Gemert-Bakel heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 871,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR724193",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Gemert-Bakel 2024",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2200.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning, appartement of woonwagen in Gemert-Bakel, met een WOZ-waarde van maximaal € 477.000 (peildatum 1 januari 2022).",
+          "Uw woning heeft energielabel D, E, F of G, of minstens twee onderdelen (vloer/bodem, gevel, dak/zolder, ramen/deuren) zijn niet of slecht geïsoleerd.",
+          "De isolatie voldoet aan de ISDE-eisen voor isolatiewaarde en oppervlakte, is niet vóór 2 september 2024 gestart en wordt vóór 31 december 2028 uitgevoerd.",
+          "U vraagt aan met een kortingsvoucher van Groene Groei; u mag zelf klussen (eigen uren tellen niet), maar een bouwbedrijf dat bijvoorbeeld spouw, gevel of dak isoleert moet een certificaat Natuurvrij Maken hebben.",
+          "U krijgt nooit meer dan uw kosten; ventilatie (CO2-gestuurd of met warmteterugwinning) telt alleen samen met isolatie."
+        ],
+        "startdatum": "2024-09-02",
+        "deadline": null,
+        "subsidieplafond": 3388000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR724193/4",
+        "geldig_vanaf": "2026-12-08",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "De subsidie omvat de kosten die voor subsidie in aanmerking komen (artikel 5) en ten hoogste € 2.200,- per eigenaar-bewoner.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 2 september 2024.",
+          "subsidieplafond": "een subsidieplafond van € 3.388.000,-"
+        },
+        "bedrag_tekst": "maximaal € 2.200",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 872,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746109",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Gemert-Bakel WOZ-waarde €477.001 en € 550.000,-",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2200.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Gemert-Bakel, met een WOZ-waarde van € 477.001 tot en met € 550.000 (peildatum 1 januari 2022).",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee onderdelen (zoals vloer, gevel, dak of ramen) zijn niet of slecht geïsoleerd.",
+          "De maatregelen voldoen aan de ISDE-eisen en zijn niet vóór 1 november 2025 gestart; zelf doen mag, maar uw eigen uren tellen niet mee.",
+          "U krijgt de gemaakte kosten vergoed tot maximaal € 2.200, of tot € 4.000 als u in aanmerking komt voor energietoeslag; ventilatie telt alleen samen met isolatie.",
+          "U vraagt aan via een voucher van Groene Groei; er is plek voor 90 aanvragers, op volgorde van binnenkomst van complete aanvragen."
+        ],
+        "startdatum": "2025-11-01",
+        "deadline": null,
+        "subsidieplafond": 206800.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746109/2",
+        "geldig_vanaf": "2026-07-08",
+        "geldig_tot": "2028-12-30",
+        "citaten": {
+          "maximum": "ten hoogste € 2.200,- per eigenaar-bewoner",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 november 2025.",
+          "subsidieplafond": "een subsidieplafond van € 206.800,-"
+        },
+        "bedrag_tekst": "maximaal € 2.200",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 873,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763898",
+        "titel": "Subsidieregeling Isolatie en Soortenbescherming gemeente Gemert-Bakel 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U bent eigenaar-bewoner in Gemert-Bakel en voldoet ook aan de voorwaarden van de regeling 'Gemert-Bakel Isoleert'.",
+          "Individueel krijgt u maximaal € 500 voor óf de extra kosten van natuurvriendelijk isoleren, óf een e-DNA scan (onderzoek naar o.a. vleermuizen).",
+          "Isoleert u als groep van minimaal 3 woningen (max. 2 aangrenzende straten, per categorie dezelfde aannemer), dan is er € 500 per woning; dit kan bij het individuele bedrag worden opgeteld als u aan beide voorwaarden voldoet.",
+          "De werkzaamheden mogen niet vóór 1 september 2026 zijn gestart en moeten vóór 31 december 2027 zijn uitgevoerd.",
+          "Aanvragen kan voor of na de uitvoering; wie het eerst een complete aanvraag indient, gaat voor zolang er budget is."
+        ],
+        "startdatum": "2026-09-01",
+        "deadline": null,
+        "subsidieplafond": 100000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763898/1",
+        "geldig_vanaf": "2026-09-01",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "De meerkosten van Natuurvriendelijk Isoleren tot een maximum van € 500,- per woning",
+          "startdatum": "Deze subsidieregeling treedt na publicatie in werking op 1 september 2026.",
+          "subsidieplafond": "een subsidieplafond van € 100.000,- totaal"
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Gemert-Bakel 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR724193/4"
+      },
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Gemert-Bakel WOZ-waarde €477.001 en € 550.000,-",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746109/2"
+      },
+      {
+        "titel": "Subsidieregeling Isolatie en Soortenbescherming gemeente Gemert-Bakel 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763898/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

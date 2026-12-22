@@ -1,0 +1,258 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hendrik-ido-ambacht",
+  "url": "/isolatie/hendrik-ido-ambacht/",
+  "meta_title": "Isolatiesubsidie gemeente Hendrik-Ido-Ambacht (2026)",
+  "meta_description": "Subsidie voor isolatie in Hendrik-Ido-Ambacht: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/isolatie/hendrik-ido-ambacht/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hendrik-Ido-Ambacht",
+      "url": "/gemeente/hendrik-ido-ambacht/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hendrik-ido-ambacht/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Ridderkerk",
+        "url": "/isolatie/ridderkerk/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/isolatie/zwijndrecht/"
+      },
+      {
+        "naam": "Alblasserdam",
+        "url": "/isolatie/alblasserdam/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/isolatie/papendrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/isolatie/barendrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Hendrik-Ido-Ambacht",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor isolatie in Hendrik-Ido-Ambacht nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 544,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR758501",
+        "titel": "Subsidieregeling isolatie koopwoningen in de gemeente Hendrik-Ido-Ambacht",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Hendrik-Ido-Ambacht; monumenten, VvE-woningen, recreatie- en bedrijfswoningen vallen af.",
+          "De WOZ-waarde (peildatum 1 januari 2022) is maximaal € 477.000.",
+          "U heeft energielabel D t/m G, of label C (bouwjaar t/m 1995) of een onbekend label met nog twee niet of slecht geïsoleerde bouwdelen.",
+          "Ontving u in 2022 en/of 2023 energietoeslag (en heeft u label C t/m G of onbekend), dan is het maximum € 3.500 in plaats van € 1.000.",
+          "Het maximum geldt voor alle maatregelen samen, eenmalig; een gecertificeerd bedrijf voert het werk uit (dakisolatie binnenzijde mag u zelf doen) en de ISDE gaat van de kosten af."
+        ],
+        "startdatum": null,
+        "deadline": "2026-10-31",
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR758501/1",
+        "geldig_vanaf": "2026-03-13",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "De aangeschafte maatregel(-en) kunnen maximaal voor 100% gesubsidieerd worden per woning",
+          "maximum": "Een subsidie voor doelgroep 2 heeft per aanvraag een maximale waarde van € 1000,- inclusief BTW.",
+          "deadline": "Een subsidieaanvraag kan tot en met 31 oktober 2026 worden ingediend.",
+          "stapelen": "De hoogte van de gemeentelijke subsidie is niet hoger dan de kosten van de aangeschafte maatregel(-en) per woning minus de ISDE subsidie die verkregen kan worden vanuit de rijksoverheid."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Papendrecht",
+        "url": "/isolatie/papendrecht/",
+        "afstand_km": 4.6
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/isolatie/barendrecht/",
+        "afstand_km": 7.9
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/isolatie/dordrecht/",
+        "afstand_km": 8.2
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/isolatie/krimpen-aan-den-ijssel/",
+        "afstand_km": 8.5
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/isolatie/sliedrecht/",
+        "afstand_km": 9.3
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling isolatie koopwoningen in de gemeente Hendrik-Ido-Ambacht",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR758501/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

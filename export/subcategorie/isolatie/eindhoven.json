@@ -1,0 +1,242 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "eindhoven",
+  "url": "/isolatie/eindhoven/",
+  "meta_title": "Isolatiesubsidie gemeente Eindhoven (2026)",
+  "meta_description": "Subsidie tot € 1.250 voor isolatie via de gemeente Eindhoven. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Eindhoven",
+      "url": "/isolatie/eindhoven/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Eindhoven",
+      "url": "/gemeente/eindhoven/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eindhoven/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eindhoven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eindhoven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veldhoven",
+        "url": "/isolatie/veldhoven/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/isolatie/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/isolatie/waalre/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/isolatie/son-en-breugel/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/isolatie/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Eindhoven",
+    "provincie": "Noord-Brabant",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Eindhoven heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 702,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR745292",
+        "titel": "Besluit van burgemeester en wethouders van Eindhoven tot vaststelling van de Subsidieregeling isolatie en ventilatie eigenaar-bewoners Eindhoven",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1250.0,
+        "voorwaarden": [
+          "U woont zelf in uw woning in Eindhoven, gebouwd in 1991 of eerder, met een WOZ-waarde van maximaal € 477.000 op 1 januari 2023.",
+          "Uw woning is slecht geïsoleerd: energielabel D, E, F of G, of minstens twee niet of slecht geïsoleerde bouwdelen (bewijs nodig).",
+          "Een bouwbedrijf voert het werk uit; alleen vloer- of bodemisolatie in een grondgebonden woning mag u zelf doen (materiaal van een bouwmarkt).",
+          "U vraagt de subsidie aan nadat het werk is uitgevoerd; de factuurdatum moet binnen de aanvraagperiode vallen, anders kan de gemeente weigeren.",
+          "Het maximum van € 1.250 is eenmalig per adres voor alle maatregelen samen; bij biobased isolatiemateriaal komt er € 500 bij."
+        ],
+        "startdatum": "2025-10-06",
+        "deadline": "2028-10-01",
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR745292/3",
+        "geldig_vanaf": "2026-12-05",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "De subsidie bedraagt maximaal €1.250,-.",
+          "startdatum": "Een aanvraag voor een subsidie kan worden ingediend vanaf 6 oktober 2025 tot en met 1 oktober 2028.",
+          "deadline": "Een aanvraag voor een subsidie kan worden ingediend vanaf 6 oktober 2025 tot en met 1 oktober 2028.",
+          "stapelen": "Een subsidieaanvraag wordt deels geweigerd ter hoogte van maximaal het overschrijdende bedrag voor zover het aangevraagde subsidiebedrag vanwege een stapeling met andere subsidies voor dezelfde activiteit, de gemaakte kosten ter uitvoering van de activiteiten overschrijdt."
+        },
+        "bedrag_tekst": "maximaal € 1.250",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Besluit van burgemeester en wethouders van Eindhoven tot vaststelling van de Subsidieregeling Volkshuisvestingsfonds Verduurzaming particuliere grondgebonden woningen Woensel-Zuid Eindhoven 2026-2031",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR755552/2"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Besluit van burgemeester en wethouders van Eindhoven tot vaststelling van de Subsidieregeling isolatie en ventilatie eigenaar-bewoners Eindhoven",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR745292/3"
+      },
+      {
+        "titel": "Besluit van burgemeester en wethouders van Eindhoven tot vaststelling van de Subsidieregeling Volkshuisvestingsfonds Verduurzaming particuliere grondgebonden woningen Woensel-Zuid Eindhoven 2026-2031",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR755552/2"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

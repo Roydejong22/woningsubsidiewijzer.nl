@@ -1,0 +1,227 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "geldrop-mierlo",
+  "url": "/warmtepomp/geldrop-mierlo/",
+  "meta_title": "Warmtepompsubsidie gemeente Geldrop-Mierlo (2026)",
+  "meta_description": "Gemeentesubsidie nu niet open, wel landelijke ISDE, aan te vragen vanaf 5 januari 2027. Bekijk de voorwaarden voor warmtepomp in Geldrop-Mierlo.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Warmtepomp",
+      "url": "/warmtepomp/"
+    },
+    {
+      "naam": "Geldrop-Mierlo",
+      "url": "/warmtepomp/geldrop-mierlo/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Geldrop-Mierlo",
+      "url": "/gemeente/geldrop-mierlo/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/geldrop-mierlo/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/geldrop-mierlo/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/geldrop-mierlo/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/geldrop-mierlo/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/geldrop-mierlo/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Heeze-Leende",
+        "url": "/warmtepomp/heeze-leende/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/warmtepomp/helmond/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/warmtepomp/eindhoven/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/warmtepomp/someren/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/warmtepomp/nuenen-gerwen-en-nederwetten/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "warmtepomp",
+      "naam": "Warmtepomp"
+    },
+    "gemeente": "Geldrop-Mierlo",
+    "provincie": "Noord-Brabant",
+    "status": "alleen_landelijk",
+    "status_tekst": "Alleen landelijke subsidie",
+    "uitleg": "De gemeentelijke regeling voor warmtepomp in Geldrop-Mierlo is nu niet open voor aanvragen.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 964,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR643648",
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Geldrop-Mierlo",
+        "maatregel": "warmtepomp",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 70.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Geldrop-Mierlo en staat op dat adres ingeschreven.",
+          "U heeft een vouchercode van de gemeente nodig en kunt maar één aanvraag per woning doen.",
+          "U koopt voor minimaal € 35 aan maatregelen van de gemeentelijke lijst, na 1 september 2020; de subsidie is nooit hoger dan uw aankoopbedrag.",
+          "De maatregelen moeten voldoen aan de eisen op de lijst, zoals minimale isolatiewaarden.",
+          "De maatregelen moeten binnen 6 maanden zijn aangebracht, door uzelf of een bedrijf."
+        ],
+        "startdatum": null,
+        "deadline": "2021-03-31",
+        "subsidieplafond": 278465.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR643648/2",
+        "geldig_vanaf": "2020-09-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "bedraagt minimaal € 35 en maximaal € 70 inclusief BTW per bestaande woning",
+          "deadline": "Subsidie kan worden aangevraagd tot en met 31 maart 2021",
+          "subsidieplafond": "geldt een Subsidieplafond van € 278.465"
+        },
+        "bedrag_tekst": "maximaal € 70",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: warmtepomp",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u de warmtepomp uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Minimaal voor een (hybride) warmtepomp",
+          "bedrag": 500.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+          "citaat": "U ontvangt altijd minimaal € 500 subsidie voor een (hybride)-warmtepomp.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Lucht-water warmtepomp, per kW vermogen",
+          "bedrag": 120.0,
+          "eenheid": "kW",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 wordt het subsidiebedrag voor lucht-water warmtepompen verlaagd naar € 120 per kW.",
+          "maximum": null
+        },
+        {
+          "omschrijving": "Bonus voor slimme aansturing (eenmalig)",
+          "bedrag": 200.0,
+          "eenheid": "vast",
+          "min_m2": null,
+          "max_m2": null,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Vanaf 2027 krijgt u een bonus van € 200 voor warmtepompen die kunnen communiceren met andere apparaten.",
+          "maximum": null
+        }
+      ],
+      "maximum": null,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een installatiebedrijf plaatst de warmtepomp; zelf installeren mag niet.",
+        "U vraagt de subsidie aan ná de installatie, binnen 24 maanden.",
+        "Het bedrag hangt af van type en vermogen; kijk op de meldcodelijst van RVO."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Eersel",
+        "url": "/warmtepomp/eersel/",
+        "afstand_km": 19.4
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/warmtepomp/bergeijk/",
+        "afstand_km": 21.9
+      },
+      {
+        "naam": "Bladel",
+        "url": "/warmtepomp/bladel/",
+        "afstand_km": 25.1
+      },
+      {
+        "naam": "Roermond",
+        "url": "/warmtepomp/roermond/",
+        "afstand_km": 39.1
+      },
+      {
+        "naam": "Venlo",
+        "url": "/warmtepomp/venlo/",
+        "afstand_km": 40.0
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling energiebesparende maatregelen woningen Geldrop-Mierlo",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR643648/2"
+      },
+      {
+        "titel": "ISDE: warmtepomp",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

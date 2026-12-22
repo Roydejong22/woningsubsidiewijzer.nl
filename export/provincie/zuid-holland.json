@@ -1,0 +1,640 @@
+{
+  "paginatype": "provincie",
+  "slug": "zuid-holland",
+  "url": "/provincie/zuid-holland/",
+  "meta_title": "Subsidie verduurzaming provincie Zuid-Holland (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Zuid-Holland: bekijk alle 50 gemeenten en de provinciale regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": [
+      {
+        "naam": "Alblasserdam",
+        "url": "/gemeente/alblasserdam/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/gemeente/albrandswaard/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/gemeente/barendrecht/"
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/gemeente/bodegraven-reeuwijk/"
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/gemeente/capelle-aan-den-ijssel/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/gemeente/delft/"
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/gemeente/den-haag/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/"
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/gemeente/goeree-overflakkee/"
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/gemeente/gorinchem/"
+      },
+      {
+        "naam": "Gouda",
+        "url": "/gemeente/gouda/"
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/gemeente/hardinxveld-giessendam/"
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/gemeente/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/gemeente/hillegom/"
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/gemeente/hoeksche-waard/"
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/"
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/gemeente/katwijk/"
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/gemeente/krimpen-aan-den-ijssel/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/gemeente/krimpenerwaard/"
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/gemeente/lansingerland/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/gemeente/leiden/"
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/gemeente/leiderdorp/"
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/gemeente/leidschendam-voorburg/"
+      },
+      {
+        "naam": "Lisse",
+        "url": "/gemeente/lisse/"
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/gemeente/maassluis/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/gemeente/midden-delfland/"
+      },
+      {
+        "naam": "Molenlanden",
+        "url": "/gemeente/molenlanden/"
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/gemeente/nieuwkoop/"
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/gemeente/nissewaard/"
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/gemeente/noordwijk/"
+      },
+      {
+        "naam": "Oegstgeest",
+        "url": "/gemeente/oegstgeest/"
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/gemeente/papendrecht/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/gemeente/pijnacker-nootdorp/"
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/"
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/gemeente/rijswijk/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/"
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/gemeente/schiedam/"
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/gemeente/sliedrecht/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/"
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/"
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/gemeente/voorne-aan-zee/"
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/gemeente/voorschoten/"
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/gemeente/waddinxveen/"
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/gemeente/wassenaar/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/gemeente/westland/"
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/gemeente/zoetermeer/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/gemeente/zoeterwoude/"
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/gemeente/zuidplas/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/gemeente/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "provincie": "Zuid-Holland",
+    "provinciaal": [],
+    "gemeenten": [
+      {
+        "naam": "Alblasserdam",
+        "url": "/gemeente/alblasserdam/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/gemeente/albrandswaard/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/gemeente/alphen-aan-den-rijn/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/gemeente/barendrecht/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Bodegraven-Reeuwijk",
+        "url": "/gemeente/bodegraven-reeuwijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Capelle aan den IJssel",
+        "url": "/gemeente/capelle-aan-den-ijssel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Delft",
+        "url": "/gemeente/delft/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Den Haag",
+        "url": "/gemeente/den-haag/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/gemeente/dordrecht/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Goeree-Overflakkee",
+        "url": "/gemeente/goeree-overflakkee/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Gorinchem",
+        "url": "/gemeente/gorinchem/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Gouda",
+        "url": "/gemeente/gouda/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Hardinxveld-Giessendam",
+        "url": "/gemeente/hardinxveld-giessendam/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/gemeente/hendrik-ido-ambacht/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Hillegom",
+        "url": "/gemeente/hillegom/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Hoeksche Waard",
+        "url": "/gemeente/hoeksche-waard/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/gemeente/kaag-en-braassem/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Katwijk",
+        "url": "/gemeente/katwijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Krimpen aan den IJssel",
+        "url": "/gemeente/krimpen-aan-den-ijssel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/gemeente/krimpenerwaard/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Lansingerland",
+        "url": "/gemeente/lansingerland/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Leiden",
+        "url": "/gemeente/leiden/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Leiderdorp",
+        "url": "/gemeente/leiderdorp/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Leidschendam-Voorburg",
+        "url": "/gemeente/leidschendam-voorburg/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Lisse",
+        "url": "/gemeente/lisse/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Maassluis",
+        "url": "/gemeente/maassluis/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/gemeente/midden-delfland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Molenlanden",
+        "url": "/gemeente/molenlanden/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Nieuwkoop",
+        "url": "/gemeente/nieuwkoop/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Nissewaard",
+        "url": "/gemeente/nissewaard/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/gemeente/noordwijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "thuisbatterij",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Oegstgeest",
+        "url": "/gemeente/oegstgeest/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Papendrecht",
+        "url": "/gemeente/papendrecht/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/gemeente/pijnacker-nootdorp/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Ridderkerk",
+        "url": "/gemeente/ridderkerk/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Rijswijk",
+        "url": "/gemeente/rijswijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/gemeente/rotterdam/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Schiedam",
+        "url": "/gemeente/schiedam/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Sliedrecht",
+        "url": "/gemeente/sliedrecht/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/gemeente/teylingen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Vlaardingen",
+        "url": "/gemeente/vlaardingen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Voorne aan Zee",
+        "url": "/gemeente/voorne-aan-zee/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Voorschoten",
+        "url": "/gemeente/voorschoten/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Waddinxveen",
+        "url": "/gemeente/waddinxveen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Wassenaar",
+        "url": "/gemeente/wassenaar/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Westland",
+        "url": "/gemeente/westland/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Zoetermeer",
+        "url": "/gemeente/zoetermeer/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/gemeente/zoeterwoude/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Zuidplas",
+        "url": "/gemeente/zuidplas/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/gemeente/zwijndrecht/",
+        "maatregelen_met_subsidie": []
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

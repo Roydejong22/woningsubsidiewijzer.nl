@@ -1,0 +1,232 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "leiderdorp",
+  "url": "/isolatie/leiderdorp/",
+  "meta_title": "Isolatiesubsidie gemeente Leiderdorp (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor isolatie via de gemeente Leiderdorp. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Leiderdorp",
+      "url": "/isolatie/leiderdorp/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Leiderdorp",
+      "url": "/gemeente/leiderdorp/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/leiderdorp/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/leiderdorp/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/leiderdorp/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/leiderdorp/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/leiderdorp/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kaag en Braassem",
+        "url": "/isolatie/kaag-en-braassem/"
+      },
+      {
+        "naam": "Leiden",
+        "url": "/isolatie/leiden/"
+      },
+      {
+        "naam": "Alphen aan den Rijn",
+        "url": "/isolatie/alphen-aan-den-rijn/"
+      },
+      {
+        "naam": "Zoeterwoude",
+        "url": "/isolatie/zoeterwoude/"
+      },
+      {
+        "naam": "Teylingen",
+        "url": "/isolatie/teylingen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Leiderdorp",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Leiderdorp heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 563,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR753476",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Leiderdorp 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U bezit en bewoont een grondgebonden woning in Leiderdorp (geen appartement), met een WOZ-waarde van maximaal € 489.000 (peildatum 1 januari 2022).",
+          "Uw woning heeft energielabel D, E, F of G, of twee slecht geïsoleerde bouwdelen. Bij een ander of geen label moet de woning van vóór 1992 zijn en moeten minimaal twee bouwdelen te isoleren zijn.",
+          "Het maximum van €1.500 geldt per woning voor alle maatregelen samen (€3.000 als uw huishouden energietoeslag ontving). U krijgt één keer subsidie per woning.",
+          "U vraagt aan via de aanmeldpagina van Duurzaam Bouwloket. U kiest een aangeboden maatregel: via het geselecteerde bedrijf, een eigen bedrijf of zelf doen. Spouwmuurisolatie kan alleen via de ontzorgingsroute.",
+          "Na toekenning voert u de maatregel binnen 6 maanden uit. Maatregelen die vóór 1 januari 2023 zijn uitgevoerd, tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 749886.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR753476/1",
+        "geldig_vanaf": "2025-12-30",
+        "geldig_tot": "2026-12-30",
+        "citaten": {
+          "bedrag": "bedraagt 100% van de werkelijke kosten tot maximaal €1.500 per woning",
+          "maximum": "tot maximaal €1.500 per woning",
+          "subsidieplafond": "Voor deze regeling geldt een maximaal bedrag van €749.886,-.",
+          "stapelen": "De subsidie is te stapelen/combineren met de landelijk beschikbare Investeringssubsidie Duurzame Energie en Energiebesparing (ISDE)."
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Leiderdorp 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR753476/1"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

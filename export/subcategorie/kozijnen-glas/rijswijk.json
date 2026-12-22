@@ -1,0 +1,193 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "rijswijk",
+  "url": "/kozijnen-glas/rijswijk/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Rijswijk (2026)",
+  "meta_description": "Subsidie tot € 1.500 voor kozijnen en glas via de gemeente Rijswijk. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Rijswijk",
+      "url": "/kozijnen-glas/rijswijk/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Rijswijk",
+      "url": "/gemeente/rijswijk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/rijswijk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/rijswijk/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/rijswijk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/rijswijk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/rijswijk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Den Haag",
+        "url": "/kozijnen-glas/den-haag/"
+      },
+      {
+        "naam": "Delft",
+        "url": "/kozijnen-glas/delft/"
+      },
+      {
+        "naam": "Midden-Delfland",
+        "url": "/kozijnen-glas/midden-delfland/"
+      },
+      {
+        "naam": "Westland",
+        "url": "/kozijnen-glas/westland/"
+      },
+      {
+        "naam": "Pijnacker-Nootdorp",
+        "url": "/kozijnen-glas/pijnacker-nootdorp/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Rijswijk",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Rijswijk heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1477,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR705212",
+        "titel": "Regeling Woningisolatie Rijswijk 2024",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 60.0,
+        "maximum": 1500.0,
+        "voorwaarden": [
+          "U woont zelf in uw grondgebonden koopwoning in Rijswijk (eigenaar-bewoner).",
+          "Bij een WOZ-waarde tot en met € 435.000 (2024) is het maximum € 2.500 per huishouden; erboven € 1.500.",
+          "Het maximum geldt per huishouden voor de hele looptijd van de regeling, over alle isolatiemaatregelen samen.",
+          "Vraag de subsidie aan vóór u start met de werkzaamheden; voer ze uit binnen 6 maanden na de subsidiebeschikking.",
+          "Minimale omvang: bijvoorbeeld 20 m² dak of vloer, 10 m² gevel of spouwmuur, 3 m² glas, met vereiste isolatiewaarden."
+        ],
+        "startdatum": "2024-01-08",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR705212/2",
+        "geldig_vanaf": "2025-01-01",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "bedrag": "maximaal 60% van de daadwerkelijk gemaakte kosten tot een maximum van € 1.500,-",
+          "maximum": "maximaal 60% van de daadwerkelijk gemaakte kosten tot een maximum van € 1.500,-",
+          "startdatum": "Deze subsidieregeling treedt in werking op 8 januari 2024.",
+          "stapelen": "Cumulatie van deze subsidies met andere subsidies is toegestaan mits dit niet in strijd is met de staatsteunregels."
+        },
+        "bedrag_tekst": "60% van de kosten, maximaal € 1.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Regeling Woningisolatie Rijswijk 2024",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR705212/2"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

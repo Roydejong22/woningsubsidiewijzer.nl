@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hellendoorn",
+  "url": "/zonnepanelen/hellendoorn/",
+  "meta_title": "Zonnepanelensubsidie gemeente Hellendoorn (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Hellendoorn. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Hellendoorn",
+      "url": "/zonnepanelen/hellendoorn/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hellendoorn",
+      "url": "/gemeente/hellendoorn/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hellendoorn/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hellendoorn/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hellendoorn/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hellendoorn/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hellendoorn/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/"
+      },
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/"
+      },
+      {
+        "naam": "Raalte",
+        "url": "/zonnepanelen/raalte/"
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/"
+      },
+      {
+        "naam": "Ommen",
+        "url": "/zonnepanelen/ommen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Hellendoorn",
+    "provincie": "Overijssel",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Hellendoorn.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 8.8
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 10.6
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 12.1
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 19.7
+      },
+      {
+        "naam": "Hardenberg",
+        "url": "/zonnepanelen/hardenberg/",
+        "afstand_km": 23.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

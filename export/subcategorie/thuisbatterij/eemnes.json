@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "eemnes",
+  "url": "/thuisbatterij/eemnes/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Eemnes (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Eemnes: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Eemnes",
+      "url": "/thuisbatterij/eemnes/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Eemnes",
+      "url": "/gemeente/eemnes/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/eemnes/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eemnes/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eemnes/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eemnes/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eemnes/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Baarn",
+        "url": "/thuisbatterij/baarn/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/thuisbatterij/blaricum/"
+      },
+      {
+        "naam": "Bunschoten",
+        "url": "/thuisbatterij/bunschoten/"
+      },
+      {
+        "naam": "Laren",
+        "url": "/thuisbatterij/laren/"
+      },
+      {
+        "naam": "Huizen",
+        "url": "/thuisbatterij/huizen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Eemnes",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Eemnes nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 13.6
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 26.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 50.8
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 54.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 64.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

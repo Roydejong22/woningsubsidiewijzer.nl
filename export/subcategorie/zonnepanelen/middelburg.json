@@ -1,0 +1,141 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "middelburg",
+  "url": "/zonnepanelen/middelburg/",
+  "meta_title": "Zonnepanelensubsidie gemeente Middelburg (2026)",
+  "meta_description": "Subsidie tot € 90 voor zonnepanelen via de gemeente Middelburg. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Middelburg",
+      "url": "/zonnepanelen/middelburg/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Middelburg",
+      "url": "/gemeente/middelburg/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/middelburg/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/middelburg/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/middelburg/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/middelburg/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/middelburg/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veere",
+        "url": "/zonnepanelen/veere/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/zonnepanelen/vlissingen/"
+      },
+      {
+        "naam": "Goes",
+        "url": "/zonnepanelen/goes/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/zonnepanelen/borsele/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/zonnepanelen/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Middelburg",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Middelburg heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1513,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767149",
+        "titel": "Subsidieregels voor Klimaatadaptatie, Energietransitie en Circulariteit gemeente Middelburg 2026",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "vast",
+        "bedrag": 90.0,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar; huurwoningen zijn uitgesloten voor hergebruikte zonnepanelen.",
+          "De woning heeft bouwjaar vóór 2019 (uitzondering: omgevingsvergunning aangevraagd vóór 1 juli 2018).",
+          "De gebruikte panelen zijn gekeurd door een gecertificeerde partij (o.a. WEEELABEX PV Re-use) en leveren minimaal 80% van hun oorspronkelijke vermogen.",
+          "Een professioneel installatiebedrijf (ingeschreven bij de KvK) plaatst de panelen; zelf installeren kan niet.",
+          "U vraagt aan vóór de uitvoering; er geldt een maximum van 20 panelen en minimaal € 100,- subsidie per adres."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767149/1",
+        "geldig_vanaf": "2026-10-01",
+        "geldig_tot": "2030-12-31",
+        "citaten": {
+          "bedrag": "De vergoeding bedraagt € 90,- per hergebruikt paneel.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026",
+          "stapelen": "De landelijke ISDE-regeling is hier een uitzondering op."
+        },
+        "bedrag_tekst": "€ 90",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregels voor Klimaatadaptatie, Energietransitie en Circulariteit gemeente Middelburg 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767149/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

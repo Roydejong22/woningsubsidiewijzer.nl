@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bunschoten",
+  "url": "/thuisbatterij/bunschoten/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bunschoten (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Bunschoten: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bunschoten",
+      "url": "/thuisbatterij/bunschoten/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bunschoten",
+      "url": "/gemeente/bunschoten/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bunschoten/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bunschoten/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bunschoten/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bunschoten/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bunschoten/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Amersfoort",
+        "url": "/thuisbatterij/amersfoort/"
+      },
+      {
+        "naam": "Eemnes",
+        "url": "/thuisbatterij/eemnes/"
+      },
+      {
+        "naam": "Nijkerk",
+        "url": "/thuisbatterij/nijkerk/"
+      },
+      {
+        "naam": "Baarn",
+        "url": "/thuisbatterij/baarn/"
+      },
+      {
+        "naam": "Blaricum",
+        "url": "/thuisbatterij/blaricum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bunschoten",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Bunschoten nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 18.7
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 21.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 55.3
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 59.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 59.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

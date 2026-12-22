@@ -1,0 +1,192 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "hoeksche-waard",
+  "url": "/kozijnen-glas/hoeksche-waard/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Hoeksche Waard (2026)",
+  "meta_description": "Subsidie tot € 1.800 voor kozijnen en glas via de gemeente Hoeksche Waard. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Hoeksche Waard",
+      "url": "/kozijnen-glas/hoeksche-waard/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Hoeksche Waard",
+      "url": "/gemeente/hoeksche-waard/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hoeksche-waard/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hoeksche-waard/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hoeksche-waard/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hoeksche-waard/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hoeksche-waard/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Nissewaard",
+        "url": "/kozijnen-glas/nissewaard/"
+      },
+      {
+        "naam": "Dordrecht",
+        "url": "/kozijnen-glas/dordrecht/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/kozijnen-glas/zwijndrecht/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/kozijnen-glas/barendrecht/"
+      },
+      {
+        "naam": "Albrandswaard",
+        "url": "/kozijnen-glas/albrandswaard/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Hoeksche Waard",
+    "provincie": "Zuid-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Hoeksche Waard heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1078,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR763578",
+        "titel": "Uitvoeringsregels subsidie Woningisolatie gemeente Hoeksche Waard 2026-2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1800.0,
+        "voorwaarden": [
+          "U woont zelf in de woning in Hoeksche Waard. De WOZ-waarde op 1 januari 2023 was € 429.300 of lager (bij een VvE geldt dit voor minimaal 80% van de woningen).",
+          "Uw woning heeft energielabel D, E, F of G én minstens 2 bouwdelen (vloer/bodem, gevel, dak/zolder, ramen/deuren) zijn niet of slecht geïsoleerd.",
+          "Het werk is uitgevoerd van 2026 tot en met 2028. Vraag uiterlijk 6 maanden na uitvoering aan, anders kan de subsidie worden geweigerd. Een VvE vraagt al vóór het werk aan.",
+          "Laat een erkend bedrijf het werk doen, of doe het zelf (dan tellen alleen materiaalkosten, niet uw uren). De isolatie moet voldoen aan de ISDE-eisen.",
+          "De € 1.800 geldt voor alle maatregelen samen per woning (€ 2.000 met biobased materiaal), nooit meer dan uw kosten. U kiest vloer óf bodem, en dak óf zoldervloer."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 4958859.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR763578/1",
+        "geldig_vanaf": "2026-07-01",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "maar bedraagt ten hoogste € 1.800,- inclusief BTW per woning",
+          "subsidieplafond": "dit is gelijk aan € 4.958.859,-",
+          "stapelen": "Wanneer voor dezelfde activiteit ook subsidie is of wordt verstrekt door een andere overheid of instantie, wordt de subsidie op grond van deze regeling slechts verleend voor zover het totaal van de subsidies niet meer bedraagt dan de werkelijke kosten van de activiteit."
+        },
+        "bedrag_tekst": "maximaal € 1.800",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Uitvoeringsregels subsidie Woningisolatie gemeente Hoeksche Waard 2026-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR763578/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

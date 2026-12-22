@@ -1,0 +1,399 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "nijmegen",
+  "url": "/kozijnen-glas/nijmegen/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Nijmegen (2026)",
+  "meta_description": "Subsidie tot € 24.000 voor kozijnen en glas via de gemeente Nijmegen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Nijmegen",
+      "url": "/kozijnen-glas/nijmegen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Nijmegen",
+      "url": "/gemeente/nijmegen/"
+    },
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/nijmegen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/nijmegen/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/nijmegen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/nijmegen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/nijmegen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Berg en Dal",
+        "url": "/kozijnen-glas/berg-en-dal/"
+      },
+      {
+        "naam": "Beuningen",
+        "url": "/kozijnen-glas/beuningen/"
+      },
+      {
+        "naam": "Heumen",
+        "url": "/kozijnen-glas/heumen/"
+      },
+      {
+        "naam": "Wijchen",
+        "url": "/kozijnen-glas/wijchen/"
+      },
+      {
+        "naam": "Overbetuwe",
+        "url": "/kozijnen-glas/overbetuwe/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Nijmegen",
+    "provincie": "Gelderland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Nijmegen heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 248,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR738083",
+        "titel": "Subsidieregeling duurzame instandhouding monumenten 2025",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar",
+          "overig"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 45.0,
+        "maximum": 24000.0,
+        "voorwaarden": [
+          "U bent eigenaar van een gemeentelijk beschermd monument in Nijmegen.",
+          "Bij een beeldbepalend pand of stadsbeeldobject krijgt u alleen subsidie voor glas en bijbehorend onderhoud aan de straatzijde, maximaal € 16.000.",
+          "Isolatie van dak, wanden en vloer geldt alleen voor gemeentelijke monumenten en bouwhistorie monumenten (daar alleen beschermde onderdelen).",
+          "Vraag aan en wacht op toekenning voordat u begint; een benodigde vergunning moet u al hebben.",
+          "U kunt voor maximaal drie monumenten subsidie krijgen, één keer per jaar en hooguit drie keer per monument."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 230000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR738083/2",
+        "geldig_vanaf": "2026-03-18",
+        "geldig_tot": null,
+        "citaten": {
+          "bedrag": "de subsidie 45% van het totaal van de subsidiabele kosten",
+          "maximum": "tot een bedrag van maximaal € 24.000,- per aanvraag",
+          "subsidieplafond": "Voor 2026 bedraagt het subsidieplafond € 230.000, -.",
+          "stapelen": "combinatie met andere subsidies toegestaan mits er niet meer dan 100% van de kosten waarover subsidie wordt verleend wordt gesubsidieerd"
+        },
+        "bedrag_tekst": "45% van de kosten, maximaal € 24.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 252,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR766540",
+        "titel": "Subsidieregeling Isoleren Woningen – HR++(+) glas voor individuele VvE-leden Nijmegen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning binnen een VvE in Nijmegen.",
+          "De woning is van vóór 1993, had op 1 januari 2023 een WOZ-waarde van maximaal €429.300 en heeft minstens twee slecht geïsoleerde bouwdelen.",
+          "Het glas (eventueel met kozijnen) is op of na 1 januari 2026 vervangen en voldoet aan de ISDE-eisen voor isolatiewaarde en oppervlakte, met materialen van de RVO-meldcodelijst.",
+          "U vraagt aan met een factuur op uw naam van een glasbedrijf of aannemer.",
+          "De subsidie is hooguit 90% van de werkelijke kosten en wordt één keer per adres gegeven."
+        ],
+        "startdatum": "2026-09-15",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 500000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR766540/1",
+        "geldig_vanaf": "2026-09-16",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "De hoogte van de subsidie bedraagt maximaal € 1.000,00 inclusief btw.",
+          "startdatum": "Subsidie kan worden aangevraagd vanaf 15-9-2026.",
+          "deadline": "De mogelijkheid tot het indienen van een subsidieaanvraag vervalt op 31-12-2029, tenzij het subsidieplafond eerder is bereikt of deze subsidieregeling op een eerder moment wordt ingetrokken.",
+          "subsidieplafond": "geldt een subsidieplafond van € 500.000."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 254,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR751120",
+        "titel": "Subsidieregeling Isoleren Woningen – Grondgebonden Koopwoningen Nijmegen",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3000.0,
+        "voorwaarden": [
+          "U woont zelf in een grondgebonden woning in Nijmegen (geen VvE), in principe van vóór 1993, met minstens twee slecht geïsoleerde bouwdelen.",
+          "Uw WOZ-waarde op 1 januari 2023 is maximaal €429.300, of €600.000 bij een inkomen tot 130% van het sociaal minimum.",
+          "Het maximum van €3.000 geldt voor alle maatregelen samen (biobased €3.500), is nooit meer dan 90% van uw kosten en wordt verlaagd met eerder ontvangen Nijmeegse doe-het-zelfsubsidie.",
+          "Bij lagere inkomens (tot 130% of 160% van het sociaal minimum) geldt tot €7.000, afhankelijk van WOZ-waarde en materiaal; tot 160% is er €2.000 extra voor achterstallig onderhoud.",
+          "Het werk is vanaf 1 januari 2026 uitgevoerd, voldoet aan de isolatie-eisen en u levert een factuur of bon aan; PUR-spuitisolatie en bodemisolatie tellen niet mee."
+        ],
+        "startdatum": "2026-01-01",
+        "deadline": "2029-12-31",
+        "subsidieplafond": 6000000.0,
+        "stapelen": "onbekend",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR751120/2",
+        "geldig_vanaf": "2026-09-16",
+        "geldig_tot": "2029-12-31",
+        "citaten": {
+          "maximum": "WOZ-waarde <€429.300\n€3.000",
+          "startdatum": "Subsidie kan worden aangevraagd vanaf 1-1-2026.",
+          "deadline": "De mogelijkheid tot het indienen van een subsidieaanvraag vervalt op 31-12-2029",
+          "subsidieplafond": "geldt een subsidieplafond van € 6.000.000"
+        },
+        "bedrag_tekst": "maximaal € 3.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1276,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR752065",
+        "titel": "Nadere regels toekomstbestendig wonen 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "Uw woning heeft energielabel C of lager (D, E, F, G), of is gebouwd in 1992 of eerder.",
+          "Voor een woning gebouwd na 1992 levert u bij de aanvraag een energielabel aan.",
+          "Voor levensloopbestendige of overige maatregelen voert u ook minimaal één energiebesparende maatregel uit.",
+          "Een deskundig vakbedrijf dat in de KvK is ingeschreven voert de werkzaamheden uit; u declareert met facturen van derden.",
+          "Een warmtepomp moet voor ISDE in aanmerking komen en mag niet in de zes wijken met een toekomstig publiek warmtenet liggen."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR752065/1",
+        "geldig_vanaf": "2026-01-01",
+        "geldig_tot": null,
+        "citaten": {},
+        "bedrag_tekst": "lening",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1286,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR450244",
+        "titel": "Beleidsregels subsidie klimaataanpak eigen woningen 2015",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in Nijmegen.",
+          "De subsidie is een derde van de subsidiabele kosten, maximaal € 500 per woning; bij een gezamenlijke aanvraag met minimaal 5 andere woningen maximaal € 750.",
+          "De woning is opgeleverd vóór 1 januari 1980.",
+          "U voert minimaal één maatregel uit: vloer-, dak- of gevelisolatie (Rd-waarde min. 2,5) of HR++ glas.",
+          "U begint pas met de werkzaamheden na een positief subsidiebesluit; eigen loonkosten tellen niet mee."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 550000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR450244/1",
+        "geldig_vanaf": "2015-01-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "tot maximaal € 500, - per woning",
+          "subsidieplafond": "Het subsidieplafond voor 2013, 2014 en 2015 is samen €550.000."
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 1291,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR363264",
+        "titel": "Premieregeling Energiebesparende Maatregelen Particulieren en Huurders 2015",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 500.0,
+        "voorwaarden": [
+          "De subsidie is 1/3 van de kosten, met een maximum van €500 per woning.",
+          "U woont zelf in de bestaande woning in Nijmegen, als eigenaar of als huurder.",
+          "U vraagt aan voordat u begint met de maatregelen; er moet eerst een positief besluit zijn.",
+          "Loonkosten tellen alleen mee als een bedrijf met inschrijving bij de Kamer van Koophandel het werk doet.",
+          "Voor isolatie en glas geldt: u krijgt dit niet als u daarvoor al subsidie kreeg uit de Klimaataanpak Eigen Woningen of eerder uit deze premieregeling."
+        ],
+        "startdatum": "2015-04-01",
+        "deadline": null,
+        "subsidieplafond": 470000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR363264/1",
+        "geldig_vanaf": "2015-04-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "maximum van €500,- per woning",
+          "startdatum": "Aanvragen tot subsidieverlening kunnen worden ingediend vanaf 1 april 2015.",
+          "subsidieplafond": "€ 470.000 per jaar"
+        },
+        "bedrag_tekst": "maximaal € 500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Lijst van energiebesparende en levensloopbestendige maatregelen",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR647195/1"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling duurzame instandhouding monumenten 2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR738083/2"
+      },
+      {
+        "titel": "Subsidieregeling Isoleren Woningen – HR++(+) glas voor individuele VvE-leden Nijmegen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR766540/1"
+      },
+      {
+        "titel": "Subsidieregeling Isoleren Woningen – Grondgebonden Koopwoningen Nijmegen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR751120/2"
+      },
+      {
+        "titel": "Nadere regels toekomstbestendig wonen 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR752065/1"
+      },
+      {
+        "titel": "Beleidsregels subsidie klimaataanpak eigen woningen 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR450244/1"
+      },
+      {
+        "titel": "Premieregeling Energiebesparende Maatregelen Particulieren en Huurders 2015",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR363264/1"
+      },
+      {
+        "titel": "Lijst van energiebesparende en levensloopbestendige maatregelen",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR647195/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

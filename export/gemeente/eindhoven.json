@@ -1,0 +1,146 @@
+{
+  "paginatype": "gemeente",
+  "slug": "eindhoven",
+  "url": "/gemeente/eindhoven/",
+  "meta_title": "Subsidie verduurzaming gemeente Eindhoven (2026)",
+  "meta_description": "Subsidie van de gemeente Eindhoven voor: isolatie, kozijnen en glas, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Eindhoven",
+      "url": "/gemeente/eindhoven/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/eindhoven/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eindhoven/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eindhoven/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/eindhoven/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eindhoven/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/eindhoven/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Veldhoven",
+        "url": "/gemeente/veldhoven/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/gemeente/waalre/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/gemeente/son-en-breugel/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/gemeente/geldrop-mierlo/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Eindhoven",
+    "cbs_code": "GM0772",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/eindhoven/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/eindhoven/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/eindhoven/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.250"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/eindhoven/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/eindhoven/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/eindhoven/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 15.000"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

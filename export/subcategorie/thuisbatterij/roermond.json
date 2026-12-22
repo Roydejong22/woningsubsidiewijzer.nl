@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "roermond",
+  "url": "/thuisbatterij/roermond/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Roermond (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Roermond: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Roermond",
+      "url": "/thuisbatterij/roermond/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Roermond",
+      "url": "/gemeente/roermond/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/roermond/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/roermond/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/roermond/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/roermond/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/roermond/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Roerdalen",
+        "url": "/thuisbatterij/roerdalen/"
+      },
+      {
+        "naam": "Leudal",
+        "url": "/thuisbatterij/leudal/"
+      },
+      {
+        "naam": "Maasgouw",
+        "url": "/thuisbatterij/maasgouw/"
+      },
+      {
+        "naam": "Beesel",
+        "url": "/thuisbatterij/beesel/"
+      },
+      {
+        "naam": "Echt-Susteren",
+        "url": "/thuisbatterij/echt-susteren/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Roermond",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Roermond nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 33.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 41.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 91.4
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 105.2
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 123.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

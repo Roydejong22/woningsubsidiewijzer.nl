@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "loon-op-zand",
+  "url": "/zonnepanelen/loon-op-zand/",
+  "meta_title": "Zonnepanelensubsidie gemeente Loon op Zand (2026)",
+  "meta_description": "Geen gemeentesubsidie en geen ISDE voor zonnepanelen in Loon op Zand. Bekijk gemeenten in de buurt die wel subsidie geven.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Loon op Zand",
+      "url": "/zonnepanelen/loon-op-zand/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Loon op Zand",
+      "url": "/gemeente/loon-op-zand/"
+    },
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/loon-op-zand/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/loon-op-zand/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/loon-op-zand/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/loon-op-zand/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/loon-op-zand/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Waalwijk",
+        "url": "/zonnepanelen/waalwijk/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/zonnepanelen/tilburg/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/zonnepanelen/dongen/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/zonnepanelen/heusden/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/zonnepanelen/gilze-en-rijen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Loon op Zand",
+    "provincie": "Noord-Brabant",
+    "status": "geen_regeling",
+    "status_tekst": "Geen regeling gevonden",
+    "uitleg": "Wij vonden geen gemeentelijke subsidie voor zonnepanelen in Loon op Zand.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Sliedrecht",
+        "url": "/zonnepanelen/sliedrecht/",
+        "afstand_km": 28.4
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/zonnepanelen/etten-leur/",
+        "afstand_km": 28.7
+      },
+      {
+        "naam": "Bladel",
+        "url": "/zonnepanelen/bladel/",
+        "afstand_km": 32.7
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/zonnepanelen/bergeijk/",
+        "afstand_km": 42.0
+      },
+      {
+        "naam": "Druten",
+        "url": "/zonnepanelen/druten/",
+        "afstand_km": 46.9
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

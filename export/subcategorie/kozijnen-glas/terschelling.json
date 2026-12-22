@@ -1,0 +1,233 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "terschelling",
+  "url": "/kozijnen-glas/terschelling/",
+  "meta_title": "Kozijnen- en glassubsidie gemeente Terschelling (2026)",
+  "meta_description": "Subsidie tot € 2.100 voor kozijnen en glas via de gemeente Terschelling. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Kozijnen en glas",
+      "url": "/kozijnen-glas/"
+    },
+    {
+      "naam": "Terschelling",
+      "url": "/kozijnen-glas/terschelling/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Terschelling",
+      "url": "/gemeente/terschelling/"
+    },
+    "provincie": {
+      "naam": "Fryslân",
+      "url": "/provincie/fryslan/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/terschelling/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/terschelling/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/terschelling/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/terschelling/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/terschelling/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Harlingen",
+        "url": "/kozijnen-glas/harlingen/"
+      },
+      {
+        "naam": "Waadhoeke",
+        "url": "/kozijnen-glas/waadhoeke/"
+      },
+      {
+        "naam": "Vlieland",
+        "url": "/kozijnen-glas/vlieland/"
+      },
+      {
+        "naam": "Ameland",
+        "url": "/kozijnen-glas/ameland/"
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/kozijnen-glas/leeuwarden/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "kozijnen-glas",
+      "naam": "Kozijnen en glas"
+    },
+    "gemeente": "Terschelling",
+    "provincie": "Fryslân",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Terschelling heeft een regeling voor kozijnen en glas. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 71,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR746851",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Terschelling 2025 - 2028",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": 100.0,
+        "maximum": 2100.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning (ingeschreven in Terschelling); het moet geen recreatiewoning zijn.",
+          "De WOZ-waarde is maximaal € 491.000 (peildatum 1 januari 2024).",
+          "De woning heeft energielabel D, E, F of G, of minstens twee slecht geïsoleerde bouwdelen.",
+          "Het maximum van €2.100 geldt per woning voor alle maatregelen samen; het totaal blijft nooit boven de werkelijke kosten.",
+          "Maatregelen die vóór 1 januari 2025 zijn uitgevoerd, komen niet in aanmerking; uitvoering uiterlijk 31 december 2028."
+        ],
+        "startdatum": "2025-07-16",
+        "deadline": "2028-12-31",
+        "subsidieplafond": 700000.0,
+        "stapelen": "ja",
+        "status": "open",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR746851/2",
+        "geldig_vanaf": "2026-10-30",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "bedrag": "100% van de subsidiabele kosten",
+          "maximum": "maximum van €2.100,- per woning",
+          "startdatum": "in de periode van 16 juli 2025 tot en met 31 december 2028",
+          "deadline": "in de periode van 16 juli 2025 tot en met 31 december 2028",
+          "subsidieplafond": "Het subsidieplafond is tot 31 december 2028 € 700.000,-",
+          "stapelen": "Deze subsidie is stapelbaar met de ISDE-subsidie, de gemeentelijke isolatie subsidieregeling en zo mogelijk de Subsidieregeling Provinciale plus lokale aanpak isolatie"
+        },
+        "bedrag_tekst": "100% van de kosten, maximaal € 2.100",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 73,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR760935",
+        "titel": "Subsidieregeling isolatiemaatregelen Terschelling 2026",
+        "maatregel": "kozijnen-glas",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "percentage",
+        "bedrag": null,
+        "maximum": 1000.0,
+        "voorwaarden": [
+          "U staat als bewoner ingeschreven in de BRP van de gemeente Terschelling en isoleert uw eigen woning.",
+          "Standaard krijgt u 15% van de kosten, maximaal €1.000 per maatregel; bij natuurlijke isolatiematerialen 32,5%, maximaal €2.000.",
+          "Voor vacuümglas (ook met nieuwe isolerende kozijnen) is het 32,5%, maximaal €2.000.",
+          "De maatregel moet tussen 1 januari 2026 en 1 januari 2027 zijn uitgevoerd en voldoen aan de minimale isolatiewaarden.",
+          "U kunt vóór of na de werkzaamheden aanvragen; bij monumenten of beeldbepalende gebouwen kan voor- of achterzetbeglazing subsidiabel zijn."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 50000.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR760935/1",
+        "geldig_vanaf": "2026-04-29",
+        "geldig_tot": "2026-12-31",
+        "citaten": {
+          "maximum": "met een maximum van €1.000,- per maatregel",
+          "subsidieplafond": "Het subsidieplafond is tot 31 december 2026 50.000,- euro."
+        },
+        "bedrag_tekst": "maximaal € 1.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": {
+      "titel": "ISDE: isolerend glas en kozijnen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur. Kocht u triple of vacuümglas met nieuwe kozijnen uiterlijk 31 december 2026, dan geldt met bewijs nog het bedrag van 2026.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "HR++ glas",
+          "bedrag": 30.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "U kunt meer subsidie krijgen voor HR++ glas: € 30 per m2.",
+          "maximum": 1350.0
+        },
+        {
+          "omschrijving": "Triple glas of vacuümglas in nieuwe kozijnen",
+          "bedrag": 55.0,
+          "eenheid": "m2",
+          "min_m2": 3.0,
+          "max_m2": 45.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "Dit gaat van € 111 per m2 in 2026 naar € 55 per m2 in 2027.",
+          "maximum": 2475.0
+        }
+      ],
+      "maximum": 2475.0,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "U vervangt minimaal 3 m2 glas en krijgt voor maximaal 45 m2 subsidie.",
+        "Het hogere bedrag voor triple of vacuümglas krijgt u alleen als u ook de kozijnen vervangt.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie Terschelling 2025 - 2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR746851/2"
+      },
+      {
+        "titel": "Subsidieregeling isolatiemaatregelen Terschelling 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR760935/1"
+      },
+      {
+        "titel": "ISDE: isolerend glas en kozijnen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

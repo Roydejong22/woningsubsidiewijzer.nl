@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "landgraaf",
+  "url": "/thuisbatterij/landgraaf/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Landgraaf (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Landgraaf: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Landgraaf",
+      "url": "/thuisbatterij/landgraaf/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Landgraaf",
+      "url": "/gemeente/landgraaf/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/landgraaf/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/landgraaf/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/landgraaf/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/landgraaf/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/landgraaf/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Kerkrade",
+        "url": "/thuisbatterij/kerkrade/"
+      },
+      {
+        "naam": "Heerlen",
+        "url": "/thuisbatterij/heerlen/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/thuisbatterij/brunssum/"
+      },
+      {
+        "naam": "Voerendaal",
+        "url": "/thuisbatterij/voerendaal/"
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Landgraaf",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Landgraaf nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 9.2
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 16.0
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 124.0
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 137.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 155.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

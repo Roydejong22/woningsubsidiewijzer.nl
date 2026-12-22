@@ -1,0 +1,148 @@
+{
+  "paginatype": "gemeente",
+  "slug": "hulst",
+  "url": "/gemeente/hulst/",
+  "meta_title": "Subsidie verduurzaming gemeente Hulst (2026)",
+  "meta_description": "Subsidie van de gemeente Hulst voor: isolatie, zonnepanelen, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    {
+      "naam": "Hulst",
+      "url": "/gemeente/hulst/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/hulst/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hulst/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hulst/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hulst/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hulst/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/hulst/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Terneuzen",
+        "url": "/gemeente/terneuzen/"
+      },
+      {
+        "naam": "Reimerswaal",
+        "url": "/gemeente/reimerswaal/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/gemeente/kapelle/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/gemeente/woensdrecht/"
+      },
+      {
+        "naam": "Borsele",
+        "url": "/gemeente/borsele/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Hulst",
+    "cbs_code": "GM0677",
+    "provincie": "Zeeland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/hulst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 3.700",
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/hulst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/hulst/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 3.700",
+          "maximaal € 1.850"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/hulst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/hulst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/hulst/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

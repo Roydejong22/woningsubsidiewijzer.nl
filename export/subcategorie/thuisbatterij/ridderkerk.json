@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "ridderkerk",
+  "url": "/thuisbatterij/ridderkerk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Ridderkerk (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Ridderkerk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Ridderkerk",
+      "url": "/thuisbatterij/ridderkerk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Ridderkerk",
+      "url": "/gemeente/ridderkerk/"
+    },
+    "provincie": {
+      "naam": "Zuid-Holland",
+      "url": "/provincie/zuid-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/ridderkerk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/ridderkerk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/ridderkerk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/ridderkerk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/ridderkerk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hendrik-Ido-Ambacht",
+        "url": "/thuisbatterij/hendrik-ido-ambacht/"
+      },
+      {
+        "naam": "Rotterdam",
+        "url": "/thuisbatterij/rotterdam/"
+      },
+      {
+        "naam": "Barendrecht",
+        "url": "/thuisbatterij/barendrecht/"
+      },
+      {
+        "naam": "Krimpenerwaard",
+        "url": "/thuisbatterij/krimpenerwaard/"
+      },
+      {
+        "naam": "Zwijndrecht",
+        "url": "/thuisbatterij/zwijndrecht/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Ridderkerk",
+    "provincie": "Zuid-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Ridderkerk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 45.3
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 52.0
+      },
+      {
+        "naam": "Schouwen-Duiveland",
+        "url": "/thuisbatterij/schouwen-duiveland/",
+        "afstand_km": 52.1
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 82.8
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 87.0
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

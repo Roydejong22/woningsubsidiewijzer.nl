@@ -1,0 +1,167 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "noordoostpolder",
+  "url": "/zonnepanelen/noordoostpolder/",
+  "meta_title": "Zonnepanelensubsidie gemeente Noordoostpolder (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Noordoostpolder: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Noordoostpolder",
+      "url": "/zonnepanelen/noordoostpolder/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Noordoostpolder",
+      "url": "/gemeente/noordoostpolder/"
+    },
+    "provincie": {
+      "naam": "Flevoland",
+      "url": "/provincie/flevoland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/noordoostpolder/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/noordoostpolder/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/noordoostpolder/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/noordoostpolder/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/noordoostpolder/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Steenwijkerland",
+        "url": "/zonnepanelen/steenwijkerland/"
+      },
+      {
+        "naam": "Urk",
+        "url": "/zonnepanelen/urk/"
+      },
+      {
+        "naam": "De Fryske Marren",
+        "url": "/zonnepanelen/de-fryske-marren/"
+      },
+      {
+        "naam": "Kampen",
+        "url": "/zonnepanelen/kampen/"
+      },
+      {
+        "naam": "Zwartewaterland",
+        "url": "/zonnepanelen/zwartewaterland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Noordoostpolder",
+    "provincie": "Flevoland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Noordoostpolder nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 1200,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR212904",
+        "titel": "Bijdrageregeling toepassing zonne-energie particuliere woningen gemeente Noordoostpolder",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": null,
+        "voorwaarden": [
+          "U woont zelf in de woning en bent eigenaar.",
+          "Individueel krijgt u 15 euro per 100 Wp (1000 tot 3500 Wp); bij een collectieve aanvraag van minimaal 5 adressen 20 euro per 100 Wp.",
+          "Meld de maatregel vooraf met een reserveringsformulier en offerte; daarna dient u binnen 4 maanden een subsidieverzoek met factuur in.",
+          "De panelen moeten nieuw zijn, door een erkend bedrijf op een schuin dak zijn geplaatst en tussen westzuidwest en oostzuidoost zijn georiënteerd.",
+          "Per adres kunt u één keer subsidie aanvragen; vervanging van bestaande panelen telt niet. Het maximum per adres is € 1.100 voor alle maatregelen samen."
+        ],
+        "startdatum": "2012-03-01",
+        "deadline": "2015-12-31",
+        "subsidieplafond": 75000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR212904/1",
+        "geldig_vanaf": "2012-03-01",
+        "geldig_tot": null,
+        "citaten": {
+          "startdatum": "Deze regeling treedt in werking met ingang van 1 maart 2012.",
+          "deadline": "Aanvragen tot subsidievaststelling kunnen worden ingediend tot 31 december 2015.",
+          "subsidieplafond": "Voor de bijdrage regeling is een totaalbudget van 75.000 euro beschikbaar"
+        },
+        "bedrag_tekst": null,
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Zwolle",
+        "url": "/zonnepanelen/zwolle/",
+        "afstand_km": 32.1
+      },
+      {
+        "naam": "De Wolden",
+        "url": "/zonnepanelen/de-wolden/",
+        "afstand_km": 40.9
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/zonnepanelen/ooststellingwerf/",
+        "afstand_km": 45.9
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/zonnepanelen/ermelo/",
+        "afstand_km": 47.8
+      },
+      {
+        "naam": "Leeuwarden",
+        "url": "/zonnepanelen/leeuwarden/",
+        "afstand_km": 50.9
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Bijdrageregeling toepassing zonne-energie particuliere woningen gemeente Noordoostpolder",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR212904/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "heemskerk",
+  "url": "/thuisbatterij/heemskerk/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Heemskerk (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Heemskerk: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Heemskerk",
+      "url": "/thuisbatterij/heemskerk/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Heemskerk",
+      "url": "/gemeente/heemskerk/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/heemskerk/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/heemskerk/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/heemskerk/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/heemskerk/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/heemskerk/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Beverwijk",
+        "url": "/thuisbatterij/beverwijk/"
+      },
+      {
+        "naam": "Castricum",
+        "url": "/thuisbatterij/castricum/"
+      },
+      {
+        "naam": "Uitgeest",
+        "url": "/thuisbatterij/uitgeest/"
+      },
+      {
+        "naam": "Zaanstad",
+        "url": "/thuisbatterij/zaanstad/"
+      },
+      {
+        "naam": "Velsen",
+        "url": "/thuisbatterij/velsen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Heemskerk",
+    "provincie": "Noord-Holland",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Heemskerk nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 14.5
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 29.2
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 31.1
+      },
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 43.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 73.8
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "het-hogeland",
+  "url": "/thuisbatterij/het-hogeland/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Het Hogeland (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Het Hogeland: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Het Hogeland",
+      "url": "/thuisbatterij/het-hogeland/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Het Hogeland",
+      "url": "/gemeente/het-hogeland/"
+    },
+    "provincie": {
+      "naam": "Groningen",
+      "url": "/provincie/groningen/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/het-hogeland/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/het-hogeland/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/het-hogeland/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/het-hogeland/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/het-hogeland/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Eemsdelta",
+        "url": "/thuisbatterij/eemsdelta/"
+      },
+      {
+        "naam": "Westerkwartier",
+        "url": "/thuisbatterij/westerkwartier/"
+      },
+      {
+        "naam": "Groningen",
+        "url": "/thuisbatterij/groningen/"
+      },
+      {
+        "naam": "Schiermonnikoog",
+        "url": "/thuisbatterij/schiermonnikoog/"
+      },
+      {
+        "naam": "Midden-Groningen",
+        "url": "/thuisbatterij/midden-groningen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Het Hogeland",
+    "provincie": "Groningen",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Het Hogeland nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Tytsjerksteradiel",
+        "url": "/thuisbatterij/tytsjerksteradiel/",
+        "afstand_km": 42.9
+      },
+      {
+        "naam": "Ooststellingwerf",
+        "url": "/thuisbatterij/ooststellingwerf/",
+        "afstand_km": 47.1
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 134.6
+      },
+      {
+        "naam": "Schagen",
+        "url": "/thuisbatterij/schagen/",
+        "afstand_km": 136.6
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 139.7
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

@@ -1,0 +1,321 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "borsele",
+  "url": "/isolatie/borsele/",
+  "meta_title": "Isolatiesubsidie gemeente Borsele (2026)",
+  "meta_description": "Subsidie tot € 2.050 voor isolatie via de gemeente Borsele. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Isolatie",
+      "url": "/isolatie/"
+    },
+    {
+      "naam": "Borsele",
+      "url": "/isolatie/borsele/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Borsele",
+      "url": "/gemeente/borsele/"
+    },
+    "provincie": {
+      "naam": "Zeeland",
+      "url": "/provincie/zeeland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/borsele/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/borsele/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/borsele/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/borsele/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/borsele/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Goes",
+        "url": "/isolatie/goes/"
+      },
+      {
+        "naam": "Vlissingen",
+        "url": "/isolatie/vlissingen/"
+      },
+      {
+        "naam": "Kapelle",
+        "url": "/isolatie/kapelle/"
+      },
+      {
+        "naam": "Middelburg",
+        "url": "/isolatie/middelburg/"
+      },
+      {
+        "naam": "Noord-Beveland",
+        "url": "/isolatie/noord-beveland/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "isolatie",
+      "naam": "Isolatie"
+    },
+    "gemeente": "Borsele",
+    "provincie": "Zeeland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Borsele heeft een regeling voor isolatie. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 623,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR767116",
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Borsele 2026",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2050.0,
+        "voorwaarden": [
+          "U woont zelf in uw eigen woning in Borsele, met een WOZ-waarde (peildatum 1 januari 2022) van maximaal €500.000.",
+          "Uw woning is slecht geïsoleerd: energielabel D t/m G, of minstens twee bouwdelen niet of slecht geïsoleerd.",
+          "Vraag aan binnen 12 maanden na de factuurdatum. Kies één maatregel door een bouwbedrijf of maximaal twee doe-het-zelf; bij facturen vanaf 1 november 2026 moet ingeblazen of ingespoten isolatie door een toegelaten bedrijf gebeuren.",
+          "In totaal maximaal €2.050 en nooit meer dan de factuur; bodem maximaal €26,34/m², spouwmuur €18,28/m² plus €300 (minimaal €1.100). Biobased materiaal geeft een extra bedrag per m².",
+          "Isoleer natuurvriendelijk (bescherming van vogels en vleermuizen) volgens de regels van de gemeente."
+        ],
+        "startdatum": "2026-10-01",
+        "deadline": null,
+        "subsidieplafond": 3341600.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR767116/2",
+        "geldig_vanaf": "2026-12-09",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "Het subsidiebedrag dat eenmalig op grond van deze subsidieregeling voor dezelfde woning kan worden verleend is €2050.",
+          "startdatum": "Deze subsidieregeling treedt in werking op 1 oktober 2026.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling is het totaalbedrag van € 3.341.600."
+        },
+        "bedrag_tekst": "maximaal € 2.050",
+        "laatst_gecontroleerd": "2026-12-20"
+      },
+      {
+        "id": 626,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR308347",
+        "titel": "Tijdelijke subsidieverordening combinatieproject geluidsisolatie/energiebesparing bestaande woningen gemeente Borsele 2013",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 1400.0,
+        "voorwaarden": [
+          "De regeling gold tot 1 januari 2015 en is volgens de tekst niet meer geldig.",
+          "U bent eigenaar-bewoner van een woning die in het combinatieproject van 17 september 2013 is aangewezen.",
+          "U krijgt €700 per labelsprong, maximaal €1.400 per woning; zonnepanelen en cv-ketel tellen alleen bij een tweede labelsprong.",
+          "U neemt ook maatregelen tegen geluid, volgens een maatwerkadvies van een gecertificeerd adviseur.",
+          "U vraagt aan na uitvoering van de werkzaamheden en vaststelling van het nieuwe energielabel."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 5600.0,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR308347/1",
+        "geldig_vanaf": "2013-11-01",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Het college stelt een subsidiebedrag van maximaal €1400,- per woning ter beschikking.",
+          "subsidieplafond": "Het subsidieplafond van deze subsidieverordening is vastgesteld op €5600,-",
+          "stapelen": "Per woning kan eenmaal gemeentelijke subsidie worden toegekend betrekking hebbende op de verbetering van het energielabel."
+        },
+        "bedrag_tekst": "maximaal € 1.400",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 625,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR728778",
+        "titel": "Subsidieregeling isoleren particuliere woningen NIP22 in de gemeente Borsele",
+        "maatregel": "isolatie",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 2750.0,
+        "voorwaarden": [
+          "U bent eigenaar van de woning in Borsele en staat daar ingeschreven.",
+          "U heeft op dit adres energietoeslag voor 2023 ontvangen.",
+          "Uw grondgebonden woning is van vóór 1990, heeft energielabel E, F of G en is geen monument, VvE-woning of coöperatiebezit.",
+          "U vraagt vóór de werkzaamheden aan via de website van het Duurzaam Bouwloket.",
+          "Een isolatiebedrijf voert het werk uit via het Duurzaam Bouwloket en krijgt de subsidie uitbetaald (werkelijke kosten tot het maximum)."
+        ],
+        "startdatum": null,
+        "deadline": "2025-03-01",
+        "subsidieplafond": 173250.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR728778/2",
+        "geldig_vanaf": "2025-01-23",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "per woning is maximaal € 2.750.",
+          "deadline": "Een subsidieaanvraag kan uiterlijk tot en met 1 maart 2025 worden ingediend.",
+          "subsidieplafond": "Het subsidieplafond voor deze subsidieregeling bedraagt € 173.250."
+        },
+        "bedrag_tekst": "maximaal € 2.750",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [
+      {
+        "titel": "Subsidieregeling Gebiedsinvesteringen Netten op Zee",
+        "niveau": "gemeente",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR736847/4"
+      }
+    ],
+    "landelijk": {
+      "titel": "ISDE: isolatiemaatregelen",
+      "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+      "gecontroleerd_op": "2026-12-20",
+      "beschikbaar": true,
+      "in_controle": false,
+      "status": "budget_op",
+      "toelichting": "Het ISDE-budget voor 2026 is op. Aanvragen kan weer vanaf 5 januari 2027, 12:00 uur.",
+      "bedragen_vanaf": "2027-01-01",
+      "aanvragen_vanaf": "2027-01-05",
+      "tarieven": [
+        {
+          "omschrijving": "Spouwmuurisolatie",
+          "bedrag": 6.0,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+          "citaat": "In 2027 gaat het subsidiebedrag voor spouwmuurisolatie omhoog naar € 6 per m2.",
+          "maximum": 1020.0
+        },
+        {
+          "omschrijving": "Gevelisolatie",
+          "bedrag": 20.25,
+          "eenheid": "m2",
+          "min_m2": 10.0,
+          "max_m2": 170.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor gevelisolatie kunt u € 20,25 per m2 ontvangen.",
+          "maximum": 3442.5
+        },
+        {
+          "omschrijving": "Dakisolatie",
+          "bedrag": 16.25,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 200.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor dakisolatie kunt u € 16,25 per m2 ontvangen.",
+          "maximum": 3250.0
+        },
+        {
+          "omschrijving": "Zolder- of vlieringvloerisolatie",
+          "bedrag": 4.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor zolder- of vlieringvloerisolatie kunt u € 4 per m2 ontvangen.",
+          "maximum": 520.0
+        },
+        {
+          "omschrijving": "Vloerisolatie",
+          "bedrag": 5.5,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor vloerisolatie kunt u € 5,50 per m2 ontvangen.",
+          "maximum": 715.0
+        },
+        {
+          "omschrijving": "Bodemisolatie",
+          "bedrag": 3.0,
+          "eenheid": "m2",
+          "min_m2": 20.0,
+          "max_m2": 130.0,
+          "bron_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+          "citaat": "Voor bodemisolatie kunt u € 3 per m2 ontvangen.",
+          "maximum": 390.0
+        }
+      ],
+      "maximum": 3442.5,
+      "maximum_uitleg": "hoogste tarief × maximale oppervlakte, voor één maatregel",
+      "voorwaarden": [
+        "U bent eigenaar en woont zelf in de woning.",
+        "Uw woning is van vóór 2019, of de omgevingsvergunning is vóór 1 juli 2018 aangevraagd.",
+        "Een bouwbedrijf voert het werk uit; zelf isoleren mag niet.",
+        "U vraagt de subsidie aan ná de uitvoering, binnen 24 maanden.",
+        "Het isolatiebedrag verdubbelt als u binnen 24 maanden een tweede isolatiemaatregel of een warmtepomp laat plaatsen."
+      ],
+      "doelgroep": [
+        "eigenaar-bewoner"
+      ],
+      "stapelen": "ja",
+      "stapelen_bron": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/veelgestelde-vragen"
+    },
+    "geen_landelijke_regeling": null,
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling Lokale Aanpak Isolatie gemeente Borsele 2026",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR767116/2"
+      },
+      {
+        "titel": "Tijdelijke subsidieverordening combinatieproject geluidsisolatie/energiebesparing bestaande woningen gemeente Borsele 2013",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR308347/1"
+      },
+      {
+        "titel": "Subsidieregeling isoleren particuliere woningen NIP22 in de gemeente Borsele",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR728778/2"
+      },
+      {
+        "titel": "Subsidieregeling Gebiedsinvesteringen Netten op Zee",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR736847/4"
+      },
+      {
+        "titel": "ISDE: isolatiemaatregelen",
+        "url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

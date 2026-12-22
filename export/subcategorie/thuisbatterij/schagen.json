@@ -1,0 +1,142 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "schagen",
+  "url": "/thuisbatterij/schagen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Schagen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij via de gemeente Schagen. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Schagen",
+      "url": "/thuisbatterij/schagen/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Schagen",
+      "url": "/gemeente/schagen/"
+    },
+    "provincie": {
+      "naam": "Noord-Holland",
+      "url": "/provincie/noord-holland/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/schagen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/schagen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/schagen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/schagen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/schagen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hollands Kroon",
+        "url": "/thuisbatterij/hollands-kroon/"
+      },
+      {
+        "naam": "Dijk en Waard",
+        "url": "/thuisbatterij/dijk-en-waard/"
+      },
+      {
+        "naam": "Bergen (NH)",
+        "url": "/thuisbatterij/bergen-nh/"
+      },
+      {
+        "naam": "Den Helder",
+        "url": "/thuisbatterij/den-helder/"
+      },
+      {
+        "naam": "Opmeer",
+        "url": "/thuisbatterij/opmeer/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Schagen",
+    "provincie": "Noord-Holland",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Schagen heeft een regeling voor thuisbatterij. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 1403,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR620079",
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "huurder",
+          "monumenteigenaar"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 25000.0,
+        "voorwaarden": [
+          "Het gaat om een lening, geen subsidie; u betaalt het geleende bedrag terug.",
+          "De lening is minimaal € 2.500 en maximaal € 25.000 en is nooit hoger dan de kosten min andere subsidies.",
+          "U bent meerderjarig en eigenaar, huurder of kleine verhuurder van een bestaande woning in Schagen.",
+          "U vraagt de lening aan vóór de maatregelen worden uitgevoerd, met een offerte die niet ouder is dan zes maanden.",
+          "De lening wordt verstrekt door SVn na een krediettoets en alleen zolang het gemeentelijk budget toereikend is."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "nee",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1",
+        "geldig_vanaf": "2019-01-16",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "kan nooit meer bedragen dan € 25.000,- inclusief BTW",
+          "stapelen": "De Duurzaamheidslening kan nooit meer bedragen dan de werkelijke kosten verminderd met de van derden ontvangen of nog te ontvangen tegemoetkomingen (subsidies) in deze kosten."
+        },
+        "bedrag_tekst": "lening tot € 25.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Verordening van de gemeenteraad van de gemeente Schagen houdende regels omtrent lenen Verordening Duurzaamheidslening Gemeente Schagen 2018",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR620079/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

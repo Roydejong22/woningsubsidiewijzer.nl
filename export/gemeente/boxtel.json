@@ -1,0 +1,145 @@
+{
+  "paginatype": "gemeente",
+  "slug": "boxtel",
+  "url": "/gemeente/boxtel/",
+  "meta_title": "Subsidie verduurzaming gemeente Boxtel (2026)",
+  "meta_description": "Subsidie van de gemeente Boxtel voor: isolatie, monument. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    {
+      "naam": "Boxtel",
+      "url": "/gemeente/boxtel/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/boxtel/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/boxtel/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/boxtel/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/boxtel/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/boxtel/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/boxtel/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/gemeente/sint-michielsgestel/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/gemeente/oisterwijk/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/gemeente/oirschot/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/gemeente/vught/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Boxtel",
+    "cbs_code": "GM0757",
+    "provincie": "Noord-Brabant",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/boxtel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "100% van de kosten, maximaal € 6.000",
+          "maximaal € 4.000"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/boxtel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/boxtel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/boxtel/",
+        "status": "geen_regeling",
+        "status_tekst": "Geen regeling gevonden",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/boxtel/",
+        "status": "alleen_landelijk",
+        "status_tekst": "Alleen landelijke subsidie",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/boxtel/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "50% van de kosten, maximaal € 3.500"
+        ]
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

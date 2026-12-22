@@ -1,0 +1,170 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "sittard-geleen",
+  "url": "/thuisbatterij/sittard-geleen/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Sittard-Geleen (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Sittard-Geleen: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Sittard-Geleen",
+      "url": "/thuisbatterij/sittard-geleen/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Sittard-Geleen",
+      "url": "/gemeente/sittard-geleen/"
+    },
+    "provincie": {
+      "naam": "Limburg",
+      "url": "/provincie/limburg/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/sittard-geleen/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/sittard-geleen/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/sittard-geleen/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/sittard-geleen/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/sittard-geleen/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Echt-Susteren",
+        "url": "/thuisbatterij/echt-susteren/"
+      },
+      {
+        "naam": "Stein",
+        "url": "/thuisbatterij/stein/"
+      },
+      {
+        "naam": "Beekdaelen",
+        "url": "/thuisbatterij/beekdaelen/"
+      },
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/"
+      },
+      {
+        "naam": "Brunssum",
+        "url": "/thuisbatterij/brunssum/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Sittard-Geleen",
+    "provincie": "Limburg",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Sittard-Geleen nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [
+      {
+        "id": 991,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR756532",
+        "titel": "Subsidieregeling verduurzaming Limbrichterveld Noord 2024 - 2027",
+        "maatregel": "thuisbatterij",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 3500.0,
+        "voorwaarden": [
+          "U bent eigenaar van een bestaande woning op de adreslijst van de wijk Limbrichterveld Noord.",
+          "Het maximum van € 3.500 per woning geldt voor alle maatregelen samen; u krijgt nooit meer dan uw werkelijke kosten, en eigen arbeid telt niet mee.",
+          "De meeste maatregelen moet een erkend of gecertificeerd bedrijf uitvoeren en aan technische eisen voldoen; voor warmtepompen en zonneboilers moet de woning van vóór 2019 zijn.",
+          "Voor een thuisbatterij moet u zelf in de woning wonen en moeten de kosten minimaal € 5.000 zijn.",
+          "U start binnen 1 maand na de toekenning en rondt het werk binnen 12 maanden af; werk dat vóór 2024 is gestart kan worden afgewezen."
+        ],
+        "startdatum": null,
+        "deadline": "2026-09-30",
+        "subsidieplafond": 2155000.0,
+        "stapelen": "onbekend",
+        "status": "gesloten",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR756532/1",
+        "geldig_vanaf": "2026-02-09",
+        "geldig_tot": "2027-12-31",
+        "citaten": {
+          "maximum": "komen per woning tot een maximum bedrag van € 3.500,- inclusief BTW voor subsidiëring in aanmerking",
+          "deadline": "Aanvragen dienen uiterlijk 30 september 2026 om 17:00 uur te zijn ontvangen.",
+          "subsidieplafond": "Het subsidieplafond voor subsidieverlening in het kader van deze subsidieregeling bedraagt € 2.155.000,-.",
+          "stapelen": "Een opgave van bij anderen aangevraagde en/of verkregen subsidies, vergoedingen of feitelijke verstrekkingen ten behoeve van dezelfde activiteiten en doelen (het verduurzamen), onder vermelding van de stand van zaken daarvan."
+        },
+        "bedrag_tekst": "maximaal € 3.500",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Beek",
+        "url": "/thuisbatterij/beek/",
+        "afstand_km": 8.3
+      },
+      {
+        "naam": "Simpelveld",
+        "url": "/thuisbatterij/simpelveld/",
+        "afstand_km": 22.5
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 114.9
+      },
+      {
+        "naam": "Zutphen",
+        "url": "/thuisbatterij/zutphen/",
+        "afstand_km": 129.0
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 143.2
+      }
+    ],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming Limbrichterveld Noord 2024 - 2027",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR756532/1"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

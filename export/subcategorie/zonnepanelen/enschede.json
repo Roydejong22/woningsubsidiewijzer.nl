@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "enschede",
+  "url": "/zonnepanelen/enschede/",
+  "meta_title": "Zonnepanelensubsidie gemeente Enschede (2026)",
+  "meta_description": "Subsidie voor zonnepanelen in Enschede: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Enschede",
+      "url": "/zonnepanelen/enschede/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Enschede",
+      "url": "/gemeente/enschede/"
+    },
+    "provincie": {
+      "naam": "Overijssel",
+      "url": "/provincie/overijssel/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/enschede/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/enschede/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/enschede/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/enschede/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/enschede/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Hengelo",
+        "url": "/zonnepanelen/hengelo/"
+      },
+      {
+        "naam": "Haaksbergen",
+        "url": "/zonnepanelen/haaksbergen/"
+      },
+      {
+        "naam": "Losser",
+        "url": "/zonnepanelen/losser/"
+      },
+      {
+        "naam": "Dinkelland",
+        "url": "/zonnepanelen/dinkelland/"
+      },
+      {
+        "naam": "Oldenzaal",
+        "url": "/zonnepanelen/oldenzaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Enschede",
+    "provincie": "Overijssel",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor zonnepanelen in Enschede nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wierden",
+        "url": "/zonnepanelen/wierden/",
+        "afstand_km": 25.6
+      },
+      {
+        "naam": "Rijssen-Holten",
+        "url": "/zonnepanelen/rijssen-holten/",
+        "afstand_km": 31.3
+      },
+      {
+        "naam": "Twenterand",
+        "url": "/zonnepanelen/twenterand/",
+        "afstand_km": 31.6
+      },
+      {
+        "naam": "Bronckhorst",
+        "url": "/zonnepanelen/bronckhorst/",
+        "afstand_km": 43.9
+      },
+      {
+        "naam": "Deventer",
+        "url": "/zonnepanelen/deventer/",
+        "afstand_km": 44.2
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

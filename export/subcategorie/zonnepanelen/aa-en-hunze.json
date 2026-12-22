@@ -1,0 +1,191 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "aa-en-hunze",
+  "url": "/zonnepanelen/aa-en-hunze/",
+  "meta_title": "Zonnepanelensubsidie gemeente Aa en Hunze (2026)",
+  "meta_description": "Subsidie tot € 4.000 voor zonnepanelen via de gemeente Aa en Hunze. Bekijk de voorwaarden, de bronnen en de landelijke regeling.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Zonnepanelen",
+      "url": "/zonnepanelen/"
+    },
+    {
+      "naam": "Aa en Hunze",
+      "url": "/zonnepanelen/aa-en-hunze/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeente": {
+      "naam": "Aa en Hunze",
+      "url": "/gemeente/aa-en-hunze/"
+    },
+    "provincie": {
+      "naam": "Drenthe",
+      "url": "/provincie/drenthe/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/aa-en-hunze/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/aa-en-hunze/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/aa-en-hunze/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/aa-en-hunze/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/aa-en-hunze/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Borger-Odoorn",
+        "url": "/zonnepanelen/borger-odoorn/"
+      },
+      {
+        "naam": "Tynaarlo",
+        "url": "/zonnepanelen/tynaarlo/"
+      },
+      {
+        "naam": "Midden-Drenthe",
+        "url": "/zonnepanelen/midden-drenthe/"
+      },
+      {
+        "naam": "Assen",
+        "url": "/zonnepanelen/assen/"
+      },
+      {
+        "naam": "Stadskanaal",
+        "url": "/zonnepanelen/stadskanaal/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "zonnepanelen",
+      "naam": "Zonnepanelen"
+    },
+    "gemeente": "Aa en Hunze",
+    "provincie": "Drenthe",
+    "status": "gemeentesubsidie",
+    "status_tekst": "Gemeentesubsidie",
+    "uitleg": "De gemeente Aa en Hunze heeft een regeling voor zonnepanelen. Controleer bij de bron of er nog budget is.",
+    "gemeentelijk": [
+      {
+        "id": 901,
+        "niveau": "gemeente",
+        "cvdr_id": "CVDR723040",
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Aa en Hunze 2024-2025",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner"
+        ],
+        "bedrag_type": "onbekend",
+        "bedrag": null,
+        "maximum": 4000.0,
+        "voorwaarden": [
+          "U bent eigenaar en woont zelf in de woning in de gemeente Aa en Hunze.",
+          "Uw geregistreerd inkomen blijft onder de inkomensgrens voor sociale huur (meerpersoonshuishouden); voor 2024 was dat € 52.671.",
+          "U hebt een energiesubsidieadvies van een aangewezen energieadviseur nodig, en een erkend bedrijf voert het werk uit.",
+          "Aanvragen kan vóór of na het werk; na het werk uiterlijk zes maanden na de factuurdatum, vooraf moet het werk binnen 18 maanden na de beschikking klaar zijn.",
+          "Het maximum van € 4.000 geldt per adres voor alle maatregelen samen, inclusief eerdere subsidie uit deze regeling of haar voorloper."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": 3250000.0,
+        "stapelen": "ja",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR723040/2",
+        "geldig_vanaf": "2025-02-12",
+        "geldig_tot": null,
+        "citaten": {
+          "maximum": "Voor elk adres waarvoor een aanvraag wordt ingediend bedraagt de in totaal aan te vragen subsidie maximaal € 4.000,--",
+          "subsidieplafond": "Het subsidieplafond voor de gehele looptijd is vastgesteld op een maximumbedrag van € 3.250.000,--",
+          "stapelen": "De subsidie is stapelbaar met andere subsidies, zoals de Isolatiesubsidie Drenthe, ISDE subsidie en de Subsidieregeling verduurzaming Volkshuisvesting Drenthe"
+        },
+        "bedrag_tekst": "maximaal € 4.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "provinciaal": [
+      {
+        "id": 1111,
+        "niveau": "provincie",
+        "cvdr_id": "CVDR652764",
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "maatregel": "zonnepanelen",
+        "doelgroep": [
+          "eigenaar-bewoner",
+          "VvE",
+          "overig"
+        ],
+        "bedrag_type": "lening",
+        "bedrag": null,
+        "maximum": 100000.0,
+        "voorwaarden": [
+          "Dit is een lening die u terugbetaalt, alleen bij het verwijderen van een asbestdak of -gevel in Drenthe. Isolatie en zonnepanelen horen bij dat project.",
+          "U vraagt aan vóór de start van het project; alleen de asbestinventarisatie mag al gedaan zijn.",
+          "U leent minimaal € 2.500 en maximaal € 100.000 (consumptieve lening: maximaal € 20.000). Zonnepanelen: hooguit 50% van de sanerings- en vervangingskosten.",
+          "Boven 35 m² moet een gecertificeerd bedrijf het asbest verwijderen. Doet u het zelf, dan is toch een asbestinventarisatie nodig.",
+          "De lening loopt via SVn en hangt af van een krediettoets of voldoende overwaarde of onderpand. Sanering start binnen 1 jaar en is binnen 3 jaar klaar."
+        ],
+        "startdatum": null,
+        "deadline": null,
+        "subsidieplafond": null,
+        "stapelen": "onbekend",
+        "status": "onbekend",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3",
+        "geldig_vanaf": "2025-12-23",
+        "geldig_tot": "2028-12-31",
+        "citaten": {
+          "maximum": "een maximum leenbedrag tot € 100.000,-- per eigenaar of vereniging van eigenaren (VVE)"
+        },
+        "bedrag_tekst": "lening tot € 100.000",
+        "laatst_gecontroleerd": "2026-12-20"
+      }
+    ],
+    "niet_open": [],
+    "in_controle": [
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "niveau": "provincie",
+        "bron_url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Zonnepanelen staan niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [],
+    "bronnen": [
+      {
+        "titel": "Subsidieregeling verduurzaming particuliere woningen Regio Deal gemeente Aa en Hunze 2024-2025",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR723040/2"
+      },
+      {
+        "titel": "Subsidieregeling stimuleringslening verwijdering asbestdaken Drenthe",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR652764/3"
+      },
+      {
+        "titel": "Financieringsregeling restauratie, verduurzaming en herbestemming gebouwd erfgoed in Drenthe 2025-2028",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR729402/3"
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-21"
+}

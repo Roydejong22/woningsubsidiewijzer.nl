@@ -1,0 +1,126 @@
+{
+  "paginatype": "subcategorie",
+  "slug": "bunnik",
+  "url": "/thuisbatterij/bunnik/",
+  "meta_title": "Thuisbatterijsubsidie gemeente Bunnik (2026)",
+  "meta_description": "Subsidie voor thuisbatterij in Bunnik: bekijk de landelijke regelingen en de officiële bronnen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Thuisbatterij",
+      "url": "/thuisbatterij/"
+    },
+    {
+      "naam": "Bunnik",
+      "url": "/thuisbatterij/bunnik/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": null,
+  "laatst_gecontroleerd_tekst": null,
+  "interne_links": {
+    "gemeente": {
+      "naam": "Bunnik",
+      "url": "/gemeente/bunnik/"
+    },
+    "provincie": {
+      "naam": "Utrecht",
+      "url": "/provincie/utrecht/"
+    },
+    "andere_maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/bunnik/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/bunnik/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/bunnik/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/bunnik/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/bunnik/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Houten",
+        "url": "/thuisbatterij/houten/"
+      },
+      {
+        "naam": "Utrechtse Heuvelrug",
+        "url": "/thuisbatterij/utrechtse-heuvelrug/"
+      },
+      {
+        "naam": "Utrecht",
+        "url": "/thuisbatterij/utrecht/"
+      },
+      {
+        "naam": "Zeist",
+        "url": "/thuisbatterij/zeist/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/thuisbatterij/wijk-bij-duurstede/"
+      }
+    ]
+  },
+  "inhoud": {
+    "maatregel": {
+      "slug": "thuisbatterij",
+      "naam": "Thuisbatterij"
+    },
+    "gemeente": "Bunnik",
+    "provincie": "Utrecht",
+    "status": "onbekend",
+    "status_tekst": "Nog niet volledig gecontroleerd",
+    "uitleg": "Wij hebben de regelingen voor thuisbatterij in Bunnik nog niet volledig gecontroleerd.",
+    "gemeentelijk": [],
+    "provinciaal": [],
+    "niet_open": [],
+    "in_controle": [],
+    "landelijk": null,
+    "geen_landelijke_regeling": "Een thuisbatterij staat niet op de lijst met ISDE-maatregelen voor woningeigenaren.",
+    "stapelberekening": null,
+    "dichtstbijzijnde_met_subsidie": [
+      {
+        "naam": "Wijdemeren",
+        "url": "/thuisbatterij/wijdemeren/",
+        "afstand_km": 22.5
+      },
+      {
+        "naam": "Ermelo",
+        "url": "/thuisbatterij/ermelo/",
+        "afstand_km": 41.3
+      },
+      {
+        "naam": "Noordwijk",
+        "url": "/thuisbatterij/noordwijk/",
+        "afstand_km": 56.2
+      },
+      {
+        "naam": "Doesburg",
+        "url": "/thuisbatterij/doesburg/",
+        "afstand_km": 63.9
+      },
+      {
+        "naam": "Alkmaar",
+        "url": "/thuisbatterij/alkmaar/",
+        "afstand_km": 68.5
+      }
+    ],
+    "bronnen": []
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}

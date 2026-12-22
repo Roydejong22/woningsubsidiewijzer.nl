@@ -1,0 +1,144 @@
+{
+  "paginatype": "gemeente",
+  "slug": "buren",
+  "url": "/gemeente/buren/",
+  "meta_title": "Subsidie verduurzaming gemeente Buren (2026)",
+  "meta_description": "Subsidie van de gemeente Buren voor: isolatie, kozijnen en glas. Bekijk ook provinciale en landelijke regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "Buren",
+      "url": "/gemeente/buren/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/buren/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/buren/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/buren/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/buren/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/buren/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/buren/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/gemeente/neder-betuwe/"
+      },
+      {
+        "naam": "West Betuwe",
+        "url": "/gemeente/west-betuwe/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/gemeente/tiel/"
+      },
+      {
+        "naam": "Wijk bij Duurstede",
+        "url": "/gemeente/wijk-bij-duurstede/"
+      },
+      {
+        "naam": "Rhenen",
+        "url": "/gemeente/rhenen/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "Buren",
+    "cbs_code": "GM0214",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/buren/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.330"
+        ]
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/buren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/buren/",
+        "status": "gemeentesubsidie",
+        "status_tekst": "Gemeentesubsidie",
+        "bedragen": [
+          "maximaal € 1.330"
+        ]
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/buren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/buren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/buren/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

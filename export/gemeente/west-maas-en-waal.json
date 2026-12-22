@@ -1,0 +1,140 @@
+{
+  "paginatype": "gemeente",
+  "slug": "west-maas-en-waal",
+  "url": "/gemeente/west-maas-en-waal/",
+  "meta_title": "Subsidie verduurzaming gemeente West Maas en Waal (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in West Maas en Waal: gemeente, provincie en ISDE.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Gemeenten",
+      "url": "/gemeente/"
+    },
+    {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    {
+      "naam": "West Maas en Waal",
+      "url": "/gemeente/west-maas-en-waal/"
+    }
+  ],
+  "content_kwaliteit": "alleen_landelijk",
+  "index": false,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "provincie": {
+      "naam": "Gelderland",
+      "url": "/provincie/gelderland/"
+    },
+    "maatregelen": [
+      {
+        "naam": "Isolatie",
+        "url": "/isolatie/west-maas-en-waal/"
+      },
+      {
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/west-maas-en-waal/"
+      },
+      {
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/west-maas-en-waal/"
+      },
+      {
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/west-maas-en-waal/"
+      },
+      {
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/west-maas-en-waal/"
+      },
+      {
+        "naam": "Monument",
+        "url": "/monument/west-maas-en-waal/"
+      }
+    ],
+    "buurgemeenten": [
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/"
+      },
+      {
+        "naam": "Druten",
+        "url": "/gemeente/druten/"
+      },
+      {
+        "naam": "Tiel",
+        "url": "/gemeente/tiel/"
+      },
+      {
+        "naam": "Neder-Betuwe",
+        "url": "/gemeente/neder-betuwe/"
+      },
+      {
+        "naam": "Maasdriel",
+        "url": "/gemeente/maasdriel/"
+      }
+    ]
+  },
+  "inhoud": {
+    "gemeente": "West Maas en Waal",
+    "cbs_code": "GM0668",
+    "provincie": "Gelderland",
+    "maatregelen": [
+      {
+        "slug": "isolatie",
+        "naam": "Isolatie",
+        "url": "/isolatie/west-maas-en-waal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "zonnepanelen",
+        "naam": "Zonnepanelen",
+        "url": "/zonnepanelen/west-maas-en-waal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "kozijnen-glas",
+        "naam": "Kozijnen en glas",
+        "url": "/kozijnen-glas/west-maas-en-waal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "thuisbatterij",
+        "naam": "Thuisbatterij",
+        "url": "/thuisbatterij/west-maas-en-waal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "warmtepomp",
+        "naam": "Warmtepomp",
+        "url": "/warmtepomp/west-maas-en-waal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      },
+      {
+        "slug": "monument",
+        "naam": "Monument",
+        "url": "/monument/west-maas-en-waal/",
+        "status": "onbekend",
+        "status_tekst": "Nog niet volledig gecontroleerd",
+        "bedragen": []
+      }
+    ],
+    "provinciaal": []
+  },
+  "laatst_gewijzigd": "2026-12-20"
+}

@@ -1,0 +1,708 @@
+{
+  "paginatype": "provincie",
+  "slug": "noord-brabant",
+  "url": "/provincie/noord-brabant/",
+  "meta_title": "Subsidie verduurzaming provincie Noord-Brabant (2026)",
+  "meta_description": "Subsidies voor het verduurzamen van uw woning in Noord-Brabant: bekijk alle 56 gemeenten en de provinciale regelingen.",
+  "breadcrumbs": [
+    {
+      "naam": "Home",
+      "url": "/"
+    },
+    {
+      "naam": "Noord-Brabant",
+      "url": "/provincie/noord-brabant/"
+    }
+  ],
+  "content_kwaliteit": "lokaal",
+  "index": true,
+  "laatst_gecontroleerd": "2026-12-20",
+  "laatst_gecontroleerd_tekst": "Laatst gecontroleerd op 20 december 2026",
+  "interne_links": {
+    "gemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/gemeente/alphen-chaam/"
+      },
+      {
+        "naam": "Altena",
+        "url": "/gemeente/altena/"
+      },
+      {
+        "naam": "Asten",
+        "url": "/gemeente/asten/"
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/gemeente/baarle-nassau/"
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/gemeente/bergeijk/"
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/gemeente/bergen-op-zoom/"
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/gemeente/bernheze/"
+      },
+      {
+        "naam": "Best",
+        "url": "/gemeente/best/"
+      },
+      {
+        "naam": "Bladel",
+        "url": "/gemeente/bladel/"
+      },
+      {
+        "naam": "Boekel",
+        "url": "/gemeente/boekel/"
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/gemeente/boxtel/"
+      },
+      {
+        "naam": "Breda",
+        "url": "/gemeente/breda/"
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/gemeente/cranendonck/"
+      },
+      {
+        "naam": "Deurne",
+        "url": "/gemeente/deurne/"
+      },
+      {
+        "naam": "Dongen",
+        "url": "/gemeente/dongen/"
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/gemeente/drimmelen/"
+      },
+      {
+        "naam": "Eersel",
+        "url": "/gemeente/eersel/"
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/"
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/gemeente/etten-leur/"
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/gemeente/geertruidenberg/"
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/gemeente/geldrop-mierlo/"
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/gemeente/gemert-bakel/"
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/gemeente/gilze-en-rijen/"
+      },
+      {
+        "naam": "Goirle",
+        "url": "/gemeente/goirle/"
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/gemeente/halderberge/"
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/gemeente/heeze-leende/"
+      },
+      {
+        "naam": "Helmond",
+        "url": "/gemeente/helmond/"
+      },
+      {
+        "naam": "Heusden",
+        "url": "/gemeente/heusden/"
+      },
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/gemeente/hilvarenbeek/"
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/"
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/gemeente/land-van-cuijk/"
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/gemeente/loon-op-zand/"
+      },
+      {
+        "naam": "Maashorst",
+        "url": "/gemeente/maashorst/"
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/"
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/gemeente/moerdijk/"
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/gemeente/nuenen-gerwen-en-nederwetten/"
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/gemeente/oirschot/"
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/gemeente/oisterwijk/"
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/"
+      },
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/"
+      },
+      {
+        "naam": "Reusel-De Mierden",
+        "url": "/gemeente/reusel-de-mierden/"
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/"
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/gemeente/rucphen/"
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/gemeente/s-hertogenbosch/"
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/gemeente/sint-michielsgestel/"
+      },
+      {
+        "naam": "Someren",
+        "url": "/gemeente/someren/"
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/gemeente/son-en-breugel/"
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/gemeente/steenbergen/"
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/gemeente/tilburg/"
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/gemeente/valkenswaard/"
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/gemeente/veldhoven/"
+      },
+      {
+        "naam": "Vught",
+        "url": "/gemeente/vught/"
+      },
+      {
+        "naam": "Waalre",
+        "url": "/gemeente/waalre/"
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/gemeente/waalwijk/"
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/gemeente/woensdrecht/"
+      },
+      {
+        "naam": "Zundert",
+        "url": "/gemeente/zundert/"
+      }
+    ]
+  },
+  "inhoud": {
+    "provincie": "Noord-Brabant",
+    "provinciaal": [],
+    "gemeenten": [
+      {
+        "naam": "Alphen-Chaam",
+        "url": "/gemeente/alphen-chaam/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Altena",
+        "url": "/gemeente/altena/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Asten",
+        "url": "/gemeente/asten/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Baarle-Nassau",
+        "url": "/gemeente/baarle-nassau/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Bergeijk",
+        "url": "/gemeente/bergeijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Bergen op Zoom",
+        "url": "/gemeente/bergen-op-zoom/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Bernheze",
+        "url": "/gemeente/bernheze/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Best",
+        "url": "/gemeente/best/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Bladel",
+        "url": "/gemeente/bladel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Boekel",
+        "url": "/gemeente/boekel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Boxtel",
+        "url": "/gemeente/boxtel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Breda",
+        "url": "/gemeente/breda/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Cranendonck",
+        "url": "/gemeente/cranendonck/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Deurne",
+        "url": "/gemeente/deurne/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Dongen",
+        "url": "/gemeente/dongen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Drimmelen",
+        "url": "/gemeente/drimmelen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Eersel",
+        "url": "/gemeente/eersel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "warmtepomp"
+        ]
+      },
+      {
+        "naam": "Eindhoven",
+        "url": "/gemeente/eindhoven/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Etten-Leur",
+        "url": "/gemeente/etten-leur/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "zonnepanelen",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Geertruidenberg",
+        "url": "/gemeente/geertruidenberg/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Geldrop-Mierlo",
+        "url": "/gemeente/geldrop-mierlo/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Gemert-Bakel",
+        "url": "/gemeente/gemert-bakel/",
+        "maatregelen_met_subsidie": [
+          "isolatie"
+        ]
+      },
+      {
+        "naam": "Gilze en Rijen",
+        "url": "/gemeente/gilze-en-rijen/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Goirle",
+        "url": "/gemeente/goirle/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Halderberge",
+        "url": "/gemeente/halderberge/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Heeze-Leende",
+        "url": "/gemeente/heeze-leende/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Helmond",
+        "url": "/gemeente/helmond/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Heusden",
+        "url": "/gemeente/heusden/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Hilvarenbeek",
+        "url": "/gemeente/hilvarenbeek/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Laarbeek",
+        "url": "/gemeente/laarbeek/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Land van Cuijk",
+        "url": "/gemeente/land-van-cuijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Loon op Zand",
+        "url": "/gemeente/loon-op-zand/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Maashorst",
+        "url": "/gemeente/maashorst/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Meierijstad",
+        "url": "/gemeente/meierijstad/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Moerdijk",
+        "url": "/gemeente/moerdijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Nuenen, Gerwen en Nederwetten",
+        "url": "/gemeente/nuenen-gerwen-en-nederwetten/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Oirschot",
+        "url": "/gemeente/oirschot/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Oisterwijk",
+        "url": "/gemeente/oisterwijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Oosterhout",
+        "url": "/gemeente/oosterhout/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Oss",
+        "url": "/gemeente/oss/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Reusel-De Mierden",
+        "url": "/gemeente/reusel-de-mierden/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Roosendaal",
+        "url": "/gemeente/roosendaal/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Rucphen",
+        "url": "/gemeente/rucphen/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "'s-Hertogenbosch",
+        "url": "/gemeente/s-hertogenbosch/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Sint-Michielsgestel",
+        "url": "/gemeente/sint-michielsgestel/",
+        "maatregelen_met_subsidie": [
+          "isolatie"
+        ]
+      },
+      {
+        "naam": "Someren",
+        "url": "/gemeente/someren/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Son en Breugel",
+        "url": "/gemeente/son-en-breugel/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Steenbergen",
+        "url": "/gemeente/steenbergen/",
+        "maatregelen_met_subsidie": []
+      },
+      {
+        "naam": "Tilburg",
+        "url": "/gemeente/tilburg/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Valkenswaard",
+        "url": "/gemeente/valkenswaard/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Veldhoven",
+        "url": "/gemeente/veldhoven/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Vught",
+        "url": "/gemeente/vught/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Waalre",
+        "url": "/gemeente/waalre/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas"
+        ]
+      },
+      {
+        "naam": "Waalwijk",
+        "url": "/gemeente/waalwijk/",
+        "maatregelen_met_subsidie": [
+          "isolatie",
+          "kozijnen-glas",
+          "monument"
+        ]
+      },
+      {
+        "naam": "Woensdrecht",
+        "url": "/gemeente/woensdrecht/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      },
+      {
+        "naam": "Zundert",
+        "url": "/gemeente/zundert/",
+        "maatregelen_met_subsidie": [
+          "monument"
+        ]
+      }
+    ]
+  },
+  "laatst_gewijzigd": "2026-12-22"
+}
