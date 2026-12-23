@@ -25,16 +25,20 @@ export default async function ProvinciePage(props: PageProps<"/provincie/[slug]"
   const i = p.inhoud;
 
   return (
-    <div className="breed pagina">
-      <Kruimelpad items={p.breadcrumbs} />
-
-      <header className="pagina-kop">
-        <h1>Subsidies voor uw woning in de provincie {i.provincie}</h1>
-        <p className="inleiding">
-          Regelingen van de provincie zelf, en per gemeente voor welke maatregelen er een eigen
-          subsidie is.
-        </p>
-      </header>
+    <>
+      <div className="kop-band">
+        <div className="breed kop-band-binnen">
+          <Kruimelpad items={p.breadcrumbs} />
+          <header className="pagina-kop">
+            <h1>Subsidies voor uw woning in de provincie {i.provincie}</h1>
+            <p className="inleiding">
+              Regelingen van de provincie zelf, en per gemeente voor welke maatregelen er een eigen
+              subsidie is.
+            </p>
+          </header>
+        </div>
+      </div>
+      <div className="breed pagina">
 
       <section className="sectie">
         <h2>Gemeenten in {i.provincie}</h2>
@@ -119,6 +123,7 @@ export default async function ProvinciePage(props: PageProps<"/provincie/[slug]"
           </p>
         )}
       </section>
-    </div>
+      </div>
+    </>
   );
 }

@@ -5,34 +5,46 @@
    Alle maten staan op een raster van 4px. Tikvlakken zijn minstens 44px hoog. */
 
 :root {
+  /* Huisstijl Woningsubsidiewijzer (woningsubsidiewijzer-brand.css) */
+  --navy: #002652;
+  --groen-merk: #20a83a;
+  --goud: #f5b91b;
+  --achtergrond: #f6f9f7;
+  --bleek-groen: #eaf6ed;
+  --bleek-blauw: #eaf0f7;
+  --bleek-goud: #fff6db;
+
   --wit: #ffffff;
-  --vlak: #f6f7f9;
-  --inkt: #111827;
-  --inkt-2: #4b5565;
-  --inkt-3: #677085;
-  --lijn: rgb(17 24 39 / 0.09);
-  --lijn-2: rgb(17 24 39 / 0.16);
+  --vlak: #f6f9f7;
+  --inkt: #183044;
+  --inkt-2: #3b5163;
+  --inkt-3: #64748b;
+  --lijn: #e3eae6;
+  --lijn-2: #c9d6d0;
 
-  --indigo: #4338ca;
-  --indigo-donker: #3730a3;
-  --indigo-licht: #eef0fe;
-  --indigo-lijn: rgb(67 56 202 / 0.35);
+  /* Accent: knoppen in merkgroen, tekst in het donkere merkgroen (leesbaar op wit) */
+  --accent: #20a83a;
+  --accent-hover: #188b30;
+  --accent-tekst: #176b2a;
+  --accent-licht: #eaf6ed;
+  --accent-lijn: rgb(32 168 58 / 0.45);
 
-  --groen: #15803d;
+  --groen: #20a83a;
   --rood: #b42318;
-  --oker: #a15c07;
+  --oker: #c98a00;
 
-  --sans: var(--font-sans), system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --mono: var(--font-mono), ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --sans: var(--font-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --r-klein: 4px;
-  --r: 6px;
-  --r-kaart: 8px;
+  --r-klein: 8px;
+  --r: 12px;
+  --r-kaart: 16px;
+  --r-pil: 999px;
+  --schaduw: 0 4px 18px rgb(0 38 82 / 0.06);
   --rand: 16px;
-  --breed: 72rem;
+  --breed: 75rem;
   --smal: 44rem;
   --tik: 44px;
-  --curve: cubic-bezier(0.22, 1, 0.36, 1);
+  --curve: ease;
 }
 
 *,
@@ -51,9 +63,9 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
-  background: var(--wit);
+  background: var(--achtergrond);
   color: var(--inkt);
-  font: 400 16px/1.6 var(--sans);
+  font: 400 16px/1.65 var(--sans);
   font-variant-numeric: tabular-nums;
   overflow-wrap: break-word;
   -webkit-tap-highlight-color: transparent;
@@ -69,19 +81,21 @@ h2,
 h3,
 h4 {
   margin: 0 0 12px;
-  font-weight: 500;
+  color: var(--navy);
+  font-weight: 700;
   line-height: 1.2;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 h1 {
   margin-bottom: 16px;
   font-size: 32px;
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  font-weight: 800;
+  line-height: 1.15;
 }
 h2 {
-  font-size: 22px;
-  letter-spacing: -0.01em;
+  font-size: 24px;
+  font-weight: 800;
 }
 h3 {
   font-size: 18px;
@@ -91,21 +105,21 @@ p {
 }
 
 a {
-  color: var(--inkt);
+  color: var(--accent-tekst);
   text-decoration-line: underline;
-  text-decoration-color: var(--indigo-lijn);
+  text-decoration-color: var(--accent-lijn);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
   transition: color 140ms var(--curve), text-decoration-color 140ms var(--curve);
 }
 a:hover {
-  color: var(--indigo-donker);
+  color: var(--navy);
   text-decoration-color: currentColor;
 }
 :focus-visible {
-  outline: 2px solid var(--indigo);
-  outline-offset: 2px;
-  border-radius: 2px;
+  outline: 3px solid var(--goud);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .icoon {
@@ -150,7 +164,7 @@ a:hover {
 
 .meta,
 .sub {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 13px;
   color: var(--inkt-3);
 }
@@ -176,21 +190,22 @@ a:hover {
 .logo {
   display: flex;
   align-items: center;
-  gap: 8px;
   min-height: var(--tik);
-  font-size: 17px;
-  font-weight: 600;
-  color: var(--inkt);
   text-decoration: none;
 }
-.logo:hover {
-  color: var(--inkt);
+.logo-beeld {
+  display: block;
+  width: auto;
+  height: 36px;
 }
-.logo-teken {
-  width: 20px;
-  height: 20px;
-  background: var(--indigo);
-  clip-path: polygon(50% 0, 100% 40%, 100% 100%, 0 100%, 0 40%);
+.voet-merk {
+  margin-bottom: 24px;
+}
+.voet-merk a {
+  display: inline-flex;
+}
+.voet-merk .logo-beeld {
+  height: 40px;
 }
 
 .hoofdmenu {
@@ -204,7 +219,7 @@ a:hover {
   padding: 0 12px;
   font: inherit;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--inkt);
   background: var(--wit);
   border: 1px solid var(--lijn-2);
@@ -250,7 +265,7 @@ a:hover {
   padding: 8px var(--rand) 16px;
   background: var(--wit);
   border-bottom: 1px solid var(--lijn-2);
-  box-shadow: 0 8px 24px rgb(17 24 39 / 0.08);
+  box-shadow: var(--schaduw);
 }
 .hoofdmenu.open li {
   border-bottom: 1px solid var(--lijn);
@@ -271,6 +286,9 @@ a:hover {
 
 .held {
   padding-block: 40px 48px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgb(32 168 58 / 0.10) 0%, rgb(32 168 58 / 0) 60%),
+    linear-gradient(180deg, var(--bleek-groen) 0%, var(--achtergrond) 100%);
   border-bottom: 1px solid var(--lijn);
 }
 .held-raster {
@@ -286,7 +304,7 @@ a:hover {
 }
 .held-meta {
   margin: 16px 0 0;
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 12px;
   line-height: 1.7;
   color: var(--inkt-3);
@@ -297,7 +315,7 @@ a:hover {
   background: var(--wit);
   border: 1px solid var(--lijn-2);
   border-radius: var(--r-kaart);
-  box-shadow: 0 8px 24px rgb(17 24 39 / 0.06);
+  box-shadow: var(--schaduw);
 }
 .voorbeeld-kop {
   display: flex;
@@ -322,8 +340,8 @@ a:hover {
   gap: 4px;
   min-height: var(--tik);
   font-size: 15px;
-  font-weight: 500;
-  color: var(--indigo-donker);
+  font-weight: 600;
+  color: var(--accent-tekst);
   text-decoration: none;
 }
 .voorbeeld-link:hover {
@@ -365,7 +383,7 @@ a:hover {
 .maatregel-naam {
   grid-area: naam;
   font-size: 17px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .maatregel-kort {
   grid-area: kort;
@@ -411,7 +429,7 @@ a:hover {
 }
 .werkwijze-lijst dt {
   margin-bottom: 4px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .werkwijze-lijst dd {
   margin: 0;
@@ -430,7 +448,7 @@ a:hover {
   display: block;
   margin-bottom: 8px;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .zoeker-veld {
   display: flex;
@@ -455,8 +473,8 @@ a:hover {
 }
 .zoeker input:focus-visible {
   outline: none;
-  border-color: var(--indigo);
-  box-shadow: 0 0 0 3px var(--indigo-licht);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-licht);
 }
 .knop,
 .zoeker button {
@@ -467,9 +485,9 @@ a:hover {
   height: 48px;
   padding: 0 16px;
   font: inherit;
-  font-weight: 500;
+  font-weight: 700;
   color: var(--wit);
-  background: var(--indigo);
+  background: var(--accent);
   border: 0;
   border-radius: var(--r);
   cursor: pointer;
@@ -478,7 +496,7 @@ a:hover {
 }
 .knop:hover,
 .zoeker button:hover {
-  background: var(--indigo-donker);
+  background: var(--accent-hover);
   color: var(--wit);
 }
 .knop:active,
@@ -496,7 +514,7 @@ a:hover {
   background: var(--wit);
   border: 1px solid var(--lijn-2);
   border-radius: var(--r);
-  box-shadow: 0 8px 24px rgb(17 24 39 / 0.08);
+  box-shadow: var(--schaduw);
 }
 .zoeker-lijst li {
   display: flex;
@@ -509,7 +527,7 @@ a:hover {
   cursor: pointer;
 }
 .zoeker-lijst li[aria-selected="true"] {
-  background: var(--indigo-licht);
+  background: var(--accent-licht);
 }
 .zoeker-leeg {
   margin: 8px 0 0;
@@ -520,7 +538,7 @@ a:hover {
 /* ---------- Pagina-opbouw ---------- */
 
 .pagina {
-  padding-block: 16px 64px;
+  padding-block: 32px 64px;
 }
 .kruimelpad ol {
   display: flex;
@@ -545,6 +563,20 @@ a:hover {
   margin-inline: 8px;
   color: var(--lijn-2);
 }
+/* Kopband: subtiel groen verloop achter kruimelpad en paginatitel.
+   Loopt onderaan uit in de pagina-achtergrond, zodat er geen harde rand is. */
+.kop-band {
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgb(32 168 58 / 0.10) 0%, rgb(32 168 58 / 0) 60%),
+    linear-gradient(180deg, var(--bleek-groen) 0%, var(--achtergrond) 100%);
+  border-bottom: 1px solid var(--lijn);
+}
+.kop-band-binnen {
+  padding-block: 16px 32px;
+}
+.kop-band .pagina-kop {
+  margin-bottom: 0;
+}
 .pagina-kop {
   max-width: 48rem;
   margin-bottom: 40px;
@@ -566,7 +598,7 @@ a:hover {
 }
 .gecontroleerd {
   margin-top: 12px;
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 12px;
   color: var(--inkt-3);
 }
@@ -620,10 +652,11 @@ a:hover {
   height: 24px;
   padding: 0 8px;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 600;
+  font-weight: 700;
   line-height: 1;
   white-space: nowrap;
-  border-radius: var(--r-klein);
+  border-radius: var(--r-pil);
 }
 .status {
   color: var(--inkt-2);
@@ -653,8 +686,8 @@ a:hover {
   border: 1px solid var(--lijn-2);
 }
 .label-lening {
-  color: var(--indigo-donker);
-  background: var(--indigo-licht);
+  color: var(--accent-tekst);
+  background: var(--accent-licht);
 }
 
 /* ---------- Regeling ---------- */
@@ -673,15 +706,16 @@ a:hover {
 .regeling-titel {
   margin-bottom: 4px;
   font-size: 17px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .regeling-bedrag {
   margin-bottom: 16px;
   font-size: 24px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.01em;
-  color: var(--indigo-donker);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--navy);
 }
 .onbekend {
   font-size: 16px;
@@ -694,7 +728,7 @@ a:hover {
 .bronzin {
   margin: 0 0 20px;
   padding: 4px 0 4px 12px;
-  border-left: 2px solid var(--indigo);
+  border-left: 2px solid var(--accent);
 }
 .bronzin blockquote {
   margin: 0;
@@ -710,7 +744,7 @@ a:hover {
 }
 .bronzin-bron,
 .bronzin-label {
-  font-family: var(--mono);
+  font-family: var(--sans);
   font-size: 12px;
   color: var(--inkt-3);
 }
@@ -736,7 +770,7 @@ a:hover {
 .feiten dd {
   margin: 0;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .klein-kop {
   margin: 0 0 8px;
@@ -763,14 +797,14 @@ a:hover {
   width: fit-content;
   min-height: var(--tik);
   font-size: 15px;
-  font-weight: 500;
-  color: var(--indigo-donker);
+  font-weight: 600;
+  color: var(--accent-tekst);
   cursor: pointer;
 }
 .citaten summary::before {
   content: "+";
   width: 16px;
-  font-family: var(--mono);
+  font-family: var(--sans);
 }
 .citaten[open] summary::before {
   content: "–";
@@ -796,8 +830,8 @@ a:hover {
   gap: 6px;
   min-height: var(--tik);
   font-size: 15px;
-  font-weight: 500;
-  color: var(--indigo-donker);
+  font-weight: 600;
+  color: var(--accent-tekst);
   text-decoration: none;
 }
 .bronlink:hover {
@@ -838,12 +872,12 @@ a:hover {
 }
 .tabel thead th {
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--inkt-3);
   border-bottom-color: var(--lijn-2);
 }
 .tabel tbody th {
-  font-weight: 500;
+  font-weight: 600;
 }
 .tabel .getal {
   text-align: right;
@@ -872,7 +906,7 @@ a:hover {
   display: flex;
   align-items: center;
   min-height: 40px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .matrix-lijst .meta {
   margin: 0;
@@ -891,14 +925,14 @@ a:hover {
   height: 32px;
   padding: 0 10px;
   font-size: 14px;
-  color: var(--indigo-donker);
+  color: var(--accent-tekst);
   text-decoration: none;
-  background: var(--indigo-licht);
+  background: var(--accent-licht);
   border-radius: var(--r-klein);
 }
 .chips a:hover {
   color: var(--wit);
-  background: var(--indigo);
+  background: var(--accent);
 }
 .matrix td,
 .matrix thead th:not(:first-child) {
@@ -915,14 +949,14 @@ a:hover {
   justify-content: center;
   width: 32px;
   height: 32px;
-  color: var(--indigo);
-  background: var(--indigo-licht);
+  color: var(--accent-tekst);
+  background: var(--accent-licht);
   border-radius: var(--r-klein);
   transition: background-color 140ms var(--curve);
 }
 .vink:hover {
   color: var(--wit);
-  background: var(--indigo);
+  background: var(--accent);
 }
 .geen {
   color: var(--lijn-2);
@@ -1049,7 +1083,7 @@ a:hover {
 }
 .rij-naam {
   font-size: 17px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .rij-bedragen {
   grid-column: 1 / 3;
@@ -1093,7 +1127,7 @@ a:hover {
 }
 .begrippen dt {
   margin-top: 12px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .begrippen dd {
   margin: 0;
@@ -1288,7 +1322,10 @@ a:hover {
     position: static;
   }
   .site-kop-binnen {
-    min-height: 64px;
+    min-height: 72px;
+  }
+  .logo-beeld {
+    height: 44px;
   }
   .hoofdmenu {
     margin-left: 0;
@@ -1332,7 +1369,10 @@ a:hover {
     column-gap: 48px;
   }
   .pagina {
-    padding-block: 24px 80px;
+    padding-block: 48px 80px;
+  }
+  .kop-band-binnen {
+    padding-block: 24px 48px;
   }
   .kruimelpad ol {
     margin-bottom: 32px;
@@ -1361,4 +1401,24 @@ a:hover {
   * {
     transition: none !important;
   }
+}
+
+/* Statuslabels in de lichte merktinten, zodat ze ook op de pagina-achtergrond zichtbaar zijn */
+.status-open {
+  color: #176b2a;
+  background: var(--bleek-groen);
+}
+.status-onbekend {
+  color: #7a5600;
+  background: var(--bleek-goud);
+}
+.status-dicht {
+  color: #8a1c13;
+  background: #fdecea;
+}
+
+/* In de groene kopband: statuslabel op wit, anders valt het weg */
+.kop-band .status {
+  background: var(--wit);
+  box-shadow: inset 0 0 0 1px var(--lijn);
 }

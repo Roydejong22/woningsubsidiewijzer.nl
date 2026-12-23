@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { Nunito_Sans } from "next/font/google";
+import Image from "next/image";
 import Link from "next/link";
 import { Hoofdmenu } from "@/components/Hoofdmenu";
 import { MAATREGELEN, manifest } from "@/lib/data";
@@ -7,9 +8,8 @@ import { datumTekst } from "@/lib/format";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
-// Nuchter en precies: IBM Plex Sans voor alles, Plex Mono voor nummers en meta.
-const sans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
+// Huisstijl: Nunito Sans voor alles (woningsubsidiewijzer-brand.css).
+const sans = Nunito_Sans({ subsets: ["latin"], weight: ["400", "600", "700", "800"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -35,7 +35,7 @@ const PROVINCIES: [string, string][] = [
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const bijgewerkt = datumTekst(manifest().gemaakt_op);
   return (
-    <html lang="nl" className={`${sans.variable} ${mono.variable}`}>
+    <html lang="nl" className={sans.variable}>
       <body>
         <noscript>
           <style>{`.hoofdmenu ul{display:flex!important;position:static!important;box-shadow:none!important}.menuknop{display:none!important}`}</style>
@@ -45,9 +45,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <header className="site-kop">
           <div className="breed site-kop-binnen">
-            <Link href="/" className="logo">
-              <span className="logo-teken" aria-hidden="true" />
-              {SITE.naam}
+            <Link href="/" className="logo" aria-label={`${SITE.naam}, naar de homepage`}>
+              <Image src="/logo.png" alt="" width={1063} height={240} loading="eager" className="logo-beeld" />
             </Link>
             <Hoofdmenu
               items={MAATREGELEN.map((m) => ({ naam: m.naam, url: `/${m.slug}/` }))}
@@ -59,6 +58,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="inhoud">{children}</main>
 
         <footer className="site-voet">
+          <div className="breed voet-merk">
+            <Link href="/" aria-label={`${SITE.naam}, naar de homepage`}>
+              <Image src="/logo.png" alt="" width={1063} height={240} className="logo-beeld" />
+            </Link>
+          </div>
           <div className="breed voet-raster">
             <section>
               <h2>Maatregelen</h2>

@@ -15,13 +15,18 @@ export default function GemeentenPage() {
   if (!p) notFound();
 
   return (
-    <div className="breed pagina">
-      <Kruimelpad items={p.breadcrumbs} />
-      <header className="pagina-kop">
-        <h1>Alle gemeenten</h1>
-        <p className="inleiding">Kies uw gemeente voor een overzicht van alle subsidies voor uw woning.</p>
-        <GemeenteZoeker gemeenten={zoeklijst()} />
-      </header>
+    <>
+      <div className="kop-band">
+        <div className="breed kop-band-binnen">
+          <Kruimelpad items={p.breadcrumbs} />
+          <header className="pagina-kop">
+            <h1>Alle gemeenten</h1>
+            <p className="inleiding">Kies uw gemeente voor een overzicht van alle subsidies voor uw woning.</p>
+            <GemeenteZoeker gemeenten={zoeklijst()} />
+          </header>
+        </div>
+      </div>
+      <div className="breed pagina">
 
       <nav aria-label="Provincies" className="spring">
         {p.inhoud.per_provincie.map((prov) => (
@@ -45,6 +50,7 @@ export default function GemeentenPage() {
           </ul>
         </section>
       ))}
-    </div>
+      </div>
+    </>
   );
 }

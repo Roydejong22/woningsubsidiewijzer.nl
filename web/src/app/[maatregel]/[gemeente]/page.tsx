@@ -33,24 +33,28 @@ export default async function SubcategoriePage(props: PageProps<"/[maatregel]/[g
   const bronnen = i.bronnen.filter((b) => !ongecontroleerd.has(b.url));
 
   return (
-    <div className="breed pagina">
-      <Kruimelpad items={p.breadcrumbs} />
-
-      <header className="pagina-kop">
-        <p className="bovenkop">
-          {i.maatregel.naam} · gemeente {i.gemeente} · provincie {i.provincie}
-        </p>
-        <h1>
-          Subsidie voor {naamKlein} in {i.gemeente}
-        </h1>
-        {i.status !== "onbekend" && (
-          <div className="samenvatting">
-            <PaginaStatus status={i.status} tekst={i.status_tekst} />
-            <p>{i.uitleg}</p>
-          </div>
-        )}
-        {p.laatst_gecontroleerd_tekst && <p className="gecontroleerd">{p.laatst_gecontroleerd_tekst}</p>}
-      </header>
+    <>
+      <div className="kop-band">
+        <div className="breed kop-band-binnen">
+          <Kruimelpad items={p.breadcrumbs} />
+          <header className="pagina-kop">
+            <p className="bovenkop">
+              {i.maatregel.naam} · gemeente {i.gemeente} · provincie {i.provincie}
+            </p>
+            <h1>
+              Subsidie voor {naamKlein} in {i.gemeente}
+            </h1>
+            {i.status !== "onbekend" && (
+              <div className="samenvatting">
+                <PaginaStatus status={i.status} tekst={i.status_tekst} />
+                <p>{i.uitleg}</p>
+              </div>
+            )}
+            {p.laatst_gecontroleerd_tekst && <p className="gecontroleerd">{p.laatst_gecontroleerd_tekst}</p>}
+          </header>
+        </div>
+      </div>
+      <div className="breed pagina">
 
       <div className="twee-delen">
         <div className="hoofd">
@@ -164,6 +168,7 @@ export default async function SubcategoriePage(props: PageProps<"/[maatregel]/[g
           </nav>
         </aside>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

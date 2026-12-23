@@ -28,18 +28,22 @@ export default async function GemeentePage(props: PageProps<"/gemeente/[slug]">)
   const i = p.inhoud;
 
   return (
-    <div className="breed pagina">
-      <Kruimelpad items={p.breadcrumbs} />
-
-      <header className="pagina-kop">
-        <p className="bovenkop">Provincie {i.provincie}</p>
-        <h1>Subsidies voor uw woning in {i.gemeente}</h1>
-        <p className="inleiding">
-          Een overzicht per maatregel. Klik door voor de bedragen, de voorwaarden en de link naar de
-          officiële regeling.
-        </p>
-        {p.laatst_gecontroleerd_tekst && <p className="gecontroleerd">{p.laatst_gecontroleerd_tekst}</p>}
-      </header>
+    <>
+      <div className="kop-band">
+        <div className="breed kop-band-binnen">
+          <Kruimelpad items={p.breadcrumbs} />
+          <header className="pagina-kop">
+            <p className="bovenkop">Provincie {i.provincie}</p>
+            <h1>Subsidies voor uw woning in {i.gemeente}</h1>
+            <p className="inleiding">
+              Een overzicht per maatregel. Klik door voor de bedragen, de voorwaarden en de link naar de
+              officiële regeling.
+            </p>
+            {p.laatst_gecontroleerd_tekst && <p className="gecontroleerd">{p.laatst_gecontroleerd_tekst}</p>}
+          </header>
+        </div>
+      </div>
+      <div className="breed pagina">
 
       <section className="sectie">
         <h2>Per maatregel</h2>
@@ -86,6 +90,7 @@ export default async function GemeentePage(props: PageProps<"/gemeente/[slug]">)
           </ul>
         </nav>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

@@ -13,19 +13,26 @@ export const metadata: Metadata = {
 
 export default function WerkwijzePage() {
   return (
-    <div className="smal pagina">
-      <Kruimelpad
-        items={[
-          { naam: "Home", url: "/" },
-          { naam: "Werkwijze", url: "/werkwijze/" },
-        ]}
-      />
+    <>
+      <div className="kop-band">
+        <div className="smal kop-band-binnen">
+          <Kruimelpad
+            items={[
+              { naam: "Home", url: "/" },
+              { naam: "Werkwijze", url: "/werkwijze/" },
+            ]}
+          />
+          <header className="pagina-kop">
+          <h1>Werkwijze en bronnen</h1>
+          <p className="inleiding">
+            {SITE.naam} verzamelt subsidies voor particuliere woningeigenaren uit officiële bronnen. We
+            tonen liever “onbekend” dan een bedrag dat we niet zeker weten.
+          </p>
+          </header>
+        </div>
+      </div>
+      <div className="smal pagina">
       <article className="tekst">
-        <h1>Werkwijze en bronnen</h1>
-        <p className="inleiding">
-          {SITE.naam} verzamelt subsidies voor particuliere woningeigenaren uit officiële bronnen. We
-          tonen liever “onbekend” dan een bedrag dat we niet zeker weten.
-        </p>
 
         <h2>Welke bronnen we gebruiken</h2>
         <ul>
@@ -93,6 +100,7 @@ export default function WerkwijzePage() {
           <Link href="/">Terug naar de homepage</Link>
         </p>
       </article>
-    </div>
+      </div>
+    </>
   );
 }

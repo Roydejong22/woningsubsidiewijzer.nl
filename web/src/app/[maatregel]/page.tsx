@@ -27,22 +27,26 @@ export default async function MaatregelPage(props: PageProps<"/[maatregel]">) {
   const naamKlein = i.maatregel.naam.toLowerCase();
 
   return (
-    <div className="breed pagina">
-      <Kruimelpad items={p.breadcrumbs} />
-
-      <header className="pagina-kop">
-        <h1>Subsidie voor {naamKlein} per gemeente</h1>
-        <p className="inleiding">
-          In {i.aantal_gemeenten.toLocaleString("nl-NL")} van de{" "}
-          {i.gemeenten_totaal.toLocaleString("nl-NL")} gemeenten vonden we een gemeentelijke of
-          provinciale regeling voor {naamKlein}.
-        </p>
-        <GemeenteZoeker
-          gemeenten={zoeklijst()}
-          maatregel={i.maatregel.slug}
-          label={`Zoek uw gemeente voor ${naamKlein}`}
-        />
-      </header>
+    <>
+      <div className="kop-band">
+        <div className="breed kop-band-binnen">
+          <Kruimelpad items={p.breadcrumbs} />
+          <header className="pagina-kop">
+            <h1>Subsidie voor {naamKlein} per gemeente</h1>
+            <p className="inleiding">
+              In {i.aantal_gemeenten.toLocaleString("nl-NL")} van de{" "}
+              {i.gemeenten_totaal.toLocaleString("nl-NL")} gemeenten vonden we een gemeentelijke of
+              provinciale regeling voor {naamKlein}.
+            </p>
+            <GemeenteZoeker
+              gemeenten={zoeklijst()}
+              maatregel={i.maatregel.slug}
+              label={`Zoek uw gemeente voor ${naamKlein}`}
+            />
+          </header>
+        </div>
+      </div>
+      <div className="breed pagina">
 
       <section className="sectie">
         <h2>Landelijke subsidie</h2>
@@ -89,6 +93,7 @@ export default async function MaatregelPage(props: PageProps<"/[maatregel]">) {
           ))}
         </ul>
       </nav>
-    </div>
+      </div>
+    </>
   );
 }
